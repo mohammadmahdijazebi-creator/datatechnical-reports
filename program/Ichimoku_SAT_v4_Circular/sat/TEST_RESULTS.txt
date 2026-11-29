@@ -1,0 +1,12 @@
+../usr/local/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/usr/local/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+......
+----------------------------------------------------------------------
+Ran 8 tests in 201.969s
+
+OK
+
+Frozen source SHA256: all files unchanged.
+Changed original source in new copy: ['combined_excel.py']

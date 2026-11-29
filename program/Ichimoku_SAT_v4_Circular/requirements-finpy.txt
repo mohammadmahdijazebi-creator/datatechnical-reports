@@ -1,0 +1,2 @@
+-r requirements.txt
+finpy-tse==1.2.10

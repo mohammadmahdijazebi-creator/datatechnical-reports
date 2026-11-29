@@ -1,0 +1,4 @@
+Sample DOCX/PDF generation: PASS
+Seven embedded images: PASS
+All image paragraphs right-aligned: PASS
+Windows UI: NOT TESTED
