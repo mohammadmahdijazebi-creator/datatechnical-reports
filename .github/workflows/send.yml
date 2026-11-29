@@ -1,0 +1,45 @@
+name: Send a verified batch
+on:
+  workflow_dispatch:
+    inputs:
+      artifact_id:
+        description: 'Numeric artifact ID from Archive reports'
+        required: true
+      confirm:
+        description: 'Type SEND to publish this batch'
+        required: true
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: archive-builder
+  cancel-in-progress: false
+jobs:
+  send:
+    if: inputs.confirm == 'SEND' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    env:
+      ARTIFACT_ID: ${{ inputs.artifact_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify artifact provenance
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -eu
+          [[ "$ARTIFACT_ID" =~ ^[0-9]+$ ]]
+          test ! -e "sent/$ARTIFACT_ID.txt"
+          api="repos/$GITHUB_REPOSITORY/actions"
+          run=$(gh api "$api/artifacts/$ARTIFACT_ID" --jq .workflow_run.id)
+          gh api "$api/runs/$run" | jq -e --arg b "$BRANCH" '.path==".github/workflows/archive.yml" and .head_branch==$b and .conclusion=="success"'
+          gh api "$api/artifacts/$ARTIFACT_ID/zip" > artifact.zip
+          unzip -q artifact.zip -d payload
+      - run: |
+          pip install requests pillow
+          git config user.name archive-delivery
+          git config user.email archive-delivery@users.noreply.github.com
+          python deliver.py
+        env:
+          REPORT_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          REPORT_CHANNEL_ID: ${{ secrets.REPORT_CHANNEL_ID }}
