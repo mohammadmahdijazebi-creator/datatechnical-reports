@@ -2,11 +2,14 @@
   "last_bar": {
     "2X_D.txt": "2026-11-29",
     "30SherkateBozorg_D.txt": "2026-11-29",
-    "50SherkatGeymat_D.txt": "2026-11-29"
+    "50SherkatGeymat_D.txt": "2026-11-29",
+    "50Sherkat_D.txt": "2026-11-29",
+    "AAP_Share_D.txt": "2026-11-29",
+    "ABADA_Share_D.txt": "2026-11-29"
   },
   "active": {
     "id": 0,
     "sha": "20c7fef3474019ba5c35df74013fe47b54c4840298b4963930e2d3a37efe28fe",
-    "next": 3
+    "next": 6
   }
 }
