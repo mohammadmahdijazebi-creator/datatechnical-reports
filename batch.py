@@ -1,33 +1,66 @@
-"""Process one bounded batch. Commit progress only AFTER artifact upload."""
+"""Release archive builder. CI persists the cursor only after artifact upload."""
 from pathlib import Path
-import hashlib,json,os,tempfile
-from channel_run import outputs
+import hashlib
+import json
+import os
+import shutil
+import tempfile
+import traceback
+
 from inventory import inventory
+from package_reports import bundle, finish  # also configures program import path
 from studio_service import single
 from full26 import build
 
+
 def run():
-    archive=Path('input.rar'); statefile=Path('progress.json')
-    state=json.loads(statefile.read_text()) if statefile.exists() else {}; mid=int(Path('message.id').read_text()); digest=hashlib.sha256(archive.read_bytes()).hexdigest()
-    limit=int(os.getenv('BATCH_SIZE') or '3'); assert 1<=limit<=50
-    with tempfile.TemporaryDirectory() as tmp:
-        date,rows,skip=inventory(archive,Path(tmp)); active=state.get('active'); start=0
-        if active:
-            if (mid,digest)!=(active['id'],active['sha']):raise ValueError('Active source changed; review progress.json')
-            start=active['next']
-        elif digest==state.get('sha') or date<state.get('date',''):
-            state['seen']=mid; statefile.write_text(json.dumps(state));return
-        # Never advance past an unexpected build error.
-        from package_reports import bundle,finish
-        out=Path(tmp)/'build'; deliveries=[];iso=f'{date[:4]}-{date[4:6]}-{date[6:]}';count=0
-        last=state.setdefault('last_bar',{}); i=start
-        while i<len(rows) and count<limit:
-            label,name,path=rows[i];data,_=single(path); bars=data['1day'];i+=1
-            if len(bars)<52:skip.append((name,'<52 daily bars'));continue
-            if bars[-1][0]<=last.get(name,''):continue
-            (_,image),_=build(data,label,out,print); deliveries.append(bundle(image.parent,label,Path('.'),iso,i)); last[name]=bars[-1][0];count+=1
-        finish(Path('.'),iso,deliveries)
-        state.update(active={'id':mid,'sha':digest,'next':i})
-        if i==len(rows):state.update(active=None,seen=mid,date=date,sha=digest)
-        Path('batch-info.json').write_text(json.dumps(dict(date=date,start=start,next=i,total=len(rows),built=count,skipped=skip),ensure_ascii=False,indent=2));statefile.write_text(json.dumps(state,ensure_ascii=False,indent=2));print(f'{count} bundles; cursor {i}/{len(rows)}')
-if __name__=='__main__':run()
+    archive = Path('input.rar')
+    digest = hashlib.sha256(archive.read_bytes()).hexdigest()
+    statefile = Path('market-progress') / (digest + '.json')
+    statefile.parent.mkdir(exist_ok=True)
+    legacy = Path('file-progress.json')
+    state = json.loads(statefile.read_text()) if statefile.exists() else {}
+    if not state and legacy.exists():
+        old = json.loads(legacy.read_text())
+        if (old.get('active') or {}).get('sha') == digest:
+            state['next'] = old['active']['next']
+    if state.get('complete'):
+        print('This archive has already been checked.'); return
+    limit = int(os.environ.get('BATCH_SIZE') or 3)
+    if not 1 <= limit <= 50: raise ValueError('BATCH_SIZE must be 1..50')
+    root = Path.cwd()
+    with tempfile.TemporaryDirectory(dir=root) as tmp:
+        date, rows, excluded = inventory(archive, Path(tmp)/'inputs')
+        start = state.get('next', 0)
+        if not 0 <= start <= len(rows): raise ValueError('Invalid cursor')
+        end = min(start + limit, len(rows))
+        iso = f'{date[:4]}-{date[4:6]}-{date[6:]}'
+        deliveries, failed, short = [], [], []
+        for i in range(start, end):
+            label, name, path = rows[i]
+            with tempfile.TemporaryDirectory(dir=tmp) as work:
+                stage = Path(work)/'package'
+                try:
+                    data, _ = single(path)
+                    if len(data['1day']) < 52:
+                        short.append(name); continue
+                    (_, image), _ = build(data, label, Path(work)/'build', print)
+                    _, target = bundle(image.parent, label, stage, iso, i+1)
+                except (MemoryError, OSError) as exc:
+                    if isinstance(exc, MemoryError) or exc.errno in (28, 12, 30): raise
+                    traceback.print_exc(); failed.append([name, str(exc)[-1500:]]); continue
+                except Exception as exc:
+                    traceback.print_exc(); failed.append([name, str(exc)[-1500:]]); continue
+                dest = root/target.relative_to(stage)
+                dest.parent.mkdir(parents=True, exist_ok=True); target.rename(dest)
+                shutil.copytree(stage/'Four-Photos', root/'Four-Photos', dirs_exist_ok=True)
+                deliveries.append((label, dest))
+        finish(root, iso, deliveries)
+        info = dict(date=date, sha=digest, start=start, next=end, total=len(rows), built=len(deliveries), failed=failed, short_history=short, excluded=excluded)
+        Path('batch-info.json').write_text(json.dumps(info, ensure_ascii=False, indent=2))
+        state.setdefault('failed', []).extend(failed)
+        state.update(next=end, total=len(rows), complete=end == len(rows))
+        statefile.write_text(json.dumps(state, ensure_ascii=False, indent=2))
+        print(f'Checked {end}/{len(rows)}; built {len(deliveries)}; failed {len(failed)} in this batch')
+
+if __name__ == '__main__': run()
