@@ -34,7 +34,18 @@ jobs:
           [[ "$RELEASE_TAG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]{0,100}$ ]]
           gh release download "$RELEASE_TAG" --pattern 'BoorsData.rar' --output input.rar
           test -s input.rar && test "$(stat -c %s input.rar)" -le 400000000
-          file="market-progress/$(sha256sum input.rar | cut -d' ' -f1).json"
+          sha=$(sha256sum input.rar | cut -d' ' -f1)
+          file="market-progress/$sha.json"
+          if test -f "$file" && jq -e '.pending_delivery != null' "$file" >/dev/null; then
+            echo '::error::Delivery is unresolved. Inspect the channel and sent ledger; do not resend.'; exit 1
+          fi
+          if [[ "$sha" == 69b526a1b1a8f9ba2955b793d7a3c07a2a31adb3406a068cc1fdb9b7e814eb26 ]]; then
+            if test -f "$file"; then
+              jq -e '.next > 0' "$file" >/dev/null
+            else
+              jq -e --arg s "$sha" '.active.sha == $s and .active.next > 0' file-progress.json >/dev/null || { echo '::error::Missing original checkpoint. Refusing to rebuild already delivered symbols.'; exit 1; }
+            fi
+          fi
           echo "file=$file" >> "$GITHUB_OUTPUT"
           if test -f "$file" && jq -e '.complete == true' "$file" >/dev/null; then echo 'done=true' >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-python@v5
@@ -51,6 +62,7 @@ jobs:
           python -m pip install -r program/Ichimoku_SAT_v4_Circular/requirements.txt requests libarchive-c
           python batch.py
       - name: Save reports and status
+        id: artifact
         if: steps.source.outputs.done != 'true'
         uses: actions/upload-artifact@v4
         with:
@@ -61,11 +73,18 @@ jobs:
             batch-info.json
           retention-days: 7
           if-no-files-found: error
-      - name: Save checkpoint and continue
+      - name: Reserve batch before any delivery
+        id: reserve
         if: steps.source.outputs.done != 'true'
         env:
           FILE: ${{ steps.source.outputs.file }}
+          ARTIFACT_ID: ${{ steps.artifact.outputs.artifact-id }}
         run: |
+          if jq -e '.built > 0' batch-info.json >/dev/null; then
+            [[ "$ARTIFACT_ID" =~ ^[0-9]+$ ]]
+            jq --arg id "$ARTIFACT_ID" '.pending_delivery=$id' "$FILE" > state.tmp && mv state.tmp "$FILE"
+            echo 'send=true' >> "$GITHUB_OUTPUT"
+          fi
           git config user.name archive-builder
           git config user.email archive-builder@users.noreply.github.com
           git add "$FILE"
@@ -76,6 +95,26 @@ jobs:
             test "$n" -lt 3 || exit 1
           done
           jq '{start,next,total,built,failed}' batch-info.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Deliver verified local bundles once
+        if: steps.reserve.outputs.send == 'true'
+        env:
+          ARTIFACT_ID: ${{ steps.artifact.outputs.artifact-id }}
+          PAYLOAD: '.'
+          REPORT_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          REPORT_CHANNEL_ID: ${{ secrets.REPORT_CHANNEL_ID }}
+          FILE: ${{ steps.source.outputs.file }}
+        run: |
+          python deliver.py
+          grep -Fxq complete "sent/$ARTIFACT_ID.txt"
+          jq 'del(.pending_delivery)' "$FILE" > state.tmp && mv state.tmp "$FILE"
+          git add "$FILE"
+          git commit -m 'Confirm market archive delivery'
+          git push origin "HEAD:$MAIN"
+      - name: Continue with next symbols
+        if: success() && steps.source.outputs.done != 'true'
+        env:
+          FILE: ${{ steps.source.outputs.file }}
+        run: |
           if jq -e '.complete == false' "$FILE" >/dev/null; then
             gh workflow run archive.yml --ref "$MAIN" -f release_tag="$RELEASE_TAG"
           fi
