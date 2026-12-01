@@ -39,5 +39,5 @@ jobs:
         run: python monthly-markets/build.py
       - run: python monthly-markets/deliver.py
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
