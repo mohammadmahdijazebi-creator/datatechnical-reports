@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/005-AAP/20-AAP_Dashboard_Final.xlsx",
       "message_id": 2887
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/005-AAP/21-AAP_SAT.xlsx",
+      "message_id": 2888
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/005-AAP/21-AAP_SAT.xlsx"
+  "in_flight": null
 }
