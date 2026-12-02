@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/024-اهرم/08-28_Image_Atlas.png",
       "message_id": 3145
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/024-اهرم/09-اهرم_SAT_01_Chart.jpg",
+      "message_id": 3146
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/024-اهرم/09-اهرم_SAT_01_Chart.jpg"
+  "in_flight": null
 }
