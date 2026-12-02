@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/231-Chob/13-Chob_SAT_05_Neely_Channel.jpg",
       "message_id": 5797
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/231-Chob/14-Chob_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 5798
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/231-Chob/14-Chob_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
