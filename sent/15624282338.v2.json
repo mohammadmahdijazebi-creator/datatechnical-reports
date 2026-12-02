@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/24-50SherkatGeymat_SAT_06_CashData.csv",
       "message_id": 2837
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/25-50SherkatGeymat_SAT_07_Equilibrium_history.csv",
+      "message_id": 2838
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/25-50SherkatGeymat_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
