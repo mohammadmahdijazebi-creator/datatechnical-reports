@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/019-AFRA/21-AFRA_SAT.xlsx",
       "message_id": 3050
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/019-AFRA/22-AFRA_SAT.csv",
+      "message_id": 3051
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/019-AFRA/22-AFRA_SAT.csv"
+  "in_flight": null
 }
