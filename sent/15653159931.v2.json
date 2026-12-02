@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/189-CEFAR/21-CEFAR_SAT.xlsx",
       "message_id": 4752
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/189-CEFAR/22-CEFAR_SAT.csv",
+      "message_id": 4753
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/189-CEFAR/22-CEFAR_SAT.csv"
+  "in_flight": null
 }
