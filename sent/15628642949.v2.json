@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/021-AGHIGH/01-AGHIGH_Dashboard.png",
       "message_id": 3084
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/021-AGHIGH/02-00_Structure.png",
+      "message_id": 3085
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/021-AGHIGH/02-00_Structure.png"
+  "in_flight": null
 }
