@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/220-CHATR/09-CHATR_SAT_01_Chart.jpg",
       "message_id": 5550
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/220-CHATR/10-CHATR_SAT_02_Data.jpg",
+      "message_id": 5551
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/220-CHATR/10-CHATR_SAT_02_Data.jpg"
+  "in_flight": null
 }
