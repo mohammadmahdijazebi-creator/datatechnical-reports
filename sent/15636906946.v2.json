@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/050-ARDINEH/09-ARDINEH_SAT_01_Chart.jpg",
       "message_id": 3659
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/050-ARDINEH/10-ARDINEH_SAT_02_Data.jpg",
+      "message_id": 3660
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/050-ARDINEH/10-ARDINEH_SAT_02_Data.jpg"
+  "in_flight": null
 }
