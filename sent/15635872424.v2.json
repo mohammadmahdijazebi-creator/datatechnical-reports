@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/054-Arkan/20-Arkan_Dashboard_Final.xlsx",
       "message_id": 3751
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/054-Arkan/21-Arkan_SAT.xlsx",
+      "message_id": 3752
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/054-Arkan/21-Arkan_SAT.xlsx"
+  "in_flight": null
 }
