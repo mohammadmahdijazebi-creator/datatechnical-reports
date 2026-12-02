@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/010-ABNOUS/09-ABNOUS_SAT_01_Chart.jpg",
       "message_id": 2957
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/010-ABNOUS/10-ABNOUS_SAT_02_Data.jpg",
+      "message_id": 2958
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/010-ABNOUS/10-ABNOUS_SAT_02_Data.jpg"
+  "in_flight": null
 }
