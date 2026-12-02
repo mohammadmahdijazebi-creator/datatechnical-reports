@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/09-ARDESTAN_SAT_01_Chart.jpg",
       "message_id": 3632
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/10-ARDESTAN_SAT_02_Data.jpg",
+      "message_id": 3633
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/049-ARDESTAN/10-ARDESTAN_SAT_02_Data.jpg"
+  "in_flight": null
 }
