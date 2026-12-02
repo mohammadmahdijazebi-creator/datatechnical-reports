@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/154-BERELIAN/24-BERELIAN_SAT_06_CashData.csv",
       "message_id": 4052
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/154-BERELIAN/25-BERELIAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 4053
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/154-BERELIAN/25-BERELIAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
