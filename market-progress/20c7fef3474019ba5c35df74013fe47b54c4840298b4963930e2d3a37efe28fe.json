@@ -1,5 +1,5 @@
 {
-  "next": 201,
+  "next": 204,
   "failed": [
     [
       "ABI_D.txt",
@@ -184,8 +184,13 @@
     [
       "BOZORG_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp6lwuast0/tmpcp8jtfqn/build/BOZORG_20261129_error_20261202_203459_168660.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp6lwuast0/tmpcp8jtfqn/build/tmpgrnxjhxc/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "CEKHORAM_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpbvteej7l/tmpk7ywx3mw/build/CEKHORAM_20261128_error_20261202_220324_798588.log\n.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmpbvteej7l/tmpk7ywx3mw/build/tmpn8lxsu_k/program/main.py\", line 11, in prepare\n    m=mask[:,k];a[m,k]=np.interp(x[m],x[~m],a[~m,k]) if m.any() else []\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py\", line 1675, in interp\n    return interp_func(x, xp, fp, left, right)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: array of sample points is empty"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15660492965"
 }
