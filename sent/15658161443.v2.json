@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/195-CEJAM/13-CEJAM_SAT_05_Neely_Channel.jpg",
       "message_id": 4906
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/195-CEJAM/14-CEJAM_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 4907
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/195-CEJAM/14-CEJAM_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
