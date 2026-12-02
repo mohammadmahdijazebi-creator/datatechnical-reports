@@ -26,6 +26,41 @@ def plan(root):
 def git(*args): subprocess.run(['git', *args], check=True)
 
 
+def push_delivery_checkpoint():
+    """Retry Git only. Never re-enter the Telegram call or force-push."""
+    def rev(ref):
+        return subprocess.check_output(['git', 'rev-parse', ref], text=True).strip()
+
+    def ancestor(a, b):
+        r = subprocess.run(['git', 'merge-base', '--is-ancestor', a, b])
+        if r.returncode not in (0, 1): stop('Cannot verify Git ancestry')
+        return r.returncode == 0
+
+    branch = os.environ.get('MAIN', 'main')
+    git('check-ref-format', 'refs/heads/' + branch)
+    target = 'refs/heads/' + branch
+    base = rev('HEAD^')  # parent of the receipt commit just created locally
+    for delay in (2, 4, 8, 16, 32, 0):
+        if subprocess.run(['git', 'push', 'origin', 'HEAD:' + target]).returncode == 0:
+            return
+        if subprocess.run(['git', 'fetch', '--no-tags', 'origin', target]).returncode == 0:
+            remote, head = rev('FETCH_HEAD'), rev('HEAD')
+            if remote == head: return  # previous push landed but acknowledgement was lost
+            if not ancestor(base, remote): stop('Remote history changed; inspect delivery journal')
+            if not ancestor(remote, head):
+                shared = subprocess.check_output(['git', 'merge-base', head, remote], text=True).strip()
+                # Only absorb the independent market-card scheduler's state. Do
+                # not merge even a clean edit to delivery state, code or manifests.
+                names = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', '-z', shared, remote]).split(b'\0')
+                if any(n not in (b'', b'monthly-markets/channel-state.json') for n in names):
+                    stop('Unexpected concurrent Git changes; inspect journal before continuing')
+                acknowledged = ancestor(head, remote)
+                git('merge', '--no-edit', remote)
+                if acknowledged: return
+        if delay: time.sleep(delay)
+    stop('Checkpoint not verified after bounded Git retries; inspect channel and journal')
+
+
 def api(session, token, method, fields, files=None):
     try:
         r = session.post('https://api.telegram.org/bot'+token+'/'+method, data=fields, files=files, timeout=(20,240), allow_redirects=False)
@@ -53,7 +88,7 @@ def main():
     done = j['confirmed']
     if not isinstance(done,list) or len(done)>len(docs) or any(x['file'] != docs[i][2] or type(x['message_id']) is not int or x['message_id']<=0 for i,x in enumerate(done)): stop('Invalid confirmation prefix')
     def checkpoint():
-        journal.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n'); git('add','--',str(journal),str(receipt)); git('commit','-qm','Checkpoint archive delivery '+aid); git('push','origin','HEAD:main')
+        journal.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n'); git('add','--',str(journal),str(receipt)); git('commit','-qm','Checkpoint archive delivery '+aid); push_delivery_checkpoint()
     if fresh: receipt.write_bytes(started); checkpoint()
     for p, caption, key, _ in docs[len(done):]:
         j['in_flight']=key; checkpoint()  # must reach main before making any sending request
