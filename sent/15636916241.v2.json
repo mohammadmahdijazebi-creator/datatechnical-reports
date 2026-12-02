@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/048-ARAM/22-ARAM_SAT.csv",
       "message_id": 3618
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/048-ARAM/23-ARAM_SAT_04_Combined_Time.txt",
+      "message_id": 3619
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/048-ARAM/23-ARAM_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
