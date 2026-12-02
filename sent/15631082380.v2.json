@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/022-Agriculture/14-Agriculture_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3124
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/022-Agriculture/15-Agriculture_SAT_07_Equilibrium.png",
+      "message_id": 3125
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/022-Agriculture/15-Agriculture_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
