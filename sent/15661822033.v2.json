@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/26-CESHOMAL_SAT_07_Equilibrium_summary.json",
       "message_id": 5378
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/27-CESHOMAL_SAT_07_Equilibrium_zones.csv",
+      "message_id": 5379
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/213-CESHOMAL/27-CESHOMAL_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
