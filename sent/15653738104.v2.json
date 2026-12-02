@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/181-CEARBIL/08-28_Image_Atlas.png",
       "message_id": 4513
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/181-CEARBIL/09-CEARBIL_SAT_01_Chart.jpg",
+      "message_id": 4514
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/181-CEARBIL/09-CEARBIL_SAT_01_Chart.jpg"
+  "in_flight": null
 }
