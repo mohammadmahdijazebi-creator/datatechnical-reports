@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/230-CHLOR/17-CHLOR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 5774
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/230-CHLOR/18-CHLOR_Integrated_Report.pdf",
+      "message_id": 5775
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/230-CHLOR/18-CHLOR_Integrated_Report.pdf"
+  "in_flight": null
 }
