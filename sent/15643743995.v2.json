@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/153-BEPOOYA/26-BEPOOYA_SAT_07_Equilibrium_summary.json",
       "message_id": 4027
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/153-BEPOOYA/27-BEPOOYA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 4028
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/153-BEPOOYA/27-BEPOOYA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
