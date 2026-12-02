@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/016-AFARIN/13-AFARIN_SAT_05_Neely_Channel.jpg",
       "message_id": 2988
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/016-AFARIN/14-AFARIN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 2989
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/016-AFARIN/14-AFARIN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
