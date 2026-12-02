@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/027-AKHSHAN/23-AKHSHAN_SAT_04_Combined_Time.txt",
       "message_id": 3214
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/027-AKHSHAN/24-AKHSHAN_SAT_06_CashData.csv",
+      "message_id": 3215
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/027-AKHSHAN/24-AKHSHAN_SAT_06_CashData.csv"
+  "in_flight": null
 }
