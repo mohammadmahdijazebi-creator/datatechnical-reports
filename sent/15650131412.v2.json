@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/173-BIOTIC/17-BIOTIC_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 4360
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/173-BIOTIC/18-BIOTIC_Integrated_Report.pdf",
+      "message_id": 4361
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/173-BIOTIC/18-BIOTIC_Integrated_Report.pdf"
+  "in_flight": null
 }
