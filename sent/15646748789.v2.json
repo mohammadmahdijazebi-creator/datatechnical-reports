@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/21-BERN0203P02_SAT.xlsx",
       "message_id": 4076
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/22-BERN0203P02_SAT.csv",
+      "message_id": 4077
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/159-BERN0203P02/22-BERN0203P02_SAT.csv"
+  "in_flight": null
 }
