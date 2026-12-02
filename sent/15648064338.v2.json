@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/169-BEZENDEGI/11-BEZENDEGI_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 4291
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/169-BEZENDEGI/12-BEZENDEGI_SAT_04_Combined_Time.jpg",
+      "message_id": 4292
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/169-BEZENDEGI/12-BEZENDEGI_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
