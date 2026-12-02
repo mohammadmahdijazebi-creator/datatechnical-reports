@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/27-CD1SIB0001_SAT_07_Equilibrium_zones.csv",
       "message_id": 4478
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/180-CEARAB/01-CEARAB_Dashboard.png",
+      "message_id": 4479
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/180-CEARAB/01-CEARAB_Dashboard.png"
+  "in_flight": null
 }
