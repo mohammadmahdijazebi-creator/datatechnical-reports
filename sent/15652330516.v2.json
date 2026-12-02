@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/177-BUALI/24-BUALI_SAT_06_CashData.csv",
       "message_id": 4421
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/177-BUALI/25-BUALI_SAT_07_Equilibrium_history.csv",
+      "message_id": 4422
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/177-BUALI/25-BUALI_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
