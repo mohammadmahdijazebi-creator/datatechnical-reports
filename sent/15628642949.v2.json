@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/019-AFRA/18-AFRA_Integrated_Report.pdf",
       "message_id": 3047
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/019-AFRA/19-AFRA_Integrated_Report.docx",
+      "message_id": 3048
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/019-AFRA/19-AFRA_Integrated_Report.docx"
+  "in_flight": null
 }
