@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/028-AKONTOR/12-AKONTOR_SAT_04_Combined_Time.jpg",
       "message_id": 3230
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/028-AKONTOR/13-AKONTOR_SAT_05_Neely_Channel.jpg",
+      "message_id": 3231
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/028-AKONTOR/13-AKONTOR_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
