@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/017-AfghanAfghani/20-AfghanAfghani_Dashboard_Final.xlsx",
       "message_id": 3022
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/017-AfghanAfghani/21-AfghanAfghani_SAT.xlsx",
+      "message_id": 3023
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/017-AfghanAfghani/21-AfghanAfghani_SAT.xlsx"
+  "in_flight": null
 }
