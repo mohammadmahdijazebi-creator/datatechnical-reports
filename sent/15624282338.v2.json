@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/001-2X/18-2X_Integrated_Report.pdf",
       "message_id": 2777
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/001-2X/19-2X_Integrated_Report.docx",
+      "message_id": 2778
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/001-2X/19-2X_Integrated_Report.docx"
+  "in_flight": null
 }
