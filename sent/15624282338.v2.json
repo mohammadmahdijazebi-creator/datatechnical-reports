@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/001-2X/12-2X_SAT_04_Combined_Time.jpg",
       "message_id": 2771
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/001-2X/13-2X_SAT_05_Neely_Channel.jpg",
+      "message_id": 2772
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/001-2X/13-2X_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
