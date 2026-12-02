@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/203-CEKORD/09-CEKORD_SAT_01_Chart.jpg",
       "message_id": 5091
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/203-CEKORD/10-CEKORD_SAT_02_Data.jpg",
+      "message_id": 5092
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/203-CEKORD/10-CEKORD_SAT_02_Data.jpg"
+  "in_flight": null
 }
