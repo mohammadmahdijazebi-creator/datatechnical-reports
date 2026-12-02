@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/046-APARDAZ/21-APARDAZ_SAT.xlsx",
       "message_id": 3590
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/046-APARDAZ/22-APARDAZ_SAT.csv",
+      "message_id": 3591
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/046-APARDAZ/22-APARDAZ_SAT.csv"
+  "in_flight": null
 }
