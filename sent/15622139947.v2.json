@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/005-AAP/22-AAP_SAT.csv",
       "message_id": 2889
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/005-AAP/23-AAP_SAT_04_Combined_Time.txt",
+      "message_id": 2890
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/005-AAP/23-AAP_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
