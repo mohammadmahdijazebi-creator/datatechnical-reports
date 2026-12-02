@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/162-BESHAHAB/23-BESHAHAB_SAT_04_Combined_Time.txt",
       "message_id": 4159
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/162-BESHAHAB/24-BESHAHAB_SAT_06_CashData.csv",
+      "message_id": 4160
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/162-BESHAHAB/24-BESHAHAB_SAT_06_CashData.csv"
+  "in_flight": null
 }
