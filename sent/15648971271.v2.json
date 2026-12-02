@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/164-BETAK/17-BETAK_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 4216
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/164-BETAK/18-BETAK_Integrated_Report.pdf",
+      "message_id": 4217
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/164-BETAK/18-BETAK_Integrated_Report.pdf"
+  "in_flight": null
 }
