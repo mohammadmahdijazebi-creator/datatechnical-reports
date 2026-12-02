@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/164-BETAK/21-BETAK_SAT.xlsx",
       "message_id": 4220
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/164-BETAK/22-BETAK_SAT.csv",
+      "message_id": 4221
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/164-BETAK/22-BETAK_SAT.csv"
+  "in_flight": null
 }
