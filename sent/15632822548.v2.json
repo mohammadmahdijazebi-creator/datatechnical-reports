@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/09-ALOMINA_SAT_01_Chart.jpg",
       "message_id": 3389
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/10-ALOMINA_SAT_02_Data.jpg",
+      "message_id": 3390
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/10-ALOMINA_SAT_02_Data.jpg"
+  "in_flight": null
 }
