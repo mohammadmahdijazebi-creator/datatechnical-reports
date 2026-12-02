@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/211-CESFAHA/23-CESFAHA_SAT_04_Combined_Time.txt",
       "message_id": 5321
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/211-CESFAHA/24-CESFAHA_SAT_06_CashData.csv",
+      "message_id": 5322
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/211-CESFAHA/24-CESFAHA_SAT_06_CashData.csv"
+  "in_flight": null
 }
