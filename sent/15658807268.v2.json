@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/23-CEKHOOZ_SAT_04_Combined_Time.txt",
       "message_id": 5078
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/24-CEKHOOZ_SAT_06_CashData.csv",
+      "message_id": 5079
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/201-CEKHOOZ/24-CEKHOOZ_SAT_06_CashData.csv"
+  "in_flight": null
 }
