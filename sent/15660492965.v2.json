@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/203-CEKORD/26-CEKORD_SAT_07_Equilibrium_summary.json",
       "message_id": 5108
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/203-CEKORD/27-CEKORD_SAT_07_Equilibrium_zones.csv",
+      "message_id": 5109
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/203-CEKORD/27-CEKORD_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
