@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/230-CHLOR/05-03_Regression_Fibonacci.png",
       "message_id": 5762
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/230-CHLOR/06-26_CHLOR_Cash_Long_Term.png",
+      "message_id": 5763
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/230-CHLOR/06-26_CHLOR_Cash_Long_Term.png"
+  "in_flight": null
 }
