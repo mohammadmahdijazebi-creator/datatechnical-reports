@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/217-ChandReshteSanati/27-ChandReshteSanati_SAT_07_Equilibrium_zones.csv",
       "message_id": 5487
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/218-CHAP/01-CHAP_Dashboard.png",
+      "message_id": 5488
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/218-CHAP/01-CHAP_Dashboard.png"
+  "in_flight": null
 }
