@@ -1,5 +1,7 @@
 name: Half-hourly market album
 on:
+  schedule:
+    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       resolution:
@@ -37,5 +39,5 @@ jobs:
         run: python monthly-markets/build.py
       - run: python monthly-markets/deliver.py
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
