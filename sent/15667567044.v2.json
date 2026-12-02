@@ -2,6 +2,11 @@
   "artifact": "15667567044",
   "fingerprint": "95bb2a9d4aebee14489fe4b707316470c55cb6f8f0d1ad8aff6b8a13c3ac3733",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/233-CHROMITE/01-CHROMITE_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/233-CHROMITE/01-CHROMITE_Dashboard.png",
+      "message_id": 5812
+    }
+  ],
+  "in_flight": null
 }
