@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/051-ARFA/22-ARFA_SAT.csv",
       "message_id": 3699
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/051-ARFA/23-ARFA_SAT_04_Combined_Time.txt",
+      "message_id": 3700
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/051-ARFA/23-ARFA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
