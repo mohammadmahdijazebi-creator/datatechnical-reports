@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/180-CEARAB/09-CEARAB_SAT_01_Chart.jpg",
       "message_id": 4487
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/180-CEARAB/10-CEARAB_SAT_02_Data.jpg",
+      "message_id": 4488
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/180-CEARAB/10-CEARAB_SAT_02_Data.jpg"
+  "in_flight": null
 }
