@@ -2,6 +2,11 @@
   "artifact": "15662318065",
   "fingerprint": "841af98f7e4365dac4316b0cf573ffbed1e2c8ad6266bd37ec78620dcd992af5",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/214-CESOOFI/01-CESOOFI_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/214-CESOOFI/01-CESOOFI_Dashboard.png",
+      "message_id": 5380
+    }
+  ],
+  "in_flight": null
 }
