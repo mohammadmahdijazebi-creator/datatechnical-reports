@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/046-APARDAZ/14-APARDAZ_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3583
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/046-APARDAZ/15-APARDAZ_SAT_07_Equilibrium.png",
+      "message_id": 3584
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/046-APARDAZ/15-APARDAZ_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
