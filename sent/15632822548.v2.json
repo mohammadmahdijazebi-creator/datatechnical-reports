@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/035-ALMAS/24-ALMAS_SAT_06_CashData.csv",
       "message_id": 3377
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/035-ALMAS/25-ALMAS_SAT_07_Equilibrium_history.csv",
+      "message_id": 3378
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/035-ALMAS/25-ALMAS_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
