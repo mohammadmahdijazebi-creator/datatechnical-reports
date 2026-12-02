@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/028-AKONTOR/14-AKONTOR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3232
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/028-AKONTOR/15-AKONTOR_SAT_07_Equilibrium.png",
+      "message_id": 3233
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/028-AKONTOR/15-AKONTOR_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
