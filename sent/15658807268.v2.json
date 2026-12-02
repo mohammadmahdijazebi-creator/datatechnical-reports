@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/16-CEKHOOZ_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5071
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/17-CEKHOOZ_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5072
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/201-CEKHOOZ/17-CEKHOOZ_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
