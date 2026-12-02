@@ -2,6 +2,11 @@
   "artifact": "15661228704",
   "fingerprint": "80b34716174f494d4202364ff7187b757be442f1706aea56c1f960c247fe6a8b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/208-CEOROUM/01-CEOROUM_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/208-CEOROUM/01-CEOROUM_Dashboard.png",
+      "message_id": 5218
+    }
+  ],
+  "in_flight": null
 }
