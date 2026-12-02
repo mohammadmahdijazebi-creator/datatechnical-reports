@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/220-CHATR/25-CHATR_SAT_07_Equilibrium_history.csv",
       "message_id": 5566
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/220-CHATR/26-CHATR_SAT_07_Equilibrium_summary.json",
+      "message_id": 5567
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/220-CHATR/26-CHATR_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
