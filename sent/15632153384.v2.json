@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/031-ALBORZ/14-ALBORZ_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3259
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/031-ALBORZ/15-ALBORZ_SAT_07_Equilibrium.png",
+      "message_id": 3260
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/031-ALBORZ/15-ALBORZ_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
