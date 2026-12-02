@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/004-50Sherkat/13-50Sherkat_SAT_05_Neely_Channel.jpg",
       "message_id": 2853
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/004-50Sherkat/14-50Sherkat_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 2854
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/004-50Sherkat/14-50Sherkat_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
