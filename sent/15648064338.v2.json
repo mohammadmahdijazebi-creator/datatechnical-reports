@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/171-BIDAR/17-BIDAR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 4324
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/171-BIDAR/18-BIDAR_Integrated_Report.pdf",
+      "message_id": 4325
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/171-BIDAR/18-BIDAR_Integrated_Report.pdf"
+  "in_flight": null
 }
