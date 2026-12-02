@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/053-ARIYAN/27-ARIYAN_SAT_07_Equilibrium_zones.csv",
       "message_id": 3731
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/054-Arkan/01-Arkan_Dashboard.png",
+      "message_id": 3732
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/054-Arkan/01-Arkan_Dashboard.png"
+  "in_flight": null
 }
