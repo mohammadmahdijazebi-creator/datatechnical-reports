@@ -154,7 +154,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/185-CEDASHT/11-CEDASHT_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 4634
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/185-CEDASHT/12-CEDASHT_SAT_04_Combined_Time.jpg",
+      "message_id": 4635
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/185-CEDASHT/12-CEDASHT_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
