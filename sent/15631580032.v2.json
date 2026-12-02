@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/027-AKHSHAN/26-AKHSHAN_SAT_07_Equilibrium_summary.json",
       "message_id": 3217
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/027-AKHSHAN/27-AKHSHAN_SAT_07_Equilibrium_zones.csv",
+      "message_id": 3218
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/027-AKHSHAN/27-AKHSHAN_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
