@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/035-ALMAS/27-ALMAS_SAT_07_Equilibrium_zones.csv",
       "message_id": 3380
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/01-ALOMINA_Dashboard.png",
+      "message_id": 3381
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/01-ALOMINA_Dashboard.png"
+  "in_flight": null
 }
