@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/220-CHATR/13-CHATR_SAT_05_Neely_Channel.jpg",
       "message_id": 5554
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/220-CHATR/14-CHATR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 5555
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/220-CHATR/14-CHATR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
