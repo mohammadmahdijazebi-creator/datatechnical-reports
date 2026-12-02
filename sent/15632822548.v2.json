@@ -230,7 +230,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/03-01_Price_Confluence.png",
       "message_id": 3383
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/04-02_Combined_Time_Confluence.png",
+      "message_id": 3384
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
