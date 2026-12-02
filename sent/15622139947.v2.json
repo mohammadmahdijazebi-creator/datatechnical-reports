@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/005-AAP/01-AAP_Dashboard.png",
       "message_id": 2868
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/005-AAP/02-00_Structure.png",
+      "message_id": 2869
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/005-AAP/02-00_Structure.png"
+  "in_flight": null
 }
