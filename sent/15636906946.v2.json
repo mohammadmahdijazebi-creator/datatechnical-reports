@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/21-ARDESTAN_SAT.xlsx",
       "message_id": 3644
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/22-ARDESTAN_SAT.csv",
+      "message_id": 3645
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/049-ARDESTAN/22-ARDESTAN_SAT.csv"
+  "in_flight": null
 }
