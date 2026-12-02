@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/218-CHAP/01-CHAP_Dashboard.png",
       "message_id": 5488
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/218-CHAP/02-00_Structure.png",
+      "message_id": 5489
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/218-CHAP/02-00_Structure.png"
+  "in_flight": null
 }
