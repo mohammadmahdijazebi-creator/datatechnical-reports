@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/200-CEKHAZAR/23-CEKHAZAR_SAT_04_Combined_Time.txt",
       "message_id": 5051
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/200-CEKHAZAR/24-CEKHAZAR_SAT_06_CashData.csv",
+      "message_id": 5052
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/200-CEKHAZAR/24-CEKHAZAR_SAT_06_CashData.csv"
+  "in_flight": null
 }
