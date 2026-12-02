@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/229-ChineseYuan/27-ChineseYuan_SAT_07_Equilibrium_zones.csv",
       "message_id": 5757
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/230-CHLOR/01-CHLOR_Dashboard.png",
+      "message_id": 5758
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/230-CHLOR/01-CHLOR_Dashboard.png"
+  "in_flight": null
 }
