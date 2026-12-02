@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/236-CITIP2N03/06-26_CITIP2N03_Cash_Long_Term.png",
       "message_id": 5871
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/236-CITIP2N03/07-27_Log_Waves.png",
+      "message_id": 5872
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/236-CITIP2N03/07-27_Log_Waves.png"
+  "in_flight": null
 }
