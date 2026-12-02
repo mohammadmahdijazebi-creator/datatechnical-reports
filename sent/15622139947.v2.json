@@ -226,7 +226,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/006-ABADA/02-00_Structure.png",
       "message_id": 2896
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/006-ABADA/03-01_Price_Confluence.png",
+      "message_id": 2897
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/006-ABADA/03-01_Price_Confluence.png"
+  "in_flight": null
 }
