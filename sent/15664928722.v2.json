@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/227-CHEKHAZAR/21-CHEKHAZAR_SAT.xlsx",
       "message_id": 5697
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/227-CHEKHAZAR/22-CHEKHAZAR_SAT.csv",
+      "message_id": 5698
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/227-CHEKHAZAR/22-CHEKHAZAR_SAT.csv"
+  "in_flight": null
 }
