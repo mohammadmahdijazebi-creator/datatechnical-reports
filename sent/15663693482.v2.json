@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/218-CHAP/26-CHAP_SAT_07_Equilibrium_summary.json",
       "message_id": 5513
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/218-CHAP/27-CHAP_SAT_07_Equilibrium_zones.csv",
+      "message_id": 5514
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/218-CHAP/27-CHAP_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
