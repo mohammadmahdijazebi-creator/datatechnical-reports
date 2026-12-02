@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/048-ARAM/05-03_Regression_Fibonacci.png",
       "message_id": 3601
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/048-ARAM/06-26_ARAM_Cash_Long_Term.png",
+      "message_id": 3602
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/048-ARAM/06-26_ARAM_Cash_Long_Term.png"
+  "in_flight": null
 }
