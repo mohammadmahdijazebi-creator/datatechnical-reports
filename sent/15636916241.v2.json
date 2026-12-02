@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/046-APARDAZ/17-APARDAZ_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 3586
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/046-APARDAZ/18-APARDAZ_Integrated_Report.pdf",
+      "message_id": 3587
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/046-APARDAZ/18-APARDAZ_Integrated_Report.pdf"
+  "in_flight": null
 }
