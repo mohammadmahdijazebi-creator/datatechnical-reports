@@ -166,7 +166,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/194-CEILAM/14-CEILAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 4880
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/194-CEILAM/15-CEILAM_SAT_07_Equilibrium.png",
+      "message_id": 4881
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/194-CEILAM/15-CEILAM_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
