@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/146-BEMILA/27-BEMILA_SAT_07_Equilibrium_zones.csv",
       "message_id": 3839
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/147-BEMOTO/01-BEMOTO_Dashboard.png",
+      "message_id": 3840
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/147-BEMOTO/01-BEMOTO_Dashboard.png"
+  "in_flight": null
 }
