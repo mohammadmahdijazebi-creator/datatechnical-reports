@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/01-CESHOMAL_Dashboard.png",
       "message_id": 5353
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/02-00_Structure.png",
+      "message_id": 5354
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/213-CESHOMAL/02-00_Structure.png"
+  "in_flight": null
 }
