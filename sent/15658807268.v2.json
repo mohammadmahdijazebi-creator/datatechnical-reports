@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/199-CEKHASH/19-CEKHASH_Integrated_Report.docx",
       "message_id": 5020
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/199-CEKHASH/20-CEKHASH_Dashboard_Final.xlsx",
+      "message_id": 5021
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/199-CEKHASH/20-CEKHASH_Dashboard_Final.xlsx"
+  "in_flight": null
 }
