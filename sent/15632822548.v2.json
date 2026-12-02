@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/034-ALKAN/26-ALKAN_SAT_07_Equilibrium_summary.json",
       "message_id": 3352
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/034-ALKAN/27-ALKAN_SAT_07_Equilibrium_zones.csv",
+      "message_id": 3353
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/034-ALKAN/27-ALKAN_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
