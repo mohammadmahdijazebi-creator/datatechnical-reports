@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/222-CHEFIBER/03-01_Price_Confluence.png",
       "message_id": 5571
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/222-CHEFIBER/04-02_Combined_Time_Confluence.png",
+      "message_id": 5572
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/222-CHEFIBER/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
