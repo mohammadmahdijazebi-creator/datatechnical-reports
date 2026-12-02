@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/04-02_Combined_Time_Confluence.png",
       "message_id": 3627
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/05-03_Regression_Fibonacci.png",
+      "message_id": 3628
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/049-ARDESTAN/05-03_Regression_Fibonacci.png"
+  "in_flight": null
 }
