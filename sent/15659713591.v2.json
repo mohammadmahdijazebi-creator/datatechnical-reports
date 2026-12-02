@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/207-CENEYR/23-CENEYR_SAT_04_Combined_Time.txt",
       "message_id": 5213
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/207-CENEYR/24-CENEYR_SAT_06_CashData.csv",
+      "message_id": 5214
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/207-CENEYR/24-CENEYR_SAT_06_CashData.csv"
+  "in_flight": null
 }
