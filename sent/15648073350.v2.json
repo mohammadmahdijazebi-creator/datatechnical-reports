@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/167-BETIS/27-BETIS_SAT_07_Equilibrium_zones.csv",
       "message_id": 4253
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/168-BEZAGROS/01-BEZAGROS_Dashboard.png",
+      "message_id": 4254
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/168-BEZAGROS/01-BEZAGROS_Dashboard.png"
+  "in_flight": null
 }
