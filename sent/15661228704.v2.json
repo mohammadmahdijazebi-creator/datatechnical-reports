@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/210-CEROOD/21-CEROOD_SAT.xlsx",
       "message_id": 5292
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/210-CEROOD/22-CEROOD_SAT.csv",
+      "message_id": 5293
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/210-CEROOD/22-CEROOD_SAT.csv"
+  "in_flight": null
 }
