@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/001-2X/17-2X_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 2776
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/001-2X/18-2X_Integrated_Report.pdf",
+      "message_id": 2777
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/001-2X/18-2X_Integrated_Report.pdf"
+  "in_flight": null
 }
