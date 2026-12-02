@@ -166,7 +166,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/215-CETRAN/14-CETRAN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 5420
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/215-CETRAN/15-CETRAN_SAT_07_Equilibrium.png",
+      "message_id": 5421
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/215-CETRAN/15-CETRAN_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
