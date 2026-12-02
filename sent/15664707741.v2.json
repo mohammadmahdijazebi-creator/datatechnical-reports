@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/223-CHEKAPA/21-CHEKAPA_SAT.xlsx",
       "message_id": 5616
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/223-CHEKAPA/22-CHEKAPA_SAT.csv",
+      "message_id": 5617
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/223-CHEKAPA/22-CHEKAPA_SAT.csv"
+  "in_flight": null
 }
