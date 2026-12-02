@@ -186,7 +186,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/188-CEFARS/19-CEFARS_Integrated_Report.docx",
       "message_id": 4723
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/188-CEFARS/20-CEFARS_Dashboard_Final.xlsx",
+      "message_id": 4724
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/188-CEFARS/20-CEFARS_Dashboard_Final.xlsx"
+  "in_flight": null
 }
