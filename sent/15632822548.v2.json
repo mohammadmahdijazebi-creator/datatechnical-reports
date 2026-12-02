@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/14-ALOMINA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3394
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/15-ALOMINA_SAT_07_Equilibrium.png",
+      "message_id": 3395
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/15-ALOMINA_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
