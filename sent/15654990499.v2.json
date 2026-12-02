@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/186-CEDOUR/21-CEDOUR_SAT.xlsx",
       "message_id": 4671
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/186-CEDOUR/22-CEDOUR_SAT.csv",
+      "message_id": 4672
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/186-CEDOUR/22-CEDOUR_SAT.csv"
+  "in_flight": null
 }
