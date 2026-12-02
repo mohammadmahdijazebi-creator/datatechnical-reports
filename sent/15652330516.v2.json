@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/175-BOURSE/23-BOURSE_SAT_04_Combined_Time.txt",
       "message_id": 4393
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/175-BOURSE/24-BOURSE_SAT_06_CashData.csv",
+      "message_id": 4394
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/175-BOURSE/24-BOURSE_SAT_06_CashData.csv"
+  "in_flight": null
 }
