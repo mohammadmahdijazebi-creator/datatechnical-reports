@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/145-BEMAPNA/26-BEMAPNA_SAT_07_Equilibrium_summary.json",
       "message_id": 3811
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/145-BEMAPNA/27-BEMAPNA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 3812
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/145-BEMAPNA/27-BEMAPNA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
