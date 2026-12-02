@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/050-ARDINEH/25-ARDINEH_SAT_07_Equilibrium_history.csv",
       "message_id": 3675
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/050-ARDINEH/26-ARDINEH_SAT_07_Equilibrium_summary.json",
+      "message_id": 3676
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/050-ARDINEH/26-ARDINEH_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
