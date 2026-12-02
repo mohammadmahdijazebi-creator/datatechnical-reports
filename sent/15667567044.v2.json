@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/233-CHROMITE/18-CHROMITE_Integrated_Report.pdf",
       "message_id": 5829
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/233-CHROMITE/19-CHROMITE_Integrated_Report.docx",
+      "message_id": 5830
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/233-CHROMITE/19-CHROMITE_Integrated_Report.docx"
+  "in_flight": null
 }
