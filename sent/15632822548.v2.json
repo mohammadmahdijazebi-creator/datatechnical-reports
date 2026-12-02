@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/01-ALOMINA_Dashboard.png",
       "message_id": 3381
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/02-00_Structure.png",
+      "message_id": 3382
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/02-00_Structure.png"
+  "in_flight": null
 }
