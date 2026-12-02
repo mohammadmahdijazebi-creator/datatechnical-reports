@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/17-BERN0203P02_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 4072
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/18-BERN0203P02_Integrated_Report.pdf",
+      "message_id": 4073
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/159-BERN0203P02/18-BERN0203P02_Integrated_Report.pdf"
+  "in_flight": null
 }
