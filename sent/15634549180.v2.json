@@ -166,7 +166,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/041-AMITIS/14-AMITIS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3502
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/041-AMITIS/15-AMITIS_SAT_07_Equilibrium.png",
+      "message_id": 3503
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/041-AMITIS/15-AMITIS_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
