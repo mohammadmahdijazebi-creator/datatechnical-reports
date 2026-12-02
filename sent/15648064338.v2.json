@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/169-BEZENDEGI/27-BEZENDEGI_SAT_07_Equilibrium_zones.csv",
       "message_id": 4307
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/171-BIDAR/01-BIDAR_Dashboard.png",
+      "message_id": 4308
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/171-BIDAR/01-BIDAR_Dashboard.png"
+  "in_flight": null
 }
