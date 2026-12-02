@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/007-ABIN/26-ABIN_SAT_07_Equilibrium_summary.json",
       "message_id": 2947
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/007-ABIN/27-ABIN_SAT_07_Equilibrium_zones.csv",
+      "message_id": 2948
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/007-ABIN/27-ABIN_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
