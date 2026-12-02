@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/17-ARDESTAN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 3640
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/18-ARDESTAN_Integrated_Report.pdf",
+      "message_id": 3641
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/049-ARDESTAN/18-ARDESTAN_Integrated_Report.pdf"
+  "in_flight": null
 }
