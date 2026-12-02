@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/218-CHAP/17-CHAP_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 5504
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/218-CHAP/18-CHAP_Integrated_Report.pdf",
+      "message_id": 5505
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/218-CHAP/18-CHAP_Integrated_Report.pdf"
+  "in_flight": null
 }
