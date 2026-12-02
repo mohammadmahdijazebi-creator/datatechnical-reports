@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/185-CEDASHT/09-CEDASHT_SAT_01_Chart.jpg",
       "message_id": 4632
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/185-CEDASHT/10-CEDASHT_SAT_02_Data.jpg",
+      "message_id": 4633
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/185-CEDASHT/10-CEDASHT_SAT_02_Data.jpg"
+  "in_flight": null
 }
