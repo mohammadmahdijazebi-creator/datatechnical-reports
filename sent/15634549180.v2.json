@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/040-AMIN/21-AMIN_SAT.xlsx",
       "message_id": 3482
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/040-AMIN/22-AMIN_SAT.csv",
+      "message_id": 3483
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/040-AMIN/22-AMIN_SAT.csv"
+  "in_flight": null
 }
