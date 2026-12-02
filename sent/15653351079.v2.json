@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/180-CEARAB/06-26_CEARAB_Cash_Long_Term.png",
       "message_id": 4484
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/180-CEARAB/07-27_Log_Waves.png",
+      "message_id": 4485
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/180-CEARAB/07-27_Log_Waves.png"
+  "in_flight": null
 }
