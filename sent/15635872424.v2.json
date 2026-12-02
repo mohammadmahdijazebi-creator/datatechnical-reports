@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/053-ARIYAN/24-ARIYAN_SAT_06_CashData.csv",
       "message_id": 3728
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/053-ARIYAN/25-ARIYAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 3729
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/053-ARIYAN/25-ARIYAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
