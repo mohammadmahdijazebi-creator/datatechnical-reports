@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/222-CHEFIBER/08-28_Image_Atlas.png",
       "message_id": 5576
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/222-CHEFIBER/09-CHEFIBER_SAT_01_Chart.jpg",
+      "message_id": 5577
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/222-CHEFIBER/09-CHEFIBER_SAT_01_Chart.jpg"
+  "in_flight": null
 }
