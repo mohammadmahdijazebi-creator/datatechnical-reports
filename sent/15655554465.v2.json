@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/191-CEGHAYEN/24-CEGHAYEN_SAT_06_CashData.csv",
       "message_id": 4809
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/191-CEGHAYEN/25-CEGHAYEN_SAT_07_Equilibrium_history.csv",
+      "message_id": 4810
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/191-CEGHAYEN/25-CEGHAYEN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
