@@ -1,0 +1,65 @@
+"""Document-level, fail-closed Telegram delivery for main (no network on import)."""
+import hashlib, json, os, re, subprocess, time
+from pathlib import Path
+import requests
+
+
+def stop(msg):
+    raise RuntimeError(msg)
+
+
+def plan(root):
+    manifest = json.loads(Path('manifest.json').read_text())
+    result = []
+    for folder in sorted((root/'Ready-to-Send').glob('*/*'), key=lambda p: int(p.name.split('-', 1)[0])):
+        label = folder.name.split('-', 1)[1]
+        docs = sorted(folder.iterdir())
+        expected = {s.replace('{symbol}', label) for s in manifest if not s.startswith('Audit/')}
+        if len(docs) != 27 or {p.name[3:] for p in docs} != expected: stop('Manifest mismatch')
+        for i, p in enumerate(docs, 1):
+            if not p.is_file() or not 0 < p.stat().st_size < 50_000_000 or not p.name.startswith(f'{i:02d}-'): stop('Invalid bundle')
+            result.append((p, f'{label} · {i}/27 · {p.name}', p.relative_to(root).as_posix(), hashlib.sha256(p.read_bytes()).hexdigest()))
+    if not result: stop('Empty bundle')
+    return result
+
+
+def git(*args): subprocess.run(['git', *args], check=True)
+
+
+def api(session, token, method, fields, files=None):
+    try:
+        r = session.post('https://api.telegram.org/bot'+token+'/'+method, data=fields, files=files, timeout=(20,240), allow_redirects=False)
+        j = r.json()
+        if r.status_code != 200 or j.get('ok') is not True: raise ValueError()
+        return j['result']
+    except (requests.RequestException, KeyError, ValueError, TypeError):
+        stop('No verified Telegram success. Inspect channel and journal; no automatic retry.')
+
+
+def main():
+    aid = os.environ['ARTIFACT_ID']; root = Path(os.getenv('PAYLOAD','payload'))
+    if not re.fullmatch('[0-9]+',aid): stop('Bad artifact ID')
+    receipt = Path('sent')/(aid+'.txt'); receipt.parent.mkdir(exist_ok=True)
+    journal = receipt.with_suffix('.v2.json'); started = b'started; do not retry automatically\n'
+    if receipt.exists() and receipt.read_bytes() == b'complete\n': return
+    if receipt.exists() != journal.exists() or (receipt.exists() and receipt.read_bytes() != started): stop('Legacy or inconsistent receipt; inspect manually')
+    docs = plan(root); fp = hashlib.sha256(json.dumps([(k,h) for _,_,k,h in docs], ensure_ascii=False).encode()).hexdigest()
+    session = requests.Session(); token = os.environ['REPORT_BOT_TOKEN']; chat = os.environ['REPORT_CHANNEL_ID']
+    cid = api(session,token,'getChat',{'chat_id':chat})['id']
+    fresh = not journal.exists()
+    j = {'artifact':aid,'fingerprint':fp,'chat':cid,'confirmed':[],'in_flight':None} if fresh else json.loads(journal.read_text())
+    if j['artifact'] != aid or j['fingerprint'] != fp or j['chat'] != cid: stop('Artifact or destination changed')
+    if j['in_flight'] is not None: stop('Uncertain document: '+str(j['in_flight'])+'; inspect channel before reconciliation')
+    done = j['confirmed']
+    if not isinstance(done,list) or len(done)>len(docs) or any(x['file'] != docs[i][2] or type(x['message_id']) is not int or x['message_id']<=0 for i,x in enumerate(done)): stop('Invalid confirmation prefix')
+    def checkpoint():
+        journal.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n'); git('add','--',str(journal),str(receipt)); git('commit','-qm','Checkpoint archive delivery '+aid); git('push','origin','HEAD:main')
+    if fresh: receipt.write_bytes(started); checkpoint()
+    for p, caption, key, _ in docs[len(done):]:
+        j['in_flight']=key; checkpoint()  # must reach main before making any sending request
+        with p.open('rb') as f: msg=api(session,token,'sendDocument',{'chat_id':cid,'caption':caption},{'document':(p.name,f)})
+        if msg['chat']['id'] != cid or msg['document']['file_name'] != p.name or type(msg['message_id']) is not int or msg['message_id']<=0: stop('Unverified reply')
+        done.append({'file':key,'message_id':msg['message_id']}); j['in_flight']=None; checkpoint(); print('Confirmed:',caption,flush=True); time.sleep(1.5)
+    receipt.write_bytes(b'complete\n'); checkpoint()
+
+if __name__=='__main__': main()
