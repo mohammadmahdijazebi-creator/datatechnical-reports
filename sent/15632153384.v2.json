@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/032-ALIAJ/03-01_Price_Confluence.png",
       "message_id": 3275
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/032-ALIAJ/04-02_Combined_Time_Confluence.png",
+      "message_id": 3276
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/032-ALIAJ/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
