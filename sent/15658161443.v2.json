@@ -2,6 +2,11 @@
   "artifact": "15658161443",
   "fingerprint": "1e73ddaf335c9dbf41cb71ca917f421f3ea0f3afd0d4b3407426758339cd6f9b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/193-CEHORMOZ/01-CEHORMOZ_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/01-CEHORMOZ_Dashboard.png",
+      "message_id": 4840
+    }
+  ],
+  "in_flight": null
 }
