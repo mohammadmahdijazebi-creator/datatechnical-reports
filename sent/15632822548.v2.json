@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/034-ALKAN/21-ALKAN_SAT.xlsx",
       "message_id": 3347
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/034-ALKAN/22-ALKAN_SAT.csv",
+      "message_id": 3348
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/034-ALKAN/22-ALKAN_SAT.csv"
+  "in_flight": null
 }
