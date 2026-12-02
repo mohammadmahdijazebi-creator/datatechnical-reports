@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/195-CEJAM/14-CEJAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 4907
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/195-CEJAM/15-CEJAM_SAT_07_Equilibrium.png",
+      "message_id": 4908
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/195-CEJAM/15-CEJAM_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
