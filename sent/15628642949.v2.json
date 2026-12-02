@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/020-AGAS/27-AGAS_SAT_07_Equilibrium_zones.csv",
       "message_id": 3083
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/021-AGHIGH/01-AGHIGH_Dashboard.png",
+      "message_id": 3084
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/021-AGHIGH/01-AGHIGH_Dashboard.png"
+  "in_flight": null
 }
