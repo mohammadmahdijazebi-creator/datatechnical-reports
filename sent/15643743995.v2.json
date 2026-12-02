@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/153-BEPOOYA/16-BEPOOYA_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 4017
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/153-BEPOOYA/17-BEPOOYA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 4018
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/153-BEPOOYA/17-BEPOOYA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
