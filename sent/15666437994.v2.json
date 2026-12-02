@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/229-ChineseYuan/20-ChineseYuan_Dashboard_Final.xlsx",
       "message_id": 5750
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/229-ChineseYuan/21-ChineseYuan_SAT.xlsx",
+      "message_id": 5751
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/229-ChineseYuan/21-ChineseYuan_SAT.xlsx"
+  "in_flight": null
 }
