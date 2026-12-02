@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/037-ALTON/19-ALTON_Integrated_Report.docx",
       "message_id": 3426
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/037-ALTON/20-ALTON_Dashboard_Final.xlsx",
+      "message_id": 3427
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/037-ALTON/20-ALTON_Dashboard_Final.xlsx"
+  "in_flight": null
 }
