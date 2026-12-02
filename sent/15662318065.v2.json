@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/215-CETRAN/27-CETRAN_SAT_07_Equilibrium_zones.csv",
       "message_id": 5433
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/216-CHAFFSET/01-CHAFFSET_Dashboard.png",
+      "message_id": 5434
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/216-CHAFFSET/01-CHAFFSET_Dashboard.png"
+  "in_flight": null
 }
