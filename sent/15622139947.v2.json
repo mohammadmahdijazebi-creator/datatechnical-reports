@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/006-ABADA/24-ABADA_SAT_06_CashData.csv",
       "message_id": 2918
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/006-ABADA/25-ABADA_SAT_07_Equilibrium_history.csv",
+      "message_id": 2919
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/006-ABADA/25-ABADA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
