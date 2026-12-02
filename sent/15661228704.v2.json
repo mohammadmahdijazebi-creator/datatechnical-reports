@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/208-CEOROUM/21-CEOROUM_SAT.xlsx",
       "message_id": 5238
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/208-CEOROUM/22-CEOROUM_SAT.csv",
+      "message_id": 5239
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/208-CEOROUM/22-CEOROUM_SAT.csv"
+  "in_flight": null
 }
