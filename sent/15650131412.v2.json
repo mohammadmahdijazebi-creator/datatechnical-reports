@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/173-BIOTIC/08-28_Image_Atlas.png",
       "message_id": 4351
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/173-BIOTIC/09-BIOTIC_SAT_01_Chart.jpg",
+      "message_id": 4352
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/173-BIOTIC/09-BIOTIC_SAT_01_Chart.jpg"
+  "in_flight": null
 }
