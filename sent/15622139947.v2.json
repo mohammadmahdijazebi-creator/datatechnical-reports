@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/004-50Sherkat/19-50Sherkat_Integrated_Report.docx",
       "message_id": 2859
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/004-50Sherkat/20-50Sherkat_Dashboard_Final.xlsx",
+      "message_id": 2860
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/004-50Sherkat/20-50Sherkat_Dashboard_Final.xlsx"
+  "in_flight": null
 }
