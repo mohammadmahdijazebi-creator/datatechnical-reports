@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/203-CEKORD/27-CEKORD_SAT_07_Equilibrium_zones.csv",
       "message_id": 5109
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/204-CELAR/01-CELAR_Dashboard.png",
+      "message_id": 5110
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/204-CELAR/01-CELAR_Dashboard.png"
+  "in_flight": null
 }
