@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/150-BEPARDIS/09-BEPARDIS_SAT_01_Chart.jpg",
       "message_id": 3929
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/150-BEPARDIS/10-BEPARDIS_SAT_02_Data.jpg",
+      "message_id": 3930
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/150-BEPARDIS/10-BEPARDIS_SAT_02_Data.jpg"
+  "in_flight": null
 }
