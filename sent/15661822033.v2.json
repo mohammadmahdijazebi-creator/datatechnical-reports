@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/211-CESFAHA/27-CESFAHA_SAT_07_Equilibrium_zones.csv",
       "message_id": 5325
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/212-CESHARGH/01-CESHARGH_Dashboard.png",
+      "message_id": 5326
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/212-CESHARGH/01-CESHARGH_Dashboard.png"
+  "in_flight": null
 }
