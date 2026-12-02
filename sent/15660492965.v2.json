@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/204-CELAR/13-CELAR_SAT_05_Neely_Channel.jpg",
       "message_id": 5122
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/204-CELAR/14-CELAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 5123
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/204-CELAR/14-CELAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
