@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/233-CHROMITE/21-CHROMITE_SAT.xlsx",
       "message_id": 5832
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/233-CHROMITE/22-CHROMITE_SAT.csv",
+      "message_id": 5833
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/233-CHROMITE/22-CHROMITE_SAT.csv"
+  "in_flight": null
 }
