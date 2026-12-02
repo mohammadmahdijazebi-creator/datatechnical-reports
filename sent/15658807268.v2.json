@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/200-CEKHAZAR/21-CEKHAZAR_SAT.xlsx",
       "message_id": 5049
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/200-CEKHAZAR/22-CEKHAZAR_SAT.csv",
+      "message_id": 5050
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/200-CEKHAZAR/22-CEKHAZAR_SAT.csv"
+  "in_flight": null
 }
