@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/032-ALIAJ/26-ALIAJ_SAT_07_Equilibrium_summary.json",
       "message_id": 3298
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/032-ALIAJ/27-ALIAJ_SAT_07_Equilibrium_zones.csv",
+      "message_id": 3299
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/032-ALIAJ/27-ALIAJ_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
