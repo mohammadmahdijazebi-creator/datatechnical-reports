@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/046-APARDAZ/27-APARDAZ_SAT_07_Equilibrium_zones.csv",
       "message_id": 3596
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/048-ARAM/01-ARAM_Dashboard.png",
+      "message_id": 3597
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/048-ARAM/01-ARAM_Dashboard.png"
+  "in_flight": null
 }
