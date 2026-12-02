@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/004-50Sherkat/22-50Sherkat_SAT.csv",
       "message_id": 2862
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/004-50Sherkat/23-50Sherkat_SAT_04_Combined_Time.txt",
+      "message_id": 2863
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/004-50Sherkat/23-50Sherkat_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
