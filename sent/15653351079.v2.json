@@ -250,7 +250,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/180-CEARAB/08-28_Image_Atlas.png",
       "message_id": 4486
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/180-CEARAB/09-CEARAB_SAT_01_Chart.jpg",
+      "message_id": 4487
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/180-CEARAB/09-CEARAB_SAT_01_Chart.jpg"
+  "in_flight": null
 }
