@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/146-BEMILA/09-BEMILA_SAT_01_Chart.jpg",
       "message_id": 3821
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/146-BEMILA/10-BEMILA_SAT_02_Data.jpg",
+      "message_id": 3822
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/146-BEMILA/10-BEMILA_SAT_02_Data.jpg"
+  "in_flight": null
 }
