@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/037-ALTON/27-ALTON_SAT_07_Equilibrium_zones.csv",
       "message_id": 3434
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/038-AMINSHAHR/01-AMINSHAHR_Dashboard.png",
+      "message_id": 3435
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/038-AMINSHAHR/01-AMINSHAHR_Dashboard.png"
+  "in_flight": null
 }
