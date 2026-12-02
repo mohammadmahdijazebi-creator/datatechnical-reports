@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/016-AFARIN/23-AFARIN_SAT_04_Combined_Time.txt",
       "message_id": 2998
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/016-AFARIN/24-AFARIN_SAT_06_CashData.csv",
+      "message_id": 2999
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/016-AFARIN/24-AFARIN_SAT_06_CashData.csv"
+  "in_flight": null
 }
