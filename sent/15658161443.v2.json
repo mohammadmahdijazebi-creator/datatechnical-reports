@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/194-CEILAM/21-CEILAM_SAT.xlsx",
       "message_id": 4887
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/194-CEILAM/22-CEILAM_SAT.csv",
+      "message_id": 4888
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/194-CEILAM/22-CEILAM_SAT.csv"
+  "in_flight": null
 }
