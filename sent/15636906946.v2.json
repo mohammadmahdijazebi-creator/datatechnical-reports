@@ -294,7 +294,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/051-ARFA/19-ARFA_Integrated_Report.docx",
       "message_id": 3696
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/051-ARFA/20-ARFA_Dashboard_Final.xlsx",
+      "message_id": 3697
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/051-ARFA/20-ARFA_Dashboard_Final.xlsx"
+  "in_flight": null
 }
