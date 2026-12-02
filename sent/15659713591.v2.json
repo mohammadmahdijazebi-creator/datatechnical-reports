@@ -2,6 +2,11 @@
   "artifact": "15659713591",
   "fingerprint": "86b1cb7503c532a779f492487df4f964da55f072d669d85028c8d558461ee5f1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/205-CEMAZAN/01-CEMAZAN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/205-CEMAZAN/01-CEMAZAN_Dashboard.png",
+      "message_id": 5137
+    }
+  ],
+  "in_flight": null
 }
