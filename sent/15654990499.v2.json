@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/185-CEDASHT/25-CEDASHT_SAT_07_Equilibrium_history.csv",
       "message_id": 4648
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/185-CEDASHT/26-CEDASHT_SAT_07_Equilibrium_summary.json",
+      "message_id": 4649
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/185-CEDASHT/26-CEDASHT_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
