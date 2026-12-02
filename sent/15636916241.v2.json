@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/046-APARDAZ/13-APARDAZ_SAT_05_Neely_Channel.jpg",
       "message_id": 3582
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/046-APARDAZ/14-APARDAZ_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 3583
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/046-APARDAZ/14-APARDAZ_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
