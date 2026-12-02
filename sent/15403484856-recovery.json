@@ -77,7 +77,10 @@
     {
       "caption": "BEKAM · 26/27 · 26-BEKAM_SAT_07_Equilibrium_summary.json",
       "message_id": 2731
+    },
+    {
+      "caption": "BEKAM · 27/27 · 27-BEKAM_SAT_07_Equilibrium_zones.csv",
+      "message_id": 2732
     }
-  ],
-  "in_flight": "BEKAM · 27/27 · 27-BEKAM_SAT_07_Equilibrium_zones.csv"
+  ]
 }
