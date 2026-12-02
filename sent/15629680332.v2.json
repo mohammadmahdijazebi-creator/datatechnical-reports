@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/017-AfghanAfghani/16-AfghanAfghani_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 3018
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/017-AfghanAfghani/17-AfghanAfghani_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 3019
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/017-AfghanAfghani/17-AfghanAfghani_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
