@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/050-ARDINEH/22-ARDINEH_SAT.csv",
       "message_id": 3672
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/050-ARDINEH/23-ARDINEH_SAT_04_Combined_Time.txt",
+      "message_id": 3673
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/050-ARDINEH/23-ARDINEH_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
