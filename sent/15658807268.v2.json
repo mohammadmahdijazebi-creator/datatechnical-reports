@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/06-26_CEKHOOZ_Cash_Long_Term.png",
       "message_id": 5061
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/07-27_Log_Waves.png",
+      "message_id": 5062
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/201-CEKHOOZ/07-27_Log_Waves.png"
+  "in_flight": null
 }
