@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/204-CELAR/05-03_Regression_Fibonacci.png",
       "message_id": 5114
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/204-CELAR/06-26_CELAR_Cash_Long_Term.png",
+      "message_id": 5115
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/204-CELAR/06-26_CELAR_Cash_Long_Term.png"
+  "in_flight": null
 }
