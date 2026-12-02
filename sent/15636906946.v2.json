@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/051-ARFA/13-ARFA_SAT_05_Neely_Channel.jpg",
       "message_id": 3690
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/051-ARFA/14-ARFA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 3691
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/051-ARFA/14-ARFA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
