@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/017-AfghanAfghani/24-AfghanAfghani_SAT_06_CashData.csv",
       "message_id": 3026
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/017-AfghanAfghani/25-AfghanAfghani_SAT_07_Equilibrium_history.csv",
+      "message_id": 3027
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/017-AfghanAfghani/25-AfghanAfghani_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
