@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/019-AFRA/05-03_Regression_Fibonacci.png",
       "message_id": 3034
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/019-AFRA/06-26_AFRA_Cash_Long_Term.png",
+      "message_id": 3035
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/019-AFRA/06-26_AFRA_Cash_Long_Term.png"
+  "in_flight": null
 }
