@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/194-CEILAM/07-27_Log_Waves.png",
       "message_id": 4873
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/194-CEILAM/08-28_Image_Atlas.png",
+      "message_id": 4874
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/194-CEILAM/08-28_Image_Atlas.png"
+  "in_flight": null
 }
