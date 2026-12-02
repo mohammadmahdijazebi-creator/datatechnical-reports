@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/146-BEMILA/23-BEMILA_SAT_04_Combined_Time.txt",
       "message_id": 3835
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/146-BEMILA/24-BEMILA_SAT_06_CashData.csv",
+      "message_id": 3836
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/146-BEMILA/24-BEMILA_SAT_06_CashData.csv"
+  "in_flight": null
 }
