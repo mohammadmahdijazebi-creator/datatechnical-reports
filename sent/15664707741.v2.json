@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/223-CHEKAPA/27-CHEKAPA_SAT_07_Equilibrium_zones.csv",
       "message_id": 5622
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/01-CHEKAREN_Dashboard.png",
+      "message_id": 5623
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/225-CHEKAREN/01-CHEKAREN_Dashboard.png"
+  "in_flight": null
 }
