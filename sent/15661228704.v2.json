@@ -226,7 +226,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/210-CEROOD/02-00_Structure.png",
       "message_id": 5273
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/210-CEROOD/03-01_Price_Confluence.png",
+      "message_id": 5274
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/210-CEROOD/03-01_Price_Confluence.png"
+  "in_flight": null
 }
