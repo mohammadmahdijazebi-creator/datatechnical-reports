@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/207-CENEYR/01-CENEYR_Dashboard.png",
       "message_id": 5191
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/207-CENEYR/02-00_Structure.png",
+      "message_id": 5192
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/207-CENEYR/02-00_Structure.png"
+  "in_flight": null
 }
