@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/214-CESOOFI/25-CESOOFI_SAT_07_Equilibrium_history.csv",
       "message_id": 5404
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/214-CESOOFI/26-CESOOFI_SAT_07_Equilibrium_summary.json",
+      "message_id": 5405
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/214-CESOOFI/26-CESOOFI_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
