@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/199-CEKHASH/23-CEKHASH_SAT_04_Combined_Time.txt",
       "message_id": 5024
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/199-CEKHASH/24-CEKHASH_SAT_06_CashData.csv",
+      "message_id": 5025
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/199-CEKHASH/24-CEKHASH_SAT_06_CashData.csv"
+  "in_flight": null
 }
