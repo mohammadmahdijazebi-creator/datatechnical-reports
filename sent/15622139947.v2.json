@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/006-ABADA/21-ABADA_SAT.xlsx",
       "message_id": 2915
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/006-ABADA/22-ABADA_SAT.csv",
+      "message_id": 2916
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/006-ABADA/22-ABADA_SAT.csv"
+  "in_flight": null
 }
