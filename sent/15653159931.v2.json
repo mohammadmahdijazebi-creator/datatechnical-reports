@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/188-CEFARS/05-03_Regression_Fibonacci.png",
       "message_id": 4709
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/188-CEFARS/06-26_CEFARS_Cash_Long_Term.png",
+      "message_id": 4710
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/188-CEFARS/06-26_CEFARS_Cash_Long_Term.png"
+  "in_flight": null
 }
