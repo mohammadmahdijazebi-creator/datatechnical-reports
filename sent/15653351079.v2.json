@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/178-CanadianDollar/20-CanadianDollar_Dashboard_Final.xlsx",
       "message_id": 4444
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/178-CanadianDollar/21-CanadianDollar_SAT.xlsx",
+      "message_id": 4445
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/178-CanadianDollar/21-CanadianDollar_SAT.xlsx"
+  "in_flight": null
 }
