@@ -27,9 +27,14 @@
     [
       "AFRAN_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpe_i0tajw/tmpid088v3p/build/AFRAN_20261202_error_20261202_160812_833357.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpe_i0tajw/tmpid088v3p/build/tmpv_i2vugi/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "ahrominormal_D.txt",
+      "کندل روزانهٔ تکراری: 2022-06-27"
     ]
   ],
-  "next": 21,
+  "next": 24,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15631082380"
 }
