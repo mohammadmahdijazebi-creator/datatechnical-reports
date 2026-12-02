@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/177-BUALI/13-BUALI_SAT_05_Neely_Channel.jpg",
       "message_id": 4410
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/177-BUALI/14-BUALI_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 4411
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/177-BUALI/14-BUALI_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
