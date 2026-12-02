@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/21-CEKHOOZ_SAT.xlsx",
       "message_id": 5076
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/22-CEKHOOZ_SAT.csv",
+      "message_id": 5077
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/201-CEKHOOZ/22-CEKHOOZ_SAT.csv"
+  "in_flight": null
 }
