@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/181-CEARBIL/27-CEARBIL_SAT_07_Equilibrium_zones.csv",
       "message_id": 4532
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/182-CEBAGHER/01-CEBAGHER_Dashboard.png",
+      "message_id": 4533
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/182-CEBAGHER/01-CEBAGHER_Dashboard.png"
+  "in_flight": null
 }
