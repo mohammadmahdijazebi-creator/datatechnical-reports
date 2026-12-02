@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/037-ALTON/21-ALTON_SAT.xlsx",
       "message_id": 3428
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/037-ALTON/22-ALTON_SAT.csv",
+      "message_id": 3429
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/037-ALTON/22-ALTON_SAT.csv"
+  "in_flight": null
 }
