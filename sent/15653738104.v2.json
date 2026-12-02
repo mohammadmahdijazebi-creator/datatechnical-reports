@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/183-CEBAHAN/16-CEBAHAN_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 4575
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/183-CEBAHAN/17-CEBAHAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 4576
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/183-CEBAHAN/17-CEBAHAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
