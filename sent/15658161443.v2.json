@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/194-CEILAM/17-CEILAM_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 4883
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/194-CEILAM/18-CEILAM_Integrated_Report.pdf",
+      "message_id": 4884
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/194-CEILAM/18-CEILAM_Integrated_Report.pdf"
+  "in_flight": null
 }
