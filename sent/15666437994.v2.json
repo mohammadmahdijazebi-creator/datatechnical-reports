@@ -118,7 +118,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/230-CHLOR/02-00_Structure.png",
       "message_id": 5759
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/230-CHLOR/03-01_Price_Confluence.png",
+      "message_id": 5760
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/230-CHLOR/03-01_Price_Confluence.png"
+  "in_flight": null
 }
