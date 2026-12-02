@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/217-ChandReshteSanati/21-ChandReshteSanati_SAT.xlsx",
       "message_id": 5481
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/217-ChandReshteSanati/22-ChandReshteSanati_SAT.csv",
+      "message_id": 5482
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/217-ChandReshteSanati/22-ChandReshteSanati_SAT.csv"
+  "in_flight": null
 }
