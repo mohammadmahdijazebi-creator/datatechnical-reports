@@ -55,9 +55,14 @@
     [
       "ARAMESH_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpj9o_dj3w/tmpa9anjy8c/build/ARAMESH_20261202_error_20261202_173613_345764.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpj9o_dj3w/tmpa9anjy8c/build/tmplted5_g5/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "ARMAGHAN_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpmnee39mc/tmp0q5pjcd8/build/ARMAGHAN_20261202_error_20261202_175949_965043.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpmnee39mc/tmp0q5pjcd8/build/tmpv8k76ogo/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 54,
+  "next": 57,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15637485958"
 }
