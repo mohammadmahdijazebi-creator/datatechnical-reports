@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/27-30SherkateBozorg_SAT_07_Equilibrium_zones.csv",
       "message_id": 2813
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/01-50SherkatGeymat_Dashboard.png",
+      "message_id": 2814
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/01-50SherkatGeymat_Dashboard.png"
+  "in_flight": null
 }
