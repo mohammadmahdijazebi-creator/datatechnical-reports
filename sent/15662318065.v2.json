@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/214-CESOOFI/27-CESOOFI_SAT_07_Equilibrium_zones.csv",
       "message_id": 5406
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/215-CETRAN/01-CETRAN_Dashboard.png",
+      "message_id": 5407
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/215-CETRAN/01-CETRAN_Dashboard.png"
+  "in_flight": null
 }
