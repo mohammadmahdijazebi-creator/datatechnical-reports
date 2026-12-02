@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/24-CEKHOOZ_SAT_06_CashData.csv",
       "message_id": 5079
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/25-CEKHOOZ_SAT_07_Equilibrium_history.csv",
+      "message_id": 5080
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/201-CEKHOOZ/25-CEKHOOZ_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
