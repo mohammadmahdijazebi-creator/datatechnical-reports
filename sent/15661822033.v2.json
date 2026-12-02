@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/212-CESHARGH/21-CESHARGH_SAT.xlsx",
       "message_id": 5346
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/212-CESHARGH/22-CESHARGH_SAT.csv",
+      "message_id": 5347
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/212-CESHARGH/22-CESHARGH_SAT.csv"
+  "in_flight": null
 }
