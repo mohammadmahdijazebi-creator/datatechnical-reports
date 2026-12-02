@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/230-CHLOR/26-CHLOR_SAT_07_Equilibrium_summary.json",
       "message_id": 5783
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/230-CHLOR/27-CHLOR_SAT_07_Equilibrium_zones.csv",
+      "message_id": 5784
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/230-CHLOR/27-CHLOR_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
