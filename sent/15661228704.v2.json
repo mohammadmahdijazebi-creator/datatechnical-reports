@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/210-CEROOD/14-CEROOD_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 5285
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/210-CEROOD/15-CEROOD_SAT_07_Equilibrium.png",
+      "message_id": 5286
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/210-CEROOD/15-CEROOD_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
