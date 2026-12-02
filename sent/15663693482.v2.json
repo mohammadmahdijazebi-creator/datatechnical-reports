@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/219-CHASHNI/16-CHASHNI_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5530
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/219-CHASHNI/17-CHASHNI_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5531
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/219-CHASHNI/17-CHASHNI_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
