@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/151-BEPAS/23-BEPAS_SAT_04_Combined_Time.txt",
       "message_id": 3970
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/151-BEPAS/24-BEPAS_SAT_06_CashData.csv",
+      "message_id": 3971
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/151-BEPAS/24-BEPAS_SAT_06_CashData.csv"
+  "in_flight": null
 }
