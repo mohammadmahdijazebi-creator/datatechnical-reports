@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/206-CEMOTAZ/16-CEMOTAZ_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5179
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/206-CEMOTAZ/17-CEMOTAZ_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5180
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/206-CEMOTAZ/17-CEMOTAZ_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
