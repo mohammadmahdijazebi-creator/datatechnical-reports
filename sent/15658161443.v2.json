@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/27-CEHORMOZ_SAT_07_Equilibrium_zones.csv",
       "message_id": 4866
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/194-CEILAM/01-CEILAM_Dashboard.png",
+      "message_id": 4867
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/194-CEILAM/01-CEILAM_Dashboard.png"
+  "in_flight": null
 }
