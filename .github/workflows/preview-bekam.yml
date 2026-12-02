@@ -1,0 +1,36 @@
+name: Preview BEKAM recovery (read only)
+on: workflow_dispatch
+permissions:
+  actions: read
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '46476327142'
+          artifact-ids: '15403484856'
+          path: payload
+      - name: Check original bundles and show remaining documents (no sending)
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          roots = list(Path('payload').rglob('Ready-to-Send'))
+          assert len(roots) == 1, 'Expected one report root'
+          folders = sorted(roots[0].glob('*/*'))
+          assert [p.name for p in folders] == ['142-BEKAM', '143-BEKHAVAR'], 'Unexpected bundles'
+          remaining = []
+          for folder, start in zip(folders, [8, 1]):
+              files = sorted(folder.iterdir())
+              assert len(files) == 27
+              for i, p in enumerate(files, 1):
+                  assert p.is_file() and p.stat().st_size and p.name.startswith(f'{i:02d}-'), p
+                  if i >= start:
+                      remaining.append(p)
+          assert len(remaining) == 47 and remaining[0].name == '08-28_Image_Atlas.png'
+          for p in remaining:
+              print(p.parent.name, p.name)
+          print('Preview only: 47 remaining documents. Nothing sent.')
+          PY
