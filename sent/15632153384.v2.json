@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/031-ALBORZ/09-ALBORZ_SAT_01_Chart.jpg",
       "message_id": 3254
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/031-ALBORZ/10-ALBORZ_SAT_02_Data.jpg",
+      "message_id": 3255
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/031-ALBORZ/10-ALBORZ_SAT_02_Data.jpg"
+  "in_flight": null
 }
