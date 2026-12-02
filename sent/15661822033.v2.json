@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/212-CESHARGH/23-CESHARGH_SAT_04_Combined_Time.txt",
       "message_id": 5348
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/212-CESHARGH/24-CESHARGH_SAT_06_CashData.csv",
+      "message_id": 5349
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/212-CESHARGH/24-CESHARGH_SAT_06_CashData.csv"
+  "in_flight": null
 }
