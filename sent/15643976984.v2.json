@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/148-BEMOVALED/11-BEMOVALED_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 3877
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/148-BEMOVALED/12-BEMOVALED_SAT_04_Combined_Time.jpg",
+      "message_id": 3878
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/148-BEMOVALED/12-BEMOVALED_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
