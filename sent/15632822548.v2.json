@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/21-ALOMINA_SAT.xlsx",
       "message_id": 3401
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/22-ALOMINA_SAT.csv",
+      "message_id": 3402
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/22-ALOMINA_SAT.csv"
+  "in_flight": null
 }
