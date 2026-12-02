@@ -118,7 +118,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/020-AGAS/02-00_Structure.png",
       "message_id": 3058
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/020-AGAS/03-01_Price_Confluence.png",
+      "message_id": 3059
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/020-AGAS/03-01_Price_Confluence.png"
+  "in_flight": null
 }
