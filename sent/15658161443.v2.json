@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/24-CEHORMOZ_SAT_06_CashData.csv",
       "message_id": 4863
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/25-CEHORMOZ_SAT_07_Equilibrium_history.csv",
+      "message_id": 4864
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/193-CEHORMOZ/25-CEHORMOZ_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
