@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/055-armaghanalmasfund/26-armaghanalmasfund_SAT_07_Equilibrium_summary.json",
       "message_id": 3784
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/055-armaghanalmasfund/27-armaghanalmasfund_SAT_07_Equilibrium_zones.csv",
+      "message_id": 3785
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/055-armaghanalmasfund/27-armaghanalmasfund_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
