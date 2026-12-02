@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/203-CEKORD/21-CEKORD_SAT.xlsx",
       "message_id": 5103
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/203-CEKORD/22-CEKORD_SAT.csv",
+      "message_id": 5104
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/203-CEKORD/22-CEKORD_SAT.csv"
+  "in_flight": null
 }
