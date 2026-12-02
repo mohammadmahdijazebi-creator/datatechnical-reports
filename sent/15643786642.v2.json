@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/147-BEMOTO/20-BEMOTO_Dashboard_Final.xlsx",
       "message_id": 3859
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/147-BEMOTO/21-BEMOTO_SAT.xlsx",
+      "message_id": 3860
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/147-BEMOTO/21-BEMOTO_SAT.xlsx"
+  "in_flight": null
 }
