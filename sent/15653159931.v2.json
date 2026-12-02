@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/187-CEFANO/17-CEFANO_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 4694
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/187-CEFANO/18-CEFANO_Integrated_Report.pdf",
+      "message_id": 4695
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/187-CEFANO/18-CEFANO_Integrated_Report.pdf"
+  "in_flight": null
 }
