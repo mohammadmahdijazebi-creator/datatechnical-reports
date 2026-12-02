@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/024-اهرم/26-اهرم_SAT_07_Equilibrium_summary.json",
       "message_id": 3163
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/024-اهرم/27-اهرم_SAT_07_Equilibrium_zones.csv",
+      "message_id": 3164
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/024-اهرم/27-اهرم_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
