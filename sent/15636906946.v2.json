@@ -266,7 +266,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/051-ARFA/12-ARFA_SAT_04_Combined_Time.jpg",
       "message_id": 3689
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/051-ARFA/13-ARFA_SAT_05_Neely_Channel.jpg",
+      "message_id": 3690
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/051-ARFA/13-ARFA_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
