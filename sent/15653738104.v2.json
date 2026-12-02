@@ -2,6 +2,11 @@
   "artifact": "15653738104",
   "fingerprint": "226901dfa381c0ce8b8fab8518b1400b8c8ed728da80a6c0f19a5cdc063aefa1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/181-CEARBIL/01-CEARBIL_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/181-CEARBIL/01-CEARBIL_Dashboard.png",
+      "message_id": 4506
+    }
+  ],
+  "in_flight": null
 }
