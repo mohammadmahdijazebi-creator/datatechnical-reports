@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/205-CEMAZAN/16-CEMAZAN_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5152
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/205-CEMAZAN/17-CEMAZAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5153
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/205-CEMAZAN/17-CEMAZAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
