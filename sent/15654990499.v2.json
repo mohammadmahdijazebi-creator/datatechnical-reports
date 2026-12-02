@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/185-CEDASHT/27-CEDASHT_SAT_07_Equilibrium_zones.csv",
       "message_id": 4650
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/186-CEDOUR/01-CEDOUR_Dashboard.png",
+      "message_id": 4651
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/186-CEDOUR/01-CEDOUR_Dashboard.png"
+  "in_flight": null
 }
