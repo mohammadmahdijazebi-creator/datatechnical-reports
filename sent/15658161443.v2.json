@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/04-02_Combined_Time_Confluence.png",
       "message_id": 4843
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/05-03_Regression_Fibonacci.png",
+      "message_id": 4844
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/193-CEHORMOZ/05-03_Regression_Fibonacci.png"
+  "in_flight": null
 }
