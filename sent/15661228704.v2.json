@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/208-CEOROUM/10-CEOROUM_SAT_02_Data.jpg",
       "message_id": 5227
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/208-CEOROUM/11-CEOROUM_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 5228
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/208-CEOROUM/11-CEOROUM_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
