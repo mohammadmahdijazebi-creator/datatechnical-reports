@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/223-CHEKAPA/23-CHEKAPA_SAT_04_Combined_Time.txt",
       "message_id": 5618
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/223-CHEKAPA/24-CHEKAPA_SAT_06_CashData.csv",
+      "message_id": 5619
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/223-CHEKAPA/24-CHEKAPA_SAT_06_CashData.csv"
+  "in_flight": null
 }
