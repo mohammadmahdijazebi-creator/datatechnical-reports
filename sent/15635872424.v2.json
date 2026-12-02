@@ -2,6 +2,11 @@
   "artifact": "15635872424",
   "fingerprint": "e42c31afec71b3e6f884794d0d4325a763981d125858328e855a09f57605e685",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-02/053-ARIYAN/01-ARIYAN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-02/053-ARIYAN/01-ARIYAN_Dashboard.png",
+      "message_id": 3705
+    }
+  ],
+  "in_flight": null
 }
