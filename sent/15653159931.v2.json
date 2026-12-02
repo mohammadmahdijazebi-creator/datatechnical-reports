@@ -166,7 +166,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/188-CEFARS/14-CEFARS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 4718
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/188-CEFARS/15-CEFARS_SAT_07_Equilibrium.png",
+      "message_id": 4719
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/188-CEFARS/15-CEFARS_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
