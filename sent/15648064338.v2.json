@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/171-BIDAR/21-BIDAR_SAT.xlsx",
       "message_id": 4328
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/171-BIDAR/22-BIDAR_SAT.csv",
+      "message_id": 4329
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/171-BIDAR/22-BIDAR_SAT.csv"
+  "in_flight": null
 }
