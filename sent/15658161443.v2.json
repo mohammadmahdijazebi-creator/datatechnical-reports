@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/195-CEJAM/24-CEJAM_SAT_06_CashData.csv",
       "message_id": 4917
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/195-CEJAM/25-CEJAM_SAT_07_Equilibrium_history.csv",
+      "message_id": 4918
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/195-CEJAM/25-CEJAM_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
