@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/001-2X/27-2X_SAT_07_Equilibrium_zones.csv",
       "message_id": 2786
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/01-30SherkateBozorg_Dashboard.png",
+      "message_id": 2787
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/01-30SherkateBozorg_Dashboard.png"
+  "in_flight": null
 }
