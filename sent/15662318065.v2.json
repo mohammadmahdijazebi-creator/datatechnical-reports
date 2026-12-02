@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/215-CETRAN/26-CETRAN_SAT_07_Equilibrium_summary.json",
       "message_id": 5432
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/215-CETRAN/27-CETRAN_SAT_07_Equilibrium_zones.csv",
+      "message_id": 5433
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/215-CETRAN/27-CETRAN_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
