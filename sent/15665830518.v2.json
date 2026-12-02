@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/220-CHATR/14-CHATR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 5555
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/220-CHATR/15-CHATR_SAT_07_Equilibrium.png",
+      "message_id": 5556
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/220-CHATR/15-CHATR_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
