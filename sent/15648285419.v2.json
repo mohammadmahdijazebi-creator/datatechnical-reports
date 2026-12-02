@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/161-BESAMA/09-BESAMA_SAT_01_Chart.jpg",
       "message_id": 4118
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/161-BESAMA/10-BESAMA_SAT_02_Data.jpg",
+      "message_id": 4119
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/161-BESAMA/10-BESAMA_SAT_02_Data.jpg"
+  "in_flight": null
 }
