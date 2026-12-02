@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/219-CHASHNI/25-CHASHNI_SAT_07_Equilibrium_history.csv",
       "message_id": 5539
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/219-CHASHNI/26-CHASHNI_SAT_07_Equilibrium_summary.json",
+      "message_id": 5540
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/219-CHASHNI/26-CHASHNI_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
