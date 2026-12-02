@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/20-ALOMINA_Dashboard_Final.xlsx",
       "message_id": 3400
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/21-ALOMINA_SAT.xlsx",
+      "message_id": 3401
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/21-ALOMINA_SAT.xlsx"
+  "in_flight": null
 }
