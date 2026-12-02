@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/042-ANAR/25-ANAR_SAT_07_Equilibrium_history.csv",
       "message_id": 3540
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/042-ANAR/26-ANAR_SAT_07_Equilibrium_summary.json",
+      "message_id": 3541
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/042-ANAR/26-ANAR_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
