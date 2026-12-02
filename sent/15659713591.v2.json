@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/205-CEMAZAN/12-CEMAZAN_SAT_04_Combined_Time.jpg",
       "message_id": 5148
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/205-CEMAZAN/13-CEMAZAN_SAT_05_Neely_Channel.jpg",
+      "message_id": 5149
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/205-CEMAZAN/13-CEMAZAN_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
