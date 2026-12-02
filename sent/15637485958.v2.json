@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/055-armaghanalmasfund/23-armaghanalmasfund_SAT_04_Combined_Time.txt",
       "message_id": 3781
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/055-armaghanalmasfund/24-armaghanalmasfund_SAT_06_CashData.csv",
+      "message_id": 3782
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/055-armaghanalmasfund/24-armaghanalmasfund_SAT_06_CashData.csv"
+  "in_flight": null
 }
