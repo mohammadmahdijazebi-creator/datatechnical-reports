@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/220-CHATR/18-CHATR_Integrated_Report.pdf",
       "message_id": 5559
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/220-CHATR/19-CHATR_Integrated_Report.docx",
+      "message_id": 5560
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/220-CHATR/19-CHATR_Integrated_Report.docx"
+  "in_flight": null
 }
