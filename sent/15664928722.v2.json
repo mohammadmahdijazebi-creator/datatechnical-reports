@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/227-CHEKHAZAR/27-CHEKHAZAR_SAT_07_Equilibrium_zones.csv",
       "message_id": 5703
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/228-CHENOPA/01-CHENOPA_Dashboard.png",
+      "message_id": 5704
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/228-CHENOPA/01-CHENOPA_Dashboard.png"
+  "in_flight": null
 }
