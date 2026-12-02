@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/195-CEJAM/23-CEJAM_SAT_04_Combined_Time.txt",
       "message_id": 4916
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/195-CEJAM/24-CEJAM_SAT_06_CashData.csv",
+      "message_id": 4917
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/195-CEJAM/24-CEJAM_SAT_06_CashData.csv"
+  "in_flight": null
 }
