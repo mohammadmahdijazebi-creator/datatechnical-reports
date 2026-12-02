@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/23-CEHORMOZ_SAT_04_Combined_Time.txt",
       "message_id": 4862
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/24-CEHORMOZ_SAT_06_CashData.csv",
+      "message_id": 4863
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/193-CEHORMOZ/24-CEHORMOZ_SAT_06_CashData.csv"
+  "in_flight": null
 }
