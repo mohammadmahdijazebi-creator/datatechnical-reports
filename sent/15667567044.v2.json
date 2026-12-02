@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/233-CHROMITE/17-CHROMITE_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 5828
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/233-CHROMITE/18-CHROMITE_Integrated_Report.pdf",
+      "message_id": 5829
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/233-CHROMITE/18-CHROMITE_Integrated_Report.pdf"
+  "in_flight": null
 }
