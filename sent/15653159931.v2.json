@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/187-CEFANO/16-CEFANO_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 4693
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/187-CEFANO/17-CEFANO_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 4694
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/187-CEFANO/17-CEFANO_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
