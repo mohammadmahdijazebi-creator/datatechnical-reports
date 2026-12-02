@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/190-CEGHARB/22-CEGHARB_SAT.csv",
       "message_id": 4780
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/190-CEGHARB/23-CEGHARB_SAT_04_Combined_Time.txt",
+      "message_id": 4781
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/190-CEGHARB/23-CEGHARB_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
