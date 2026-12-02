@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/033-ALIS/24-ALIS_SAT_06_CashData.csv",
       "message_id": 3323
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/033-ALIS/25-ALIS_SAT_07_Equilibrium_history.csv",
+      "message_id": 3324
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/033-ALIS/25-ALIS_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
