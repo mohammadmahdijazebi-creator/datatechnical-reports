@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/001-2X/21-2X_SAT.xlsx",
       "message_id": 2780
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/001-2X/22-2X_SAT.csv",
+      "message_id": 2781
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/001-2X/22-2X_SAT.csv"
+  "in_flight": null
 }
