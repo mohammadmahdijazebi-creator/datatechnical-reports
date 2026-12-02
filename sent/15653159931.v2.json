@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/187-CEFANO/27-CEFANO_SAT_07_Equilibrium_zones.csv",
       "message_id": 4704
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/188-CEFARS/01-CEFARS_Dashboard.png",
+      "message_id": 4705
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/188-CEFARS/01-CEFARS_Dashboard.png"
+  "in_flight": null
 }
