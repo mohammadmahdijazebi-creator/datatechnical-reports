@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/23-ALOMINA_SAT_04_Combined_Time.txt",
       "message_id": 3403
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/24-ALOMINA_SAT_06_CashData.csv",
+      "message_id": 3404
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/24-ALOMINA_SAT_06_CashData.csv"
+  "in_flight": null
 }
