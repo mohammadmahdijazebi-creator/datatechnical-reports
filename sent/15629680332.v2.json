@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/016-AFARIN/14-AFARIN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 2989
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/016-AFARIN/15-AFARIN_SAT_07_Equilibrium.png",
+      "message_id": 2990
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/016-AFARIN/15-AFARIN_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
