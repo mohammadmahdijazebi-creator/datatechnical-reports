@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/031-ALBORZ/07-27_Log_Waves.png",
       "message_id": 3252
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/031-ALBORZ/08-28_Image_Atlas.png",
+      "message_id": 3253
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/031-ALBORZ/08-28_Image_Atlas.png"
+  "in_flight": null
 }
