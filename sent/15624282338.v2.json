@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/001-2X/10-2X_SAT_02_Data.jpg",
       "message_id": 2769
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/001-2X/11-2X_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 2770
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/001-2X/11-2X_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
