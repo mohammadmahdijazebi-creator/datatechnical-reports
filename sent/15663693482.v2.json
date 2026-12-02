@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/218-CHAP/22-CHAP_SAT.csv",
       "message_id": 5509
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/218-CHAP/23-CHAP_SAT_04_Combined_Time.txt",
+      "message_id": 5510
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/218-CHAP/23-CHAP_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
