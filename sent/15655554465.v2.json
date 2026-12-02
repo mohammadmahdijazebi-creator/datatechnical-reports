@@ -294,7 +294,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/192-CEHEGMAT/19-CEHEGMAT_Integrated_Report.docx",
       "message_id": 4831
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/192-CEHEGMAT/20-CEHEGMAT_Dashboard_Final.xlsx",
+      "message_id": 4832
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/192-CEHEGMAT/20-CEHEGMAT_Dashboard_Final.xlsx"
+  "in_flight": null
 }
