@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/233-CHROMITE/14-CHROMITE_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 5825
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/233-CHROMITE/15-CHROMITE_SAT_07_Equilibrium.png",
+      "message_id": 5826
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/233-CHROMITE/15-CHROMITE_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
