@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/051-ARFA/20-ARFA_Dashboard_Final.xlsx",
       "message_id": 3697
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/051-ARFA/21-ARFA_SAT.xlsx",
+      "message_id": 3698
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/051-ARFA/21-ARFA_SAT.xlsx"
+  "in_flight": null
 }
