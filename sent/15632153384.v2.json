@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/031-ALBORZ/13-ALBORZ_SAT_05_Neely_Channel.jpg",
       "message_id": 3258
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/031-ALBORZ/14-ALBORZ_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 3259
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/031-ALBORZ/14-ALBORZ_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
