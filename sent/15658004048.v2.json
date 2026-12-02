@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/196-CEKAROON/21-CEKAROON_SAT.xlsx",
       "message_id": 4941
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/196-CEKAROON/22-CEKAROON_SAT.csv",
+      "message_id": 4942
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/196-CEKAROON/22-CEKAROON_SAT.csv"
+  "in_flight": null
 }
