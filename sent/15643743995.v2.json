@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/151-BEPAS/07-27_Log_Waves.png",
       "message_id": 3954
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/151-BEPAS/08-28_Image_Atlas.png",
+      "message_id": 3955
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/151-BEPAS/08-28_Image_Atlas.png"
+  "in_flight": null
 }
