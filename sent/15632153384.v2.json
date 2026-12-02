@@ -258,7 +258,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/033-ALIS/10-ALIS_SAT_02_Data.jpg",
       "message_id": 3309
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/033-ALIS/11-ALIS_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 3310
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/033-ALIS/11-ALIS_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
