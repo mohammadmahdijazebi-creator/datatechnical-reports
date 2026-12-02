@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/041-AMITIS/21-AMITIS_SAT.xlsx",
       "message_id": 3509
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/041-AMITIS/22-AMITIS_SAT.csv",
+      "message_id": 3510
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/041-AMITIS/22-AMITIS_SAT.csv"
+  "in_flight": null
 }
