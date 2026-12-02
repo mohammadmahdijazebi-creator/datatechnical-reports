@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/019-AFRA/24-AFRA_SAT_06_CashData.csv",
       "message_id": 3053
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/019-AFRA/25-AFRA_SAT_07_Equilibrium_history.csv",
+      "message_id": 3054
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/019-AFRA/25-AFRA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
