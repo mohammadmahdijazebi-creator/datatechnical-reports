@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/168-BEZAGROS/07-27_Log_Waves.png",
       "message_id": 4260
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/168-BEZAGROS/08-28_Image_Atlas.png",
+      "message_id": 4261
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/168-BEZAGROS/08-28_Image_Atlas.png"
+  "in_flight": null
 }
