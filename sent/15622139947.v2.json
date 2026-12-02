@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/004-50Sherkat/27-50Sherkat_SAT_07_Equilibrium_zones.csv",
       "message_id": 2867
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/005-AAP/01-AAP_Dashboard.png",
+      "message_id": 2868
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/005-AAP/01-AAP_Dashboard.png"
+  "in_flight": null
 }
