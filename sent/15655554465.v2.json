@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/191-CEGHAYEN/27-CEGHAYEN_SAT_07_Equilibrium_zones.csv",
       "message_id": 4812
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/192-CEHEGMAT/01-CEHEGMAT_Dashboard.png",
+      "message_id": 4813
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/192-CEHEGMAT/01-CEHEGMAT_Dashboard.png"
+  "in_flight": null
 }
