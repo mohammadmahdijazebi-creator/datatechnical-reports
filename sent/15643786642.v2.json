@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/147-BEMOTO/24-BEMOTO_SAT_06_CashData.csv",
       "message_id": 3863
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/147-BEMOTO/25-BEMOTO_SAT_07_Equilibrium_history.csv",
+      "message_id": 3864
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/147-BEMOTO/25-BEMOTO_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
