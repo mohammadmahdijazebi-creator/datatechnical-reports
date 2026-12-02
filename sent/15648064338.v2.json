@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/169-BEZENDEGI/25-BEZENDEGI_SAT_07_Equilibrium_history.csv",
       "message_id": 4305
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/169-BEZENDEGI/26-BEZENDEGI_SAT_07_Equilibrium_summary.json",
+      "message_id": 4306
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/169-BEZENDEGI/26-BEZENDEGI_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
