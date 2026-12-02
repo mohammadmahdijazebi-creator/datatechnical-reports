@@ -286,7 +286,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/006-ABADA/17-ABADA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 2911
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/006-ABADA/18-ABADA_Integrated_Report.pdf",
+      "message_id": 2912
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/006-ABADA/18-ABADA_Integrated_Report.pdf"
+  "in_flight": null
 }
