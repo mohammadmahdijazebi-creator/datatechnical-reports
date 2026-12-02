@@ -250,7 +250,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/216-CHAFFSET/08-28_Image_Atlas.png",
       "message_id": 5441
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/216-CHAFFSET/09-CHAFFSET_SAT_01_Chart.jpg",
+      "message_id": 5442
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/216-CHAFFSET/09-CHAFFSET_SAT_01_Chart.jpg"
+  "in_flight": null
 }
