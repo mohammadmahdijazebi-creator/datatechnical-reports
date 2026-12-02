@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/038-AMINSHAHR/03-01_Price_Confluence.png",
       "message_id": 3437
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/038-AMINSHAHR/04-02_Combined_Time_Confluence.png",
+      "message_id": 3438
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/038-AMINSHAHR/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
