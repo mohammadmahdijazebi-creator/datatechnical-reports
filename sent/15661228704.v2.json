@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/208-CEOROUM/25-CEOROUM_SAT_07_Equilibrium_history.csv",
       "message_id": 5242
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/208-CEOROUM/26-CEOROUM_SAT_07_Equilibrium_summary.json",
+      "message_id": 5243
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/208-CEOROUM/26-CEOROUM_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
