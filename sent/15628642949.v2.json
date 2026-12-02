@@ -290,7 +290,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/021-AGHIGH/18-AGHIGH_Integrated_Report.pdf",
       "message_id": 3101
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/021-AGHIGH/19-AGHIGH_Integrated_Report.docx",
+      "message_id": 3102
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/021-AGHIGH/19-AGHIGH_Integrated_Report.docx"
+  "in_flight": null
 }
