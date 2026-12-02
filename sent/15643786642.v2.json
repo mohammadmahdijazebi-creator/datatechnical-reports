@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/147-BEMOTO/09-BEMOTO_SAT_01_Chart.jpg",
       "message_id": 3848
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/147-BEMOTO/10-BEMOTO_SAT_02_Data.jpg",
+      "message_id": 3849
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/147-BEMOTO/10-BEMOTO_SAT_02_Data.jpg"
+  "in_flight": null
 }
