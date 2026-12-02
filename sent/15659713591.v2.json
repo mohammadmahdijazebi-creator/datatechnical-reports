@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/205-CEMAZAN/11-CEMAZAN_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 5147
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/205-CEMAZAN/12-CEMAZAN_SAT_04_Combined_Time.jpg",
+      "message_id": 5148
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/205-CEMAZAN/12-CEMAZAN_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
