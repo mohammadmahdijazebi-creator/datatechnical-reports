@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/231-Chob/25-Chob_SAT_07_Equilibrium_history.csv",
       "message_id": 5809
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/231-Chob/26-Chob_SAT_07_Equilibrium_summary.json",
+      "message_id": 5810
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/231-Chob/26-Chob_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
