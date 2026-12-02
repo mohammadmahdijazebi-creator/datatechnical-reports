@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/24-BERN0203P02_SAT_06_CashData.csv",
       "message_id": 4079
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/25-BERN0203P02_SAT_07_Equilibrium_history.csv",
+      "message_id": 4080
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/159-BERN0203P02/25-BERN0203P02_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
