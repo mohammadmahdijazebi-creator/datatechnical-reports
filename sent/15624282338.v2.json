@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/21-30SherkateBozorg_SAT.xlsx",
       "message_id": 2807
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/22-30SherkateBozorg_SAT.csv",
+      "message_id": 2808
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/22-30SherkateBozorg_SAT.csv"
+  "in_flight": null
 }
