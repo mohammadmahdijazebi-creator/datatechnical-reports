@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/006-ABADA/01-ABADA_Dashboard.png",
       "message_id": 2895
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/006-ABADA/02-00_Structure.png",
+      "message_id": 2896
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/006-ABADA/02-00_Structure.png"
+  "in_flight": null
 }
