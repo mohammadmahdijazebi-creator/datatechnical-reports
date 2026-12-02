@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/216-CHAFFSET/16-CHAFFSET_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5449
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/216-CHAFFSET/17-CHAFFSET_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5450
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/216-CHAFFSET/17-CHAFFSET_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
