@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/164-BETAK/01-BETAK_Dashboard.png",
       "message_id": 4200
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/164-BETAK/02-00_Structure.png",
+      "message_id": 4201
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/164-BETAK/02-00_Structure.png"
+  "in_flight": null
 }
