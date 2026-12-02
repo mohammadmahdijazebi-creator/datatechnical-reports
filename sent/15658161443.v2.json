@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/25-CEHORMOZ_SAT_07_Equilibrium_history.csv",
       "message_id": 4864
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/26-CEHORMOZ_SAT_07_Equilibrium_summary.json",
+      "message_id": 4865
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/193-CEHORMOZ/26-CEHORMOZ_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
