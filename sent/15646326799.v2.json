@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/154-BERELIAN/23-BERELIAN_SAT_04_Combined_Time.txt",
       "message_id": 4051
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/154-BERELIAN/24-BERELIAN_SAT_06_CashData.csv",
+      "message_id": 4052
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/154-BERELIAN/24-BERELIAN_SAT_06_CashData.csv"
+  "in_flight": null
 }
