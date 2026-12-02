@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/021-AGHIGH/06-26_AGHIGH_Cash_Long_Term.png",
       "message_id": 3089
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/021-AGHIGH/07-27_Log_Waves.png",
+      "message_id": 3090
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/021-AGHIGH/07-27_Log_Waves.png"
+  "in_flight": null
 }
