@@ -166,7 +166,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/005-AAP/14-AAP_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 2881
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/005-AAP/15-AAP_SAT_07_Equilibrium.png",
+      "message_id": 2882
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/005-AAP/15-AAP_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
