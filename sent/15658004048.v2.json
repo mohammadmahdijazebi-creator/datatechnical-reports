@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/196-CEKAROON/27-CEKAROON_SAT_07_Equilibrium_zones.csv",
       "message_id": 4947
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/197-CEKERMA/01-CEKERMA_Dashboard.png",
+      "message_id": 4948
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/197-CEKERMA/01-CEKERMA_Dashboard.png"
+  "in_flight": null
 }
