@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/220-CHATR/22-CHATR_SAT.csv",
       "message_id": 5563
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/220-CHATR/23-CHATR_SAT_04_Combined_Time.txt",
+      "message_id": 5564
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/220-CHATR/23-CHATR_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
