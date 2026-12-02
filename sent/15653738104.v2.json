@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/182-CEBAGHER/24-CEBAGHER_SAT_06_CashData.csv",
       "message_id": 4556
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/182-CEBAGHER/25-CEBAGHER_SAT_07_Equilibrium_history.csv",
+      "message_id": 4557
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/182-CEBAGHER/25-CEBAGHER_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
