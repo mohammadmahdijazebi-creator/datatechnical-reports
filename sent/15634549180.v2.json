@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/042-ANAR/21-ANAR_SAT.xlsx",
       "message_id": 3536
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/042-ANAR/22-ANAR_SAT.csv",
+      "message_id": 3537
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/042-ANAR/22-ANAR_SAT.csv"
+  "in_flight": null
 }
