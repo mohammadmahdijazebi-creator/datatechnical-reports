@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/25-CHEKAREN_SAT_07_Equilibrium_history.csv",
       "message_id": 5647
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/26-CHEKAREN_SAT_07_Equilibrium_summary.json",
+      "message_id": 5648
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/225-CHEKAREN/26-CHEKAREN_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
