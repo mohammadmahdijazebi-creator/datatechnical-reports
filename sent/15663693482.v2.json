@@ -246,7 +246,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/219-CHASHNI/07-27_Log_Waves.png",
       "message_id": 5521
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/219-CHASHNI/08-28_Image_Atlas.png",
+      "message_id": 5522
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/219-CHASHNI/08-28_Image_Atlas.png"
+  "in_flight": null
 }
