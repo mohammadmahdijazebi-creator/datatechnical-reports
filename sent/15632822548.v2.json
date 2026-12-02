@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/035-ALMAS/09-ALMAS_SAT_01_Chart.jpg",
       "message_id": 3362
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/035-ALMAS/10-ALMAS_SAT_02_Data.jpg",
+      "message_id": 3363
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/035-ALMAS/10-ALMAS_SAT_02_Data.jpg"
+  "in_flight": null
 }
