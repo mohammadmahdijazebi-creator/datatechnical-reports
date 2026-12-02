@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/024-اهرم/23-اهرم_SAT_04_Combined_Time.txt",
       "message_id": 3160
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/024-اهرم/24-اهرم_SAT_06_CashData.csv",
+      "message_id": 3161
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/024-اهرم/24-اهرم_SAT_06_CashData.csv"
+  "in_flight": null
 }
