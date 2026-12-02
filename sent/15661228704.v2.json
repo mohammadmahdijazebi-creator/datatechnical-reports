@@ -154,7 +154,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/209-CEPAHA/11-CEPAHA_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 5255
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/209-CEPAHA/12-CEPAHA_SAT_04_Combined_Time.jpg",
+      "message_id": 5256
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/209-CEPAHA/12-CEPAHA_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
