@@ -186,7 +186,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/215-CETRAN/19-CETRAN_Integrated_Report.docx",
       "message_id": 5425
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/215-CETRAN/20-CETRAN_Dashboard_Final.xlsx",
+      "message_id": 5426
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/215-CETRAN/20-CETRAN_Dashboard_Final.xlsx"
+  "in_flight": null
 }
