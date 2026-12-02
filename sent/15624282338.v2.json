@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/001-2X/26-2X_SAT_07_Equilibrium_summary.json",
       "message_id": 2785
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/001-2X/27-2X_SAT_07_Equilibrium_zones.csv",
+      "message_id": 2786
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/001-2X/27-2X_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
