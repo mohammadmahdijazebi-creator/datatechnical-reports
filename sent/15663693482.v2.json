@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/218-CHAP/05-03_Regression_Fibonacci.png",
       "message_id": 5492
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/218-CHAP/06-26_CHAP_Cash_Long_Term.png",
+      "message_id": 5493
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/218-CHAP/06-26_CHAP_Cash_Long_Term.png"
+  "in_flight": null
 }
