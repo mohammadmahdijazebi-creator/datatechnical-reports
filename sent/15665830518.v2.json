@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/220-CHATR/17-CHATR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 5558
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/220-CHATR/18-CHATR_Integrated_Report.pdf",
+      "message_id": 5559
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/220-CHATR/18-CHATR_Integrated_Report.pdf"
+  "in_flight": null
 }
