@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/21-CESHOMAL_SAT.xlsx",
       "message_id": 5373
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/22-CESHOMAL_SAT.csv",
+      "message_id": 5374
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/213-CESHOMAL/22-CESHOMAL_SAT.csv"
+  "in_flight": null
 }
