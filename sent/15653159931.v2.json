@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/189-CEFAR/23-CEFAR_SAT_04_Combined_Time.txt",
       "message_id": 4754
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/189-CEFAR/24-CEFAR_SAT_06_CashData.csv",
+      "message_id": 4755
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/189-CEFAR/24-CEFAR_SAT_06_CashData.csv"
+  "in_flight": null
 }
