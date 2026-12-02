@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/037-ALTON/14-ALTON_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3421
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/037-ALTON/15-ALTON_SAT_07_Equilibrium.png",
+      "message_id": 3422
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/037-ALTON/15-ALTON_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
