@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/027-AKHSHAN/24-AKHSHAN_SAT_06_CashData.csv",
       "message_id": 3215
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/027-AKHSHAN/25-AKHSHAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 3216
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/027-AKHSHAN/25-AKHSHAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
