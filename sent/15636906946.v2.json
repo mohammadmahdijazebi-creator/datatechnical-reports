@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/051-ARFA/14-ARFA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3691
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/051-ARFA/15-ARFA_SAT_07_Equilibrium.png",
+      "message_id": 3692
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/051-ARFA/15-ARFA_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
