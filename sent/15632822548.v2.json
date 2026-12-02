@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/26-ALOMINA_SAT_07_Equilibrium_summary.json",
       "message_id": 3406
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/27-ALOMINA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 3407
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/27-ALOMINA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
