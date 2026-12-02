@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/027-AKHSHAN/08-28_Image_Atlas.png",
       "message_id": 3199
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/027-AKHSHAN/09-AKHSHAN_SAT_01_Chart.jpg",
+      "message_id": 3200
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/027-AKHSHAN/09-AKHSHAN_SAT_01_Chart.jpg"
+  "in_flight": null
 }
