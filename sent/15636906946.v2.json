@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/050-ARDINEH/27-ARDINEH_SAT_07_Equilibrium_zones.csv",
       "message_id": 3677
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/051-ARFA/01-ARFA_Dashboard.png",
+      "message_id": 3678
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/051-ARFA/01-ARFA_Dashboard.png"
+  "in_flight": null
 }
