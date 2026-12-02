@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/209-CEPAHA/27-CEPAHA_SAT_07_Equilibrium_zones.csv",
       "message_id": 5271
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/210-CEROOD/01-CEROOD_Dashboard.png",
+      "message_id": 5272
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/210-CEROOD/01-CEROOD_Dashboard.png"
+  "in_flight": null
 }
