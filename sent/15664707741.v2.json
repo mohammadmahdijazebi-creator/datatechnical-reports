@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/03-01_Price_Confluence.png",
       "message_id": 5625
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/04-02_Combined_Time_Confluence.png",
+      "message_id": 5626
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/225-CHEKAREN/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
