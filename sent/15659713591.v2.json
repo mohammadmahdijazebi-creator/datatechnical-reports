@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/205-CEMAZAN/08-28_Image_Atlas.png",
       "message_id": 5144
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/205-CEMAZAN/09-CEMAZAN_SAT_01_Chart.jpg",
+      "message_id": 5145
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/205-CEMAZAN/09-CEMAZAN_SAT_01_Chart.jpg"
+  "in_flight": null
 }
