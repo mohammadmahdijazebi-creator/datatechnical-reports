@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/09-BERN0203P02_SAT_01_Chart.jpg",
       "message_id": 4064
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/10-BERN0203P02_SAT_02_Data.jpg",
+      "message_id": 4065
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/159-BERN0203P02/10-BERN0203P02_SAT_02_Data.jpg"
+  "in_flight": null
 }
