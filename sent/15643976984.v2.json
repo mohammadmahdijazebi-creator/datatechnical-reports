@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/150-BEPARDIS/22-BEPARDIS_SAT.csv",
       "message_id": 3942
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/150-BEPARDIS/23-BEPARDIS_SAT_04_Combined_Time.txt",
+      "message_id": 3943
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/150-BEPARDIS/23-BEPARDIS_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
