@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/197-CEKERMA/09-CEKERMA_SAT_01_Chart.jpg",
       "message_id": 4956
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/197-CEKERMA/10-CEKERMA_SAT_02_Data.jpg",
+      "message_id": 4957
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/197-CEKERMA/10-CEKERMA_SAT_02_Data.jpg"
+  "in_flight": null
 }
