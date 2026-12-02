@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/160-BERN0303P01/14-BERN0303P01_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 4096
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/160-BERN0303P01/15-BERN0303P01_SAT_07_Equilibrium.png",
+      "message_id": 4097
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/160-BERN0303P01/15-BERN0303P01_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
