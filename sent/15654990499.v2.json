@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/184-CEBOJNOO/26-CEBOJNOO_SAT_07_Equilibrium_summary.json",
       "message_id": 4622
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/184-CEBOJNOO/27-CEBOJNOO_SAT_07_Equilibrium_zones.csv",
+      "message_id": 4623
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/184-CEBOJNOO/27-CEBOJNOO_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
