@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/180-CEARAB/20-CEARAB_Dashboard_Final.xlsx",
       "message_id": 4498
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/180-CEARAB/21-CEARAB_SAT.xlsx",
+      "message_id": 4499
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/180-CEARAB/21-CEARAB_SAT.xlsx"
+  "in_flight": null
 }
