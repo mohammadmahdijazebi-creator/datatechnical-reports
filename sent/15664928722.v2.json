@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/228-CHENOPA/01-CHENOPA_Dashboard.png",
       "message_id": 5704
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/228-CHENOPA/02-00_Structure.png",
+      "message_id": 5705
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/228-CHENOPA/02-00_Structure.png"
+  "in_flight": null
 }
