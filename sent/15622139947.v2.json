@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/004-50Sherkat/25-50Sherkat_SAT_07_Equilibrium_history.csv",
       "message_id": 2865
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/004-50Sherkat/26-50Sherkat_SAT_07_Equilibrium_summary.json",
+      "message_id": 2866
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/004-50Sherkat/26-50Sherkat_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
