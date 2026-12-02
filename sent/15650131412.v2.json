@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/173-BIOTIC/16-BIOTIC_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 4359
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/173-BIOTIC/17-BIOTIC_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 4360
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/173-BIOTIC/17-BIOTIC_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
