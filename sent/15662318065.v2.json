@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/214-CESOOFI/21-CESOOFI_SAT.xlsx",
       "message_id": 5400
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/214-CESOOFI/22-CESOOFI_SAT.csv",
+      "message_id": 5401
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/214-CESOOFI/22-CESOOFI_SAT.csv"
+  "in_flight": null
 }
