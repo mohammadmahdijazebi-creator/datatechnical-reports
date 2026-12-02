@@ -150,7 +150,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/10-CD1SIB0001_SAT_02_Data.jpg",
       "message_id": 4461
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/11-CD1SIB0001_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 4462
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/179-CD1SIB0001/11-CD1SIB0001_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
