@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/188-CEFARS/21-CEFARS_SAT.xlsx",
       "message_id": 4725
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/188-CEFARS/22-CEFARS_SAT.csv",
+      "message_id": 4726
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/188-CEFARS/22-CEFARS_SAT.csv"
+  "in_flight": null
 }
