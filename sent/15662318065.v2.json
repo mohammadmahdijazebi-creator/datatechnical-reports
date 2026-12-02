@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/215-CETRAN/20-CETRAN_Dashboard_Final.xlsx",
       "message_id": 5426
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/215-CETRAN/21-CETRAN_SAT.xlsx",
+      "message_id": 5427
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/215-CETRAN/21-CETRAN_SAT.xlsx"
+  "in_flight": null
 }
