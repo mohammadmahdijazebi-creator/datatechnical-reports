@@ -69,7 +69,10 @@
     {
       "caption": "BEKAM · 24/27 · 24-BEKAM_SAT_06_CashData.csv",
       "message_id": 2729
+    },
+    {
+      "caption": "BEKAM · 25/27 · 25-BEKAM_SAT_07_Equilibrium_history.csv",
+      "message_id": 2730
     }
-  ],
-  "in_flight": "BEKAM · 25/27 · 25-BEKAM_SAT_07_Equilibrium_history.csv"
+  ]
 }
