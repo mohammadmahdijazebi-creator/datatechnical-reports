@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/209-CEPAHA/23-CEPAHA_SAT_04_Combined_Time.txt",
       "message_id": 5267
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/209-CEPAHA/24-CEPAHA_SAT_06_CashData.csv",
+      "message_id": 5268
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/209-CEPAHA/24-CEPAHA_SAT_06_CashData.csv"
+  "in_flight": null
 }
