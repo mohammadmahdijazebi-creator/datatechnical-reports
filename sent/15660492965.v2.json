@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/204-CELAR/21-CELAR_SAT.xlsx",
       "message_id": 5130
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/204-CELAR/22-CELAR_SAT.csv",
+      "message_id": 5131
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/204-CELAR/22-CELAR_SAT.csv"
+  "in_flight": null
 }
