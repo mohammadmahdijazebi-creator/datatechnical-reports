@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/12-CHEKAREN_SAT_04_Combined_Time.jpg",
       "message_id": 5634
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/13-CHEKAREN_SAT_05_Neely_Channel.jpg",
+      "message_id": 5635
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/225-CHEKAREN/13-CHEKAREN_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
