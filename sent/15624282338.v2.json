@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/09-50SherkatGeymat_SAT_01_Chart.jpg",
       "message_id": 2822
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/10-50SherkatGeymat_SAT_02_Data.jpg",
+      "message_id": 2823
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/10-50SherkatGeymat_SAT_02_Data.jpg"
+  "in_flight": null
 }
