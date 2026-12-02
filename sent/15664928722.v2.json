@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/226-CHEKAVEH/21-CHEKAVEH_SAT.xlsx",
       "message_id": 5670
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/226-CHEKAVEH/22-CHEKAVEH_SAT.csv",
+      "message_id": 5671
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/226-CHEKAVEH/22-CHEKAVEH_SAT.csv"
+  "in_flight": null
 }
