@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/022-Agriculture/09-Agriculture_SAT_01_Chart.jpg",
       "message_id": 3119
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/022-Agriculture/10-Agriculture_SAT_02_Data.jpg",
+      "message_id": 3120
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/022-Agriculture/10-Agriculture_SAT_02_Data.jpg"
+  "in_flight": null
 }
