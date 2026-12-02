@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/175-BOURSE/21-BOURSE_SAT.xlsx",
       "message_id": 4391
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/175-BOURSE/22-BOURSE_SAT.csv",
+      "message_id": 4392
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/175-BOURSE/22-BOURSE_SAT.csv"
+  "in_flight": null
 }
