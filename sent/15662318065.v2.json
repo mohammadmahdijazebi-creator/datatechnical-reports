@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/215-CETRAN/25-CETRAN_SAT_07_Equilibrium_history.csv",
       "message_id": 5431
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/215-CETRAN/26-CETRAN_SAT_07_Equilibrium_summary.json",
+      "message_id": 5432
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/215-CETRAN/26-CETRAN_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
