@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/046-APARDAZ/18-APARDAZ_Integrated_Report.pdf",
       "message_id": 3587
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/046-APARDAZ/19-APARDAZ_Integrated_Report.docx",
+      "message_id": 3588
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/046-APARDAZ/19-APARDAZ_Integrated_Report.docx"
+  "in_flight": null
 }
