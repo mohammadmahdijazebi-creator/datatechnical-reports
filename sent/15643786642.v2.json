@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/147-BEMOTO/22-BEMOTO_SAT.csv",
       "message_id": 3861
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/147-BEMOTO/23-BEMOTO_SAT_04_Combined_Time.txt",
+      "message_id": 3862
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/147-BEMOTO/23-BEMOTO_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
