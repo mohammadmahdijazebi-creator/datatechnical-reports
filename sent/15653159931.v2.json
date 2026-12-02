@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/189-CEFAR/26-CEFAR_SAT_07_Equilibrium_summary.json",
       "message_id": 4757
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/189-CEFAR/27-CEFAR_SAT_07_Equilibrium_zones.csv",
+      "message_id": 4758
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/189-CEFAR/27-CEFAR_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
