@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/171-BIDAR/24-BIDAR_SAT_06_CashData.csv",
       "message_id": 4331
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/171-BIDAR/25-BIDAR_SAT_07_Equilibrium_history.csv",
+      "message_id": 4332
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/171-BIDAR/25-BIDAR_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
