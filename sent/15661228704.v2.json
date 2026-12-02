@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/210-CEROOD/09-CEROOD_SAT_01_Chart.jpg",
       "message_id": 5280
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/210-CEROOD/10-CEROOD_SAT_02_Data.jpg",
+      "message_id": 5281
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/210-CEROOD/10-CEROOD_SAT_02_Data.jpg"
+  "in_flight": null
 }
