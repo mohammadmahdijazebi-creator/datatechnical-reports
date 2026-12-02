@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/12-CD1SIB0001_SAT_04_Combined_Time.jpg",
       "message_id": 4463
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/13-CD1SIB0001_SAT_05_Neely_Channel.jpg",
+      "message_id": 4464
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/179-CD1SIB0001/13-CD1SIB0001_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
