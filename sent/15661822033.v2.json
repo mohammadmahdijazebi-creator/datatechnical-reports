@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/25-CESHOMAL_SAT_07_Equilibrium_history.csv",
       "message_id": 5377
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/26-CESHOMAL_SAT_07_Equilibrium_summary.json",
+      "message_id": 5378
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/213-CESHOMAL/26-CESHOMAL_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
