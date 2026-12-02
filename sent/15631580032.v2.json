@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/026-AKHABER/21-AKHABER_SAT.xlsx",
       "message_id": 3185
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/026-AKHABER/22-AKHABER_SAT.csv",
+      "message_id": 3186
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/026-AKHABER/22-AKHABER_SAT.csv"
+  "in_flight": null
 }
