@@ -1,0 +1,82 @@
+name: Recover BEKAM batch once
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: 'Only after checking the channel still ends at BEKAM 7/27: type BEKAM-08'
+        required: true
+        type: string
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: market-file-market-20261129
+  cancel-in-progress: false
+jobs:
+  recover:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'BEKAM-08' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: '46476327142'
+          artifact-ids: '15403484856'
+          github-token: ${{ github.token }}
+          path: payload
+      - name: Deliver verified remainder without retries
+        env:
+          TG_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          TG_CHAT: ${{ secrets.REPORT_CHANNEL_ID }}
+        run: |
+          git config user.name archive-builder
+          git config user.email archive-builder@users.noreply.github.com
+          python3 - <<'PY'
+          import json, os, time, subprocess
+          from pathlib import Path
+          import requests
+          aid = '15403484856'
+          state = Path('market-progress/20c7fef3474019ba5c35df74013fe47b54c4840298b4963930e2d3a37efe28fe.json')
+          receipt = Path('sent') / (aid + '.txt')
+          journal = Path('sent') / (aid + '-recovery.json')
+          data = json.loads(state.read_text())
+          assert data.get('pending_delivery') == aid and data.get('next') == 144
+          assert receipt.read_bytes() == b'started; do not retry automatically\n' and not journal.exists()
+          roots = list(Path('payload').rglob('Ready-to-Send'))
+          assert len(roots) == 1
+          folders = sorted(roots[0].glob('*/*'))
+          assert [p.name for p in folders] == ['142-BEKAM','143-BEKHAVAR']
+          docs = []
+          for folder, start in zip(folders, [8,1]):
+              files = sorted(folder.iterdir()); assert len(files) == 27
+              label = folder.name.split('-',1)[1]
+              for n,p in enumerate(files,1):
+                  assert p.is_file() and p.name.startswith(f'{n:02}-') and 0 < p.stat().st_size < 50_000_000
+                  if n >= start: docs.append((p,f'{label} · {n}/27 · {p.name}'))
+          assert len(docs) == 47 and docs[0][0].name == '08-28_Image_Atlas.png'
+          token,chat = os.environ['TG_TOKEN'],os.environ['TG_CHAT']; assert token and chat
+          s = requests.Session()
+          def api(method, fields, files=None):
+              try:
+                  r = s.post('https://api.telegram.org/bot'+token+'/'+method,data={'chat_id':chat,**fields},files=files,timeout=(15,150),allow_redirects=False)
+                  j = r.json(); assert r.status_code == 200 and j.get('ok') is True
+                  return j['result']
+              except Exception:
+                  raise SystemExit('Telegram did not return a verified success. Stop and inspect the channel; do not retry.') from None
+          cid = api('getChat',{})['id']
+          record = {'artifact':aid,'confirmed_before_recovery':'BEKAM 7/27','confirmed':[]}
+          def save(*paths):
+              journal.write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n')
+              for cmd in (['git','add','--',str(journal),*map(str,paths)],['git','commit','-qm','Checkpoint BEKAM recovery'],['git','push','origin','HEAD:main']): subprocess.run(cmd,check=True)
+          for p,caption in docs:
+              record['in_flight'] = caption; save()
+              with p.open('rb') as f: msg = api('sendDocument',{'caption':caption},{'document':(p.name,f)})
+              assert msg['chat']['id'] == cid and isinstance(msg['message_id'],int) and msg['document']['file_name'] == p.name
+              record['confirmed'].append({'caption':caption,'message_id':msg['message_id']}); del record['in_flight']; save()
+              print('Confirmed:',caption,flush=True); time.sleep(1.5)
+          del data['pending_delivery']; state.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n'); receipt.write_text('complete\n'); save(state, receipt)
+          print('Recovery complete: 47 documents confirmed. No next batch started.')
+          PY
