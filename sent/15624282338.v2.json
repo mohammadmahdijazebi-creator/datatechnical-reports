@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/03-01_Price_Confluence.png",
       "message_id": 2789
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/04-02_Combined_Time_Confluence.png",
+      "message_id": 2790
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
