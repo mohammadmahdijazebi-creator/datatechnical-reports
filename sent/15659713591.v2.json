@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/207-CENEYR/14-CENEYR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 5204
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/207-CENEYR/15-CENEYR_SAT_07_Equilibrium.png",
+      "message_id": 5205
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/207-CENEYR/15-CENEYR_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
