@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/148-BEMOVALED/16-BEMOVALED_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 3882
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/148-BEMOVALED/17-BEMOVALED_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 3883
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/148-BEMOVALED/17-BEMOVALED_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
