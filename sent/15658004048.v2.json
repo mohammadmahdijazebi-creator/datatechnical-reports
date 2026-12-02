@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/196-CEKAROON/09-CEKAROON_SAT_01_Chart.jpg",
       "message_id": 4929
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/196-CEKAROON/10-CEKAROON_SAT_02_Data.jpg",
+      "message_id": 4930
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/196-CEKAROON/10-CEKAROON_SAT_02_Data.jpg"
+  "in_flight": null
 }
