@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/185-CEDASHT/03-01_Price_Confluence.png",
       "message_id": 4626
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/185-CEDASHT/04-02_Combined_Time_Confluence.png",
+      "message_id": 4627
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/185-CEDASHT/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
