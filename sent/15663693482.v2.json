@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/218-CHAP/09-CHAP_SAT_01_Chart.jpg",
       "message_id": 5496
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/218-CHAP/10-CHAP_SAT_02_Data.jpg",
+      "message_id": 5497
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/218-CHAP/10-CHAP_SAT_02_Data.jpg"
+  "in_flight": null
 }
