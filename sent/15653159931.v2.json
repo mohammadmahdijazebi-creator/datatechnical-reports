@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/187-CEFANO/20-CEFANO_Dashboard_Final.xlsx",
       "message_id": 4697
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/187-CEFANO/21-CEFANO_SAT.xlsx",
+      "message_id": 4698
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/187-CEFANO/21-CEFANO_SAT.xlsx"
+  "in_flight": null
 }
