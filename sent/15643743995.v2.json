@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/152-BEPEYVAND/23-BEPEYVAND_SAT_04_Combined_Time.txt",
       "message_id": 3997
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/152-BEPEYVAND/24-BEPEYVAND_SAT_06_CashData.csv",
+      "message_id": 3998
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/152-BEPEYVAND/24-BEPEYVAND_SAT_06_CashData.csv"
+  "in_flight": null
 }
