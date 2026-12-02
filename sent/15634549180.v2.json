@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/040-AMIN/19-AMIN_Integrated_Report.docx",
       "message_id": 3480
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/040-AMIN/20-AMIN_Dashboard_Final.xlsx",
+      "message_id": 3481
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/040-AMIN/20-AMIN_Dashboard_Final.xlsx"
+  "in_flight": null
 }
