@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/169-BEZENDEGI/21-BEZENDEGI_SAT.xlsx",
       "message_id": 4301
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/169-BEZENDEGI/22-BEZENDEGI_SAT.csv",
+      "message_id": 4302
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/169-BEZENDEGI/22-BEZENDEGI_SAT.csv"
+  "in_flight": null
 }
