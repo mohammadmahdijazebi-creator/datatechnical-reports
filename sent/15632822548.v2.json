@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/035-ALMAS/12-ALMAS_SAT_04_Combined_Time.jpg",
       "message_id": 3365
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/035-ALMAS/13-ALMAS_SAT_05_Neely_Channel.jpg",
+      "message_id": 3366
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/035-ALMAS/13-ALMAS_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
