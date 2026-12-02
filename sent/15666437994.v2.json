@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/229-ChineseYuan/10-ChineseYuan_SAT_02_Data.jpg",
       "message_id": 5740
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/229-ChineseYuan/11-ChineseYuan_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 5741
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/229-ChineseYuan/11-ChineseYuan_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
