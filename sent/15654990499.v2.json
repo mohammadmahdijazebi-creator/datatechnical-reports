@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/185-CEDASHT/05-03_Regression_Fibonacci.png",
       "message_id": 4628
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/185-CEDASHT/06-26_CEDASHT_Cash_Long_Term.png",
+      "message_id": 4629
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/185-CEDASHT/06-26_CEDASHT_Cash_Long_Term.png"
+  "in_flight": null
 }
