@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/13-30SherkateBozorg_SAT_05_Neely_Channel.jpg",
       "message_id": 2799
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/14-30SherkateBozorg_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 2800
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/14-30SherkateBozorg_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
