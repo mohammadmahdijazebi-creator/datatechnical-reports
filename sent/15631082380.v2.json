@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/024-اهرم/13-اهرم_SAT_05_Neely_Channel.jpg",
       "message_id": 3150
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/024-اهرم/14-اهرم_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 3151
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/024-اهرم/14-اهرم_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
