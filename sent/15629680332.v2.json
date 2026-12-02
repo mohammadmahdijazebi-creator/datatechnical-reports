@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/016-AFARIN/26-AFARIN_SAT_07_Equilibrium_summary.json",
       "message_id": 3001
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/016-AFARIN/27-AFARIN_SAT_07_Equilibrium_zones.csv",
+      "message_id": 3002
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/016-AFARIN/27-AFARIN_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
