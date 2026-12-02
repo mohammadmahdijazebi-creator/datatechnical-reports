@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/028-AKONTOR/20-AKONTOR_Dashboard_Final.xlsx",
       "message_id": 3238
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/028-AKONTOR/21-AKONTOR_SAT.xlsx",
+      "message_id": 3239
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/028-AKONTOR/21-AKONTOR_SAT.xlsx"
+  "in_flight": null
 }
