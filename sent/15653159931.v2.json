@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/188-CEFARS/09-CEFARS_SAT_01_Chart.jpg",
       "message_id": 4713
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/188-CEFARS/10-CEFARS_SAT_02_Data.jpg",
+      "message_id": 4714
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/188-CEFARS/10-CEFARS_SAT_02_Data.jpg"
+  "in_flight": null
 }
