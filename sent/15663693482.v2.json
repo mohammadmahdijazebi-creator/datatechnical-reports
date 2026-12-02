@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/218-CHAP/16-CHAP_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5503
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/218-CHAP/17-CHAP_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5504
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/218-CHAP/17-CHAP_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
