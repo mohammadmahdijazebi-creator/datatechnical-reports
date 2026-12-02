@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/218-CHAP/27-CHAP_SAT_07_Equilibrium_zones.csv",
       "message_id": 5514
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/219-CHASHNI/01-CHASHNI_Dashboard.png",
+      "message_id": 5515
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/219-CHASHNI/01-CHASHNI_Dashboard.png"
+  "in_flight": null
 }
