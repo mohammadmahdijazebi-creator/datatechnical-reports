@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/207-CENEYR/21-CENEYR_SAT.xlsx",
       "message_id": 5211
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/207-CENEYR/22-CENEYR_SAT.csv",
+      "message_id": 5212
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/207-CENEYR/22-CENEYR_SAT.csv"
+  "in_flight": null
 }
