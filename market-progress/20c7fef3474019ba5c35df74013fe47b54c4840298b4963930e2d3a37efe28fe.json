@@ -1,5 +1,5 @@
 {
-  "next": 231,
+  "next": 234,
   "failed": [
     [
       "ABI_D.txt",
@@ -196,8 +196,13 @@
     [
       "CHEKAREM_Share_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpdpv3u33w/tmphlc965s2/build/CHEKAREM_20261128_error_20261202_231441_617899.log\n.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmpdpv3u33w/tmphlc965s2/build/tmpymt9fd81/program/main.py\", line 11, in prepare\n    m=mask[:,k];a[m,k]=np.interp(x[m],x[~m],a[~m,k]) if m.any() else []\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py\", line 1675, in interp\n    return interp_func(x, xp, fp, left, right)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: array of sample points is empty"
+    ],
+    [
+      "CHODAN_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp4yzzquul/tmpahx4xqec/build/CHODAN_20261129_error_20261202_234554_668323.log\nf._make_engine(f, self.engine)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/readers.py\", line 1898, in _make_engine\n    return mapping[engine](f, **self.options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py\", line 93, in __init__\n    self._reader = parsers.TextReader(src, **kwds)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pandas/_libs/parsers.pyx\", line 581, in pandas._libs.parsers.TextReader.__cinit__\npandas.errors.EmptyDataError: No columns to parse from file"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15667567044"
 }
