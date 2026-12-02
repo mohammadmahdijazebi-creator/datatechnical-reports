@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/13-CEKHOOZ_SAT_05_Neely_Channel.jpg",
       "message_id": 5068
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/14-CEKHOOZ_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 5069
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/201-CEKHOOZ/14-CEKHOOZ_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
