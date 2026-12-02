@@ -266,7 +266,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/12-CESHOMAL_SAT_04_Combined_Time.jpg",
       "message_id": 5364
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/13-CESHOMAL_SAT_05_Neely_Channel.jpg",
+      "message_id": 5365
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/213-CESHOMAL/13-CESHOMAL_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
