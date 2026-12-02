@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/148-BEMOVALED/09-BEMOVALED_SAT_01_Chart.jpg",
       "message_id": 3875
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/148-BEMOVALED/10-BEMOVALED_SAT_02_Data.jpg",
+      "message_id": 3876
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/148-BEMOVALED/10-BEMOVALED_SAT_02_Data.jpg"
+  "in_flight": null
 }
