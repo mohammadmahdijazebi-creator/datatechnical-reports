@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/222-CHEFIBER/24-CHEFIBER_SAT_06_CashData.csv",
       "message_id": 5592
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/222-CHEFIBER/25-CHEFIBER_SAT_07_Equilibrium_history.csv",
+      "message_id": 5593
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/222-CHEFIBER/25-CHEFIBER_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
