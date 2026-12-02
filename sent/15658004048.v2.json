@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/197-CEKERMA/22-CEKERMA_SAT.csv",
       "message_id": 4969
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/197-CEKERMA/23-CEKERMA_SAT_04_Combined_Time.txt",
+      "message_id": 4970
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/197-CEKERMA/23-CEKERMA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
