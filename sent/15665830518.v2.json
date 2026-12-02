@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/222-CHEFIBER/22-CHEFIBER_SAT.csv",
       "message_id": 5590
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/222-CHEFIBER/23-CHEFIBER_SAT_04_Combined_Time.txt",
+      "message_id": 5591
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/222-CHEFIBER/23-CHEFIBER_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
