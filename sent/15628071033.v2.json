@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/007-ABIN/24-ABIN_SAT_06_CashData.csv",
       "message_id": 2945
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/007-ABIN/25-ABIN_SAT_07_Equilibrium_history.csv",
+      "message_id": 2946
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/007-ABIN/25-ABIN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
