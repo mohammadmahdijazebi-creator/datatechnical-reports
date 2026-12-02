@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/177-BUALI/22-BUALI_SAT.csv",
       "message_id": 4419
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/177-BUALI/23-BUALI_SAT_04_Combined_Time.txt",
+      "message_id": 4420
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/177-BUALI/23-BUALI_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
