@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/149-BENIROO/24-BENIROO_SAT_06_CashData.csv",
       "message_id": 3917
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/149-BENIROO/25-BENIROO_SAT_07_Equilibrium_history.csv",
+      "message_id": 3918
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/149-BENIROO/25-BENIROO_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
