@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/197-CEKERMA/12-CEKERMA_SAT_04_Combined_Time.jpg",
       "message_id": 4959
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/197-CEKERMA/13-CEKERMA_SAT_05_Neely_Channel.jpg",
+      "message_id": 4960
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/197-CEKERMA/13-CEKERMA_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
