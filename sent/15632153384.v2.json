@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/032-ALIAJ/01-ALIAJ_Dashboard.png",
       "message_id": 3273
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/032-ALIAJ/02-00_Structure.png",
+      "message_id": 3274
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/032-ALIAJ/02-00_Structure.png"
+  "in_flight": null
 }
