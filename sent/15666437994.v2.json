@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/231-Chob/16-Chob_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5800
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/231-Chob/17-Chob_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5801
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/231-Chob/17-Chob_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
