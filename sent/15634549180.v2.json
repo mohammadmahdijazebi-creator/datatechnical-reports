@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/040-AMIN/25-AMIN_SAT_07_Equilibrium_history.csv",
       "message_id": 3486
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/040-AMIN/26-AMIN_SAT_07_Equilibrium_summary.json",
+      "message_id": 3487
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/040-AMIN/26-AMIN_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
