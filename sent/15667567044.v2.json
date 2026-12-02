@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/233-CHROMITE/27-CHROMITE_SAT_07_Equilibrium_zones.csv",
       "message_id": 5838
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/234-CITIP2N01/01-CITIP2N01_Dashboard.png",
+      "message_id": 5839
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/234-CITIP2N01/01-CITIP2N01_Dashboard.png"
+  "in_flight": null
 }
