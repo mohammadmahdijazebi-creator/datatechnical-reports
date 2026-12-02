@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/167-BETIS/26-BETIS_SAT_07_Equilibrium_summary.json",
       "message_id": 4252
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/167-BETIS/27-BETIS_SAT_07_Equilibrium_zones.csv",
+      "message_id": 4253
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/167-BETIS/27-BETIS_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
