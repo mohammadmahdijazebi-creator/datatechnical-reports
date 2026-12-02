@@ -2,6 +2,11 @@
   "artifact": "15637485958",
   "fingerprint": "82aef3303c321cd9a29e63b4eeac7377885dfbf9700ee1e8bccee2d36f2ca5e6",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-02/055-armaghanalmasfund/01-armaghanalmasfund_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-02/055-armaghanalmasfund/01-armaghanalmasfund_Dashboard.png",
+      "message_id": 3759
+    }
+  ],
+  "in_flight": null
 }
