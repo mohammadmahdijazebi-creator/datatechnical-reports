@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/160-BERN0303P01/06-26_BERN0303P01_Cash_Long_Term.png",
       "message_id": 4088
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/160-BERN0303P01/07-27_Log_Waves.png",
+      "message_id": 4089
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/160-BERN0303P01/07-27_Log_Waves.png"
+  "in_flight": null
 }
