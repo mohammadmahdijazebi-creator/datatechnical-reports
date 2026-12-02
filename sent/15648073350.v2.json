@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/168-BEZAGROS/26-BEZAGROS_SAT_07_Equilibrium_summary.json",
       "message_id": 4279
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/168-BEZAGROS/27-BEZAGROS_SAT_07_Equilibrium_zones.csv",
+      "message_id": 4280
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/168-BEZAGROS/27-BEZAGROS_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
