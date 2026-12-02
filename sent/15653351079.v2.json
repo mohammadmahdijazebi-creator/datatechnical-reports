@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/178-CanadianDollar/18-CanadianDollar_Integrated_Report.pdf",
       "message_id": 4442
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/178-CanadianDollar/19-CanadianDollar_Integrated_Report.docx",
+      "message_id": 4443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/178-CanadianDollar/19-CanadianDollar_Integrated_Report.docx"
+  "in_flight": null
 }
