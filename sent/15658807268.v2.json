@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/199-CEKHASH/09-CEKHASH_SAT_01_Chart.jpg",
       "message_id": 5010
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/199-CEKHASH/10-CEKHASH_SAT_02_Data.jpg",
+      "message_id": 5011
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/199-CEKHASH/10-CEKHASH_SAT_02_Data.jpg"
+  "in_flight": null
 }
