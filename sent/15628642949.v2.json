@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/019-AFRA/14-AFRA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3043
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/019-AFRA/15-AFRA_SAT_07_Equilibrium.png",
+      "message_id": 3044
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/019-AFRA/15-AFRA_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
