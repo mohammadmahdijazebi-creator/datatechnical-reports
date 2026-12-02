@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/06-26_30SherkateBozorg_Cash_Long_Term.png",
       "message_id": 2792
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/07-27_Log_Waves.png",
+      "message_id": 2793
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/002-30SherkateBozorg/07-27_Log_Waves.png"
+  "in_flight": null
 }
