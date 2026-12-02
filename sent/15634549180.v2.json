@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/041-AMITIS/13-AMITIS_SAT_05_Neely_Channel.jpg",
       "message_id": 3501
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/041-AMITIS/14-AMITIS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 3502
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/041-AMITIS/14-AMITIS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
