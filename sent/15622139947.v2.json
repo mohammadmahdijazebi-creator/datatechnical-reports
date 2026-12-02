@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/005-AAP/23-AAP_SAT_04_Combined_Time.txt",
       "message_id": 2890
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/005-AAP/24-AAP_SAT_06_CashData.csv",
+      "message_id": 2891
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/005-AAP/24-AAP_SAT_06_CashData.csv"
+  "in_flight": null
 }
