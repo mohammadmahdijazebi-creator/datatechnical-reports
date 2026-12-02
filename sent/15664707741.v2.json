@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/223-CHEKAPA/08-28_Image_Atlas.png",
       "message_id": 5603
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/223-CHEKAPA/09-CHEKAPA_SAT_01_Chart.jpg",
+      "message_id": 5604
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/223-CHEKAPA/09-CHEKAPA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
