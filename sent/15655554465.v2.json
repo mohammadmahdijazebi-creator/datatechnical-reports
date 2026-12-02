@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/192-CEHEGMAT/13-CEHEGMAT_SAT_05_Neely_Channel.jpg",
       "message_id": 4825
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/192-CEHEGMAT/14-CEHEGMAT_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 4826
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/192-CEHEGMAT/14-CEHEGMAT_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
