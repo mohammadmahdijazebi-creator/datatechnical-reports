@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/16-CESHOMAL_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5368
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/17-CESHOMAL_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5369
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/213-CESHOMAL/17-CESHOMAL_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
