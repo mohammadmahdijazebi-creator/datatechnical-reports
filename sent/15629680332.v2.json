@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/016-AFARIN/19-AFARIN_Integrated_Report.docx",
       "message_id": 2994
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/016-AFARIN/20-AFARIN_Dashboard_Final.xlsx",
+      "message_id": 2995
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/016-AFARIN/20-AFARIN_Dashboard_Final.xlsx"
+  "in_flight": null
 }
