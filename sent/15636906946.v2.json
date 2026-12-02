@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/23-ARDESTAN_SAT_04_Combined_Time.txt",
       "message_id": 3646
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/24-ARDESTAN_SAT_06_CashData.csv",
+      "message_id": 3647
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/049-ARDESTAN/24-ARDESTAN_SAT_06_CashData.csv"
+  "in_flight": null
 }
