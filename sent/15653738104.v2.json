@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/182-CEBAGHER/23-CEBAGHER_SAT_04_Combined_Time.txt",
       "message_id": 4555
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/182-CEBAGHER/24-CEBAGHER_SAT_06_CashData.csv",
+      "message_id": 4556
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/182-CEBAGHER/24-CEBAGHER_SAT_06_CashData.csv"
+  "in_flight": null
 }
