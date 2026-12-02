@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/150-BEPARDIS/16-BEPARDIS_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 3936
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/150-BEPARDIS/17-BEPARDIS_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 3937
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/150-BEPARDIS/17-BEPARDIS_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
