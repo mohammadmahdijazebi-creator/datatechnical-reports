@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/216-CHAFFSET/14-CHAFFSET_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 5447
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/216-CHAFFSET/15-CHAFFSET_SAT_07_Equilibrium.png",
+      "message_id": 5448
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/216-CHAFFSET/15-CHAFFSET_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
