@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/230-CHLOR/20-CHLOR_Dashboard_Final.xlsx",
       "message_id": 5777
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/230-CHLOR/21-CHLOR_SAT.xlsx",
+      "message_id": 5778
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/230-CHLOR/21-CHLOR_SAT.xlsx"
+  "in_flight": null
 }
