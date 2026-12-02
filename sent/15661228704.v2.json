@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/209-CEPAHA/09-CEPAHA_SAT_01_Chart.jpg",
       "message_id": 5253
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/209-CEPAHA/10-CEPAHA_SAT_02_Data.jpg",
+      "message_id": 5254
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/209-CEPAHA/10-CEPAHA_SAT_02_Data.jpg"
+  "in_flight": null
 }
