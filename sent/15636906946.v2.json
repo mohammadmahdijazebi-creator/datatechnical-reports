@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/051-ARFA/26-ARFA_SAT_07_Equilibrium_summary.json",
       "message_id": 3703
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/051-ARFA/27-ARFA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 3704
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/051-ARFA/27-ARFA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
