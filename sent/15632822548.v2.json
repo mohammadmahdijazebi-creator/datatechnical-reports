@@ -186,7 +186,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/035-ALMAS/19-ALMAS_Integrated_Report.docx",
       "message_id": 3372
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/035-ALMAS/20-ALMAS_Dashboard_Final.xlsx",
+      "message_id": 3373
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/035-ALMAS/20-ALMAS_Dashboard_Final.xlsx"
+  "in_flight": null
 }
