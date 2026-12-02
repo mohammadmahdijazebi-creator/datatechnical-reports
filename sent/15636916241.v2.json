@@ -2,6 +2,11 @@
   "artifact": "15636916241",
   "fingerprint": "30af8323cbcc48014b7b28b9965c0a618e10513ae21e431ec61563733e1adab0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-02/046-APARDAZ/01-APARDAZ_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-02/046-APARDAZ/01-APARDAZ_Dashboard.png",
+      "message_id": 3570
+    }
+  ],
+  "in_flight": null
 }
