@@ -246,7 +246,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/042-ANAR/07-27_Log_Waves.png",
       "message_id": 3522
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/042-ANAR/08-28_Image_Atlas.png",
+      "message_id": 3523
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/042-ANAR/08-28_Image_Atlas.png"
+  "in_flight": null
 }
