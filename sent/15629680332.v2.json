@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/016-AFARIN/17-AFARIN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 2992
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/016-AFARIN/18-AFARIN_Integrated_Report.pdf",
+      "message_id": 2993
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/016-AFARIN/18-AFARIN_Integrated_Report.pdf"
+  "in_flight": null
 }
