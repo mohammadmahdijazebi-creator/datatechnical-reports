@@ -44,22 +44,41 @@ jobs:
           chmod +x "$RUNNER_TEMP/push-checkpoint"
       - name: Download release archive
         id: source
+        env:
+          REPORT_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          REPORT_CHANNEL_ID: ${{ secrets.REPORT_CHANNEL_ID }}
         run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then test "$GITHUB_REF" = refs/heads/main; fi
           [[ "$RELEASE_TAG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]{0,100}$ ]]
           gh release download "$RELEASE_TAG" --pattern 'BoorsData.rar' --output input.rar
           test -s input.rar && test "$(stat -c %s input.rar)" -le 400000000
           sha=$(sha256sum input.rar | cut -d' ' -f1)
           file="market-progress/$sha.json"
+          if [[ "$RELEASE_TAG" == market-20261129 ]]; then
+            test "$sha" = 20c7fef3474019ba5c35df74013fe47b54c4840298b4963930e2d3a37efe28fe && jq -e '.next >= 144 and .total == 2073' "$file" >/dev/null || { echo '::error::Archive or progress does not match recovered batch. Nothing sent.'; exit 1; }
+          fi
           if test -f "$file" && jq -e '.pending_delivery != null' "$file" >/dev/null; then
             id=$(jq -er '.pending_delivery | select(type == "string") | select(test("^[0-9]+$"))' "$file")
             if ! git show "HEAD:sent/$id.txt" | cmp -s - <(printf 'complete\n'); then
-              echo '::error::No exact committed completion receipt for this batch. Nothing was resent.'; exit 1
+              test -f "sent/$id.v2.json" && jq -e '.in_flight == null' "sent/$id.v2.json" >/dev/null || { echo '::error::Uncertain or legacy receipt: inspect channel. Nothing resent.'; exit 1; }
+              gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/pending.zip"
+              mkdir -p "$RUNNER_TEMP/pending"
+              python3 - "$RUNNER_TEMP/pending.zip" "$RUNNER_TEMP/pending" <<'PY'
+          import sys, zipfile
+          from pathlib import PurePosixPath
+          with zipfile.ZipFile(sys.argv[1]) as z:
+              entries=[i for i in z.infolist() if i.filename.startswith('Ready-to-Send/')]
+              if not entries or sum(i.file_size for i in entries)>2_000_000_000 or any('..' in PurePosixPath(i.filename).parts for i in entries): raise SystemExit('Invalid artifact')
+              z.extractall(sys.argv[2],entries)
+          PY
+              ARTIFACT_ID="$id" PAYLOAD="$RUNNER_TEMP/pending" python3 archive_delivery_v2.py
+              git show "HEAD:sent/$id.txt" | cmp -s - <(printf 'complete\n') || exit 1
             fi
             jq 'del(.pending_delivery)' "$file" > state.tmp && mv state.tmp "$file"
             git add -- "$file"
             git commit -m "Reconcile completed delivery $id without resending"
             "$RUNNER_TEMP/push-checkpoint"
-            echo "Recovered confirmed batch $id; no Telegram call was made during recovery." >> "$GITHUB_STEP_SUMMARY"
+            echo "Verified completion receipt for batch $id and cleared its pending state." >> "$GITHUB_STEP_SUMMARY"
           fi
           if [[ "$sha" == 69b526a1b1a8f9ba2955b793d7a3c07a2a31adb3406a068cc1fdb9b7e814eb26 ]]; then
             if test -f "$file"; then
@@ -126,7 +145,7 @@ jobs:
           REPORT_CHANNEL_ID: ${{ secrets.REPORT_CHANNEL_ID }}
           FILE: ${{ steps.source.outputs.file }}
         run: |
-          python deliver.py
+          python archive_delivery_v2.py
           grep -Fxq complete "sent/$ARTIFACT_ID.txt"
           jq 'del(.pending_delivery)' "$FILE" > state.tmp && mv state.tmp "$FILE"
           git add "$FILE"
