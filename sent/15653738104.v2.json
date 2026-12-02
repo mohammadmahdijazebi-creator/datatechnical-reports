@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/181-CEARBIL/25-CEARBIL_SAT_07_Equilibrium_history.csv",
       "message_id": 4530
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/181-CEARBIL/26-CEARBIL_SAT_07_Equilibrium_summary.json",
+      "message_id": 4531
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/181-CEARBIL/26-CEARBIL_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
