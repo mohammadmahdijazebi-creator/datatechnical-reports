@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/005-AAP/27-AAP_SAT_07_Equilibrium_zones.csv",
       "message_id": 2894
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/006-ABADA/01-ABADA_Dashboard.png",
+      "message_id": 2895
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/006-ABADA/01-ABADA_Dashboard.png"
+  "in_flight": null
 }
