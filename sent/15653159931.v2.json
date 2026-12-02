@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/187-CEFANO/12-CEFANO_SAT_04_Combined_Time.jpg",
       "message_id": 4689
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/187-CEFANO/13-CEFANO_SAT_05_Neely_Channel.jpg",
+      "message_id": 4690
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/187-CEFANO/13-CEFANO_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
