@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/229-ChineseYuan/24-ChineseYuan_SAT_06_CashData.csv",
       "message_id": 5754
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/229-ChineseYuan/25-ChineseYuan_SAT_07_Equilibrium_history.csv",
+      "message_id": 5755
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/229-ChineseYuan/25-ChineseYuan_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
