@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/208-CEOROUM/13-CEOROUM_SAT_05_Neely_Channel.jpg",
       "message_id": 5230
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/208-CEOROUM/14-CEOROUM_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 5231
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/208-CEOROUM/14-CEOROUM_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
