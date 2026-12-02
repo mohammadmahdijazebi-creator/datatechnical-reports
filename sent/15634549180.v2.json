@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/041-AMITIS/27-AMITIS_SAT_07_Equilibrium_zones.csv",
       "message_id": 3515
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/042-ANAR/01-ANAR_Dashboard.png",
+      "message_id": 3516
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/042-ANAR/01-ANAR_Dashboard.png"
+  "in_flight": null
 }
