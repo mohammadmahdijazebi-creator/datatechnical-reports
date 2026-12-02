@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/184-CEBOJNOO/22-CEBOJNOO_SAT.csv",
       "message_id": 4618
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/184-CEBOJNOO/23-CEBOJNOO_SAT_04_Combined_Time.txt",
+      "message_id": 4619
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/184-CEBOJNOO/23-CEBOJNOO_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
