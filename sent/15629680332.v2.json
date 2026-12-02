@@ -2,6 +2,11 @@
   "artifact": "15629680332",
   "fingerprint": "9b0225b8c755b8391dd1d89c3c749c1ed5d0852513a40b371a9718b424511c9b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-02/016-AFARIN/01-AFARIN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-02/016-AFARIN/01-AFARIN_Dashboard.png",
+      "message_id": 2976
+    }
+  ],
+  "in_flight": null
 }
