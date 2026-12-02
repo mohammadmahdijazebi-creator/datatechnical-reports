@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/18-BERN0203P02_Integrated_Report.pdf",
       "message_id": 4073
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/159-BERN0203P02/19-BERN0203P02_Integrated_Report.docx",
+      "message_id": 4074
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/159-BERN0203P02/19-BERN0203P02_Integrated_Report.docx"
+  "in_flight": null
 }
