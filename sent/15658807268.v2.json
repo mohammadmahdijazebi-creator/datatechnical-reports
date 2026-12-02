@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/199-CEKHASH/27-CEKHASH_SAT_07_Equilibrium_zones.csv",
       "message_id": 5028
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/200-CEKHAZAR/01-CEKHAZAR_Dashboard.png",
+      "message_id": 5029
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/200-CEKHAZAR/01-CEKHAZAR_Dashboard.png"
+  "in_flight": null
 }
