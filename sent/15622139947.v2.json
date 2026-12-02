@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/005-AAP/16-AAP_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 2883
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/005-AAP/17-AAP_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 2884
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/005-AAP/17-AAP_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
