@@ -266,7 +266,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/180-CEARAB/12-CEARAB_SAT_04_Combined_Time.jpg",
       "message_id": 4490
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/180-CEARAB/13-CEARAB_SAT_05_Neely_Channel.jpg",
+      "message_id": 4491
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/180-CEARAB/13-CEARAB_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
