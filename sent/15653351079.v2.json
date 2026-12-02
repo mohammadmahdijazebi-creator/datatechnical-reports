@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/26-CD1SIB0001_SAT_07_Equilibrium_summary.json",
       "message_id": 4477
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/27-CD1SIB0001_SAT_07_Equilibrium_zones.csv",
+      "message_id": 4478
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/179-CD1SIB0001/27-CD1SIB0001_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
