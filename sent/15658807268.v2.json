@@ -294,7 +294,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/19-CEKHOOZ_Integrated_Report.docx",
       "message_id": 5074
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/20-CEKHOOZ_Dashboard_Final.xlsx",
+      "message_id": 5075
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/201-CEKHOOZ/20-CEKHOOZ_Dashboard_Final.xlsx"
+  "in_flight": null
 }
