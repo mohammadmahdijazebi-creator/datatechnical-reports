@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/21-50SherkatGeymat_SAT.xlsx",
       "message_id": 2834
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/22-50SherkatGeymat_SAT.csv",
+      "message_id": 2835
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/003-50SherkatGeymat/22-50SherkatGeymat_SAT.csv"
+  "in_flight": null
 }
