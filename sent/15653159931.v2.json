@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/187-CEFANO/23-CEFANO_SAT_04_Combined_Time.txt",
       "message_id": 4700
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/187-CEFANO/24-CEFANO_SAT_06_CashData.csv",
+      "message_id": 4701
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/187-CEFANO/24-CEFANO_SAT_06_CashData.csv"
+  "in_flight": null
 }
