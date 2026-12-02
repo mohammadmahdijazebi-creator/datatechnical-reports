@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/13-CD1SIB0001_SAT_05_Neely_Channel.jpg",
       "message_id": 4464
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/14-CD1SIB0001_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 4465
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/179-CD1SIB0001/14-CD1SIB0001_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
