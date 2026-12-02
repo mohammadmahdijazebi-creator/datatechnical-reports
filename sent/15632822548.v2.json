@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/035-ALMAS/06-26_ALMAS_Cash_Long_Term.png",
       "message_id": 3359
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/035-ALMAS/07-27_Log_Waves.png",
+      "message_id": 3360
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/035-ALMAS/07-27_Log_Waves.png"
+  "in_flight": null
 }
