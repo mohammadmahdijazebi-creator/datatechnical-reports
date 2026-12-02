@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/171-BIDAR/03-01_Price_Confluence.png",
       "message_id": 4310
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/171-BIDAR/04-02_Combined_Time_Confluence.png",
+      "message_id": 4311
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/171-BIDAR/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
