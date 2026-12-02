@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/168-BEZAGROS/25-BEZAGROS_SAT_07_Equilibrium_history.csv",
       "message_id": 4278
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/168-BEZAGROS/26-BEZAGROS_SAT_07_Equilibrium_summary.json",
+      "message_id": 4279
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/168-BEZAGROS/26-BEZAGROS_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
