@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/033-ALIS/14-ALIS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 3313
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/033-ALIS/15-ALIS_SAT_07_Equilibrium.png",
+      "message_id": 3314
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/033-ALIS/15-ALIS_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
