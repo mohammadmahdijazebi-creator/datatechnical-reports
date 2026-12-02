@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/228-CHENOPA/23-CHENOPA_SAT_04_Combined_Time.txt",
       "message_id": 5726
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/228-CHENOPA/24-CHENOPA_SAT_06_CashData.csv",
+      "message_id": 5727
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/228-CHENOPA/24-CHENOPA_SAT_06_CashData.csv"
+  "in_flight": null
 }
