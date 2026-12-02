@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/24-ALOMINA_SAT_06_CashData.csv",
       "message_id": 3404
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/25-ALOMINA_SAT_07_Equilibrium_history.csv",
+      "message_id": 3405
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/25-ALOMINA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
