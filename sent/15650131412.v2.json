@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/173-BIOTIC/24-BIOTIC_SAT_06_CashData.csv",
       "message_id": 4367
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/173-BIOTIC/25-BIOTIC_SAT_07_Equilibrium_history.csv",
+      "message_id": 4368
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/173-BIOTIC/25-BIOTIC_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
