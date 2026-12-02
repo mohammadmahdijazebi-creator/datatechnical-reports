@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/019-AFRA/27-AFRA_SAT_07_Equilibrium_zones.csv",
       "message_id": 3056
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/020-AGAS/01-AGAS_Dashboard.png",
+      "message_id": 3057
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/020-AGAS/01-AGAS_Dashboard.png"
+  "in_flight": null
 }
