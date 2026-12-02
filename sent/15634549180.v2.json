@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/041-AMITIS/20-AMITIS_Dashboard_Final.xlsx",
       "message_id": 3508
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/041-AMITIS/21-AMITIS_SAT.xlsx",
+      "message_id": 3509
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/041-AMITIS/21-AMITIS_SAT.xlsx"
+  "in_flight": null
 }
