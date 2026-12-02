@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/21-CEHORMOZ_SAT.xlsx",
       "message_id": 4860
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/193-CEHORMOZ/22-CEHORMOZ_SAT.csv",
+      "message_id": 4861
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/193-CEHORMOZ/22-CEHORMOZ_SAT.csv"
+  "in_flight": null
 }
