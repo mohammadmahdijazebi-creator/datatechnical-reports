@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/037-ALTON/25-ALTON_SAT_07_Equilibrium_history.csv",
       "message_id": 3432
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/037-ALTON/26-ALTON_SAT_07_Equilibrium_summary.json",
+      "message_id": 3433
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/037-ALTON/26-ALTON_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
