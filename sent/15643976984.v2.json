@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/150-BEPARDIS/06-26_BEPARDIS_Cash_Long_Term.png",
       "message_id": 3926
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/150-BEPARDIS/07-27_Log_Waves.png",
+      "message_id": 3927
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/150-BEPARDIS/07-27_Log_Waves.png"
+  "in_flight": null
 }
