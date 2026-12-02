@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/228-CHENOPA/25-CHENOPA_SAT_07_Equilibrium_history.csv",
       "message_id": 5728
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/228-CHENOPA/26-CHENOPA_SAT_07_Equilibrium_summary.json",
+      "message_id": 5729
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/228-CHENOPA/26-CHENOPA_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
