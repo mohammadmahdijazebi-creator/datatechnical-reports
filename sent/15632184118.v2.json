@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/038-AMINSHAHR/23-AMINSHAHR_SAT_04_Combined_Time.txt",
       "message_id": 3457
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/038-AMINSHAHR/24-AMINSHAHR_SAT_06_CashData.csv",
+      "message_id": 3458
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/038-AMINSHAHR/24-AMINSHAHR_SAT_06_CashData.csv"
+  "in_flight": null
 }
