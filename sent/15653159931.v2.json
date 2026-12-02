@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/187-CEFANO/11-CEFANO_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 4688
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/187-CEFANO/12-CEFANO_SAT_04_Combined_Time.jpg",
+      "message_id": 4689
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/187-CEFANO/12-CEFANO_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
