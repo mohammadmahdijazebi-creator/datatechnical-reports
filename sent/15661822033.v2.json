@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/211-CESFAHA/20-CESFAHA_Dashboard_Final.xlsx",
       "message_id": 5318
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/211-CESFAHA/21-CESFAHA_SAT.xlsx",
+      "message_id": 5319
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/211-CESFAHA/21-CESFAHA_SAT.xlsx"
+  "in_flight": null
 }
