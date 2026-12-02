@@ -182,7 +182,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/237-CITIP2N04/18-CITIP2N04_Integrated_Report.pdf",
       "message_id": 5910
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/237-CITIP2N04/19-CITIP2N04_Integrated_Report.docx",
+      "message_id": 5911
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/237-CITIP2N04/19-CITIP2N04_Integrated_Report.docx"
+  "in_flight": null
 }
