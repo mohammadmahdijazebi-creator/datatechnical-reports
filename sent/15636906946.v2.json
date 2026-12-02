@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/24-ARDESTAN_SAT_06_CashData.csv",
       "message_id": 3647
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/049-ARDESTAN/25-ARDESTAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 3648
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/049-ARDESTAN/25-ARDESTAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
