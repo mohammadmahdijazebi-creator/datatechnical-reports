@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/020-AGAS/23-AGAS_SAT_04_Combined_Time.txt",
       "message_id": 3079
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/020-AGAS/24-AGAS_SAT_06_CashData.csv",
+      "message_id": 3080
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/020-AGAS/24-AGAS_SAT_06_CashData.csv"
+  "in_flight": null
 }
