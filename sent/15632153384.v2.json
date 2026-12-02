@@ -250,7 +250,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/033-ALIS/08-28_Image_Atlas.png",
       "message_id": 3307
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/033-ALIS/09-ALIS_SAT_01_Chart.jpg",
+      "message_id": 3308
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/033-ALIS/09-ALIS_SAT_01_Chart.jpg"
+  "in_flight": null
 }
