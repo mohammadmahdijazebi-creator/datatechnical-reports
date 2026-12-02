@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/177-BUALI/21-BUALI_SAT.xlsx",
       "message_id": 4418
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/177-BUALI/22-BUALI_SAT.csv",
+      "message_id": 4419
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/177-BUALI/22-BUALI_SAT.csv"
+  "in_flight": null
 }
