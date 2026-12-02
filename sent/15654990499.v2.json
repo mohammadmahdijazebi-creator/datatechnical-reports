@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/186-CEDOUR/22-CEDOUR_SAT.csv",
       "message_id": 4672
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/186-CEDOUR/23-CEDOUR_SAT_04_Combined_Time.txt",
+      "message_id": 4673
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/186-CEDOUR/23-CEDOUR_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
