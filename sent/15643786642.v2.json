@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/145-BEMAPNA/09-BEMAPNA_SAT_01_Chart.jpg",
       "message_id": 3794
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/145-BEMAPNA/10-BEMAPNA_SAT_02_Data.jpg",
+      "message_id": 3795
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/145-BEMAPNA/10-BEMAPNA_SAT_02_Data.jpg"
+  "in_flight": null
 }
