@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/164-BETAK/25-BETAK_SAT_07_Equilibrium_history.csv",
       "message_id": 4224
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/164-BETAK/26-BETAK_SAT_07_Equilibrium_summary.json",
+      "message_id": 4225
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/164-BETAK/26-BETAK_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
