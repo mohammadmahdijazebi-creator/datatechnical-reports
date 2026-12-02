@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/019-AFRA/23-AFRA_SAT_04_Combined_Time.txt",
       "message_id": 3052
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/019-AFRA/24-AFRA_SAT_06_CashData.csv",
+      "message_id": 3053
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/019-AFRA/24-AFRA_SAT_06_CashData.csv"
+  "in_flight": null
 }
