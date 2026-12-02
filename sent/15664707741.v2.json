@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/13-CHEKAREN_SAT_05_Neely_Channel.jpg",
       "message_id": 5635
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/14-CHEKAREN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 5636
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/225-CHEKAREN/14-CHEKAREN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
