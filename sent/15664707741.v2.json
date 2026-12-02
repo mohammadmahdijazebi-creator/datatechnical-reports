@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/09-CHEKAREN_SAT_01_Chart.jpg",
       "message_id": 5631
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/225-CHEKAREN/10-CHEKAREN_SAT_02_Data.jpg",
+      "message_id": 5632
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/225-CHEKAREN/10-CHEKAREN_SAT_02_Data.jpg"
+  "in_flight": null
 }
