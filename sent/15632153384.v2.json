@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/031-ALBORZ/27-ALBORZ_SAT_07_Equilibrium_zones.csv",
       "message_id": 3272
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/032-ALIAJ/01-ALIAJ_Dashboard.png",
+      "message_id": 3273
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/032-ALIAJ/01-ALIAJ_Dashboard.png"
+  "in_flight": null
 }
