@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/180-CEARAB/16-CEARAB_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 4494
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/180-CEARAB/17-CEARAB_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 4495
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/180-CEARAB/17-CEARAB_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
