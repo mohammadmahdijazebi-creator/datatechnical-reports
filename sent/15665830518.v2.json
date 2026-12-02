@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/220-CHATR/27-CHATR_SAT_07_Equilibrium_zones.csv",
       "message_id": 5568
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/222-CHEFIBER/01-CHEFIBER_Dashboard.png",
+      "message_id": 5569
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/222-CHEFIBER/01-CHEFIBER_Dashboard.png"
+  "in_flight": null
 }
