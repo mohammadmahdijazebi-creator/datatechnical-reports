@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/033-ALIS/21-ALIS_SAT.xlsx",
       "message_id": 3320
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/033-ALIS/22-ALIS_SAT.csv",
+      "message_id": 3321
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/033-ALIS/22-ALIS_SAT.csv"
+  "in_flight": null
 }
