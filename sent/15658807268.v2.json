@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/09-CEKHOOZ_SAT_01_Chart.jpg",
       "message_id": 5064
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/201-CEKHOOZ/10-CEKHOOZ_SAT_02_Data.jpg",
+      "message_id": 5065
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/201-CEKHOOZ/10-CEKHOOZ_SAT_02_Data.jpg"
+  "in_flight": null
 }
