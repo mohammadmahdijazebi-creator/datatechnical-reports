@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/207-CENEYR/16-CENEYR_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5206
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/207-CENEYR/17-CENEYR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5207
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/207-CENEYR/17-CENEYR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
