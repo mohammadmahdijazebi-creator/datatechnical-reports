@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/177-BUALI/12-BUALI_SAT_04_Combined_Time.jpg",
       "message_id": 4409
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/177-BUALI/13-BUALI_SAT_05_Neely_Channel.jpg",
+      "message_id": 4410
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/177-BUALI/13-BUALI_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
