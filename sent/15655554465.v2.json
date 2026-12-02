@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/192-CEHEGMAT/23-CEHEGMAT_SAT_04_Combined_Time.txt",
       "message_id": 4835
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/192-CEHEGMAT/24-CEHEGMAT_SAT_06_CashData.csv",
+      "message_id": 4836
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/192-CEHEGMAT/24-CEHEGMAT_SAT_06_CashData.csv"
+  "in_flight": null
 }
