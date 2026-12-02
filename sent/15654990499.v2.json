@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/186-CEDOUR/01-CEDOUR_Dashboard.png",
       "message_id": 4651
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/186-CEDOUR/02-00_Structure.png",
+      "message_id": 4652
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/186-CEDOUR/02-00_Structure.png"
+  "in_flight": null
 }
