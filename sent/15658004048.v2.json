@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/198-CEKHAF/13-CEKHAF_SAT_05_Neely_Channel.jpg",
       "message_id": 4987
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/198-CEKHAF/14-CEKHAF_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 4988
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/198-CEKHAF/14-CEKHAF_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
