@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/034-ALKAN/09-ALKAN_SAT_01_Chart.jpg",
       "message_id": 3335
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/034-ALKAN/10-ALKAN_SAT_02_Data.jpg",
+      "message_id": 3336
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/034-ALKAN/10-ALKAN_SAT_02_Data.jpg"
+  "in_flight": null
 }
