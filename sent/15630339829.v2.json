@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/028-AKONTOR/19-AKONTOR_Integrated_Report.docx",
       "message_id": 3237
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/028-AKONTOR/20-AKONTOR_Dashboard_Final.xlsx",
+      "message_id": 3238
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/028-AKONTOR/20-AKONTOR_Dashboard_Final.xlsx"
+  "in_flight": null
 }
