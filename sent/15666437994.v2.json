@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/229-ChineseYuan/23-ChineseYuan_SAT_04_Combined_Time.txt",
       "message_id": 5753
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/229-ChineseYuan/24-ChineseYuan_SAT_06_CashData.csv",
+      "message_id": 5754
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/229-ChineseYuan/24-ChineseYuan_SAT_06_CashData.csv"
+  "in_flight": null
 }
