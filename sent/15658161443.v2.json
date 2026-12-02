@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/195-CEJAM/09-CEJAM_SAT_01_Chart.jpg",
       "message_id": 4902
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/195-CEJAM/10-CEJAM_SAT_02_Data.jpg",
+      "message_id": 4903
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/195-CEJAM/10-CEJAM_SAT_02_Data.jpg"
+  "in_flight": null
 }
