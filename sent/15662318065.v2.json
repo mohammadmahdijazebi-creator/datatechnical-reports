@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/216-CHAFFSET/24-CHAFFSET_SAT_06_CashData.csv",
       "message_id": 5457
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/216-CHAFFSET/25-CHAFFSET_SAT_07_Equilibrium_history.csv",
+      "message_id": 5458
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/216-CHAFFSET/25-CHAFFSET_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
