@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/005-AAP/08-28_Image_Atlas.png",
       "message_id": 2875
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/005-AAP/09-AAP_SAT_01_Chart.jpg",
+      "message_id": 2876
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/005-AAP/09-AAP_SAT_01_Chart.jpg"
+  "in_flight": null
 }
