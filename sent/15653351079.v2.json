@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/09-CD1SIB0001_SAT_01_Chart.jpg",
       "message_id": 4460
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/179-CD1SIB0001/10-CD1SIB0001_SAT_02_Data.jpg",
+      "message_id": 4461
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/179-CD1SIB0001/10-CD1SIB0001_SAT_02_Data.jpg"
+  "in_flight": null
 }
