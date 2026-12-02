@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/021-AGHIGH/25-AGHIGH_SAT_07_Equilibrium_history.csv",
       "message_id": 3108
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/021-AGHIGH/26-AGHIGH_SAT_07_Equilibrium_summary.json",
+      "message_id": 3109
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/021-AGHIGH/26-AGHIGH_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
