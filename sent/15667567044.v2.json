@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/233-CHROMITE/09-CHROMITE_SAT_01_Chart.jpg",
       "message_id": 5820
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/233-CHROMITE/10-CHROMITE_SAT_02_Data.jpg",
+      "message_id": 5821
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/233-CHROMITE/10-CHROMITE_SAT_02_Data.jpg"
+  "in_flight": null
 }
