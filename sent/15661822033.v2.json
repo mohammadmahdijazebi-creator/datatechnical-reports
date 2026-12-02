@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/211-CESFAHA/08-28_Image_Atlas.png",
       "message_id": 5306
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/211-CESFAHA/09-CESFAHA_SAT_01_Chart.jpg",
+      "message_id": 5307
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/211-CESFAHA/09-CESFAHA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
