@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/13-CESHOMAL_SAT_05_Neely_Channel.jpg",
       "message_id": 5365
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/14-CESHOMAL_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 5366
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/213-CESHOMAL/14-CESHOMAL_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
