@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/163-BESWITHC/27-BESWITHC_SAT_07_Equilibrium_zones.csv",
       "message_id": 4199
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/164-BETAK/01-BETAK_Dashboard.png",
+      "message_id": 4200
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/164-BETAK/01-BETAK_Dashboard.png"
+  "in_flight": null
 }
