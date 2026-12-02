@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/006-ABADA/26-ABADA_SAT_07_Equilibrium_summary.json",
       "message_id": 2920
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/006-ABADA/27-ABADA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 2921
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/006-ABADA/27-ABADA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
