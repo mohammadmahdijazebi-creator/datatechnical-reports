@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/228-CHENOPA/09-CHENOPA_SAT_01_Chart.jpg",
       "message_id": 5712
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/228-CHENOPA/10-CHENOPA_SAT_02_Data.jpg",
+      "message_id": 5713
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/228-CHENOPA/10-CHENOPA_SAT_02_Data.jpg"
+  "in_flight": null
 }
