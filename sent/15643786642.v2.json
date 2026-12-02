@@ -286,7 +286,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/147-BEMOTO/17-BEMOTO_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 3856
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/147-BEMOTO/18-BEMOTO_Integrated_Report.pdf",
+      "message_id": 3857
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/147-BEMOTO/18-BEMOTO_Integrated_Report.pdf"
+  "in_flight": null
 }
