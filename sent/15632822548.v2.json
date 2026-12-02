@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/034-ALKAN/27-ALKAN_SAT_07_Equilibrium_zones.csv",
       "message_id": 3353
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/035-ALMAS/01-ALMAS_Dashboard.png",
+      "message_id": 3354
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/035-ALMAS/01-ALMAS_Dashboard.png"
+  "in_flight": null
 }
