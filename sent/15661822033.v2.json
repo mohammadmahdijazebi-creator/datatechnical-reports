@@ -230,7 +230,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/03-01_Price_Confluence.png",
       "message_id": 5355
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/213-CESHOMAL/04-02_Combined_Time_Confluence.png",
+      "message_id": 5356
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/213-CESHOMAL/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
