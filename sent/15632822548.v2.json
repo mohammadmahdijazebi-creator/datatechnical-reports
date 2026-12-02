@@ -266,7 +266,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/036-ALOMINA/12-ALOMINA_SAT_04_Combined_Time.jpg",
       "message_id": 3392
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/036-ALOMINA/13-ALOMINA_SAT_05_Neely_Channel.jpg",
+      "message_id": 3393
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/036-ALOMINA/13-ALOMINA_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
