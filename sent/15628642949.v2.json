@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/020-AGAS/06-26_AGAS_Cash_Long_Term.png",
       "message_id": 3062
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/020-AGAS/07-27_Log_Waves.png",
+      "message_id": 3063
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/020-AGAS/07-27_Log_Waves.png"
+  "in_flight": null
 }
