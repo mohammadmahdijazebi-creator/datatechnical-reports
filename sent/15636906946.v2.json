@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/051-ARFA/16-ARFA_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 3693
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/051-ARFA/17-ARFA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 3694
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/051-ARFA/17-ARFA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
