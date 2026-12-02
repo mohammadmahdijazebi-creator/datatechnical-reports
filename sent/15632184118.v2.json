@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-02/037-ALTON/23-ALTON_SAT_04_Combined_Time.txt",
       "message_id": 3430
+    },
+    {
+      "file": "Ready-to-Send/2026-12-02/037-ALTON/24-ALTON_SAT_06_CashData.csv",
+      "message_id": 3431
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-02/037-ALTON/24-ALTON_SAT_06_CashData.csv"
+  "in_flight": null
 }
