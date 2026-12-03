@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/525-GHEMARG/23-GHEMARG_SAT_04_Combined_Time.txt",
       "message_id": 11703
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/525-GHEMARG/24-GHEMARG_SAT_06_CashData.csv",
+      "message_id": 11704
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/525-GHEMARG/24-GHEMARG_SAT_06_CashData.csv"
+  "in_flight": null
 }
