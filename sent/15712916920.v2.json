@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/438-FENAVAL/13-FENAVAL_SAT_05_Neely_Channel.jpg",
       "message_id": 9731
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/438-FENAVAL/14-FENAVAL_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 9732
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/438-FENAVAL/14-FENAVAL_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
