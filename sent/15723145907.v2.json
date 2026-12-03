@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/483-GarardadAtiZire/21-GarardadAtiZire_SAT.xlsx",
       "message_id": 10558
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/483-GarardadAtiZire/22-GarardadAtiZire_SAT.csv",
+      "message_id": 10559
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/483-GarardadAtiZire/22-GarardadAtiZire_SAT.csv"
+  "in_flight": null
 }
