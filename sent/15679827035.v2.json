@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/309-DEFRA/22-DEFRA_SAT.csv",
       "message_id": 7238
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/309-DEFRA/23-DEFRA_SAT_04_Combined_Time.txt",
+      "message_id": 7239
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/309-DEFRA/23-DEFRA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
