@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/354-DORPAD/21-DORPAD_SAT.xlsx",
       "message_id": 8164
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/354-DORPAD/22-DORPAD_SAT.csv",
+      "message_id": 8165
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/354-DORPAD/22-DORPAD_SAT.csv"
+  "in_flight": null
 }
