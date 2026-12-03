@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/499-GharadadAtiNoghre/21-GharadadAtiNoghre_SAT.xlsx",
       "message_id": 10945
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/499-GharadadAtiNoghre/22-GharadadAtiNoghre_SAT.csv",
+      "message_id": 10946
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/499-GharadadAtiNoghre/22-GharadadAtiNoghre_SAT.csv"
+  "in_flight": null
 }
