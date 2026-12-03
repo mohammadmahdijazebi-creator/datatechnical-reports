@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/263-CITIP2N32/01-CITIP2N32_Dashboard.png",
       "message_id": 6352
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/263-CITIP2N32/02-00_Structure.png",
+      "message_id": 6353
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/263-CITIP2N32/02-00_Structure.png"
+  "in_flight": null
 }
