@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/452-FEROS/27-FEROS_SAT_07_Equilibrium_zones.csv",
       "message_id": 10024
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/453-FEROY/01-FEROY_Dashboard.png",
+      "message_id": 10025
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/453-FEROY/01-FEROY_Dashboard.png"
+  "in_flight": null
 }
