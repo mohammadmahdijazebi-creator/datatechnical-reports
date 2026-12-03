@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/395-FALAT/09-FALAT_SAT_01_Chart.jpg",
       "message_id": 8665
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/395-FALAT/10-FALAT_SAT_02_Data.jpg",
+      "message_id": 8666
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/395-FALAT/10-FALAT_SAT_02_Data.jpg"
+  "in_flight": null
 }
