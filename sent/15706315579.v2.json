@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/410-FARMANI/26-FARMANI_SAT_07_Equilibrium_summary.json",
       "message_id": 9069
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/410-FARMANI/27-FARMANI_SAT_07_Equilibrium_zones.csv",
+      "message_id": 9070
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/410-FARMANI/27-FARMANI_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
