@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/491-GENEGIN/21-GENEGIN_SAT.xlsx",
       "message_id": 10756
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/491-GENEGIN/22-GENEGIN_SAT.csv",
+      "message_id": 10757
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/491-GENEGIN/22-GENEGIN_SAT.csv"
+  "in_flight": null
 }
