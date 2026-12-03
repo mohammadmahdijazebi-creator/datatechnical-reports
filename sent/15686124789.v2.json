@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/330-DESHIRI/26-DESHIRI_SAT_07_Equilibrium_summary.json",
       "message_id": 7782
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/330-DESHIRI/27-DESHIRI_SAT_07_Equilibrium_zones.csv",
+      "message_id": 7783
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/330-DESHIRI/27-DESHIRI_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
