@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/510-GHECHIN/24-GHECHIN_SAT_06_CashData.csv",
       "message_id": 11272
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/510-GHECHIN/25-GHECHIN_SAT_07_Equilibrium_history.csv",
+      "message_id": 11273
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/510-GHECHIN/25-GHECHIN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
