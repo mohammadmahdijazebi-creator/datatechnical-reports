@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/303-DEALBOR/21-DEALBOR_SAT.xlsx",
       "message_id": 7074
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/303-DEALBOR/22-DEALBOR_SAT.csv",
+      "message_id": 7075
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/303-DEALBOR/22-DEALBOR_SAT.csv"
+  "in_flight": null
 }
