@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/296-DATAM/14-DATAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 6905
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/296-DATAM/15-DATAM_SAT_07_Equilibrium.png",
+      "message_id": 6906
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/296-DATAM/15-DATAM_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
