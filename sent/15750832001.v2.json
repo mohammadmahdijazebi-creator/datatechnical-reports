@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/508-GHEBESHAHR/21-GHEBESHAHR_SAT.xlsx",
       "message_id": 11215
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/508-GHEBESHAHR/22-GHEBESHAHR_SAT.csv",
+      "message_id": 11216
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/508-GHEBESHAHR/22-GHEBESHAHR_SAT.csv"
+  "in_flight": null
 }
