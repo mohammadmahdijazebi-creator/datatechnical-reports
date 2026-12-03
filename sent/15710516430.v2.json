@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/428-FEKHOZ/21-FEKHOZ_SAT.xlsx",
       "message_id": 9514
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/428-FEKHOZ/22-FEKHOZ_SAT.csv",
+      "message_id": 9515
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/428-FEKHOZ/22-FEKHOZ_SAT.csv"
+  "in_flight": null
 }
