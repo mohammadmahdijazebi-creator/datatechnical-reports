@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/427-FEKHAS/11-FEKHAS_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 9477
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/427-FEKHAS/12-FEKHAS_SAT_04_Combined_Time.jpg",
+      "message_id": 9478
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/427-FEKHAS/12-FEKHAS_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
