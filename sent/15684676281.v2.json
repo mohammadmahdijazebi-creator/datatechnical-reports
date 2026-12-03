@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/321-DEPARS/21-DEPARS_SAT.xlsx",
       "message_id": 7561
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/321-DEPARS/22-DEPARS_SAT.csv",
+      "message_id": 7562
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/321-DEPARS/22-DEPARS_SAT.csv"
+  "in_flight": null
 }
