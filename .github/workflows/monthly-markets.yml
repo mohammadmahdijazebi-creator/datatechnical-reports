@@ -1,4 +1,5 @@
 name: Half-hourly market album
+
 on:
   schedule:
     - cron: '7,37 * * * *'
@@ -12,11 +13,14 @@ on:
       verify_id:
         description: Pending album ID (resolution only)
         required: false
+
 permissions:
   contents: write
+
 concurrency:
   group: market-channel-delivery
   cancel-in-progress: false
+
 jobs:
   album:
     if: github.ref_name == github.event.repository.default_branch
@@ -26,18 +30,24 @@ jobs:
       BRANCH: ${{ github.event.repository.default_branch }}
       RESOLVE: ${{ inputs.resolution || 'normal' }}
       VERIFY_ID: ${{ inputs.verify_id }}
+
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
       - run: pip install requests Pillow beautifulsoup4 python-dateutil
+
       - run: git config user.name market-album-bot && git config user.email market-album-bot@users.noreply.github.com
+
       - if: env.RESOLVE == 'normal'
         run: python monthly-markets/build.py
+
       - run: python monthly-markets/deliver.py
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
