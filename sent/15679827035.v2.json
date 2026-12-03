@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/309-DEFRA/16-DEFRA_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 7232
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/309-DEFRA/17-DEFRA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 7233
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/309-DEFRA/17-DEFRA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
