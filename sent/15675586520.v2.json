@@ -186,7 +186,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/275-CoalMining/19-CoalMining_Integrated_Report.docx",
       "message_id": 6586
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/20-CoalMining_Dashboard_Final.xlsx",
+      "message_id": 6587
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/20-CoalMining_Dashboard_Final.xlsx"
+  "in_flight": null
 }
