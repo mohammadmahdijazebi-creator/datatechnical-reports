@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/314-DEKAPSOL/09-DEKAPSOL_SAT_01_Chart.jpg",
       "message_id": 7378
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/314-DEKAPSOL/10-DEKAPSOL_SAT_02_Data.jpg",
+      "message_id": 7379
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/314-DEKAPSOL/10-DEKAPSOL_SAT_02_Data.jpg"
+  "in_flight": null
 }
