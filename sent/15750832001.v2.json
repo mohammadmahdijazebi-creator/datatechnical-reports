@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/510-GHECHIN/26-GHECHIN_SAT_07_Equilibrium_summary.json",
       "message_id": 11274
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/510-GHECHIN/27-GHECHIN_SAT_07_Equilibrium_zones.csv",
+      "message_id": 11275
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/510-GHECHIN/27-GHECHIN_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
