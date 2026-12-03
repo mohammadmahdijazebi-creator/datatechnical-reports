@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/332-DESOBHAN/27-DESOBHAN_SAT_07_Equilibrium_zones.csv",
       "message_id": 7837
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/333-DESOBHA/01-DESOBHA_Dashboard.png",
+      "message_id": 7838
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/333-DESOBHA/01-DESOBHA_Dashboard.png"
+  "in_flight": null
 }
