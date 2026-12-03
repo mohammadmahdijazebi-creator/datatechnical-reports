@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/469-FJOOSH/16-FJOOSH_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 10382
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/469-FJOOSH/17-FJOOSH_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 10383
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/469-FJOOSH/17-FJOOSH_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
