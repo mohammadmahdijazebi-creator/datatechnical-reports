@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/395-FALAT/26-FALAT_SAT_07_Equilibrium_summary.json",
       "message_id": 8682
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/395-FALAT/27-FALAT_SAT_07_Equilibrium_zones.csv",
+      "message_id": 8683
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/395-FALAT/27-FALAT_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
