@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/317-DELER/05-03_Regression_Fibonacci.png",
       "message_id": 7464
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/317-DELER/06-26_DELER_Cash_Long_Term.png",
+      "message_id": 7465
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/317-DELER/06-26_DELER_Cash_Long_Term.png"
+  "in_flight": null
 }
