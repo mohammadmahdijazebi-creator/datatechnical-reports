@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/457-FESAZAN/08-28_Image_Atlas.png",
       "message_id": 10149
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/457-FESAZAN/09-FESAZAN_SAT_01_Chart.jpg",
+      "message_id": 10150
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/457-FESAZAN/09-FESAZAN_SAT_01_Chart.jpg"
+  "in_flight": null
 }
