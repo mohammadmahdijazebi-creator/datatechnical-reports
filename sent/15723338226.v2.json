@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/488-GEDNA/23-GEDNA_SAT_04_Combined_Time.txt",
       "message_id": 10668
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/488-GEDNA/24-GEDNA_SAT_06_CashData.csv",
+      "message_id": 10669
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/488-GEDNA/24-GEDNA_SAT_06_CashData.csv"
+  "in_flight": null
 }
