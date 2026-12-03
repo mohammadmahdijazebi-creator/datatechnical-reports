@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/26-GHEKOROSH_SAT_07_Equilibrium_summary.json",
       "message_id": 11625
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/27-GHEKOROSH_SAT_07_Equilibrium_zones.csv",
+      "message_id": 11626
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/522-GHEKOROSH/27-GHEKOROSH_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
