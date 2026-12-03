@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/452-FEROS/24-FEROS_SAT_06_CashData.csv",
       "message_id": 10021
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/452-FEROS/25-FEROS_SAT_07_Equilibrium_history.csv",
+      "message_id": 10022
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/452-FEROS/25-FEROS_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
