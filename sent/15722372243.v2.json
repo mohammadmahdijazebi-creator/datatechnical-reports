@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/486-GazaeeBejozGhand/26-GazaeeBejozGhand_SAT_07_Equilibrium_summary.json",
       "message_id": 10617
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/486-GazaeeBejozGhand/27-GazaeeBejozGhand_SAT_07_Equilibrium_zones.csv",
+      "message_id": 10618
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/486-GazaeeBejozGhand/27-GazaeeBejozGhand_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
