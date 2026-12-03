@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/523-GHELOREST/10-GHELOREST_SAT_02_Data.jpg",
       "message_id": 11636
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/523-GHELOREST/11-GHELOREST_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 11637
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/523-GHELOREST/11-GHELOREST_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
