@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/473-FORSAT/22-FORSAT_SAT.csv",
       "message_id": 10469
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/473-FORSAT/23-FORSAT_SAT_04_Combined_Time.txt",
+      "message_id": 10470
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/473-FORSAT/23-FORSAT_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
