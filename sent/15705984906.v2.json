@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/418-FEALUM/24-FEALUM_SAT_06_CashData.csv",
       "message_id": 9265
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/418-FEALUM/25-FEALUM_SAT_07_Equilibrium_history.csv",
+      "message_id": 9266
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/418-FEALUM/25-FEALUM_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
