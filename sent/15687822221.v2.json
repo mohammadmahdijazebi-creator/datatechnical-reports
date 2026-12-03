@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/336-DETOLID/03-01_Price_Confluence.png",
       "message_id": 7894
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/336-DETOLID/04-02_Combined_Time_Confluence.png",
+      "message_id": 7895
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/336-DETOLID/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
