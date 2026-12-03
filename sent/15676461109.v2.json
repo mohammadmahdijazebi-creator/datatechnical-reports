@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/290-DARONO/21-DARONO_SAT.xlsx",
       "message_id": 6831
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/290-DARONO/22-DARONO_SAT.csv",
+      "message_id": 6832
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/290-DARONO/22-DARONO_SAT.csv"
+  "in_flight": null
 }
