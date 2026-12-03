@@ -2,6 +2,11 @@
   "artifact": "15716994550",
   "fingerprint": "79bf38108b30ec5922fe38b422eb80338bf213b40b8e936d5a567dd54d452474",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/463-FEZARIN/01-FEZARIN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/463-FEZARIN/01-FEZARIN_Dashboard.png",
+      "message_id": 10223
+    }
+  ],
+  "in_flight": null
 }
