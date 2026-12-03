@@ -1,5 +1,5 @@
 {
-  "next": 294,
+  "next": 297,
   "failed": [
     [
       "ABI_D.txt",
@@ -272,8 +272,13 @@
     [
       "DARYEK_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpxs20y0p5/tmpamvmlq4o/build/DARYEK_20261129_error_20261203_020923_353151.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpxs20y0p5/tmpamvmlq4o/build/tmp6z0r5xb3/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "DastgahayeBargi_D.txt",
+      "کندل روزانهٔ تکراری: 2016-01-16"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15677387756"
 }
