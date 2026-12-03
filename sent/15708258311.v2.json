@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/426-FEKAMAND/23-FEKAMAND_SAT_04_Combined_Time.txt",
       "message_id": 9462
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/426-FEKAMAND/24-FEKAMAND_SAT_06_CashData.csv",
+      "message_id": 9463
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/426-FEKAMAND/24-FEKAMAND_SAT_06_CashData.csv"
+  "in_flight": null
 }
