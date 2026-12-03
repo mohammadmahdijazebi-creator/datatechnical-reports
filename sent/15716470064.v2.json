@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/454-FESABA/25-FESABA_SAT_07_Equilibrium_history.csv",
       "message_id": 10085
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/454-FESABA/26-FESABA_SAT_07_Equilibrium_summary.json",
+      "message_id": 10086
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/454-FESABA/26-FESABA_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
