@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/318-DELOGHMA/01-DELOGHMA_Dashboard.png",
       "message_id": 7487
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/318-DELOGHMA/02-00_Structure.png",
+      "message_id": 7488
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/318-DELOGHMA/02-00_Structure.png"
+  "in_flight": null
 }
