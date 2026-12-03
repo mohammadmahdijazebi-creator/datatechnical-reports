@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/373-ESTARZ/27-ESTARZ_SAT_07_Equilibrium_zones.csv",
       "message_id": 8413
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/374-ESTEGHLAL/01-ESTEGHLAL_Dashboard.png",
+      "message_id": 8414
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/374-ESTEGHLAL/01-ESTEGHLAL_Dashboard.png"
+  "in_flight": null
 }
