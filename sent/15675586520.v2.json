@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/275-CoalMining/22-CoalMining_SAT.csv",
       "message_id": 6589
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/23-CoalMining_SAT_04_Combined_Time.txt",
+      "message_id": 6590
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/23-CoalMining_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
