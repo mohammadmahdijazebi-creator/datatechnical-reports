@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/268-CITIP2N37/13-CITIP2N37_SAT_05_Neely_Channel.jpg",
       "message_id": 6472
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/268-CITIP2N37/14-CITIP2N37_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 6473
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/268-CITIP2N37/14-CITIP2N37_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
