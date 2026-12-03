@@ -286,7 +286,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/498-GHANIZAN/17-GHANIZAN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 10914
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/498-GHANIZAN/18-GHANIZAN_Integrated_Report.pdf",
+      "message_id": 10915
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/498-GHANIZAN/18-GHANIZAN_Integrated_Report.pdf"
+  "in_flight": null
 }
