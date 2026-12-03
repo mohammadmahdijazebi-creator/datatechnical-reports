@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/489-GEKISH/21-GEKISH_SAT.xlsx",
       "message_id": 10693
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/489-GEKISH/22-GEKISH_SAT.csv",
+      "message_id": 10694
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/489-GEKISH/22-GEKISH_SAT.csv"
+  "in_flight": null
 }
