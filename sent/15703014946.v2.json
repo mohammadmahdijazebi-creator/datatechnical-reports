@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/404-FARAK/27-FARAK_SAT_07_Equilibrium_zones.csv",
       "message_id": 8935
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/01-FaravardehayeNafti_Dashboard.png",
+      "message_id": 8936
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/01-FaravardehayeNafti_Dashboard.png"
+  "in_flight": null
 }
