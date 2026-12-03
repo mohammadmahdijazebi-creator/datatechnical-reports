@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/262-CITIP2N31/12-CITIP2N31_SAT_04_Combined_Time.jpg",
       "message_id": 6336
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/262-CITIP2N31/13-CITIP2N31_SAT_05_Neely_Channel.jpg",
+      "message_id": 6337
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/262-CITIP2N31/13-CITIP2N31_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
