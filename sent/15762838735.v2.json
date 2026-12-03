@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/518-GHEGOL/27-GHEGOL_SAT_07_Equilibrium_zones.csv",
       "message_id": 11509
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/519-GHEGORJI/01-GHEGORJI_Dashboard.png",
+      "message_id": 11510
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/519-GHEGORJI/01-GHEGORJI_Dashboard.png"
+  "in_flight": null
 }
