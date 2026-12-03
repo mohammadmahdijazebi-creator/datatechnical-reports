@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/322-DERAHAVAR/09-DERAHAVAR_SAT_01_Chart.jpg",
       "message_id": 7576
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/322-DERAHAVAR/10-DERAHAVAR_SAT_02_Data.jpg",
+      "message_id": 7577
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/322-DERAHAVAR/10-DERAHAVAR_SAT_02_Data.jpg"
+  "in_flight": null
 }
