@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/340-DEZAGROS/27-DEZAGROS_SAT_07_Equilibrium_zones.csv",
       "message_id": 8026
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/341-DEZAHRAVI/01-DEZAHRAVI_Dashboard.png",
+      "message_id": 8027
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/341-DEZAHRAVI/01-DEZAHRAVI_Dashboard.png"
+  "in_flight": null
 }
