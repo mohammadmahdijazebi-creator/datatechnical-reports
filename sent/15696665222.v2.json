@@ -154,7 +154,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/357-EBTEKAR/11-EBTEKAR_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 8208
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/357-EBTEKAR/12-EBTEKAR_SAT_04_Combined_Time.jpg",
+      "message_id": 8209
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/357-EBTEKAR/12-EBTEKAR_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
