@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/389-EVAN/21-EVAN_SAT.xlsx",
       "message_id": 8623
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/389-EVAN/22-EVAN_SAT.csv",
+      "message_id": 8624
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/389-EVAN/22-EVAN_SAT.csv"
+  "in_flight": null
 }
