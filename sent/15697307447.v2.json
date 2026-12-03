@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/362-EMERALD/24-EMERALD_SAT_06_CashData.csv",
       "message_id": 8302
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/362-EMERALD/25-EMERALD_SAT_07_Equilibrium_history.csv",
+      "message_id": 8303
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/362-EMERALD/25-EMERALD_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
