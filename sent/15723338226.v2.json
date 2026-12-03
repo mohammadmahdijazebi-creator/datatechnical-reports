@@ -294,7 +294,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/489-GEKISH/19-GEKISH_Integrated_Report.docx",
       "message_id": 10691
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/489-GEKISH/20-GEKISH_Dashboard_Final.xlsx",
+      "message_id": 10692
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/489-GEKISH/20-GEKISH_Dashboard_Final.xlsx"
+  "in_flight": null
 }
