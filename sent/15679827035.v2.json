@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/308-DEFARA/24-DEFARA_SAT_06_CashData.csv",
       "message_id": 7213
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/308-DEFARA/25-DEFARA_SAT_07_Equilibrium_history.csv",
+      "message_id": 7214
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/308-DEFARA/25-DEFARA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
