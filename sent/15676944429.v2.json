@@ -246,7 +246,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/303-DEALBOR/07-27_Log_Waves.png",
       "message_id": 7060
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/303-DEALBOR/08-28_Image_Atlas.png",
+      "message_id": 7061
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/303-DEALBOR/08-28_Image_Atlas.png"
+  "in_flight": null
 }
