@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/495-GESHAN/16-GESHAN_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 10832
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/495-GESHAN/17-GESHAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 10833
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/495-GESHAN/17-GESHAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
