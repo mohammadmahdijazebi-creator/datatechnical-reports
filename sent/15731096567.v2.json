@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/502-GHARN/20-GHARN_Dashboard_Final.xlsx",
       "message_id": 11007
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/502-GHARN/21-GHARN_SAT.xlsx",
+      "message_id": 11008
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/502-GHARN/21-GHARN_SAT.xlsx"
+  "in_flight": null
 }
