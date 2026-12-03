@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/496-GHALBER/25-GHALBER_SAT_07_Equilibrium_history.csv",
       "message_id": 10868
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/496-GHALBER/26-GHALBER_SAT_07_Equilibrium_summary.json",
+      "message_id": 10869
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/496-GHALBER/26-GHALBER_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
