@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/514-GHEDIS/27-GHEDIS_SAT_07_Equilibrium_zones.csv",
       "message_id": 11392
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/516-GHEGILA/01-GHEGILA_Dashboard.png",
+      "message_id": 11393
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/516-GHEGILA/01-GHEGILA_Dashboard.png"
+  "in_flight": null
 }
