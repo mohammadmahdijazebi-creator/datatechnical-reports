@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/470-FLAMI/25-FLAMI_SAT_07_Equilibrium_history.csv",
       "message_id": 10418
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/470-FLAMI/26-FLAMI_SAT_07_Equilibrium_summary.json",
+      "message_id": 10419
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/470-FLAMI/26-FLAMI_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
