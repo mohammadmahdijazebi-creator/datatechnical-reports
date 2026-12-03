@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/451-FEROSIL/17-FEROSIL_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 9987
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/451-FEROSIL/18-FEROSIL_Integrated_Report.pdf",
+      "message_id": 9988
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/451-FEROSIL/18-FEROSIL_Integrated_Report.pdf"
+  "in_flight": null
 }
