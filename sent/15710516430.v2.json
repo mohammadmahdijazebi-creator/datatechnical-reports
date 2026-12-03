@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/429-FelezateAsasi/09-FelezateAsasi_SAT_01_Chart.jpg",
       "message_id": 9529
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/429-FelezateAsasi/10-FelezateAsasi_SAT_02_Data.jpg",
+      "message_id": 9530
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/429-FelezateAsasi/10-FelezateAsasi_SAT_02_Data.jpg"
+  "in_flight": null
 }
