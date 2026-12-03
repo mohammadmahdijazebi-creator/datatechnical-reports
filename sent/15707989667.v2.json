@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/421-FEGHADIR/21-FEGHADIR_SAT.xlsx",
       "message_id": 9316
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/421-FEGHADIR/22-FEGHADIR_SAT.csv",
+      "message_id": 9317
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/421-FEGHADIR/22-FEGHADIR_SAT.csv"
+  "in_flight": null
 }
