@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/430-FELEZA/09-FELEZA_SAT_01_Chart.jpg",
       "message_id": 9556
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/430-FELEZA/10-FELEZA_SAT_02_Data.jpg",
+      "message_id": 9557
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/430-FELEZA/10-FELEZA_SAT_02_Data.jpg"
+  "in_flight": null
 }
