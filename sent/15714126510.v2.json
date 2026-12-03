@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/449-FEROJH/24-FEROJH_SAT_06_CashData.csv",
       "message_id": 9967
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/449-FEROJH/25-FEROJH_SAT_07_Equilibrium_history.csv",
+      "message_id": 9968
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/449-FEROJH/25-FEROJH_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
