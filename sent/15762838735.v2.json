@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/519-GHEGORJI/21-GHEGORJI_SAT.xlsx",
       "message_id": 11530
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/519-GHEGORJI/22-GHEGORJI_SAT.csv",
+      "message_id": 11531
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/519-GHEGORJI/22-GHEGORJI_SAT.csv"
+  "in_flight": null
 }
