@@ -2,6 +2,11 @@
   "artifact": "15713971442",
   "fingerprint": "8fe22473bdd72f0c4ad0849ad5c1e64598c6998416590a8ae36d1cb07411ac42",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/445-FEPANTA/01-FEPANTA_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/445-FEPANTA/01-FEPANTA_Dashboard.png",
+      "message_id": 9890
+    }
+  ],
+  "in_flight": null
 }
