@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/355-DORSA/13-DORSA_SAT_05_Neely_Channel.jpg",
       "message_id": 8183
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/355-DORSA/14-DORSA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 8184
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/355-DORSA/14-DORSA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
