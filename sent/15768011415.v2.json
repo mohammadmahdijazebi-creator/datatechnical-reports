@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/530-GHENAGHSH/23-GHENAGHSH_SAT_04_Combined_Time.txt",
       "message_id": 11847
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/530-GHENAGHSH/24-GHENAGHSH_SAT_06_CashData.csv",
+      "message_id": 11848
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/530-GHENAGHSH/24-GHENAGHSH_SAT_06_CashData.csv"
+  "in_flight": null
 }
