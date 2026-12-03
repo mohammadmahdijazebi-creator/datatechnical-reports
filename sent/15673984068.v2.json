@@ -2,6 +2,11 @@
   "artifact": "15673984068",
   "fingerprint": "1dd74d0db95c5a62e0eaa12667fb692420837030d86fc03c334d6df81066cfab",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/283-DANIK/01-DANIK_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/283-DANIK/01-DANIK_Dashboard.png",
+      "message_id": 6676
+    }
+  ],
+  "in_flight": null
 }
