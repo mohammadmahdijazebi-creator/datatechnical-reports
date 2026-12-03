@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/490-GEKOWSAR/22-GEKOWSAR_SAT.csv",
       "message_id": 10721
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/490-GEKOWSAR/23-GEKOWSAR_SAT_04_Combined_Time.txt",
+      "message_id": 10722
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/490-GEKOWSAR/23-GEKOWSAR_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
