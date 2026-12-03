@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/432-FELOLEH/23-FELOLEH_SAT_04_Combined_Time.txt",
       "message_id": 9624
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/432-FELOLEH/24-FELOLEH_SAT_06_CashData.csv",
+      "message_id": 9625
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/432-FELOLEH/24-FELOLEH_SAT_06_CashData.csv"
+  "in_flight": null
 }
