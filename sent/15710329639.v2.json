@@ -2,6 +2,11 @@
   "artifact": "15710329639",
   "fingerprint": "82dfe51a615095a8902f5e61c823736094ffba2348a81013398945912f2e2e19",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/430-FELEZA/01-FELEZA_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/430-FELEZA/01-FELEZA_Dashboard.png",
+      "message_id": 9548
+    }
+  ],
+  "in_flight": null
 }
