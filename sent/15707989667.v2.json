@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/01-FEGOSTAR_Dashboard.png",
       "message_id": 9323
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/02-00_Structure.png",
+      "message_id": 9324
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/422-FEGOSTAR/02-00_Structure.png"
+  "in_flight": null
 }
