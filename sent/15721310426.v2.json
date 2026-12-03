@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/466-FIROZEH/27-FIROZEH_SAT_07_Equilibrium_zones.csv",
       "message_id": 10312
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/467-FirstMarket/01-FirstMarket_Dashboard.png",
+      "message_id": 10313
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/467-FirstMarket/01-FirstMarket_Dashboard.png"
+  "in_flight": null
 }
