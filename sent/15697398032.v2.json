@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/366-ENTEKHAB/24-ENTEKHAB_SAT_06_CashData.csv",
       "message_id": 8356
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/366-ENTEKHAB/25-ENTEKHAB_SAT_07_Equilibrium_history.csv",
+      "message_id": 8357
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/366-ENTEKHAB/25-ENTEKHAB_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
