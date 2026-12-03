@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/307-DEDANA/27-DEDANA_SAT_07_Equilibrium_zones.csv",
       "message_id": 7188
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/308-DEFARA/01-DEFARA_Dashboard.png",
+      "message_id": 7189
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/308-DEFARA/01-DEFARA_Dashboard.png"
+  "in_flight": null
 }
