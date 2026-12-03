@@ -182,7 +182,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/404-FARAK/18-FARAK_Integrated_Report.pdf",
       "message_id": 8926
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/404-FARAK/19-FARAK_Integrated_Report.docx",
+      "message_id": 8927
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/404-FARAK/19-FARAK_Integrated_Report.docx"
+  "in_flight": null
 }
