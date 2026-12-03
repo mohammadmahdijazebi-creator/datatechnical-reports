@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/272-CITIP2N41/23-CITIP2N41_SAT_04_Combined_Time.txt",
       "message_id": 6536
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/272-CITIP2N41/24-CITIP2N41_SAT_06_CashData.csv",
+      "message_id": 6537
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/272-CITIP2N41/24-CITIP2N41_SAT_06_CashData.csv"
+  "in_flight": null
 }
