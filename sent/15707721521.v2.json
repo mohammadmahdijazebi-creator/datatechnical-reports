@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/416-FEAFZA/17-FEAFZA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 9231
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/416-FEAFZA/18-FEAFZA_Integrated_Report.pdf",
+      "message_id": 9232
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/416-FEAFZA/18-FEAFZA_Integrated_Report.pdf"
+  "in_flight": null
 }
