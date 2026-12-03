@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/487-GAZSEKE/17-GAZSEKE_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 10635
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/487-GAZSEKE/18-GAZSEKE_Integrated_Report.pdf",
+      "message_id": 10636
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/487-GAZSEKE/18-GAZSEKE_Integrated_Report.pdf"
+  "in_flight": null
 }
