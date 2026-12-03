@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/299-DAVE/07-27_Log_Waves.png",
       "message_id": 6952
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/299-DAVE/08-28_Image_Atlas.png",
+      "message_id": 6953
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/299-DAVE/08-28_Image_Atlas.png"
+  "in_flight": null
 }
