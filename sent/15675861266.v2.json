@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/279-DAMAVAND/16-DAMAVAND_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 6637
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/279-DAMAVAND/17-DAMAVAND_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 6638
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/279-DAMAVAND/17-DAMAVAND_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
