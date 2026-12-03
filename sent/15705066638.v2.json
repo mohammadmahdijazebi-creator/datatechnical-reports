@@ -2,6 +2,11 @@
   "artifact": "15705066638",
   "fingerprint": "f25a94bb66dec11f22d07d775f025def4533112ab8b2e85dd451234caf0937ed",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/406-FARAVAR/01-FARAVAR_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/406-FARAVAR/01-FARAVAR_Dashboard.png",
+      "message_id": 8963
+    }
+  ],
+  "in_flight": null
 }
