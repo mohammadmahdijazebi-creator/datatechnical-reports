@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/359-EKALA/17-EKALA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 8268
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/359-EKALA/18-EKALA_Integrated_Report.pdf",
+      "message_id": 8269
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/359-EKALA/18-EKALA_Integrated_Report.pdf"
+  "in_flight": null
 }
