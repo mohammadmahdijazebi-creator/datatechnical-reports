@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/330-DESHIRI/25-DESHIRI_SAT_07_Equilibrium_history.csv",
       "message_id": 7781
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/330-DESHIRI/26-DESHIRI_SAT_07_Equilibrium_summary.json",
+      "message_id": 7782
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/330-DESHIRI/26-DESHIRI_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
