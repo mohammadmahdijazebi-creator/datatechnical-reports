@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/454-FESABA/10-FESABA_SAT_02_Data.jpg",
       "message_id": 10061
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/454-FESABA/11-FESABA_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 10062
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/454-FESABA/11-FESABA_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
