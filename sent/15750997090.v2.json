@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/512-GHEDANE/20-GHEDANE_Dashboard_Final.xlsx",
       "message_id": 11322
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/512-GHEDANE/21-GHEDANE_SAT.xlsx",
+      "message_id": 11323
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/512-GHEDANE/21-GHEDANE_SAT.xlsx"
+  "in_flight": null
 }
