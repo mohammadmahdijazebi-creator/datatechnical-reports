@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/380-ETEKAM/23-ETEKAM_SAT_04_Combined_Time.txt",
       "message_id": 8517
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/380-ETEKAM/24-ETEKAM_SAT_06_CashData.csv",
+      "message_id": 8518
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/380-ETEKAM/24-ETEKAM_SAT_06_CashData.csv"
+  "in_flight": null
 }
