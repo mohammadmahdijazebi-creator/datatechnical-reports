@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/416-FEAFZA/01-FEAFZA_Dashboard.png",
       "message_id": 9215
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/416-FEAFZA/02-00_Structure.png",
+      "message_id": 9216
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/416-FEAFZA/02-00_Structure.png"
+  "in_flight": null
 }
