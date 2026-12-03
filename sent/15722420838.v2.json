@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/478-GANJ/04-02_Combined_Time_Confluence.png",
       "message_id": 10478
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/478-GANJ/05-03_Regression_Fibonacci.png",
+      "message_id": 10479
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/478-GANJ/05-03_Regression_Fibonacci.png"
+  "in_flight": null
 }
