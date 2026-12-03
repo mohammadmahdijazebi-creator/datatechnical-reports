@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/340-DEZAGROS/17-DEZAGROS_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 8016
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/340-DEZAGROS/18-DEZAGROS_Integrated_Report.pdf",
+      "message_id": 8017
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/340-DEZAGROS/18-DEZAGROS_Integrated_Report.pdf"
+  "in_flight": null
 }
