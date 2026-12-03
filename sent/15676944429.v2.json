@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/301-DEABID/08-28_Image_Atlas.png",
       "message_id": 7007
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/301-DEABID/09-DEABID_SAT_01_Chart.jpg",
+      "message_id": 7008
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/301-DEABID/09-DEABID_SAT_01_Chart.jpg"
+  "in_flight": null
 }
