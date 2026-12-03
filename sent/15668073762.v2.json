@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/239-CITIP2N06/24-CITIP2N06_SAT_06_CashData.csv",
       "message_id": 5970
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/239-CITIP2N06/25-CITIP2N06_SAT_07_Equilibrium_history.csv",
+      "message_id": 5971
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/239-CITIP2N06/25-CITIP2N06_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
