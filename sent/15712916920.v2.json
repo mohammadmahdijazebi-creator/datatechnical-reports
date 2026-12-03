@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/438-FENAVAL/12-FENAVAL_SAT_04_Combined_Time.jpg",
       "message_id": 9730
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/438-FENAVAL/13-FENAVAL_SAT_05_Neely_Channel.jpg",
+      "message_id": 9731
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/438-FENAVAL/13-FENAVAL_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
