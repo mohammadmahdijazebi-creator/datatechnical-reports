@@ -226,7 +226,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/342-DIAR/02-00_Structure.png",
       "message_id": 8055
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/342-DIAR/03-01_Price_Confluence.png",
+      "message_id": 8056
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/342-DIAR/03-01_Price_Confluence.png"
+  "in_flight": null
 }
