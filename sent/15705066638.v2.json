@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/407-FARAZ/05-03_Regression_Fibonacci.png",
       "message_id": 8994
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/407-FARAZ/06-26_FARAZ_Cash_Long_Term.png",
+      "message_id": 8995
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/407-FARAZ/06-26_FARAZ_Cash_Long_Term.png"
+  "in_flight": null
 }
