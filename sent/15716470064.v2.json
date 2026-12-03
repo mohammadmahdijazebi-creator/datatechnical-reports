@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/05-03_Regression_Fibonacci.png",
       "message_id": 10092
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/06-26_FESABZEVAR_Cash_Long_Term.png",
+      "message_id": 10093
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/455-FESABZEVAR/06-26_FESABZEVAR_Cash_Long_Term.png"
+  "in_flight": null
 }
