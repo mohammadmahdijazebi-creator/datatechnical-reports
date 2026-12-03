@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/20-GHEKOROSH_Dashboard_Final.xlsx",
       "message_id": 11619
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/21-GHEKOROSH_SAT.xlsx",
+      "message_id": 11620
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/522-GHEKOROSH/21-GHEKOROSH_SAT.xlsx"
+  "in_flight": null
 }
