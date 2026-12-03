@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/444-FEOLAY/16-FEOLAY_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 9878
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/444-FEOLAY/17-FEOLAY_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 9879
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/444-FEOLAY/17-FEOLAY_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
