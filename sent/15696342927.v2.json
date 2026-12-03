@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/359-EKALA/09-EKALA_SAT_01_Chart.jpg",
       "message_id": 8260
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/359-EKALA/10-EKALA_SAT_02_Data.jpg",
+      "message_id": 8261
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/359-EKALA/10-EKALA_SAT_02_Data.jpg"
+  "in_flight": null
 }
