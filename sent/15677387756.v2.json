@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/296-DATAM/07-27_Log_Waves.png",
       "message_id": 6898
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/296-DATAM/08-28_Image_Atlas.png",
+      "message_id": 6899
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/296-DATAM/08-28_Image_Atlas.png"
+  "in_flight": null
 }
