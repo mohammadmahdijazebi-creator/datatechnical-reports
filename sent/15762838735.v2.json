@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/518-GHEGOL/01-GHEGOL_Dashboard.png",
       "message_id": 11483
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/518-GHEGOL/02-00_Structure.png",
+      "message_id": 11484
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/518-GHEGOL/02-00_Structure.png"
+  "in_flight": null
 }
