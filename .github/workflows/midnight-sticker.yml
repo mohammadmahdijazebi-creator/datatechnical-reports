@@ -1,0 +1,38 @@
+name: Charsoo midnight sticker
+on:
+  schedule:
+    - cron: '30 20 * * *' # 00:00 Asia/Tehran, following local day
+  workflow_dispatch: {} # preview only; never publishes
+permissions:
+  contents: write
+concurrency:
+  group: charsoo-midnight-sticker
+  cancel-in-progress: false
+jobs:
+  calendar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install rendering tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg python3-pil python3-requests fonts-freefont-ttf
+      - name: Render Tehran calendar
+        run: |
+          day=$(/usr/bin/python3 sticker/publish.py day)
+          echo "CALENDAR_DAY=$day" >> "$GITHUB_ENV"
+          /usr/bin/python3 sticker/render.py "$day" calendar.webm preview.png
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          name: calendar-preview
+          path: |
+            calendar.webm
+            preview.png
+      - name: Publish once to the public channel
+        if: github.event_name == 'schedule' && github.run_attempt == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOT: ${{ secrets.REPORT_BOT_TOKEN }}
+        run: /usr/bin/python3 sticker/publish.py send "$CALENDAR_DAY"
