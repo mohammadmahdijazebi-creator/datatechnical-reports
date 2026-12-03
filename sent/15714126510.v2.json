@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/448-FEROD/13-FEROD_SAT_05_Neely_Channel.jpg",
       "message_id": 9929
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/448-FEROD/14-FEROD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 9930
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/448-FEROD/14-FEROD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
