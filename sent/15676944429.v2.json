@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/302-DEABOR/17-DEABOR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 7043
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/302-DEABOR/18-DEABOR_Integrated_Report.pdf",
+      "message_id": 7044
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/302-DEABOR/18-DEABOR_Integrated_Report.pdf"
+  "in_flight": null
 }
