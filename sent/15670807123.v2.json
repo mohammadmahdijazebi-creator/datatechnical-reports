@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/245-CITIP2N12/25-CITIP2N12_SAT_07_Equilibrium_history.csv",
       "message_id": 6133
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/245-CITIP2N12/26-CITIP2N12_SAT_07_Equilibrium_summary.json",
+      "message_id": 6134
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/245-CITIP2N12/26-CITIP2N12_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
