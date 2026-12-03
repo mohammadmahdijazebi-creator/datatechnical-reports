@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/309-DEFRA/26-DEFRA_SAT_07_Equilibrium_summary.json",
       "message_id": 7242
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/309-DEFRA/27-DEFRA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 7243
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/309-DEFRA/27-DEFRA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
