@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/291-DAROO/21-DAROO_SAT.xlsx",
       "message_id": 6858
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/291-DAROO/22-DAROO_SAT.csv",
+      "message_id": 6859
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/291-DAROO/22-DAROO_SAT.csv"
+  "in_flight": null
 }
