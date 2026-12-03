@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/342-DIAR/06-26_DIAR_Cash_Long_Term.png",
       "message_id": 8059
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/342-DIAR/07-27_Log_Waves.png",
+      "message_id": 8060
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/342-DIAR/07-27_Log_Waves.png"
+  "in_flight": null
 }
