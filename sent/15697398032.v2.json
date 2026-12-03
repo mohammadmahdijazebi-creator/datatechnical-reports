@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/366-ENTEKHAB/23-ENTEKHAB_SAT_04_Combined_Time.txt",
       "message_id": 8355
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/366-ENTEKHAB/24-ENTEKHAB_SAT_06_CashData.csv",
+      "message_id": 8356
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/366-ENTEKHAB/24-ENTEKHAB_SAT_06_CashData.csv"
+  "in_flight": null
 }
