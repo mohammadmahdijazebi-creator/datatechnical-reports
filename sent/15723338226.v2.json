@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/487-GAZSEKE/09-GAZSEKE_SAT_01_Chart.jpg",
       "message_id": 10627
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/487-GAZSEKE/10-GAZSEKE_SAT_02_Data.jpg",
+      "message_id": 10628
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/487-GAZSEKE/10-GAZSEKE_SAT_02_Data.jpg"
+  "in_flight": null
 }
