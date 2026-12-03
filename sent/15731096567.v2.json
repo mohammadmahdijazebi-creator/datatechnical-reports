@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/502-GHARN/14-GHARN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 11001
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/502-GHARN/15-GHARN_SAT_07_Equilibrium.png",
+      "message_id": 11002
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/502-GHARN/15-GHARN_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
