@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/379-ETEKAE/27-ETEKAE_SAT_07_Equilibrium_zones.csv",
       "message_id": 8494
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/380-ETEKAM/01-ETEKAM_Dashboard.png",
+      "message_id": 8495
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/380-ETEKAM/01-ETEKAM_Dashboard.png"
+  "in_flight": null
 }
