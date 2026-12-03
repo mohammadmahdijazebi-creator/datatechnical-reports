@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/495-GESHAN/09-GESHAN_SAT_01_Chart.jpg",
       "message_id": 10825
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/495-GESHAN/10-GESHAN_SAT_02_Data.jpg",
+      "message_id": 10826
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/495-GESHAN/10-GESHAN_SAT_02_Data.jpg"
+  "in_flight": null
 }
