@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/489-GEKISH/16-GEKISH_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 10688
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/489-GEKISH/17-GEKISH_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 10689
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/489-GEKISH/17-GEKISH_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
