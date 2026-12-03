@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/521-GHEJAM/27-GHEJAM_SAT_07_Equilibrium_zones.csv",
       "message_id": 11599
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/01-GHEKOROSH_Dashboard.png",
+      "message_id": 11600
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/522-GHEKOROSH/01-GHEKOROSH_Dashboard.png"
+  "in_flight": null
 }
