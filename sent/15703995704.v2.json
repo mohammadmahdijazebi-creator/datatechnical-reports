@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/398-FANAR/25-FANAR_SAT_07_Equilibrium_history.csv",
       "message_id": 8762
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/398-FANAR/26-FANAR_SAT_07_Equilibrium_summary.json",
+      "message_id": 8763
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/398-FANAR/26-FANAR_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
