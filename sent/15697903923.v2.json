@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/379-ETEKAE/22-ETEKAE_SAT.csv",
       "message_id": 8489
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/379-ETEKAE/23-ETEKAE_SAT_04_Combined_Time.txt",
+      "message_id": 8490
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/379-ETEKAE/23-ETEKAE_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
