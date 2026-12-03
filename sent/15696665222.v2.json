@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/355-DORSA/22-DORSA_SAT.csv",
       "message_id": 8192
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/355-DORSA/23-DORSA_SAT_04_Combined_Time.txt",
+      "message_id": 8193
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/355-DORSA/23-DORSA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
