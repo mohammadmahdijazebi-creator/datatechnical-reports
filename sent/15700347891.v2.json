@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/385-ETKASA/24-ETKASA_SAT_06_CashData.csv",
       "message_id": 8599
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/385-ETKASA/25-ETKASA_SAT_07_Equilibrium_history.csv",
+      "message_id": 8600
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/385-ETKASA/25-ETKASA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
