@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/425-FEJAHAN/16-FEJAHAN_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 9428
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/425-FEJAHAN/17-FEJAHAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 9429
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/425-FEJAHAN/17-FEJAHAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
