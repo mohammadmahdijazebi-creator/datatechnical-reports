@@ -150,7 +150,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/491-GENEGIN/10-GENEGIN_SAT_02_Data.jpg",
       "message_id": 10736
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/491-GENEGIN/11-GENEGIN_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 10737
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/491-GENEGIN/11-GENEGIN_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
