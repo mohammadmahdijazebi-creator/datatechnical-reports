@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/456-FESADID/14-FESADID_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 10128
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/456-FESADID/15-FESADID_SAT_07_Equilibrium.png",
+      "message_id": 10129
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/456-FESADID/15-FESADID_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
