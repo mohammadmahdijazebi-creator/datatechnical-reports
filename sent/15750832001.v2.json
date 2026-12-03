@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/509-GHECHAR/03-01_Price_Confluence.png",
       "message_id": 11224
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/509-GHECHAR/04-02_Combined_Time_Confluence.png",
+      "message_id": 11225
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/509-GHECHAR/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
