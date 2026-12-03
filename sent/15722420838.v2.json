@@ -2,6 +2,11 @@
   "artifact": "15722420838",
   "fingerprint": "4ae976180c90f27db1a4910a1a0da633f1d8f194f0108831f5610d8fe5d8ce9b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/478-GANJ/01-GANJ_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/478-GANJ/01-GANJ_Dashboard.png",
+      "message_id": 10475
+    }
+  ],
+  "in_flight": null
 }
