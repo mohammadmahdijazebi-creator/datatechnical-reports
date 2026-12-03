@@ -150,7 +150,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/506-GHEBAHAR/10-GHEBAHAR_SAT_02_Data.jpg",
       "message_id": 11150
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/506-GHEBAHAR/11-GHEBAHAR_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 11151
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/506-GHEBAHAR/11-GHEBAHAR_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
