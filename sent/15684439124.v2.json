@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/326-DERISHMAK/25-DERISHMAK_SAT_07_Equilibrium_history.csv",
       "message_id": 7673
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/326-DERISHMAK/26-DERISHMAK_SAT_07_Equilibrium_summary.json",
+      "message_id": 7674
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/326-DERISHMAK/26-DERISHMAK_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
