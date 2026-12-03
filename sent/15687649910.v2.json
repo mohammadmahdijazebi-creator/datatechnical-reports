@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/340-DEZAGROS/24-DEZAGROS_SAT_06_CashData.csv",
       "message_id": 8023
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/340-DEZAGROS/25-DEZAGROS_SAT_07_Equilibrium_history.csv",
+      "message_id": 8024
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/340-DEZAGROS/25-DEZAGROS_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
