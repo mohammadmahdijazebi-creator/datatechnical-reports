@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/308-DEFARA/20-DEFARA_Dashboard_Final.xlsx",
       "message_id": 7209
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/308-DEFARA/21-DEFARA_SAT.xlsx",
+      "message_id": 7210
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/308-DEFARA/21-DEFARA_SAT.xlsx"
+  "in_flight": null
 }
