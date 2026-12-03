@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/470-FLAMI/09-FLAMI_SAT_01_Chart.jpg",
       "message_id": 10402
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/470-FLAMI/10-FLAMI_SAT_02_Data.jpg",
+      "message_id": 10403
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/470-FLAMI/10-FLAMI_SAT_02_Data.jpg"
+  "in_flight": null
 }
