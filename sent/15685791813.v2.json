@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/13-DERAKHSHAN_SAT_05_Neely_Channel.jpg",
       "message_id": 7607
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/14-DERAKHSHAN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 7608
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/14-DERAKHSHAN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
