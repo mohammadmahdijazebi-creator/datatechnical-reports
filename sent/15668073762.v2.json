@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/239-CITIP2N06/21-CITIP2N06_SAT.xlsx",
       "message_id": 5967
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/239-CITIP2N06/22-CITIP2N06_SAT.csv",
+      "message_id": 5968
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/239-CITIP2N06/22-CITIP2N06_SAT.csv"
+  "in_flight": null
 }
