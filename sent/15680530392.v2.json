@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/306-DEDAM/23-DEDAM_SAT_04_Combined_Time.txt",
       "message_id": 7157
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/306-DEDAM/24-DEDAM_SAT_06_CashData.csv",
+      "message_id": 7158
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/306-DEDAM/24-DEDAM_SAT_06_CashData.csv"
+  "in_flight": null
 }
