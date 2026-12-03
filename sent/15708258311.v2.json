@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/425-FEJAHAN/09-FEJAHAN_SAT_01_Chart.jpg",
       "message_id": 9421
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/425-FEJAHAN/10-FEJAHAN_SAT_02_Data.jpg",
+      "message_id": 9422
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/425-FEJAHAN/10-FEJAHAN_SAT_02_Data.jpg"
+  "in_flight": null
 }
