@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/305-DEBALK/09-DEBALK_SAT_01_Chart.jpg",
       "message_id": 7116
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/305-DEBALK/10-DEBALK_SAT_02_Data.jpg",
+      "message_id": 7117
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/305-DEBALK/10-DEBALK_SAT_02_Data.jpg"
+  "in_flight": null
 }
