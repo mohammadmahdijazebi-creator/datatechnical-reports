@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/279-DAMAVAND/09-DAMAVAND_SAT_01_Chart.jpg",
       "message_id": 6630
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/279-DAMAVAND/10-DAMAVAND_SAT_02_Data.jpg",
+      "message_id": 6631
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/279-DAMAVAND/10-DAMAVAND_SAT_02_Data.jpg"
+  "in_flight": null
 }
