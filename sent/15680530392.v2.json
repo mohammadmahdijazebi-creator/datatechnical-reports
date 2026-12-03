@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/306-DEDAM/09-DEDAM_SAT_01_Chart.jpg",
       "message_id": 7143
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/306-DEDAM/10-DEDAM_SAT_02_Data.jpg",
+      "message_id": 7144
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/306-DEDAM/10-DEDAM_SAT_02_Data.jpg"
+  "in_flight": null
 }
