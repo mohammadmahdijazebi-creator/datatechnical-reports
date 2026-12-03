@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/286-DARAYEKOM/22-DARAYEKOM_SAT.csv",
       "message_id": 6751
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/286-DARAYEKOM/23-DARAYEKOM_SAT_04_Combined_Time.txt",
+      "message_id": 6752
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/286-DARAYEKOM/23-DARAYEKOM_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
