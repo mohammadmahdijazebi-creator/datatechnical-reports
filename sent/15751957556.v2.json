@@ -182,7 +182,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/516-GHEGILA/18-GHEGILA_Integrated_Report.pdf",
       "message_id": 11410
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/516-GHEGILA/19-GHEGILA_Integrated_Report.docx",
+      "message_id": 11411
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/516-GHEGILA/19-GHEGILA_Integrated_Report.docx"
+  "in_flight": null
 }
