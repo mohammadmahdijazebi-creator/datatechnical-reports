@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/25-EtelaatVaErtebatat_SAT_07_Equilibrium_history.csv",
       "message_id": 8546
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/26-EtelaatVaErtebatat_SAT_07_Equilibrium_summary.json",
+      "message_id": 8547
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/26-EtelaatVaErtebatat_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
