@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/286-DARAYEKOM/27-DARAYEKOM_SAT_07_Equilibrium_zones.csv",
       "message_id": 6756
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/288-DARIUSH/01-DARIUSH_Dashboard.png",
+      "message_id": 6757
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/288-DARIUSH/01-DARIUSH_Dashboard.png"
+  "in_flight": null
 }
