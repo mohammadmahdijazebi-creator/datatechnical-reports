@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/301-DEABID/17-DEABID_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 7016
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/301-DEABID/18-DEABID_Integrated_Report.pdf",
+      "message_id": 7017
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/301-DEABID/18-DEABID_Integrated_Report.pdf"
+  "in_flight": null
 }
