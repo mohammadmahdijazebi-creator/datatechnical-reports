@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/09-DERAKHSHAN_SAT_01_Chart.jpg",
       "message_id": 7603
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/10-DERAKHSHAN_SAT_02_Data.jpg",
+      "message_id": 7604
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/10-DERAKHSHAN_SAT_02_Data.jpg"
+  "in_flight": null
 }
