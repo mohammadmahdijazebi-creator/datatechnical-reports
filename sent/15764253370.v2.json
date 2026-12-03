@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/521-GHEJAM/24-GHEJAM_SAT_06_CashData.csv",
       "message_id": 11596
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/521-GHEJAM/25-GHEJAM_SAT_07_Equilibrium_history.csv",
+      "message_id": 11597
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/521-GHEJAM/25-GHEJAM_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
