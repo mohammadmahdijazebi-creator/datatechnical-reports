@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/502-GHARN/17-GHARN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 11004
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/502-GHARN/18-GHARN_Integrated_Report.pdf",
+      "message_id": 11005
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/502-GHARN/18-GHARN_Integrated_Report.pdf"
+  "in_flight": null
 }
