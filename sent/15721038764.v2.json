@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/473-FORSAT/21-FORSAT_SAT.xlsx",
       "message_id": 10468
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/473-FORSAT/22-FORSAT_SAT.csv",
+      "message_id": 10469
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/473-FORSAT/22-FORSAT_SAT.csv"
+  "in_flight": null
 }
