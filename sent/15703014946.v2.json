@@ -2,6 +2,11 @@
   "artifact": "15703014946",
   "fingerprint": "7c3cb6b804837a3f3a52d0b5b8a500066cdff8152920a3756b645ace69cd4ef0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/403-FARABOURSE/01-FARABOURSE_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/403-FARABOURSE/01-FARABOURSE_Dashboard.png",
+      "message_id": 8882
+    }
+  ],
+  "in_flight": null
 }
