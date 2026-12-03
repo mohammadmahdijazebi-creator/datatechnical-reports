@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/326-DERISHMAK/27-DERISHMAK_SAT_07_Equilibrium_zones.csv",
       "message_id": 7675
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/327-DEROOZ/01-DEROOZ_Dashboard.png",
+      "message_id": 7676
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/327-DEROOZ/01-DEROOZ_Dashboard.png"
+  "in_flight": null
 }
