@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/435-FEMORAD/25-FEMORAD_SAT_07_Equilibrium_history.csv",
       "message_id": 9689
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/435-FEMORAD/26-FEMORAD_SAT_07_Equilibrium_summary.json",
+      "message_id": 9690
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/435-FEMORAD/26-FEMORAD_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
