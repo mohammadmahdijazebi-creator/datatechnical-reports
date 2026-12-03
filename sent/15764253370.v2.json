@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/520-GHEHEKMAT/23-GHEHEKMAT_SAT_04_Combined_Time.txt",
       "message_id": 11568
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/520-GHEHEKMAT/24-GHEHEKMAT_SAT_06_CashData.csv",
+      "message_id": 11569
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/520-GHEHEKMAT/24-GHEHEKMAT_SAT_06_CashData.csv"
+  "in_flight": null
 }
