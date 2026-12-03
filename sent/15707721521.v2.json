@@ -2,6 +2,11 @@
   "artifact": "15707721521",
   "fingerprint": "5fb423e9406ba611481eb6e920a42d2536a79d9b5a0a2be0b0529e9b7348b12e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/415-FBIRA/01-FBIRA_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/415-FBIRA/01-FBIRA_Dashboard.png",
+      "message_id": 9188
+    }
+  ],
+  "in_flight": null
 }
