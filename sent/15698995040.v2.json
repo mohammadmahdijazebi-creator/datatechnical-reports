@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/373-ESTARZ/10-ESTARZ_SAT_02_Data.jpg",
       "message_id": 8396
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/373-ESTARZ/11-ESTARZ_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 8397
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/373-ESTARZ/11-ESTARZ_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
