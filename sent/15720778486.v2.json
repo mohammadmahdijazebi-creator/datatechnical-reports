@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/470-FLAMI/16-FLAMI_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 10409
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/470-FLAMI/17-FLAMI_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 10410
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/470-FLAMI/17-FLAMI_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
