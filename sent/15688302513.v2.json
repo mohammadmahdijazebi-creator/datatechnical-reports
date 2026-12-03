@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/338-DEYRAN/23-DEYRAN_SAT_04_Combined_Time.txt",
       "message_id": 7968
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/338-DEYRAN/24-DEYRAN_SAT_06_CashData.csv",
+      "message_id": 7969
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/338-DEYRAN/24-DEYRAN_SAT_06_CashData.csv"
+  "in_flight": null
 }
