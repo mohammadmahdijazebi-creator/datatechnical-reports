@@ -118,7 +118,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/495-GESHAN/02-00_Structure.png",
       "message_id": 10818
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/495-GESHAN/03-01_Price_Confluence.png",
+      "message_id": 10819
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/495-GESHAN/03-01_Price_Confluence.png"
+  "in_flight": null
 }
