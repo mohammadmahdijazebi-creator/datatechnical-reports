@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/514-GHEDIS/20-GHEDIS_Dashboard_Final.xlsx",
       "message_id": 11385
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/514-GHEDIS/21-GHEDIS_SAT.xlsx",
+      "message_id": 11386
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/514-GHEDIS/21-GHEDIS_SAT.xlsx"
+  "in_flight": null
 }
