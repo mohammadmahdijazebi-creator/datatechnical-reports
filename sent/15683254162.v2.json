@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/317-DELER/21-DELER_SAT.xlsx",
       "message_id": 7480
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/317-DELER/22-DELER_SAT.csv",
+      "message_id": 7481
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/317-DELER/22-DELER_SAT.csv"
+  "in_flight": null
 }
