@@ -2,6 +2,11 @@
   "artifact": "15700513131",
   "fingerprint": "9c5821d176f9f33d8da9644e9048d93cc7706d9743467b211e27cd59bac6a165",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/389-EVAN/01-EVAN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/389-EVAN/01-EVAN_Dashboard.png",
+      "message_id": 8603
+    }
+  ],
+  "in_flight": null
 }
