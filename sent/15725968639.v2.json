@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/493-GEPARS/21-GEPARS_SAT.xlsx",
       "message_id": 10810
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/493-GEPARS/22-GEPARS_SAT.csv",
+      "message_id": 10811
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/493-GEPARS/22-GEPARS_SAT.csv"
+  "in_flight": null
 }
