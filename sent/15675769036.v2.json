@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/282-DANA/17-DANA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 6665
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/282-DANA/18-DANA_Integrated_Report.pdf",
+      "message_id": 6666
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/282-DANA/18-DANA_Integrated_Report.pdf"
+  "in_flight": null
 }
