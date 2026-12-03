@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/304-DEAMIN/21-DEAMIN_SAT.xlsx",
       "message_id": 7101
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/304-DEAMIN/22-DEAMIN_SAT.csv",
+      "message_id": 7102
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/304-DEAMIN/22-DEAMIN_SAT.csv"
+  "in_flight": null
 }
