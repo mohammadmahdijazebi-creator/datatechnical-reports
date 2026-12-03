@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/509-GHECHAR/21-GHECHAR_SAT.xlsx",
       "message_id": 11242
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/509-GHECHAR/22-GHECHAR_SAT.csv",
+      "message_id": 11243
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/509-GHECHAR/22-GHECHAR_SAT.csv"
+  "in_flight": null
 }
