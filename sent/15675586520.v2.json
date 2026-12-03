@@ -150,7 +150,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/275-CoalMining/10-CoalMining_SAT_02_Data.jpg",
       "message_id": 6577
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/11-CoalMining_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 6578
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/11-CoalMining_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
