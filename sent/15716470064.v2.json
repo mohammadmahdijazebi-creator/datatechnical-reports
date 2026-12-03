@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/09-FESABZEVAR_SAT_01_Chart.jpg",
       "message_id": 10096
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/10-FESABZEVAR_SAT_02_Data.jpg",
+      "message_id": 10097
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/455-FESABZEVAR/10-FESABZEVAR_SAT_02_Data.jpg"
+  "in_flight": null
 }
