@@ -230,7 +230,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/414-FBASTEM/03-01_Price_Confluence.png",
       "message_id": 9163
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/414-FBASTEM/04-02_Combined_Time_Confluence.png",
+      "message_id": 9164
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/414-FBASTEM/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
