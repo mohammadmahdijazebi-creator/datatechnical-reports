@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/26-CITIP2N07_SAT_07_Equilibrium_summary.json",
       "message_id": 5999
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/27-CITIP2N07_SAT_07_Equilibrium_zones.csv",
+      "message_id": 6000
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/240-CITIP2N07/27-CITIP2N07_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
