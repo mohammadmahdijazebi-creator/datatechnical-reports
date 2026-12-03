@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/504-GHAZVIN/06-26_GHAZVIN_Cash_Long_Term.png",
       "message_id": 11047
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/504-GHAZVIN/07-27_Log_Waves.png",
+      "message_id": 11048
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/504-GHAZVIN/07-27_Log_Waves.png"
+  "in_flight": null
 }
