@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/275-CoalMining/05-03_Regression_Fibonacci.png",
       "message_id": 6572
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/06-26_CoalMining_Cash_Long_Term.png",
+      "message_id": 6573
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/06-26_CoalMining_Cash_Long_Term.png"
+  "in_flight": null
 }
