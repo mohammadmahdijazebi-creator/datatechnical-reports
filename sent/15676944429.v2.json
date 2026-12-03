@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/302-DEABOR/07-27_Log_Waves.png",
       "message_id": 7033
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/302-DEABOR/08-28_Image_Atlas.png",
+      "message_id": 7034
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/302-DEABOR/08-28_Image_Atlas.png"
+  "in_flight": null
 }
