@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/398-FANAR/07-27_Log_Waves.png",
       "message_id": 8744
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/398-FANAR/08-28_Image_Atlas.png",
+      "message_id": 8745
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/398-FANAR/08-28_Image_Atlas.png"
+  "in_flight": null
 }
