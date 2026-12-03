@@ -150,7 +150,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/464-FEZAR/10-FEZAR_SAT_02_Data.jpg",
       "message_id": 10259
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/464-FEZAR/11-FEZAR_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 10260
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/464-FEZAR/11-FEZAR_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
