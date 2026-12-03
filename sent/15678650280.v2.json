@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/298-DATRA/08-28_Image_Atlas.png",
       "message_id": 6926
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/298-DATRA/09-DATRA_SAT_01_Chart.jpg",
+      "message_id": 6927
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/298-DATRA/09-DATRA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
