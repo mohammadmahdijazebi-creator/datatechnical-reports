@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/288-DARIUSH/26-DARIUSH_SAT_07_Equilibrium_summary.json",
       "message_id": 6782
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/288-DARIUSH/27-DARIUSH_SAT_07_Equilibrium_zones.csv",
+      "message_id": 6783
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/288-DARIUSH/27-DARIUSH_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
