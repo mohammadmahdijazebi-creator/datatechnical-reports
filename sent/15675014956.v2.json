@@ -2,6 +2,11 @@
   "artifact": "15675014956",
   "fingerprint": "e19cf63e39768ca673e19fbdc3388becbb33b0412d48c4d03f788ed1c4472a9b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/286-DARAYEKOM/01-DARAYEKOM_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/286-DARAYEKOM/01-DARAYEKOM_Dashboard.png",
+      "message_id": 6730
+    }
+  ],
+  "in_flight": null
 }
