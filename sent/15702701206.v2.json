@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/395-FALAT/13-FALAT_SAT_05_Neely_Channel.jpg",
       "message_id": 8669
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/395-FALAT/14-FALAT_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 8670
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/395-FALAT/14-FALAT_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
