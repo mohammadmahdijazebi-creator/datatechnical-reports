@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/377-ETEBARSAHAM/26-ETEBARSAHAM_SAT_07_Equilibrium_summary.json",
       "message_id": 8466
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/377-ETEBARSAHAM/27-ETEBARSAHAM_SAT_07_Equilibrium_zones.csv",
+      "message_id": 8467
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/377-ETEBARSAHAM/27-ETEBARSAHAM_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
