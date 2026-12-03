@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/328-DESANKO/21-DESANKO_SAT.xlsx",
       "message_id": 7723
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/328-DESANKO/22-DESANKO_SAT.csv",
+      "message_id": 7724
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/328-DESANKO/22-DESANKO_SAT.csv"
+  "in_flight": null
 }
