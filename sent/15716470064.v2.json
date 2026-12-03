@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/16-FESABZEVAR_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 10103
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/17-FESABZEVAR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 10104
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/455-FESABZEVAR/17-FESABZEVAR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
