@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/527-GHEMAYE/23-GHEMAYE_SAT_04_Combined_Time.txt",
       "message_id": 11757
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/527-GHEMAYE/24-GHEMAYE_SAT_06_CashData.csv",
+      "message_id": 11758
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/527-GHEMAYE/24-GHEMAYE_SAT_06_CashData.csv"
+  "in_flight": null
 }
