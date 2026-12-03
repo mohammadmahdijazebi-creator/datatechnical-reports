@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/357-EBTEKAR/24-EBTEKAR_SAT_06_CashData.csv",
       "message_id": 8221
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/357-EBTEKAR/25-EBTEKAR_SAT_07_Equilibrium_history.csv",
+      "message_id": 8222
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/357-EBTEKAR/25-EBTEKAR_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
