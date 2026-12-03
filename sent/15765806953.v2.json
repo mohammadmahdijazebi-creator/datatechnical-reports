@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/524-GHEMAHRA/13-GHEMAHRA_SAT_05_Neely_Channel.jpg",
       "message_id": 11666
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/524-GHEMAHRA/14-GHEMAHRA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 11667
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/524-GHEMAHRA/14-GHEMAHRA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
