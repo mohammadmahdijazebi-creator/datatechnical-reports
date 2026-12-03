@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/442-FEOLAD/23-FEOLAD_SAT_04_Combined_Time.txt",
       "message_id": 9822
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/442-FEOLAD/24-FEOLAD_SAT_06_CashData.csv",
+      "message_id": 9823
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/442-FEOLAD/24-FEOLAD_SAT_06_CashData.csv"
+  "in_flight": null
 }
