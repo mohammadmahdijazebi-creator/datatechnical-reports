@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/342-DIAR/01-DIAR_Dashboard.png",
       "message_id": 8054
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/342-DIAR/02-00_Structure.png",
+      "message_id": 8055
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/342-DIAR/02-00_Structure.png"
+  "in_flight": null
 }
