@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/284-DanishKrone/09-DanishKrone_SAT_01_Chart.jpg",
       "message_id": 6711
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/284-DanishKrone/10-DanishKrone_SAT_02_Data.jpg",
+      "message_id": 6712
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/284-DanishKrone/10-DanishKrone_SAT_02_Data.jpg"
+  "in_flight": null
 }
