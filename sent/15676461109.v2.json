@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/289-Daroee/24-Daroee_SAT_06_CashData.csv",
       "message_id": 6807
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/289-Daroee/25-Daroee_SAT_07_Equilibrium_history.csv",
+      "message_id": 6808
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/289-Daroee/25-Daroee_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
