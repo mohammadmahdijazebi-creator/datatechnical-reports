@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/514-GHEDIS/22-GHEDIS_SAT.csv",
       "message_id": 11387
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/514-GHEDIS/23-GHEDIS_SAT_04_Combined_Time.txt",
+      "message_id": 11388
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/514-GHEDIS/23-GHEDIS_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
