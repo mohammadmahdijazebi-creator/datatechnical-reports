@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/452-FEROS/21-FEROS_SAT.xlsx",
       "message_id": 10018
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/452-FEROS/22-FEROS_SAT.csv",
+      "message_id": 10019
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/452-FEROS/22-FEROS_SAT.csv"
+  "in_flight": null
 }
