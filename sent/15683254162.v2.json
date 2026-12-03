@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/317-DELER/22-DELER_SAT.csv",
       "message_id": 7481
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/317-DELER/23-DELER_SAT_04_Combined_Time.txt",
+      "message_id": 7482
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/317-DELER/23-DELER_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
