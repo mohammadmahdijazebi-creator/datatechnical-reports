@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/526-GHEMARV/25-GHEMARV_SAT_07_Equilibrium_history.csv",
       "message_id": 11732
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/526-GHEMARV/26-GHEMARV_SAT_07_Equilibrium_summary.json",
+      "message_id": 11733
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/526-GHEMARV/26-GHEMARV_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
