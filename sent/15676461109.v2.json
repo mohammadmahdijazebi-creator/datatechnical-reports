@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/290-DARONO/27-DARONO_SAT_07_Equilibrium_zones.csv",
       "message_id": 6837
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/291-DAROO/01-DAROO_Dashboard.png",
+      "message_id": 6838
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/291-DAROO/01-DAROO_Dashboard.png"
+  "in_flight": null
 }
