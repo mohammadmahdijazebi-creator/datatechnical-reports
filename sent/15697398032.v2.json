@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/365-ENERGY/19-ENERGY_Integrated_Report.docx",
       "message_id": 8324
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/365-ENERGY/20-ENERGY_Dashboard_Final.xlsx",
+      "message_id": 8325
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/365-ENERGY/20-ENERGY_Dashboard_Final.xlsx"
+  "in_flight": null
 }
