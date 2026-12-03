@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/337-DETOZI/09-DETOZI_SAT_01_Chart.jpg",
       "message_id": 7927
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/337-DETOZI/10-DETOZI_SAT_02_Data.jpg",
+      "message_id": 7928
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/337-DETOZI/10-DETOZI_SAT_02_Data.jpg"
+  "in_flight": null
 }
