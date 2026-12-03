@@ -154,7 +154,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/317-DELER/11-DELER_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 7470
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/317-DELER/12-DELER_SAT_04_Combined_Time.jpg",
+      "message_id": 7471
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/317-DELER/12-DELER_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
