@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/305-DEBALK/20-DEBALK_Dashboard_Final.xlsx",
       "message_id": 7127
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/305-DEBALK/21-DEBALK_SAT.xlsx",
+      "message_id": 7128
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/305-DEBALK/21-DEBALK_SAT.xlsx"
+  "in_flight": null
 }
