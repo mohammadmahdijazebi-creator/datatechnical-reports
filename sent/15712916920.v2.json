@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/438-FENAVAL/25-FENAVAL_SAT_07_Equilibrium_history.csv",
       "message_id": 9743
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/438-FENAVAL/26-FENAVAL_SAT_07_Equilibrium_summary.json",
+      "message_id": 9744
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/438-FENAVAL/26-FENAVAL_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
