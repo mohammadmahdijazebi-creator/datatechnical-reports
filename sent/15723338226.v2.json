@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/489-GEKISH/22-GEKISH_SAT.csv",
       "message_id": 10694
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/489-GEKISH/23-GEKISH_SAT_04_Combined_Time.txt",
+      "message_id": 10695
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/489-GEKISH/23-GEKISH_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
