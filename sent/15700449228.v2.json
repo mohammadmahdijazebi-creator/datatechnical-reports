@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/382-ETELA/09-ETELA_SAT_01_Chart.jpg",
       "message_id": 8557
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/382-ETELA/10-ETELA_SAT_02_Data.jpg",
+      "message_id": 8558
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/382-ETELA/10-ETELA_SAT_02_Data.jpg"
+  "in_flight": null
 }
