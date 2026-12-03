@@ -2,6 +2,11 @@
   "artifact": "15717275974",
   "fingerprint": "f2b5aa05ef105c67904753e0ee00cb2f6be034033e2fb8f175d8b5b8304c0c5f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/457-FESAZAN/01-FESAZAN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/457-FESAZAN/01-FESAZAN_Dashboard.png",
+      "message_id": 10142
+    }
+  ],
+  "in_flight": null
 }
