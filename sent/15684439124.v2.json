@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/326-DERISHMAK/09-DERISHMAK_SAT_01_Chart.jpg",
       "message_id": 7657
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/326-DERISHMAK/10-DERISHMAK_SAT_02_Data.jpg",
+      "message_id": 7658
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/326-DERISHMAK/10-DERISHMAK_SAT_02_Data.jpg"
+  "in_flight": null
 }
