@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/304-DEAMIN/27-DEAMIN_SAT_07_Equilibrium_zones.csv",
       "message_id": 7107
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/305-DEBALK/01-DEBALK_Dashboard.png",
+      "message_id": 7108
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/305-DEBALK/01-DEBALK_Dashboard.png"
+  "in_flight": null
 }
