@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/322-DERAHAVAR/21-DERAHAVAR_SAT.xlsx",
       "message_id": 7588
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/322-DERAHAVAR/22-DERAHAVAR_SAT.csv",
+      "message_id": 7589
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/322-DERAHAVAR/22-DERAHAVAR_SAT.csv"
+  "in_flight": null
 }
