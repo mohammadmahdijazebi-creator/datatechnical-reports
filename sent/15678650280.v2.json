@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/299-DAVE/06-26_DAVE_Cash_Long_Term.png",
       "message_id": 6951
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/299-DAVE/07-27_Log_Waves.png",
+      "message_id": 6952
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/299-DAVE/07-27_Log_Waves.png"
+  "in_flight": null
 }
