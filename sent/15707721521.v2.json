@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/416-FEAFZA/23-FEAFZA_SAT_04_Combined_Time.txt",
       "message_id": 9237
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/416-FEAFZA/24-FEAFZA_SAT_06_CashData.csv",
+      "message_id": 9238
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/416-FEAFZA/24-FEAFZA_SAT_06_CashData.csv"
+  "in_flight": null
 }
