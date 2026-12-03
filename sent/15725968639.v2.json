@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/495-GESHAN/01-GESHAN_Dashboard.png",
       "message_id": 10817
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/495-GESHAN/02-00_Structure.png",
+      "message_id": 10818
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/495-GESHAN/02-00_Structure.png"
+  "in_flight": null
 }
