@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/261-CITIP2N30/09-CITIP2N30_SAT_01_Chart.jpg",
       "message_id": 6306
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/261-CITIP2N30/10-CITIP2N30_SAT_02_Data.jpg",
+      "message_id": 6307
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/261-CITIP2N30/10-CITIP2N30_SAT_02_Data.jpg"
+  "in_flight": null
 }
