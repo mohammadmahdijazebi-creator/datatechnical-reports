@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/413-FAZAR/06-26_FAZAR_Cash_Long_Term.png",
       "message_id": 9130
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/413-FAZAR/07-27_Log_Waves.png",
+      "message_id": 9131
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/413-FAZAR/07-27_Log_Waves.png"
+  "in_flight": null
 }
