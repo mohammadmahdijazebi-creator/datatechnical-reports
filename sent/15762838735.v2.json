@@ -250,7 +250,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/519-GHEGORJI/08-28_Image_Atlas.png",
       "message_id": 11517
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/519-GHEGORJI/09-GHEGORJI_SAT_01_Chart.jpg",
+      "message_id": 11518
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/519-GHEGORJI/09-GHEGORJI_SAT_01_Chart.jpg"
+  "in_flight": null
 }
