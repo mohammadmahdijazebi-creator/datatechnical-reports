@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/21-DEOSVEH_SAT.xlsx",
       "message_id": 7534
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/22-DEOSVEH_SAT.csv",
+      "message_id": 7535
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/320-DEOSVEH/22-DEOSVEH_SAT.csv"
+  "in_flight": null
 }
