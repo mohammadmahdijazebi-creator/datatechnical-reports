@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/24-FEGOSTAR_SAT_06_CashData.csv",
       "message_id": 9346
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/25-FEGOSTAR_SAT_07_Equilibrium_history.csv",
+      "message_id": 9347
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/422-FEGOSTAR/25-FEGOSTAR_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
