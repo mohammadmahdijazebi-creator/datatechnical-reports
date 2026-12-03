@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/421-FEGHADIR/26-FEGHADIR_SAT_07_Equilibrium_summary.json",
       "message_id": 9321
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/421-FEGHADIR/27-FEGHADIR_SAT_07_Equilibrium_zones.csv",
+      "message_id": 9322
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/421-FEGHADIR/27-FEGHADIR_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
