@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/342-DIAR/16-DIAR_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 8069
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/342-DIAR/17-DIAR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 8070
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/342-DIAR/17-DIAR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
