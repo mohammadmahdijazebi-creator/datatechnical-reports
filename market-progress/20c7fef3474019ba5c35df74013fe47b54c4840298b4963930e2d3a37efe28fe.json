@@ -1,5 +1,5 @@
 {
-  "next": 369,
+  "next": 372,
   "failed": [
     [
       "ABI_D.txt",
@@ -339,6 +339,18 @@
     ],
     [
       "EqualIslamicTreasu_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-17"
+    ],
+    [
+      "EqualNonGovernment_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-17"
+    ],
+    [
+      "EqualShortTermBond_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-17"
+    ],
+    [
+      "EqualTotalSokukIFB_D.txt",
       "کندل روزانهٔ تکراری: 2023-04-17"
     ]
   ],
