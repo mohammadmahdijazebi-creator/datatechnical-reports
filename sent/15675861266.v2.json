@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/279-DAMAVAND/23-DAMAVAND_SAT_04_Combined_Time.txt",
       "message_id": 6644
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/279-DAMAVAND/24-DAMAVAND_SAT_06_CashData.csv",
+      "message_id": 6645
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/279-DAMAVAND/24-DAMAVAND_SAT_06_CashData.csv"
+  "in_flight": null
 }
