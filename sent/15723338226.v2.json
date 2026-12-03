@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/487-GAZSEKE/27-GAZSEKE_SAT_07_Equilibrium_zones.csv",
       "message_id": 10645
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/488-GEDNA/01-GEDNA_Dashboard.png",
+      "message_id": 10646
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/488-GEDNA/01-GEDNA_Dashboard.png"
+  "in_flight": null
 }
