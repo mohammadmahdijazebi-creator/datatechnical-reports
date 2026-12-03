@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/398-FANAR/21-FANAR_SAT.xlsx",
       "message_id": 8758
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/398-FANAR/22-FANAR_SAT.csv",
+      "message_id": 8759
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/398-FANAR/22-FANAR_SAT.csv"
+  "in_flight": null
 }
