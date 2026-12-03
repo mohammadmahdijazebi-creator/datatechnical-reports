@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/293-DARYA/24-DARYA_SAT_06_CashData.csv",
       "message_id": 6888
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/293-DARYA/25-DARYA_SAT_07_Equilibrium_history.csv",
+      "message_id": 6889
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/293-DARYA/25-DARYA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
