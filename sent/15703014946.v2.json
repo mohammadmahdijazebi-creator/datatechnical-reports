@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/404-FARAK/08-28_Image_Atlas.png",
       "message_id": 8916
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/404-FARAK/09-FARAK_SAT_01_Chart.jpg",
+      "message_id": 8917
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/404-FARAK/09-FARAK_SAT_01_Chart.jpg"
+  "in_flight": null
 }
