@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/488-GEDNA/06-26_GEDNA_Cash_Long_Term.png",
       "message_id": 10651
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/488-GEDNA/07-27_Log_Waves.png",
+      "message_id": 10652
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/488-GEDNA/07-27_Log_Waves.png"
+  "in_flight": null
 }
