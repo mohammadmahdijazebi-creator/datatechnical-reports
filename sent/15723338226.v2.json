@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/487-GAZSEKE/21-GAZSEKE_SAT.xlsx",
       "message_id": 10639
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/487-GAZSEKE/22-GAZSEKE_SAT.csv",
+      "message_id": 10640
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/487-GAZSEKE/22-GAZSEKE_SAT.csv"
+  "in_flight": null
 }
