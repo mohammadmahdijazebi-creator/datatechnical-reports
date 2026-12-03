@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/379-ETEKAE/17-ETEKAE_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 8484
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/379-ETEKAE/18-ETEKAE_Integrated_Report.pdf",
+      "message_id": 8485
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/379-ETEKAE/18-ETEKAE_Integrated_Report.pdf"
+  "in_flight": null
 }
