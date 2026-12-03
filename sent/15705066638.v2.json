@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/406-FARAVAR/20-FARAVAR_Dashboard_Final.xlsx",
       "message_id": 8982
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/406-FARAVAR/21-FARAVAR_SAT.xlsx",
+      "message_id": 8983
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/406-FARAVAR/21-FARAVAR_SAT.xlsx"
+  "in_flight": null
 }
