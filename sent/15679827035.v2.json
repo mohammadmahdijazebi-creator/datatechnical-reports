@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/307-DEDANA/24-DEDANA_SAT_06_CashData.csv",
       "message_id": 7185
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/307-DEDANA/25-DEDANA_SAT_07_Equilibrium_history.csv",
+      "message_id": 7186
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/307-DEDANA/25-DEDANA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
