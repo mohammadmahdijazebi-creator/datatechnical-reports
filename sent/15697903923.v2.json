@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/380-ETEKAM/27-ETEKAM_SAT_07_Equilibrium_zones.csv",
       "message_id": 8521
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/01-EtelaatVaErtebatat_Dashboard.png",
+      "message_id": 8522
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/01-EtelaatVaErtebatat_Dashboard.png"
+  "in_flight": null
 }
