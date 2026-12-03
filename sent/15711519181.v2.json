@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/442-FEOLAD/20-FEOLAD_Dashboard_Final.xlsx",
       "message_id": 9819
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/442-FEOLAD/21-FEOLAD_SAT.xlsx",
+      "message_id": 9820
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/442-FEOLAD/21-FEOLAD_SAT.xlsx"
+  "in_flight": null
 }
