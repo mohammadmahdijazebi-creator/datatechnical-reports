@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/395-FALAT/12-FALAT_SAT_04_Combined_Time.jpg",
       "message_id": 8668
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/395-FALAT/13-FALAT_SAT_05_Neely_Channel.jpg",
+      "message_id": 8669
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/395-FALAT/13-FALAT_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
