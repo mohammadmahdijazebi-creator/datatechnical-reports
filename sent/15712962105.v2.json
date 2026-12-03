@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/439-FENAVARD/27-FENAVARD_SAT_07_Equilibrium_zones.csv",
       "message_id": 9772
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/441-FEOFOGH/01-FEOFOGH_Dashboard.png",
+      "message_id": 9773
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/441-FEOFOGH/01-FEOFOGH_Dashboard.png"
+  "in_flight": null
 }
