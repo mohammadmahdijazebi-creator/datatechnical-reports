@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/502-GHARN/25-GHARN_SAT_07_Equilibrium_history.csv",
       "message_id": 11012
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/502-GHARN/26-GHARN_SAT_07_Equilibrium_summary.json",
+      "message_id": 11013
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/502-GHARN/26-GHARN_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
