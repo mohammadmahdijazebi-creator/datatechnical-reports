@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/342-DIAR/24-DIAR_SAT_06_CashData.csv",
       "message_id": 8077
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/342-DIAR/25-DIAR_SAT_07_Equilibrium_history.csv",
+      "message_id": 8078
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/342-DIAR/25-DIAR_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
