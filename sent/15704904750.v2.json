@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/413-FAZAR/09-FAZAR_SAT_01_Chart.jpg",
       "message_id": 9133
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/413-FAZAR/10-FAZAR_SAT_02_Data.jpg",
+      "message_id": 9134
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/413-FAZAR/10-FAZAR_SAT_02_Data.jpg"
+  "in_flight": null
 }
