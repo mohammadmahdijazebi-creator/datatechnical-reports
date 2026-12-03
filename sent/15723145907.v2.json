@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/482-GarardadAtiShemshTala/27-GarardadAtiShemshTala_SAT_07_Equilibrium_zones.csv",
       "message_id": 10537
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/483-GarardadAtiZire/01-GarardadAtiZire_Dashboard.png",
+      "message_id": 10538
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/483-GarardadAtiZire/01-GarardadAtiZire_Dashboard.png"
+  "in_flight": null
 }
