@@ -186,7 +186,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/19-FEGOSTAR_Integrated_Report.docx",
       "message_id": 9341
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/20-FEGOSTAR_Dashboard_Final.xlsx",
+      "message_id": 9342
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/422-FEGOSTAR/20-FEGOSTAR_Dashboard_Final.xlsx"
+  "in_flight": null
 }
