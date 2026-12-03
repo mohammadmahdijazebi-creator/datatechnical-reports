@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/512-GHEDANE/27-GHEDANE_SAT_07_Equilibrium_zones.csv",
       "message_id": 11329
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/513-GHEDASHT/01-GHEDASHT_Dashboard.png",
+      "message_id": 11330
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/513-GHEDASHT/01-GHEDASHT_Dashboard.png"
+  "in_flight": null
 }
