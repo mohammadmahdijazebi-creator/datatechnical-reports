@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/359-EKALA/13-EKALA_SAT_05_Neely_Channel.jpg",
       "message_id": 8264
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/359-EKALA/14-EKALA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 8265
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/359-EKALA/14-EKALA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
