@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/362-EMERALD/17-EMERALD_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 8295
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/362-EMERALD/18-EMERALD_Integrated_Report.pdf",
+      "message_id": 8296
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/362-EMERALD/18-EMERALD_Integrated_Report.pdf"
+  "in_flight": null
 }
