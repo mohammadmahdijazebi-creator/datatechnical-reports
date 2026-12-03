@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/315-DEKIMI/23-DEKIMI_SAT_04_Combined_Time.txt",
       "message_id": 7419
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/315-DEKIMI/24-DEKIMI_SAT_06_CashData.csv",
+      "message_id": 7420
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/315-DEKIMI/24-DEKIMI_SAT_06_CashData.csv"
+  "in_flight": null
 }
