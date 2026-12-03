@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/397-FANAFZAR/27-FANAFZAR_SAT_07_Equilibrium_zones.csv",
       "message_id": 8737
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/398-FANAR/01-FANAR_Dashboard.png",
+      "message_id": 8738
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/398-FANAR/01-FANAR_Dashboard.png"
+  "in_flight": null
 }
