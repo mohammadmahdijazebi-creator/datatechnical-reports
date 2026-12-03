@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/507-GHEBEHNOOSH/23-GHEBEHNOOSH_SAT_04_Combined_Time.txt",
       "message_id": 11190
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/507-GHEBEHNOOSH/24-GHEBEHNOOSH_SAT_06_CashData.csv",
+      "message_id": 11191
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/507-GHEBEHNOOSH/24-GHEBEHNOOSH_SAT_06_CashData.csv"
+  "in_flight": null
 }
