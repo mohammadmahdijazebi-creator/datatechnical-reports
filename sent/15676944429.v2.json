@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/302-DEABOR/23-DEABOR_SAT_04_Combined_Time.txt",
       "message_id": 7049
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/302-DEABOR/24-DEABOR_SAT_06_CashData.csv",
+      "message_id": 7050
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/302-DEABOR/24-DEABOR_SAT_06_CashData.csv"
+  "in_flight": null
 }
