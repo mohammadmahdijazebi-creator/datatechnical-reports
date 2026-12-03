@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/526-GHEMARV/21-GHEMARV_SAT.xlsx",
       "message_id": 11728
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/526-GHEMARV/22-GHEMARV_SAT.csv",
+      "message_id": 11729
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/526-GHEMARV/22-GHEMARV_SAT.csv"
+  "in_flight": null
 }
