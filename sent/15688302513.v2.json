@@ -226,7 +226,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/339-DEY/02-00_Structure.png",
       "message_id": 7974
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/339-DEY/03-01_Price_Confluence.png",
+      "message_id": 7975
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/339-DEY/03-01_Price_Confluence.png"
+  "in_flight": null
 }
