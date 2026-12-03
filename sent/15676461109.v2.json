@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/291-DAROO/20-DAROO_Dashboard_Final.xlsx",
       "message_id": 6857
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/291-DAROO/21-DAROO_SAT.xlsx",
+      "message_id": 6858
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/291-DAROO/21-DAROO_SAT.xlsx"
+  "in_flight": null
 }
