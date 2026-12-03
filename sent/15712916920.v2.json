@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/437-FENAFT/27-FENAFT_SAT_07_Equilibrium_zones.csv",
       "message_id": 9718
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/438-FENAVAL/01-FENAVAL_Dashboard.png",
+      "message_id": 9719
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/438-FENAVAL/01-FENAVAL_Dashboard.png"
+  "in_flight": null
 }
