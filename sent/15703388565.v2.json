@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/20-FARAALGORITHM_Dashboard_Final.xlsx",
       "message_id": 8865
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/21-FARAALGORITHM_SAT.xlsx",
+      "message_id": 8866
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/21-FARAALGORITHM_SAT.xlsx"
+  "in_flight": null
 }
