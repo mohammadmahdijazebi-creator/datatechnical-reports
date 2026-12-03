@@ -1,5 +1,5 @@
 {
-  "next": 381,
+  "next": 384,
   "failed": [
     [
       "ABI_D.txt",
@@ -360,8 +360,17 @@
     [
       "ETEBAR_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpyfsd3rt_/tmpu8_vzmi6/build/ETEBAR_20261129_error_20261203_081615_697437.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpyfsd3rt_/tmpu8_vzmi6/build/tmp2tulyggr/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "EtemadBmiFund_D.txt",
+      "کندل روزانهٔ تکراری: 2025-06-11"
+    ],
+    [
+      "ETEMAD_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpvk9b245w/tmpetabuzus/build/ETEMAD_20261129_error_20261203_084548_952201.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpvk9b245w/tmpetabuzus/build/tmpddnq_oa_/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15700449228"
 }
