@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/365-ENERGY/17-ENERGY_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 8322
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/365-ENERGY/18-ENERGY_Integrated_Report.pdf",
+      "message_id": 8323
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/365-ENERGY/18-ENERGY_Integrated_Report.pdf"
+  "in_flight": null
 }
