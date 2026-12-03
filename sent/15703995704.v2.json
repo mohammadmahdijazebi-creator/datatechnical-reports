@@ -2,6 +2,11 @@
   "artifact": "15703995704",
   "fingerprint": "4d31b670bf24f53d2680af2c00bd3dfb6c5082221e530f2cea3914f0fb92029e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/397-FANAFZAR/01-FANAFZAR_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/397-FANAFZAR/01-FANAFZAR_Dashboard.png",
+      "message_id": 8711
+    }
+  ],
+  "in_flight": null
 }
