@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/286-DARAYEKOM/24-DARAYEKOM_SAT_06_CashData.csv",
       "message_id": 6753
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/286-DARAYEKOM/25-DARAYEKOM_SAT_07_Equilibrium_history.csv",
+      "message_id": 6754
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/286-DARAYEKOM/25-DARAYEKOM_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
