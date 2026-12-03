@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/335-DETMAD/21-DETMAD_SAT.xlsx",
       "message_id": 7885
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/335-DETMAD/22-DETMAD_SAT.csv",
+      "message_id": 7886
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/335-DETMAD/22-DETMAD_SAT.csv"
+  "in_flight": null
 }
