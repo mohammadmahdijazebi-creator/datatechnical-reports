@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/526-GHEMARV/10-GHEMARV_SAT_02_Data.jpg",
       "message_id": 11717
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/526-GHEMARV/11-GHEMARV_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 11718
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/526-GHEMARV/11-GHEMARV_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
