@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/392-FAJR/22-FAJR_SAT.csv",
       "message_id": 8651
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/392-FAJR/23-FAJR_SAT_04_Combined_Time.txt",
+      "message_id": 8652
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/392-FAJR/23-FAJR_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
