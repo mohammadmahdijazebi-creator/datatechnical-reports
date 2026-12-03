@@ -126,7 +126,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/261-CITIP2N30/04-02_Combined_Time_Confluence.png",
       "message_id": 6301
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/261-CITIP2N30/05-03_Regression_Fibonacci.png",
+      "message_id": 6302
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/261-CITIP2N30/05-03_Regression_Fibonacci.png"
+  "in_flight": null
 }
