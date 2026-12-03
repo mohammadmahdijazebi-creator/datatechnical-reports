@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/425-FEJAHAN/13-FEJAHAN_SAT_05_Neely_Channel.jpg",
       "message_id": 9425
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/425-FEJAHAN/14-FEJAHAN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 9426
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/425-FEJAHAN/14-FEJAHAN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
