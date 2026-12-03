@@ -238,7 +238,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/504-GHAZVIN/05-03_Regression_Fibonacci.png",
       "message_id": 11046
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/504-GHAZVIN/06-26_GHAZVIN_Cash_Long_Term.png",
+      "message_id": 11047
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/504-GHAZVIN/06-26_GHAZVIN_Cash_Long_Term.png"
+  "in_flight": null
 }
