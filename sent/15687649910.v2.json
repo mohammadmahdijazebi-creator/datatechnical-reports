@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/340-DEZAGROS/21-DEZAGROS_SAT.xlsx",
       "message_id": 8020
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/340-DEZAGROS/22-DEZAGROS_SAT.csv",
+      "message_id": 8021
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/340-DEZAGROS/22-DEZAGROS_SAT.csv"
+  "in_flight": null
 }
