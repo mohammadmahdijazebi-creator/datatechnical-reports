@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/332-DESOBHAN/21-DESOBHAN_SAT.xlsx",
       "message_id": 7831
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/332-DESOBHAN/22-DESOBHAN_SAT.csv",
+      "message_id": 7832
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/332-DESOBHAN/22-DESOBHAN_SAT.csv"
+  "in_flight": null
 }
