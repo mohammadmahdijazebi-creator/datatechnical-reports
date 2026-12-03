@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/483-GarardadAtiZire/25-GarardadAtiZire_SAT_07_Equilibrium_history.csv",
       "message_id": 10562
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/483-GarardadAtiZire/26-GarardadAtiZire_SAT_07_Equilibrium_summary.json",
+      "message_id": 10563
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/483-GarardadAtiZire/26-GarardadAtiZire_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
