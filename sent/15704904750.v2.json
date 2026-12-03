@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/412-FASA/09-FASA_SAT_01_Chart.jpg",
       "message_id": 9106
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/412-FASA/10-FASA_SAT_02_Data.jpg",
+      "message_id": 9107
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/412-FASA/10-FASA_SAT_02_Data.jpg"
+  "in_flight": null
 }
