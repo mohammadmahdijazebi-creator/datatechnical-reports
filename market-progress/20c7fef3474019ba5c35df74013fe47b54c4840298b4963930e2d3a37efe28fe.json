@@ -1,5 +1,5 @@
 {
-  "next": 372,
+  "next": 375,
   "failed": [
     [
       "ABI_D.txt",
@@ -352,8 +352,13 @@
     [
       "EqualTotalSokukIFB_D.txt",
       "کندل روزانهٔ تکراری: 2023-04-17"
+    ],
+    [
+      "EstekrajeNaft_D.txt",
+      "کندل روزانهٔ تکراری: 2016-01-16"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15698995040"
 }
