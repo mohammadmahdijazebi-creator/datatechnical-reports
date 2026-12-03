@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/301-DEABID/22-DEABID_SAT.csv",
       "message_id": 7021
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/301-DEABID/23-DEABID_SAT_04_Combined_Time.txt",
+      "message_id": 7022
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/301-DEABID/23-DEABID_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
