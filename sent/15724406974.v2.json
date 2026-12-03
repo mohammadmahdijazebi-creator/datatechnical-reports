@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/490-GEKOWSAR/20-GEKOWSAR_Dashboard_Final.xlsx",
       "message_id": 10719
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/490-GEKOWSAR/21-GEKOWSAR_SAT.xlsx",
+      "message_id": 10720
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/490-GEKOWSAR/21-GEKOWSAR_SAT.xlsx"
+  "in_flight": null
 }
