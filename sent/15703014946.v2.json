@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/403-FARABOURSE/09-FARABOURSE_SAT_01_Chart.jpg",
       "message_id": 8890
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/403-FARABOURSE/10-FARABOURSE_SAT_02_Data.jpg",
+      "message_id": 8891
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/403-FARABOURSE/10-FARABOURSE_SAT_02_Data.jpg"
+  "in_flight": null
 }
