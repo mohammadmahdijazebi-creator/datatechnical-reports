@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/439-FENAVARD/21-FENAVARD_SAT.xlsx",
       "message_id": 9766
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/439-FENAVARD/22-FENAVARD_SAT.csv",
+      "message_id": 9767
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/439-FENAVARD/22-FENAVARD_SAT.csv"
+  "in_flight": null
 }
