@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/397-FANAFZAR/22-FANAFZAR_SAT.csv",
       "message_id": 8732
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/397-FANAFZAR/23-FANAFZAR_SAT_04_Combined_Time.txt",
+      "message_id": 8733
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/397-FANAFZAR/23-FANAFZAR_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
