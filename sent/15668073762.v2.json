@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/22-CITIP2N07_SAT.csv",
       "message_id": 5995
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/23-CITIP2N07_SAT_04_Combined_Time.txt",
+      "message_id": 5996
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/240-CITIP2N07/23-CITIP2N07_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
