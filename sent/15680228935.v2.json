@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/313-DEJABER/27-DEJABER_SAT_07_Equilibrium_zones.csv",
       "message_id": 7369
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/314-DEKAPSOL/01-DEKAPSOL_Dashboard.png",
+      "message_id": 7370
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/314-DEKAPSOL/01-DEKAPSOL_Dashboard.png"
+  "in_flight": null
 }
