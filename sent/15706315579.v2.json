@@ -2,6 +2,11 @@
   "artifact": "15706315579",
   "fingerprint": "a1bacf2f50bcb319fd95f1e51bb093fb80e6ac1bb5cc4d45b0235d90cfd616eb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/409-FARMAKIAN/01-FARMAKIAN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/409-FARMAKIAN/01-FARMAKIAN_Dashboard.png",
+      "message_id": 9017
+    }
+  ],
+  "in_flight": null
 }
