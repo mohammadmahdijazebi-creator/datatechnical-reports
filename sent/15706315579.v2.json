@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/410-FARMANI/17-FARMANI_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 9060
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/410-FARMANI/18-FARMANI_Integrated_Report.pdf",
+      "message_id": 9061
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/410-FARMANI/18-FARMANI_Integrated_Report.pdf"
+  "in_flight": null
 }
