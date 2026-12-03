@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/396-FAMA/08-28_Image_Atlas.png",
       "message_id": 8691
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/396-FAMA/09-FAMA_SAT_01_Chart.jpg",
+      "message_id": 8692
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/396-FAMA/09-FAMA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
