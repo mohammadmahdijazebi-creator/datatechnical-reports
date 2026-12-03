@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/24-DERAKHSHAN_SAT_06_CashData.csv",
       "message_id": 7618
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/25-DERAKHSHAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 7619
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/25-DERAKHSHAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
