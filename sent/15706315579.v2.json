@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/409-FARMAKIAN/26-FARMAKIAN_SAT_07_Equilibrium_summary.json",
       "message_id": 9042
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/409-FARMAKIAN/27-FARMAKIAN_SAT_07_Equilibrium_zones.csv",
+      "message_id": 9043
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/409-FARMAKIAN/27-FARMAKIAN_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
