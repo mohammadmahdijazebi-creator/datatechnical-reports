@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/336-DETOLID/21-DETOLID_SAT.xlsx",
       "message_id": 7912
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/336-DETOLID/22-DETOLID_SAT.csv",
+      "message_id": 7913
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/336-DETOLID/22-DETOLID_SAT.csv"
+  "in_flight": null
 }
