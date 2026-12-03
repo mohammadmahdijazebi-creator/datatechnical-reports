@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/427-FEKHAS/25-FEKHAS_SAT_07_Equilibrium_history.csv",
       "message_id": 9491
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/427-FEKHAS/26-FEKHAS_SAT_07_Equilibrium_summary.json",
+      "message_id": 9492
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/427-FEKHAS/26-FEKHAS_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
