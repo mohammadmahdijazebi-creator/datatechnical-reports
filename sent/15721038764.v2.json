@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/472-FOKA/22-FOKA_SAT.csv",
       "message_id": 10442
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/472-FOKA/23-FOKA_SAT_04_Combined_Time.txt",
+      "message_id": 10443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/472-FOKA/23-FOKA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
