@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/428-FEKHOZ/26-FEKHOZ_SAT_07_Equilibrium_summary.json",
       "message_id": 9519
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/428-FEKHOZ/27-FEKHOZ_SAT_07_Equilibrium_zones.csv",
+      "message_id": 9520
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/428-FEKHOZ/27-FEKHOZ_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
