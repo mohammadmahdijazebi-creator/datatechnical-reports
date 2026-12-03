@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/435-FEMORAD/13-FEMORAD_SAT_05_Neely_Channel.jpg",
       "message_id": 9677
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/435-FEMORAD/14-FEMORAD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 9678
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/435-FEMORAD/14-FEMORAD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
