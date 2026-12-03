@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/337-DETOZI/20-DETOZI_Dashboard_Final.xlsx",
       "message_id": 7938
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/337-DETOZI/21-DETOZI_SAT.xlsx",
+      "message_id": 7939
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/337-DETOZI/21-DETOZI_SAT.xlsx"
+  "in_flight": null
 }
