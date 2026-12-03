@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/502-GHARN/18-GHARN_Integrated_Report.pdf",
       "message_id": 11005
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/502-GHARN/19-GHARN_Integrated_Report.docx",
+      "message_id": 11006
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/502-GHARN/19-GHARN_Integrated_Report.docx"
+  "in_flight": null
 }
