@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/433-FEMAK/22-FEMAK_SAT.csv",
       "message_id": 9659
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/433-FEMAK/23-FEMAK_SAT_04_Combined_Time.txt",
+      "message_id": 9660
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/433-FEMAK/23-FEMAK_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
