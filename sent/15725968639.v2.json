@@ -2,6 +2,11 @@
   "artifact": "15725968639",
   "fingerprint": "c1124c159e062061d5900f01f3bbf0c7e148baebf6510a795fa014fc9f683497",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/493-GEPARS/01-GEPARS_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/493-GEPARS/01-GEPARS_Dashboard.png",
+      "message_id": 10790
+    }
+  ],
+  "in_flight": null
 }
