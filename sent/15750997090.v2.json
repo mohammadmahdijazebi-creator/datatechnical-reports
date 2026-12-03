@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/511-GHEDAM/22-GHEDAM_SAT.csv",
       "message_id": 11297
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/511-GHEDAM/23-GHEDAM_SAT_04_Combined_Time.txt",
+      "message_id": 11298
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/511-GHEDAM/23-GHEDAM_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
