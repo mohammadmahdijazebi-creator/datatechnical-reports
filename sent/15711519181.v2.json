@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/444-FEOLAY/14-FEOLAY_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 9876
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/444-FEOLAY/15-FEOLAY_SAT_07_Equilibrium.png",
+      "message_id": 9877
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/444-FEOLAY/15-FEOLAY_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
