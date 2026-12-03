@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/275-CoalMining/09-CoalMining_SAT_01_Chart.jpg",
       "message_id": 6576
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/10-CoalMining_SAT_02_Data.jpg",
+      "message_id": 6577
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/10-CoalMining_SAT_02_Data.jpg"
+  "in_flight": null
 }
