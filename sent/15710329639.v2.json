@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/432-FELOLEH/01-FELOLEH_Dashboard.png",
       "message_id": 9602
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/432-FELOLEH/02-00_Structure.png",
+      "message_id": 9603
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/432-FELOLEH/02-00_Structure.png"
+  "in_flight": null
 }
