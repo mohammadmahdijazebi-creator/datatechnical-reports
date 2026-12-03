@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/284-DanishKrone/23-DanishKrone_SAT_04_Combined_Time.txt",
       "message_id": 6725
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/284-DanishKrone/24-DanishKrone_SAT_06_CashData.csv",
+      "message_id": 6726
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/284-DanishKrone/24-DanishKrone_SAT_06_CashData.csv"
+  "in_flight": null
 }
