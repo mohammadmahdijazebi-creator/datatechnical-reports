@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/275-CoalMining/20-CoalMining_Dashboard_Final.xlsx",
       "message_id": 6587
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/21-CoalMining_SAT.xlsx",
+      "message_id": 6588
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/21-CoalMining_SAT.xlsx"
+  "in_flight": null
 }
