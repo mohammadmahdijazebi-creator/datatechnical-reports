@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/453-FEROY/24-FEROY_SAT_06_CashData.csv",
       "message_id": 10048
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/453-FEROY/25-FEROY_SAT_07_Equilibrium_history.csv",
+      "message_id": 10049
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/453-FEROY/25-FEROY_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
