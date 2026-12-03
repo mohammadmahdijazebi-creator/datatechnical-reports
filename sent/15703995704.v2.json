@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/397-FANAFZAR/21-FANAFZAR_SAT.xlsx",
       "message_id": 8731
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/397-FANAFZAR/22-FANAFZAR_SAT.csv",
+      "message_id": 8732
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/397-FANAFZAR/22-FANAFZAR_SAT.csv"
+  "in_flight": null
 }
