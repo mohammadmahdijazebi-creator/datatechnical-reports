@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/431-FELEZFARABI/21-FELEZFARABI_SAT.xlsx",
       "message_id": 9595
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/431-FELEZFARABI/22-FELEZFARABI_SAT.csv",
+      "message_id": 9596
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/431-FELEZFARABI/22-FELEZFARABI_SAT.csv"
+  "in_flight": null
 }
