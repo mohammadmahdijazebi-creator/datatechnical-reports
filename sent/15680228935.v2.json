@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/315-DEKIMI/24-DEKIMI_SAT_06_CashData.csv",
       "message_id": 7420
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/315-DEKIMI/25-DEKIMI_SAT_07_Equilibrium_history.csv",
+      "message_id": 7421
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/315-DEKIMI/25-DEKIMI_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
