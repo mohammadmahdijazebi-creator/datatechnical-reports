@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/496-GHALBER/24-GHALBER_SAT_06_CashData.csv",
       "message_id": 10867
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/496-GHALBER/25-GHALBER_SAT_07_Equilibrium_history.csv",
+      "message_id": 10868
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/496-GHALBER/25-GHALBER_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
