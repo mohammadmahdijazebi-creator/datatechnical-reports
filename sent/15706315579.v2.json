@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/411-FARS/14-FARS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 9084
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/411-FARS/15-FARS_SAT_07_Equilibrium.png",
+      "message_id": 9085
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/411-FARS/15-FARS_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
