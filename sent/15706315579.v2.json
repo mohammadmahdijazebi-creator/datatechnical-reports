@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/409-FARMAKIAN/24-FARMAKIAN_SAT_06_CashData.csv",
       "message_id": 9040
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/409-FARMAKIAN/25-FARMAKIAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 9041
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/409-FARMAKIAN/25-FARMAKIAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
