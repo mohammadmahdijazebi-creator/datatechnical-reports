@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/355-DORSA/04-02_Combined_Time_Confluence.png",
       "message_id": 8174
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/355-DORSA/05-03_Regression_Fibonacci.png",
+      "message_id": 8175
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/355-DORSA/05-03_Regression_Fibonacci.png"
+  "in_flight": null
 }
