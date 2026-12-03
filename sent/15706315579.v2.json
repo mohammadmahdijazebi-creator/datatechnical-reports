@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/410-FARMANI/12-FARMANI_SAT_04_Combined_Time.jpg",
       "message_id": 9055
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/410-FARMANI/13-FARMANI_SAT_05_Neely_Channel.jpg",
+      "message_id": 9056
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/410-FARMANI/13-FARMANI_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
