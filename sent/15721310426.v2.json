@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/468-FJAM/23-FJAM_SAT_04_Combined_Time.txt",
       "message_id": 10362
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/468-FJAM/24-FJAM_SAT_06_CashData.csv",
+      "message_id": 10363
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/468-FJAM/24-FJAM_SAT_06_CashData.csv"
+  "in_flight": null
 }
