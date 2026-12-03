@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/503-GHASEM/26-GHASEM_SAT_07_Equilibrium_summary.json",
       "message_id": 11040
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/503-GHASEM/27-GHASEM_SAT_07_Equilibrium_zones.csv",
+      "message_id": 11041
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/503-GHASEM/27-GHASEM_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
