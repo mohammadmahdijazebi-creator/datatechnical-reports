@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/451-FEROSIL/25-FEROSIL_SAT_07_Equilibrium_history.csv",
       "message_id": 9995
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/451-FEROSIL/26-FEROSIL_SAT_07_Equilibrium_summary.json",
+      "message_id": 9996
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/451-FEROSIL/26-FEROSIL_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
