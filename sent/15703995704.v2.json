@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/398-FANAR/09-FANAR_SAT_01_Chart.jpg",
       "message_id": 8746
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/398-FANAR/10-FANAR_SAT_02_Data.jpg",
+      "message_id": 8747
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/398-FANAR/10-FANAR_SAT_02_Data.jpg"
+  "in_flight": null
 }
