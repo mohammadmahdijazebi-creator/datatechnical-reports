@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/491-GENEGIN/27-GENEGIN_SAT_07_Equilibrium_zones.csv",
       "message_id": 10762
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/492-GeorgianLari/01-GeorgianLari_Dashboard.png",
+      "message_id": 10763
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/492-GeorgianLari/01-GeorgianLari_Dashboard.png"
+  "in_flight": null
 }
