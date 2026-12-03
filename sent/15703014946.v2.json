@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/404-FARAK/12-FARAK_SAT_04_Combined_Time.jpg",
       "message_id": 8920
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/404-FARAK/13-FARAK_SAT_05_Neely_Channel.jpg",
+      "message_id": 8921
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/404-FARAK/13-FARAK_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
