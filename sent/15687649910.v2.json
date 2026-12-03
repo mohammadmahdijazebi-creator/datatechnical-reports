@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/341-DEZAHRAVI/24-DEZAHRAVI_SAT_06_CashData.csv",
       "message_id": 8050
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/341-DEZAHRAVI/25-DEZAHRAVI_SAT_07_Equilibrium_history.csv",
+      "message_id": 8051
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/341-DEZAHRAVI/25-DEZAHRAVI_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
