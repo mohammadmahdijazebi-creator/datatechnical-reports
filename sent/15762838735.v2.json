@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/518-GHEGOL/20-GHEGOL_Dashboard_Final.xlsx",
       "message_id": 11502
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/518-GHEGOL/21-GHEGOL_SAT.xlsx",
+      "message_id": 11503
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/518-GHEGOL/21-GHEGOL_SAT.xlsx"
+  "in_flight": null
 }
