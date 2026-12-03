@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/425-FEJAHAN/24-FEJAHAN_SAT_06_CashData.csv",
       "message_id": 9436
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/425-FEJAHAN/25-FEJAHAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 9437
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/425-FEJAHAN/25-FEJAHAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
