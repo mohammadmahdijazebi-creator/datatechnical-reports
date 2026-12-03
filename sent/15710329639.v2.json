@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/432-FELOLEH/09-FELOLEH_SAT_01_Chart.jpg",
       "message_id": 9610
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/432-FELOLEH/10-FELOLEH_SAT_02_Data.jpg",
+      "message_id": 9611
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/432-FELOLEH/10-FELOLEH_SAT_02_Data.jpg"
+  "in_flight": null
 }
