@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/395-FALAT/19-FALAT_Integrated_Report.docx",
       "message_id": 8675
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/395-FALAT/20-FALAT_Dashboard_Final.xlsx",
+      "message_id": 8676
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/395-FALAT/20-FALAT_Dashboard_Final.xlsx"
+  "in_flight": null
 }
