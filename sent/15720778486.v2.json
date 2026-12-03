@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/469-FJOOSH/27-FJOOSH_SAT_07_Equilibrium_zones.csv",
       "message_id": 10393
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/470-FLAMI/01-FLAMI_Dashboard.png",
+      "message_id": 10394
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/470-FLAMI/01-FLAMI_Dashboard.png"
+  "in_flight": null
 }
