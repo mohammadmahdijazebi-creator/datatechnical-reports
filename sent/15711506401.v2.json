@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/435-FEMORAD/16-FEMORAD_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 9680
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/435-FEMORAD/17-FEMORAD_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 9681
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/435-FEMORAD/17-FEMORAD_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
