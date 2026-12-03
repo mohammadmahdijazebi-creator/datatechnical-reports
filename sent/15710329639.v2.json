@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/432-FELOLEH/26-FELOLEH_SAT_07_Equilibrium_summary.json",
       "message_id": 9627
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/432-FELOLEH/27-FELOLEH_SAT_07_Equilibrium_zones.csv",
+      "message_id": 9628
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/432-FELOLEH/27-FELOLEH_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
