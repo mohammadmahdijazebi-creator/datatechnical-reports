@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/03-01_Price_Confluence.png",
       "message_id": 7597
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/04-02_Combined_Time_Confluence.png",
+      "message_id": 7598
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
