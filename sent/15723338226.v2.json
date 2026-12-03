@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/488-GEDNA/27-GEDNA_SAT_07_Equilibrium_zones.csv",
       "message_id": 10672
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/489-GEKISH/01-GEKISH_Dashboard.png",
+      "message_id": 10673
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/489-GEKISH/01-GEKISH_Dashboard.png"
+  "in_flight": null
 }
