@@ -2,6 +2,11 @@
   "artifact": "15712916920",
   "fingerprint": "69231684c776c13884b45cb4ce6a8feca3162a472c31288ab17cb92a328763ae",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/437-FENAFT/01-FENAFT_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/437-FENAFT/01-FENAFT_Dashboard.png",
+      "message_id": 9692
+    }
+  ],
+  "in_flight": null
 }
