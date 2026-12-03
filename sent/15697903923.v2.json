@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/379-ETEKAE/26-ETEKAE_SAT_07_Equilibrium_summary.json",
       "message_id": 8493
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/379-ETEKAE/27-ETEKAE_SAT_07_Equilibrium_zones.csv",
+      "message_id": 8494
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/379-ETEKAE/27-ETEKAE_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
