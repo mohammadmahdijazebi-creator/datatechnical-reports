@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/301-DEABID/14-DEABID_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 7013
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/301-DEABID/15-DEABID_SAT_07_Equilibrium.png",
+      "message_id": 7014
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/301-DEABID/15-DEABID_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
