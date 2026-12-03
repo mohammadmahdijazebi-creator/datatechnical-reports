@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/421-FEGHADIR/09-FEGHADIR_SAT_01_Chart.jpg",
       "message_id": 9304
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/421-FEGHADIR/10-FEGHADIR_SAT_02_Data.jpg",
+      "message_id": 9305
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/421-FEGHADIR/10-FEGHADIR_SAT_02_Data.jpg"
+  "in_flight": null
 }
