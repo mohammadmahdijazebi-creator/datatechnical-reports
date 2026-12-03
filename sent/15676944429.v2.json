@@ -230,7 +230,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/303-DEALBOR/03-01_Price_Confluence.png",
       "message_id": 7056
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/303-DEALBOR/04-02_Combined_Time_Confluence.png",
+      "message_id": 7057
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/303-DEALBOR/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
