@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/291-DAROO/24-DAROO_SAT_06_CashData.csv",
       "message_id": 6861
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/291-DAROO/25-DAROO_SAT_07_Equilibrium_history.csv",
+      "message_id": 6862
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/291-DAROO/25-DAROO_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
