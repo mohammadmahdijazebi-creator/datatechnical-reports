@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/307-DEDANA/21-DEDANA_SAT.xlsx",
       "message_id": 7182
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/307-DEDANA/22-DEDANA_SAT.csv",
+      "message_id": 7183
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/307-DEDANA/22-DEDANA_SAT.csv"
+  "in_flight": null
 }
