@@ -154,7 +154,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/398-FANAR/11-FANAR_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 8748
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/398-FANAR/12-FANAR_SAT_04_Combined_Time.jpg",
+      "message_id": 8749
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/398-FANAR/12-FANAR_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
