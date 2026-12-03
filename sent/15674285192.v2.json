@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/268-CITIP2N37/24-CITIP2N37_SAT_06_CashData.csv",
       "message_id": 6483
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/268-CITIP2N37/25-CITIP2N37_SAT_07_Equilibrium_history.csv",
+      "message_id": 6484
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/268-CITIP2N37/25-CITIP2N37_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
