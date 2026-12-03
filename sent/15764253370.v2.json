@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/09-GHEKOROSH_SAT_01_Chart.jpg",
       "message_id": 11608
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/10-GHEKOROSH_SAT_02_Data.jpg",
+      "message_id": 11609
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/522-GHEKOROSH/10-GHEKOROSH_SAT_02_Data.jpg"
+  "in_flight": null
 }
