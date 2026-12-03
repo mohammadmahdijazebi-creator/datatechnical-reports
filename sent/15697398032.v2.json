@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/366-ENTEKHAB/26-ENTEKHAB_SAT_07_Equilibrium_summary.json",
       "message_id": 8358
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/366-ENTEKHAB/27-ENTEKHAB_SAT_07_Equilibrium_zones.csv",
+      "message_id": 8359
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/366-ENTEKHAB/27-ENTEKHAB_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
