@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/514-GHEDIS/09-GHEDIS_SAT_01_Chart.jpg",
       "message_id": 11374
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/514-GHEDIS/10-GHEDIS_SAT_02_Data.jpg",
+      "message_id": 11375
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/514-GHEDIS/10-GHEDIS_SAT_02_Data.jpg"
+  "in_flight": null
 }
