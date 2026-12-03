@@ -266,7 +266,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/12-GHEKOROSH_SAT_04_Combined_Time.jpg",
       "message_id": 11611
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/13-GHEKOROSH_SAT_05_Neely_Channel.jpg",
+      "message_id": 11612
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/522-GHEKOROSH/13-GHEKOROSH_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
