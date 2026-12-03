@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/359-EKALA/24-EKALA_SAT_06_CashData.csv",
       "message_id": 8275
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/359-EKALA/25-EKALA_SAT_07_Equilibrium_history.csv",
+      "message_id": 8276
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/359-EKALA/25-EKALA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
