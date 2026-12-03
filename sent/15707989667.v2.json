@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/03-01_Price_Confluence.png",
       "message_id": 9325
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/04-02_Combined_Time_Confluence.png",
+      "message_id": 9326
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/422-FEGOSTAR/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
