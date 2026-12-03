@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/448-FEROD/09-FEROD_SAT_01_Chart.jpg",
       "message_id": 9925
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/448-FEROD/10-FEROD_SAT_02_Data.jpg",
+      "message_id": 9926
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/448-FEROD/10-FEROD_SAT_02_Data.jpg"
+  "in_flight": null
 }
