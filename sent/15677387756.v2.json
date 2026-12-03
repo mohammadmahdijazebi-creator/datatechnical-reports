@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/296-DATAM/20-DATAM_Dashboard_Final.xlsx",
       "message_id": 6911
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/296-DATAM/21-DATAM_SAT.xlsx",
+      "message_id": 6912
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/296-DATAM/21-DATAM_SAT.xlsx"
+  "in_flight": null
 }
