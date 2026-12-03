@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/392-FAJR/17-FAJR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 8646
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/392-FAJR/18-FAJR_Integrated_Report.pdf",
+      "message_id": 8647
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/392-FAJR/18-FAJR_Integrated_Report.pdf"
+  "in_flight": null
 }
