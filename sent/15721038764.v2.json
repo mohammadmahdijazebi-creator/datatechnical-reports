@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/472-FOKA/19-FOKA_Integrated_Report.docx",
       "message_id": 10439
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/472-FOKA/20-FOKA_Dashboard_Final.xlsx",
+      "message_id": 10440
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/472-FOKA/20-FOKA_Dashboard_Final.xlsx"
+  "in_flight": null
 }
