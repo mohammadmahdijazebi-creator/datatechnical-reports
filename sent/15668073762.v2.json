@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/239-CITIP2N06/03-01_Price_Confluence.png",
       "message_id": 5949
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/239-CITIP2N06/04-02_Combined_Time_Confluence.png",
+      "message_id": 5950
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/239-CITIP2N06/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
