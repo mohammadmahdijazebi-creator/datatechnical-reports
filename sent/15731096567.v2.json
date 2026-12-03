@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/502-GHARN/09-GHARN_SAT_01_Chart.jpg",
       "message_id": 10996
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/502-GHARN/10-GHARN_SAT_02_Data.jpg",
+      "message_id": 10997
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/502-GHARN/10-GHARN_SAT_02_Data.jpg"
+  "in_flight": null
 }
