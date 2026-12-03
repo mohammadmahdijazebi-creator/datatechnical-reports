@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/379-ETEKAE/13-ETEKAE_SAT_05_Neely_Channel.jpg",
       "message_id": 8480
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/379-ETEKAE/14-ETEKAE_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 8481
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/379-ETEKAE/14-ETEKAE_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
