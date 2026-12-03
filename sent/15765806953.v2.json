@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/523-GHELOREST/25-GHELOREST_SAT_07_Equilibrium_history.csv",
       "message_id": 11651
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/523-GHELOREST/26-GHELOREST_SAT_07_Equilibrium_summary.json",
+      "message_id": 11652
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/523-GHELOREST/26-GHELOREST_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
