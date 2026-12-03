@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/09-FARAALGORITHM_SAT_01_Chart.jpg",
       "message_id": 8854
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/10-FARAALGORITHM_SAT_02_Data.jpg",
+      "message_id": 8855
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/10-FARAALGORITHM_SAT_02_Data.jpg"
+  "in_flight": null
 }
