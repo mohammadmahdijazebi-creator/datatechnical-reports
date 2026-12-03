@@ -290,7 +290,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/510-GHECHIN/18-GHECHIN_Integrated_Report.pdf",
       "message_id": 11266
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/510-GHECHIN/19-GHECHIN_Integrated_Report.docx",
+      "message_id": 11267
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/510-GHECHIN/19-GHECHIN_Integrated_Report.docx"
+  "in_flight": null
 }
