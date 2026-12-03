@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/529-GHENAB/23-GHENAB_SAT_04_Combined_Time.txt",
       "message_id": 11820
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/529-GHENAB/24-GHENAB_SAT_06_CashData.csv",
+      "message_id": 11821
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/529-GHENAB/24-GHENAB_SAT_06_CashData.csv"
+  "in_flight": null
 }
