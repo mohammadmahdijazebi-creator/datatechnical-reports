@@ -166,7 +166,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/512-GHEDANE/14-GHEDANE_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 11316
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/512-GHEDANE/15-GHEDANE_SAT_07_Equilibrium.png",
+      "message_id": 11317
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/512-GHEDANE/15-GHEDANE_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
