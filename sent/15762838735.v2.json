@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/518-GHEGOL/12-GHEGOL_SAT_04_Combined_Time.jpg",
       "message_id": 11494
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/518-GHEGOL/13-GHEGOL_SAT_05_Neely_Channel.jpg",
+      "message_id": 11495
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/518-GHEGOL/13-GHEGOL_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
