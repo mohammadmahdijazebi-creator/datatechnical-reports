@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/367-EntesharVaChap/21-EntesharVaChap_SAT.xlsx",
       "message_id": 8380
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/367-EntesharVaChap/22-EntesharVaChap_SAT.csv",
+      "message_id": 8381
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/367-EntesharVaChap/22-EntesharVaChap_SAT.csv"
+  "in_flight": null
 }
