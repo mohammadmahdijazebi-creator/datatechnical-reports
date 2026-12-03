@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/421-FEGHADIR/13-FEGHADIR_SAT_05_Neely_Channel.jpg",
       "message_id": 9308
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/421-FEGHADIR/14-FEGHADIR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 9309
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/421-FEGHADIR/14-FEGHADIR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
