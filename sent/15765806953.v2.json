@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/524-GHEMAHRA/21-GHEMAHRA_SAT.xlsx",
       "message_id": 11674
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/524-GHEMAHRA/22-GHEMAHRA_SAT.csv",
+      "message_id": 11675
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/524-GHEMAHRA/22-GHEMAHRA_SAT.csv"
+  "in_flight": null
 }
