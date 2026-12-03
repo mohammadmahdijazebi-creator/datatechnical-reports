@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/342-DIAR/22-DIAR_SAT.csv",
       "message_id": 8075
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/342-DIAR/23-DIAR_SAT_04_Combined_Time.txt",
+      "message_id": 8076
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/342-DIAR/23-DIAR_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
