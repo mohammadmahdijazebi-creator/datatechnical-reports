@@ -150,7 +150,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/486-GazaeeBejozGhand/10-GazaeeBejozGhand_SAT_02_Data.jpg",
       "message_id": 10601
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/486-GazaeeBejozGhand/11-GazaeeBejozGhand_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 10602
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/486-GazaeeBejozGhand/11-GazaeeBejozGhand_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
