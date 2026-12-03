@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/283-DANIK/22-DANIK_SAT.csv",
       "message_id": 6697
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/283-DANIK/23-DANIK_SAT_04_Combined_Time.txt",
+      "message_id": 6698
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/283-DANIK/23-DANIK_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
