@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/17-DEOSVEH_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 7530
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/18-DEOSVEH_Integrated_Report.pdf",
+      "message_id": 7531
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/320-DEOSVEH/18-DEOSVEH_Integrated_Report.pdf"
+  "in_flight": null
 }
