@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/24-FaravardehayeNafti_SAT_06_CashData.csv",
       "message_id": 8959
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/25-FaravardehayeNafti_SAT_07_Equilibrium_history.csv",
+      "message_id": 8960
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/25-FaravardehayeNafti_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
