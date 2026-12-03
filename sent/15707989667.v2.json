@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/09-FEGOSTAR_SAT_01_Chart.jpg",
       "message_id": 9331
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/422-FEGOSTAR/10-FEGOSTAR_SAT_02_Data.jpg",
+      "message_id": 9332
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/422-FEGOSTAR/10-FEGOSTAR_SAT_02_Data.jpg"
+  "in_flight": null
 }
