@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/488-GEDNA/26-GEDNA_SAT_07_Equilibrium_summary.json",
       "message_id": 10671
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/488-GEDNA/27-GEDNA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 10672
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/488-GEDNA/27-GEDNA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
