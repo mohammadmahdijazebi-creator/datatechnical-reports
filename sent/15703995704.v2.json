@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/399-FANAVA/22-FANAVA_SAT.csv",
       "message_id": 8786
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/399-FANAVA/23-FANAVA_SAT_04_Combined_Time.txt",
+      "message_id": 8787
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/399-FANAVA/23-FANAVA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
