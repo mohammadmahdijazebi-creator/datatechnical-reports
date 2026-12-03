@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/264-CITIP2N33/01-CITIP2N33_Dashboard.png",
       "message_id": 6379
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/264-CITIP2N33/02-00_Structure.png",
+      "message_id": 6380
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/264-CITIP2N33/02-00_Structure.png"
+  "in_flight": null
 }
