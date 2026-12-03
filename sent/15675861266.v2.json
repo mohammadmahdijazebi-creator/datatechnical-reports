@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/278-DAFINEH/21-DAFINEH_SAT.xlsx",
       "message_id": 6615
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/278-DAFINEH/22-DAFINEH_SAT.csv",
+      "message_id": 6616
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/278-DAFINEH/22-DAFINEH_SAT.csv"
+  "in_flight": null
 }
