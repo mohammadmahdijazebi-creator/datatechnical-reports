@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/451-FEROSIL/27-FEROSIL_SAT_07_Equilibrium_zones.csv",
       "message_id": 9997
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/452-FEROS/01-FEROS_Dashboard.png",
+      "message_id": 9998
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/452-FEROS/01-FEROS_Dashboard.png"
+  "in_flight": null
 }
