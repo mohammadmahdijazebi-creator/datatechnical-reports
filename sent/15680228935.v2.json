@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/314-DEKAPSOL/22-DEKAPSOL_SAT.csv",
       "message_id": 7391
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/314-DEKAPSOL/23-DEKAPSOL_SAT_04_Combined_Time.txt",
+      "message_id": 7392
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/314-DEKAPSOL/23-DEKAPSOL_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
