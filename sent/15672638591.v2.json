@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/266-CITIP2N35/17-CITIP2N35_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 6449
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/266-CITIP2N35/18-CITIP2N35_Integrated_Report.pdf",
+      "message_id": 6450
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/266-CITIP2N35/18-CITIP2N35_Integrated_Report.pdf"
+  "in_flight": null
 }
