@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/449-FEROJH/07-27_Log_Waves.png",
       "message_id": 9950
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/449-FEROJH/08-28_Image_Atlas.png",
+      "message_id": 9951
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/449-FEROJH/08-28_Image_Atlas.png"
+  "in_flight": null
 }
