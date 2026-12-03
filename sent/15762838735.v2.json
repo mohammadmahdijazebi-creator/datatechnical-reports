@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/519-GHEGORJI/24-GHEGORJI_SAT_06_CashData.csv",
       "message_id": 11533
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/519-GHEGORJI/25-GHEGORJI_SAT_07_Equilibrium_history.csv",
+      "message_id": 11534
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/519-GHEGORJI/25-GHEGORJI_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
