@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/302-DEABOR/21-DEABOR_SAT.xlsx",
       "message_id": 7047
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/302-DEABOR/22-DEABOR_SAT.csv",
+      "message_id": 7048
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/302-DEABOR/22-DEABOR_SAT.csv"
+  "in_flight": null
 }
