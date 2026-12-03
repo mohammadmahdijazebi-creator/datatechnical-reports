@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/505-GHEAZAR/27-GHEAZAR_SAT_07_Equilibrium_zones.csv",
       "message_id": 11140
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/506-GHEBAHAR/01-GHEBAHAR_Dashboard.png",
+      "message_id": 11141
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/506-GHEBAHAR/01-GHEBAHAR_Dashboard.png"
+  "in_flight": null
 }
