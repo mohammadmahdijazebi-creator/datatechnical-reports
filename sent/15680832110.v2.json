@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/310-DEGHAZI/17-DEGHAZI_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 7260
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/310-DEGHAZI/18-DEGHAZI_Integrated_Report.pdf",
+      "message_id": 7261
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/310-DEGHAZI/18-DEGHAZI_Integrated_Report.pdf"
+  "in_flight": null
 }
