@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/377-ETEBARSAHAM/21-ETEBARSAHAM_SAT.xlsx",
       "message_id": 8461
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/377-ETEBARSAHAM/22-ETEBARSAHAM_SAT.csv",
+      "message_id": 8462
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/377-ETEBARSAHAM/22-ETEBARSAHAM_SAT.csv"
+  "in_flight": null
 }
