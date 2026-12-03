@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/524-GHEMAHRA/16-GHEMAHRA_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 11669
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/524-GHEMAHRA/17-GHEMAHRA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 11670
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/524-GHEMAHRA/17-GHEMAHRA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
