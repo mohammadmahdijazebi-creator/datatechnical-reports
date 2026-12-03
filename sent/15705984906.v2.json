@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/420-FEBAHONAR/24-FEBAHONAR_SAT_06_CashData.csv",
       "message_id": 9292
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/420-FEBAHONAR/25-FEBAHONAR_SAT_07_Equilibrium_history.csv",
+      "message_id": 9293
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/420-FEBAHONAR/25-FEBAHONAR_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
