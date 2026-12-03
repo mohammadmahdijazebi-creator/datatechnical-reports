@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/23-FESABZEVAR_SAT_04_Combined_Time.txt",
       "message_id": 10110
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/24-FESABZEVAR_SAT_06_CashData.csv",
+      "message_id": 10111
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/455-FESABZEVAR/24-FESABZEVAR_SAT_06_CashData.csv"
+  "in_flight": null
 }
