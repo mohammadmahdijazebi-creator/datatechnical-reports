@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/286-DARAYEKOM/20-DARAYEKOM_Dashboard_Final.xlsx",
       "message_id": 6749
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/286-DARAYEKOM/21-DARAYEKOM_SAT.xlsx",
+      "message_id": 6750
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/286-DARAYEKOM/21-DARAYEKOM_SAT.xlsx"
+  "in_flight": null
 }
