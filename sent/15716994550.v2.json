@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/464-FEZAR/03-01_Price_Confluence.png",
       "message_id": 10252
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/464-FEZAR/04-02_Combined_Time_Confluence.png",
+      "message_id": 10253
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/464-FEZAR/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
