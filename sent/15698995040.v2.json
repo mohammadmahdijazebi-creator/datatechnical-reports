@@ -2,6 +2,11 @@
   "artifact": "15698995040",
   "fingerprint": "49a85cd182cc8c451166207d677521e0f0609e4c872b29eefe88f90880f2de08",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/373-ESTARZ/01-ESTARZ_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/373-ESTARZ/01-ESTARZ_Dashboard.png",
+      "message_id": 8387
+    }
+  ],
+  "in_flight": null
 }
