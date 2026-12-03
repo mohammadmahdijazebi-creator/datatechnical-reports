@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/09-FaravardehayeNafti_SAT_01_Chart.jpg",
       "message_id": 8944
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/10-FaravardehayeNafti_SAT_02_Data.jpg",
+      "message_id": 8945
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/10-FaravardehayeNafti_SAT_02_Data.jpg"
+  "in_flight": null
 }
