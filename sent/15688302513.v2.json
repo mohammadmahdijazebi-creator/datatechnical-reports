@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/337-DETOZI/26-DETOZI_SAT_07_Equilibrium_summary.json",
       "message_id": 7944
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/337-DETOZI/27-DETOZI_SAT_07_Equilibrium_zones.csv",
+      "message_id": 7945
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/337-DETOZI/27-DETOZI_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
