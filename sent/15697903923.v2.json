@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/379-ETEKAE/21-ETEKAE_SAT.xlsx",
       "message_id": 8488
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/379-ETEKAE/22-ETEKAE_SAT.csv",
+      "message_id": 8489
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/379-ETEKAE/22-ETEKAE_SAT.csv"
+  "in_flight": null
 }
