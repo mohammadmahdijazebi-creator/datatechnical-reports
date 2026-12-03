@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/428-FEKHOZ/09-FEKHOZ_SAT_01_Chart.jpg",
       "message_id": 9502
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/428-FEKHOZ/10-FEKHOZ_SAT_02_Data.jpg",
+      "message_id": 9503
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/428-FEKHOZ/10-FEKHOZ_SAT_02_Data.jpg"
+  "in_flight": null
 }
