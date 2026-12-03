@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/284-DanishKrone/24-DanishKrone_SAT_06_CashData.csv",
       "message_id": 6726
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/284-DanishKrone/25-DanishKrone_SAT_07_Equilibrium_history.csv",
+      "message_id": 6727
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/284-DanishKrone/25-DanishKrone_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
