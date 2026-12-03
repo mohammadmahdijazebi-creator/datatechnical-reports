@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/472-FOKA/09-FOKA_SAT_01_Chart.jpg",
       "message_id": 10429
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/472-FOKA/10-FOKA_SAT_02_Data.jpg",
+      "message_id": 10430
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/472-FOKA/10-FOKA_SAT_02_Data.jpg"
+  "in_flight": null
 }
