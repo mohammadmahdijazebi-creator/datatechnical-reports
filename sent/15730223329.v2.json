@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/505-GHEAZAR/24-GHEAZAR_SAT_06_CashData.csv",
       "message_id": 11137
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/505-GHEAZAR/25-GHEAZAR_SAT_07_Equilibrium_history.csv",
+      "message_id": 11138
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/505-GHEAZAR/25-GHEAZAR_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
