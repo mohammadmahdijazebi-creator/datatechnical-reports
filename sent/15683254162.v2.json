@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/317-DELER/09-DELER_SAT_01_Chart.jpg",
       "message_id": 7468
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/317-DELER/10-DELER_SAT_02_Data.jpg",
+      "message_id": 7469
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/317-DELER/10-DELER_SAT_02_Data.jpg"
+  "in_flight": null
 }
