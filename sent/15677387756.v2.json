@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/296-DATAM/24-DATAM_SAT_06_CashData.csv",
       "message_id": 6915
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/296-DATAM/25-DATAM_SAT_07_Equilibrium_history.csv",
+      "message_id": 6916
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/296-DATAM/25-DATAM_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
