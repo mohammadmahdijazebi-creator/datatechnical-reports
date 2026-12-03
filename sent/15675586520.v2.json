@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/274-CITITP2N29/27-CITITP2N29_SAT_07_Equilibrium_zones.csv",
       "message_id": 6567
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/01-CoalMining_Dashboard.png",
+      "message_id": 6568
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/01-CoalMining_Dashboard.png"
+  "in_flight": null
 }
