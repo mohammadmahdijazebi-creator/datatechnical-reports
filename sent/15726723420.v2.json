@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/496-GHALBER/21-GHALBER_SAT.xlsx",
       "message_id": 10864
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/496-GHALBER/22-GHALBER_SAT.csv",
+      "message_id": 10865
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/496-GHALBER/22-GHALBER_SAT.csv"
+  "in_flight": null
 }
