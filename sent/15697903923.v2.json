@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/20-EtelaatVaErtebatat_Dashboard_Final.xlsx",
       "message_id": 8541
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/21-EtelaatVaErtebatat_SAT.xlsx",
+      "message_id": 8542
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/21-EtelaatVaErtebatat_SAT.xlsx"
+  "in_flight": null
 }
