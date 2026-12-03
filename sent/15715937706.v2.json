@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/461-FETOLOU/09-FETOLOU_SAT_01_Chart.jpg",
       "message_id": 10204
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/461-FETOLOU/10-FETOLOU_SAT_02_Data.jpg",
+      "message_id": 10205
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/461-FETOLOU/10-FETOLOU_SAT_02_Data.jpg"
+  "in_flight": null
 }
