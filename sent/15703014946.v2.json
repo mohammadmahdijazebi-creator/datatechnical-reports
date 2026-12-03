@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/404-FARAK/26-FARAK_SAT_07_Equilibrium_summary.json",
       "message_id": 8934
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/404-FARAK/27-FARAK_SAT_07_Equilibrium_zones.csv",
+      "message_id": 8935
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/404-FARAK/27-FARAK_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
