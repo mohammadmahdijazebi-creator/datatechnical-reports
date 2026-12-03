@@ -2,6 +2,11 @@
   "artifact": "15677387756",
   "fingerprint": "65877b8ee0db3b80a8cf4cb72263157be0c7a424b4ad7b2490ac721f7023e64d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/296-DATAM/01-DATAM_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/296-DATAM/01-DATAM_Dashboard.png",
+      "message_id": 6892
+    }
+  ],
+  "in_flight": null
 }
