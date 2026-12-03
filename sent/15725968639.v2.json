@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/493-GEPARS/18-GEPARS_Integrated_Report.pdf",
       "message_id": 10807
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/493-GEPARS/19-GEPARS_Integrated_Report.docx",
+      "message_id": 10808
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/493-GEPARS/19-GEPARS_Integrated_Report.docx"
+  "in_flight": null
 }
