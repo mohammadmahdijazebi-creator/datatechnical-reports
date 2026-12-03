@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/299-DAVE/13-DAVE_SAT_05_Neely_Channel.jpg",
       "message_id": 6958
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/299-DAVE/14-DAVE_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 6959
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/299-DAVE/14-DAVE_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
