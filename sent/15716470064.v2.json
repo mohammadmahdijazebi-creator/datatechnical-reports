@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/454-FESABA/09-FESABA_SAT_01_Chart.jpg",
       "message_id": 10060
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/454-FESABA/10-FESABA_SAT_02_Data.jpg",
+      "message_id": 10061
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/454-FESABA/10-FESABA_SAT_02_Data.jpg"
+  "in_flight": null
 }
