@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/357-EBTEKAR/26-EBTEKAR_SAT_07_Equilibrium_summary.json",
       "message_id": 8223
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/357-EBTEKAR/27-EBTEKAR_SAT_07_Equilibrium_zones.csv",
+      "message_id": 8224
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/357-EBTEKAR/27-EBTEKAR_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
