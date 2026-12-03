@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/374-ESTEGHLAL/21-ESTEGHLAL_SAT.xlsx",
       "message_id": 8434
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/374-ESTEGHLAL/22-ESTEGHLAL_SAT.csv",
+      "message_id": 8435
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/374-ESTEGHLAL/22-ESTEGHLAL_SAT.csv"
+  "in_flight": null
 }
