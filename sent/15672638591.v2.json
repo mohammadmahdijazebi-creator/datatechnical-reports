@@ -150,7 +150,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/266-CITIP2N35/10-CITIP2N35_SAT_02_Data.jpg",
       "message_id": 6442
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/266-CITIP2N35/11-CITIP2N35_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 6443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/266-CITIP2N35/11-CITIP2N35_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
