@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/518-GHEGOL/25-GHEGOL_SAT_07_Equilibrium_history.csv",
       "message_id": 11507
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/518-GHEGOL/26-GHEGOL_SAT_07_Equilibrium_summary.json",
+      "message_id": 11508
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/518-GHEGOL/26-GHEGOL_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
