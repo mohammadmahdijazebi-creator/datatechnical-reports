@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/489-GEKISH/20-GEKISH_Dashboard_Final.xlsx",
       "message_id": 10692
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/489-GEKISH/21-GEKISH_SAT.xlsx",
+      "message_id": 10693
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/489-GEKISH/21-GEKISH_SAT.xlsx"
+  "in_flight": null
 }
