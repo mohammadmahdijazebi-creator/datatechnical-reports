@@ -182,7 +182,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/374-ESTEGHLAL/18-ESTEGHLAL_Integrated_Report.pdf",
       "message_id": 8431
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/374-ESTEGHLAL/19-ESTEGHLAL_Integrated_Report.docx",
+      "message_id": 8432
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/374-ESTEGHLAL/19-ESTEGHLAL_Integrated_Report.docx"
+  "in_flight": null
 }
