@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/312-DEHDASHT/09-DEHDASHT_SAT_01_Chart.jpg",
       "message_id": 7306
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/312-DEHDASHT/10-DEHDASHT_SAT_02_Data.jpg",
+      "message_id": 7307
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/312-DEHDASHT/10-DEHDASHT_SAT_02_Data.jpg"
+  "in_flight": null
 }
