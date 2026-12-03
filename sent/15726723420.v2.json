@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/496-GHALBER/27-GHALBER_SAT_07_Equilibrium_zones.csv",
       "message_id": 10870
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/497-GhandVaShekar/01-GhandVaShekar_Dashboard.png",
+      "message_id": 10871
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/497-GhandVaShekar/01-GhandVaShekar_Dashboard.png"
+  "in_flight": null
 }
