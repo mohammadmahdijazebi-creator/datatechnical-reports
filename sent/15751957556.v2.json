@@ -2,6 +2,11 @@
   "artifact": "15751957556",
   "fingerprint": "2fdf13a7381f998b071e22219974653cf8f01e7bd413787d437b82e73029c590",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/514-GHEDIS/01-GHEDIS_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/514-GHEDIS/01-GHEDIS_Dashboard.png",
+      "message_id": 11366
+    }
+  ],
+  "in_flight": null
 }
