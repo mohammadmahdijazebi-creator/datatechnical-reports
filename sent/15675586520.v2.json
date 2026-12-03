@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/275-CoalMining/13-CoalMining_SAT_05_Neely_Channel.jpg",
       "message_id": 6580
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/14-CoalMining_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 6581
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/14-CoalMining_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
