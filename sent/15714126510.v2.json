@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/449-FEROJH/09-FEROJH_SAT_01_Chart.jpg",
       "message_id": 9952
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/449-FEROJH/10-FEROJH_SAT_02_Data.jpg",
+      "message_id": 9953
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/449-FEROJH/10-FEROJH_SAT_02_Data.jpg"
+  "in_flight": null
 }
