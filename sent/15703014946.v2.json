@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/26-FaravardehayeNafti_SAT_07_Equilibrium_summary.json",
       "message_id": 8961
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/27-FaravardehayeNafti_SAT_07_Equilibrium_zones.csv",
+      "message_id": 8962
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/405-FaravardehayeNafti/27-FaravardehayeNafti_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
