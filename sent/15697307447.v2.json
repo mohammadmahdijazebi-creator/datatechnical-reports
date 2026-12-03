@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/362-EMERALD/09-EMERALD_SAT_01_Chart.jpg",
       "message_id": 8287
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/362-EMERALD/10-EMERALD_SAT_02_Data.jpg",
+      "message_id": 8288
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/362-EMERALD/10-EMERALD_SAT_02_Data.jpg"
+  "in_flight": null
 }
