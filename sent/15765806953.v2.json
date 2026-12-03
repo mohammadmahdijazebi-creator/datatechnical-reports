@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/524-GHEMAHRA/17-GHEMAHRA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 11670
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/524-GHEMAHRA/18-GHEMAHRA_Integrated_Report.pdf",
+      "message_id": 11671
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/524-GHEMAHRA/18-GHEMAHRA_Integrated_Report.pdf"
+  "in_flight": null
 }
