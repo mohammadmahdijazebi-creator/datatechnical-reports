@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/442-FEOLAD/26-FEOLAD_SAT_07_Equilibrium_summary.json",
       "message_id": 9825
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/442-FEOLAD/27-FEOLAD_SAT_07_Equilibrium_zones.csv",
+      "message_id": 9826
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/442-FEOLAD/27-FEOLAD_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
