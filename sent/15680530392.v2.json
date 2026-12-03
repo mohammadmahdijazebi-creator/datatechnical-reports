@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/304-DEAMIN/16-DEAMIN_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 7096
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/304-DEAMIN/17-DEAMIN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 7097
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/304-DEAMIN/17-DEAMIN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
