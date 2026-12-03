@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/520-GHEHEKMAT/12-GHEHEKMAT_SAT_04_Combined_Time.jpg",
       "message_id": 11557
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/520-GHEHEKMAT/13-GHEHEKMAT_SAT_05_Neely_Channel.jpg",
+      "message_id": 11558
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/520-GHEHEKMAT/13-GHEHEKMAT_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
