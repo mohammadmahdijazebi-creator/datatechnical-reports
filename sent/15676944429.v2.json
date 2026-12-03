@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/301-DEABID/27-DEABID_SAT_07_Equilibrium_zones.csv",
       "message_id": 7026
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/302-DEABOR/01-DEABOR_Dashboard.png",
+      "message_id": 7027
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/302-DEABOR/01-DEABOR_Dashboard.png"
+  "in_flight": null
 }
