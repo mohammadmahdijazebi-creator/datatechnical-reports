@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/525-GHEMARG/21-GHEMARG_SAT.xlsx",
       "message_id": 11701
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/525-GHEMARG/22-GHEMARG_SAT.csv",
+      "message_id": 11702
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/525-GHEMARG/22-GHEMARG_SAT.csv"
+  "in_flight": null
 }
