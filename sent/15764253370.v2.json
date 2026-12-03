@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/521-GHEJAM/21-GHEJAM_SAT.xlsx",
       "message_id": 11593
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/521-GHEJAM/22-GHEJAM_SAT.csv",
+      "message_id": 11594
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/521-GHEJAM/22-GHEJAM_SAT.csv"
+  "in_flight": null
 }
