@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/21-EtelaatVaErtebatat_SAT.xlsx",
       "message_id": 8542
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/22-EtelaatVaErtebatat_SAT.csv",
+      "message_id": 8543
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/381-EtelaatVaErtebatat/22-EtelaatVaErtebatat_SAT.csv"
+  "in_flight": null
 }
