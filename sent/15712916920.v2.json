@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/437-FENAFT/10-FENAFT_SAT_02_Data.jpg",
       "message_id": 9701
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/437-FENAFT/11-FENAFT_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 9702
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/437-FENAFT/11-FENAFT_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
