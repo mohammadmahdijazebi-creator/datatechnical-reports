@@ -266,7 +266,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/399-FANAVA/12-FANAVA_SAT_04_Combined_Time.jpg",
       "message_id": 8776
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/399-FANAVA/13-FANAVA_SAT_05_Neely_Channel.jpg",
+      "message_id": 8777
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/399-FANAVA/13-FANAVA_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
