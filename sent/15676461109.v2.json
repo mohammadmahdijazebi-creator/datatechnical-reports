@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/290-DARONO/26-DARONO_SAT_07_Equilibrium_summary.json",
       "message_id": 6836
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/290-DARONO/27-DARONO_SAT_07_Equilibrium_zones.csv",
+      "message_id": 6837
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/290-DARONO/27-DARONO_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
