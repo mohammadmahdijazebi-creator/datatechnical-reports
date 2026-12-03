@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/327-DEROOZ/26-DEROOZ_SAT_07_Equilibrium_summary.json",
       "message_id": 7701
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/327-DEROOZ/27-DEROOZ_SAT_07_Equilibrium_zones.csv",
+      "message_id": 7702
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/327-DEROOZ/27-DEROOZ_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
