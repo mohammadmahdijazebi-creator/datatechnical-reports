@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/412-FASA/04-02_Combined_Time_Confluence.png",
       "message_id": 9101
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/412-FASA/05-03_Regression_Fibonacci.png",
+      "message_id": 9102
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/412-FASA/05-03_Regression_Fibonacci.png"
+  "in_flight": null
 }
