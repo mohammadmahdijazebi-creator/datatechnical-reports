@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/430-FELEZA/24-FELEZA_SAT_06_CashData.csv",
       "message_id": 9571
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/430-FELEZA/25-FELEZA_SAT_07_Equilibrium_history.csv",
+      "message_id": 9572
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/430-FELEZA/25-FELEZA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
