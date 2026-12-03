@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/511-GHEDAM/24-GHEDAM_SAT_06_CashData.csv",
       "message_id": 11299
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/511-GHEDAM/25-GHEDAM_SAT_07_Equilibrium_history.csv",
+      "message_id": 11300
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/511-GHEDAM/25-GHEDAM_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
