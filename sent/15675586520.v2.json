@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/275-CoalMining/16-CoalMining_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 6583
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/17-CoalMining_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 6584
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/17-CoalMining_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
