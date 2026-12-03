@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/449-FEROJH/23-FEROJH_SAT_04_Combined_Time.txt",
       "message_id": 9966
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/449-FEROJH/24-FEROJH_SAT_06_CashData.csv",
+      "message_id": 9967
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/449-FEROJH/24-FEROJH_SAT_06_CashData.csv"
+  "in_flight": null
 }
