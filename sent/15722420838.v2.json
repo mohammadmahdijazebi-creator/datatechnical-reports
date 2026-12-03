@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/478-GANJ/23-GANJ_SAT_04_Combined_Time.txt",
       "message_id": 10497
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/478-GANJ/24-GANJ_SAT_06_CashData.csv",
+      "message_id": 10498
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/478-GANJ/24-GANJ_SAT_06_CashData.csv"
+  "in_flight": null
 }
