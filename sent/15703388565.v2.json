@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/21-FARAALGORITHM_SAT.xlsx",
       "message_id": 8866
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/22-FARAALGORITHM_SAT.csv",
+      "message_id": 8867
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/22-FARAALGORITHM_SAT.csv"
+  "in_flight": null
 }
