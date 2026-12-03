@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/464-FEZAR/17-FEZAR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 10266
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/464-FEZAR/18-FEZAR_Integrated_Report.pdf",
+      "message_id": 10267
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/464-FEZAR/18-FEZAR_Integrated_Report.pdf"
+  "in_flight": null
 }
