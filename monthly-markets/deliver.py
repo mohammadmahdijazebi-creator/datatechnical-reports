@@ -57,7 +57,12 @@ def main():
     if action!='normal':sys.exit('Nothing pending')
     market=json.loads((out/'snapshot.json').read_text())['markets'];quotes={n:r['points'][-1] for n,r in market.items()};last=state.get('last',{})
     if quotes==last:print('No new observations; no post.');return
-    if any(quotes[k][0]<v[0] for k,v in last.items() if k in quotes):sys.exit('Feed timestamp regressed: skipping album')
+    older = [k for k,v in last.items() if k in quotes and quotes[k][0] < v[0]]
+    if older:
+        for k in older:
+            print(f'Stale feed for {k}: got {quotes[k][0]}, last delivered {last[k][0]}')
+        print('Album skipped; journal unchanged. The next scheduled run will check again.')
+        return
     token=env['TELEGRAM_BOT_TOKEN'];chat=env['TELEGRAM_CHAT_ID'];assert token and chat
     names=['Gold','Silver','Copper','Zinc','Lead','Aluminum','WTI Crude','Daily','Weekly'];bid=hashlib.sha256(json.dumps(quotes,sort_keys=True).encode()).hexdigest()[:16]
     with ExitStack() as stack:
