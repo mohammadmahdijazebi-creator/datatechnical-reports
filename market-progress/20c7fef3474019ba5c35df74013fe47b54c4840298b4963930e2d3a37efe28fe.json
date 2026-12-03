@@ -1,5 +1,5 @@
 {
-  "next": 498,
+  "next": 501,
   "failed": [
     [
       "ABI_D.txt",
@@ -452,8 +452,13 @@
     [
       "Geramisilver_D.txt",
       "کندل روزانهٔ تکراری: 2026-05-23"
+    ],
+    [
+      "GharardadAtiZafera_D.txt",
+      "کندل روزانهٔ تکراری: 2020-03-01"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15731255179"
 }
