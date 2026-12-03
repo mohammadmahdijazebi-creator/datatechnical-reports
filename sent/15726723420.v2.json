@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/498-GHANIZAN/21-GHANIZAN_SAT.xlsx",
       "message_id": 10918
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/498-GHANIZAN/22-GHANIZAN_SAT.csv",
+      "message_id": 10919
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/498-GHANIZAN/22-GHANIZAN_SAT.csv"
+  "in_flight": null
 }
