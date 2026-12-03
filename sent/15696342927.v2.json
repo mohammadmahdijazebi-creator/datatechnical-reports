@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/358-EHYA/26-EHYA_SAT_07_Equilibrium_summary.json",
       "message_id": 8250
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/358-EHYA/27-EHYA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 8251
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/358-EHYA/27-EHYA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
