@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/333-DESOBHA/24-DESOBHA_SAT_06_CashData.csv",
       "message_id": 7861
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/333-DESOBHA/25-DESOBHA_SAT_07_Equilibrium_history.csv",
+      "message_id": 7862
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/333-DESOBHA/25-DESOBHA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
