@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/488-GEDNA/13-GEDNA_SAT_05_Neely_Channel.jpg",
       "message_id": 10658
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/488-GEDNA/14-GEDNA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 10659
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/488-GEDNA/14-GEDNA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
