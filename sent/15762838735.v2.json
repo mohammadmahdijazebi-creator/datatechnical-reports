@@ -182,7 +182,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/518-GHEGOL/18-GHEGOL_Integrated_Report.pdf",
       "message_id": 11500
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/518-GHEGOL/19-GHEGOL_Integrated_Report.docx",
+      "message_id": 11501
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/518-GHEGOL/19-GHEGOL_Integrated_Report.docx"
+  "in_flight": null
 }
