@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/521-GHEJAM/17-GHEJAM_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 11589
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/521-GHEJAM/18-GHEJAM_Integrated_Report.pdf",
+      "message_id": 11590
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/521-GHEJAM/18-GHEJAM_Integrated_Report.pdf"
+  "in_flight": null
 }
