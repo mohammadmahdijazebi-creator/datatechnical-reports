@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/367-EntesharVaChap/24-EntesharVaChap_SAT_06_CashData.csv",
       "message_id": 8383
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/367-EntesharVaChap/25-EntesharVaChap_SAT_07_Equilibrium_history.csv",
+      "message_id": 8384
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/367-EntesharVaChap/25-EntesharVaChap_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
