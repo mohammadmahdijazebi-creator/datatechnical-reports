@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/355-DORSA/27-DORSA_SAT_07_Equilibrium_zones.csv",
       "message_id": 8197
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/357-EBTEKAR/01-EBTEKAR_Dashboard.png",
+      "message_id": 8198
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/357-EBTEKAR/01-EBTEKAR_Dashboard.png"
+  "in_flight": null
 }
