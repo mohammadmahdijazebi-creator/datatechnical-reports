@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/313-DEJABER/09-DEJABER_SAT_01_Chart.jpg",
       "message_id": 7333
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/313-DEJABER/10-DEJABER_SAT_02_Data.jpg",
+      "message_id": 7334
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/313-DEJABER/10-DEJABER_SAT_02_Data.jpg"
+  "in_flight": null
 }
