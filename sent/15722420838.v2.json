@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/478-GANJ/20-GANJ_Dashboard_Final.xlsx",
       "message_id": 10494
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/478-GANJ/21-GANJ_SAT.xlsx",
+      "message_id": 10495
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/478-GANJ/21-GANJ_SAT.xlsx"
+  "in_flight": null
 }
