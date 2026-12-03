@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/488-GEDNA/20-GEDNA_Dashboard_Final.xlsx",
       "message_id": 10665
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/488-GEDNA/21-GEDNA_SAT.xlsx",
+      "message_id": 10666
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/488-GEDNA/21-GEDNA_SAT.xlsx"
+  "in_flight": null
 }
