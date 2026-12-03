@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/485-GarardadSandoghTalaeKahroba/21-GarardadSandoghTalaeKahroba_SAT.xlsx",
       "message_id": 10585
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/485-GarardadSandoghTalaeKahroba/22-GarardadSandoghTalaeKahroba_SAT.csv",
+      "message_id": 10586
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/485-GarardadSandoghTalaeKahroba/22-GarardadSandoghTalaeKahroba_SAT.csv"
+  "in_flight": null
 }
