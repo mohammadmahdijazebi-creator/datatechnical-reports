@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/444-FEOLAY/23-FEOLAY_SAT_04_Combined_Time.txt",
       "message_id": 9885
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/444-FEOLAY/24-FEOLAY_SAT_06_CashData.csv",
+      "message_id": 9886
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/444-FEOLAY/24-FEOLAY_SAT_06_CashData.csv"
+  "in_flight": null
 }
