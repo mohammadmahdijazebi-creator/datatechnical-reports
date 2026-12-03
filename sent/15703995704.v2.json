@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/398-FANAR/03-01_Price_Confluence.png",
       "message_id": 8740
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/398-FANAR/04-02_Combined_Time_Confluence.png",
+      "message_id": 8741
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/398-FANAR/04-02_Combined_Time_Confluence.png"
+  "in_flight": null
 }
