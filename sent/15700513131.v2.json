@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/389-EVAN/24-EVAN_SAT_06_CashData.csv",
       "message_id": 8626
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/389-EVAN/25-EVAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 8627
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/389-EVAN/25-EVAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
