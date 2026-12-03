@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/427-FEKHAS/20-FEKHAS_Dashboard_Final.xlsx",
       "message_id": 9486
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/427-FEKHAS/21-FEKHAS_SAT.xlsx",
+      "message_id": 9487
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/427-FEKHAS/21-FEKHAS_SAT.xlsx"
+  "in_flight": null
 }
