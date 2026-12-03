@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/430-FELEZA/23-FELEZA_SAT_04_Combined_Time.txt",
       "message_id": 9570
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/430-FELEZA/24-FELEZA_SAT_06_CashData.csv",
+      "message_id": 9571
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/430-FELEZA/24-FELEZA_SAT_06_CashData.csv"
+  "in_flight": null
 }
