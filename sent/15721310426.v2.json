@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/466-FIROZEH/11-FIROZEH_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 10296
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/466-FIROZEH/12-FIROZEH_SAT_04_Combined_Time.jpg",
+      "message_id": 10297
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/466-FIROZEH/12-FIROZEH_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
