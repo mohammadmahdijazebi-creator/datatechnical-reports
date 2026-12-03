@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/518-GHEGOL/26-GHEGOL_SAT_07_Equilibrium_summary.json",
       "message_id": 11508
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/518-GHEGOL/27-GHEGOL_SAT_07_Equilibrium_zones.csv",
+      "message_id": 11509
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/518-GHEGOL/27-GHEGOL_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
