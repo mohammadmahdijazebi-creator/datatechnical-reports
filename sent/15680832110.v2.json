@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/310-DEGHAZI/20-DEGHAZI_Dashboard_Final.xlsx",
       "message_id": 7263
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/310-DEGHAZI/21-DEGHAZI_SAT.xlsx",
+      "message_id": 7264
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/310-DEGHAZI/21-DEGHAZI_SAT.xlsx"
+  "in_flight": null
 }
