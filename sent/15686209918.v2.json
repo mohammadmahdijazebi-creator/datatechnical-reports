@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/331-DESINA/24-DESINA_SAT_06_CashData.csv",
       "message_id": 7807
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/331-DESINA/25-DESINA_SAT_07_Equilibrium_history.csv",
+      "message_id": 7808
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/331-DESINA/25-DESINA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
