@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/501-GharardadSandoghTalaJavaher/21-GharardadSandoghTalaJavaher_SAT.xlsx",
       "message_id": 10972
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/501-GharardadSandoghTalaJavaher/22-GharardadSandoghTalaJavaher_SAT.csv",
+      "message_id": 10973
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/501-GharardadSandoghTalaJavaher/22-GharardadSandoghTalaJavaher_SAT.csv"
+  "in_flight": null
 }
