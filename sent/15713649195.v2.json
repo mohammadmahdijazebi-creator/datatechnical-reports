@@ -2,6 +2,11 @@
   "artifact": "15713649195",
   "fingerprint": "d3b44f9103abb69926e174bcb9c3dfa581d4514989677459aef7e667d956bbd3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/451-FEROSIL/01-FEROSIL_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/451-FEROSIL/01-FEROSIL_Dashboard.png",
+      "message_id": 9971
+    }
+  ],
+  "in_flight": null
 }
