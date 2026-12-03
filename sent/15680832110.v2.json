@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/311-DEHAVI/27-DEHAVI_SAT_07_Equilibrium_zones.csv",
       "message_id": 7297
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/312-DEHDASHT/01-DEHDASHT_Dashboard.png",
+      "message_id": 7298
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/312-DEHDASHT/01-DEHDASHT_Dashboard.png"
+  "in_flight": null
 }
