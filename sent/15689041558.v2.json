@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/353-DORNA/22-DORNA_SAT.csv",
       "message_id": 8138
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/353-DORNA/23-DORNA_SAT_04_Combined_Time.txt",
+      "message_id": 8139
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/353-DORNA/23-DORNA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
