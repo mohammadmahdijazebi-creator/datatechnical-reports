@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/400-FaniMohandesi/08-28_Image_Atlas.png",
       "message_id": 8799
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/400-FaniMohandesi/09-FaniMohandesi_SAT_01_Chart.jpg",
+      "message_id": 8800
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/400-FaniMohandesi/09-FaniMohandesi_SAT_01_Chart.jpg"
+  "in_flight": null
 }
