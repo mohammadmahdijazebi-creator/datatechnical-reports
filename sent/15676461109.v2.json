@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/289-Daroee/26-Daroee_SAT_07_Equilibrium_summary.json",
       "message_id": 6809
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/289-Daroee/27-Daroee_SAT_07_Equilibrium_zones.csv",
+      "message_id": 6810
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/289-Daroee/27-Daroee_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
