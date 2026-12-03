@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/24-FESABZEVAR_SAT_06_CashData.csv",
       "message_id": 10111
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/455-FESABZEVAR/25-FESABZEVAR_SAT_07_Equilibrium_history.csv",
+      "message_id": 10112
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/455-FESABZEVAR/25-FESABZEVAR_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
