@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/516-GHEGILA/21-GHEGILA_SAT.xlsx",
       "message_id": 11413
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/516-GHEGILA/22-GHEGILA_SAT.csv",
+      "message_id": 11414
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/516-GHEGILA/22-GHEGILA_SAT.csv"
+  "in_flight": null
 }
