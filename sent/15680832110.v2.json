@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/311-DEHAVI/01-DEHAVI_Dashboard.png",
       "message_id": 7271
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/311-DEHAVI/02-00_Structure.png",
+      "message_id": 7272
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/311-DEHAVI/02-00_Structure.png"
+  "in_flight": null
 }
