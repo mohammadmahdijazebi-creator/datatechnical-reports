@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/412-FASA/05-03_Regression_Fibonacci.png",
       "message_id": 9102
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/412-FASA/06-26_FASA_Cash_Long_Term.png",
+      "message_id": 9103
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/412-FASA/06-26_FASA_Cash_Long_Term.png"
+  "in_flight": null
 }
