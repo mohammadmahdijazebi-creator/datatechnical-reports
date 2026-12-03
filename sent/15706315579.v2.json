@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/410-FARMANI/24-FARMANI_SAT_06_CashData.csv",
       "message_id": 9067
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/410-FARMANI/25-FARMANI_SAT_07_Equilibrium_history.csv",
+      "message_id": 9068
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/410-FARMANI/25-FARMANI_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
