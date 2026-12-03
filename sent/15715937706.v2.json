@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/460-FESORB/27-FESORB_SAT_07_Equilibrium_zones.csv",
       "message_id": 10195
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/461-FETOLOU/01-FETOLOU_Dashboard.png",
+      "message_id": 10196
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/461-FETOLOU/01-FETOLOU_Dashboard.png"
+  "in_flight": null
 }
