@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/313-DEJABER/25-DEJABER_SAT_07_Equilibrium_history.csv",
       "message_id": 7367
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/313-DEJABER/26-DEJABER_SAT_07_Equilibrium_summary.json",
+      "message_id": 7368
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/313-DEJABER/26-DEJABER_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
