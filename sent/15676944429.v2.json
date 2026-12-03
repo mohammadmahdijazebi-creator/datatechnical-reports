@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/302-DEABOR/09-DEABOR_SAT_01_Chart.jpg",
       "message_id": 7035
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/302-DEABOR/10-DEABOR_SAT_02_Data.jpg",
+      "message_id": 7036
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/302-DEABOR/10-DEABOR_SAT_02_Data.jpg"
+  "in_flight": null
 }
