@@ -154,7 +154,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/284-DanishKrone/11-DanishKrone_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 6713
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/284-DanishKrone/12-DanishKrone_SAT_04_Combined_Time.jpg",
+      "message_id": 6714
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/284-DanishKrone/12-DanishKrone_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
