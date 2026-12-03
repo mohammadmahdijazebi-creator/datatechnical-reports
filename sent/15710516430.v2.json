@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/427-FEKHAS/17-FEKHAS_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 9483
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/427-FEKHAS/18-FEKHAS_Integrated_Report.pdf",
+      "message_id": 9484
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/427-FEKHAS/18-FEKHAS_Integrated_Report.pdf"
+  "in_flight": null
 }
