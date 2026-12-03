@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/424-FEIRA/24-FEIRA_SAT_06_CashData.csv",
       "message_id": 9409
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/424-FEIRA/25-FEIRA_SAT_07_Equilibrium_history.csv",
+      "message_id": 9410
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/424-FEIRA/25-FEIRA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
