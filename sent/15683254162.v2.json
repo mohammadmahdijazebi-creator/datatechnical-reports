@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/318-DELOGHMA/21-DELOGHMA_SAT.xlsx",
       "message_id": 7507
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/318-DELOGHMA/22-DELOGHMA_SAT.csv",
+      "message_id": 7508
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/318-DELOGHMA/22-DELOGHMA_SAT.csv"
+  "in_flight": null
 }
