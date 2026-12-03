@@ -250,7 +250,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/309-DEFRA/08-28_Image_Atlas.png",
       "message_id": 7224
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/309-DEFRA/09-DEFRA_SAT_01_Chart.jpg",
+      "message_id": 7225
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/309-DEFRA/09-DEFRA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
