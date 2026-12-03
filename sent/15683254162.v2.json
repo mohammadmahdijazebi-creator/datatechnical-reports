@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/318-DELOGHMA/20-DELOGHMA_Dashboard_Final.xlsx",
       "message_id": 7506
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/318-DELOGHMA/21-DELOGHMA_SAT.xlsx",
+      "message_id": 7507
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/318-DELOGHMA/21-DELOGHMA_SAT.xlsx"
+  "in_flight": null
 }
