@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/518-GHEGOL/21-GHEGOL_SAT.xlsx",
       "message_id": 11503
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/518-GHEGOL/22-GHEGOL_SAT.csv",
+      "message_id": 11504
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/518-GHEGOL/22-GHEGOL_SAT.csv"
+  "in_flight": null
 }
