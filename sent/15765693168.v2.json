@@ -2,6 +2,11 @@
   "artifact": "15765693168",
   "fingerprint": "07b4e8a27b3bb2c965c87490955fcf1fe53c6a572b266f04f6b0aaff2b2ae853",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/526-GHEMARV/01-GHEMARV_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/526-GHEMARV/01-GHEMARV_Dashboard.png",
+      "message_id": 11708
+    }
+  ],
+  "in_flight": null
 }
