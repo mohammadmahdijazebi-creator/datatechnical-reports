@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/504-GHAZVIN/21-GHAZVIN_SAT.xlsx",
       "message_id": 11062
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/504-GHAZVIN/22-GHAZVIN_SAT.csv",
+      "message_id": 11063
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/504-GHAZVIN/22-GHAZVIN_SAT.csv"
+  "in_flight": null
 }
