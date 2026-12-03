@@ -1,5 +1,5 @@
 {
-  "next": 477,
+  "next": 480,
   "failed": [
     [
       "ABI_D.txt",
@@ -432,8 +432,17 @@
     [
       "GANJIN_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpr2m6yxuj/tmpmyhpyz8p/build/GANJIN_20261129_error_20261203_125640_771373.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpr2m6yxuj/tmpmyhpyz8p/build/tmpd2p59j7k/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "GARANTY_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpkv9jeov7/tmpgltolvel/build/GARANTY_20261129_error_20261203_125836_659483.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpkv9jeov7/tmpgltolvel/build/tmpj3plflkt/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "GarardadAtiPeste_D.txt",
+      "کندل روزانهٔ تکراری: 2020-02-25"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15722420838"
 }
