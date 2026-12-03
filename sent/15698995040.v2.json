@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/373-ESTARZ/25-ESTARZ_SAT_07_Equilibrium_history.csv",
       "message_id": 8411
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/373-ESTARZ/26-ESTARZ_SAT_07_Equilibrium_summary.json",
+      "message_id": 8412
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/373-ESTARZ/26-ESTARZ_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
