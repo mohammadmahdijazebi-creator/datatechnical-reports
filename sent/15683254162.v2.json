@@ -290,7 +290,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/318-DELOGHMA/18-DELOGHMA_Integrated_Report.pdf",
       "message_id": 7504
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/318-DELOGHMA/19-DELOGHMA_Integrated_Report.docx",
+      "message_id": 7505
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/318-DELOGHMA/19-DELOGHMA_Integrated_Report.docx"
+  "in_flight": null
 }
