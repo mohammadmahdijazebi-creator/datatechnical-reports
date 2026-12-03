@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/486-GazaeeBejozGhand/23-GazaeeBejozGhand_SAT_04_Combined_Time.txt",
       "message_id": 10614
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/486-GazaeeBejozGhand/24-GazaeeBejozGhand_SAT_06_CashData.csv",
+      "message_id": 10615
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/486-GazaeeBejozGhand/24-GazaeeBejozGhand_SAT_06_CashData.csv"
+  "in_flight": null
 }
