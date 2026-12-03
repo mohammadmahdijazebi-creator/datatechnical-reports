@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/22-GHEKOROSH_SAT.csv",
       "message_id": 11621
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/23-GHEKOROSH_SAT_04_Combined_Time.txt",
+      "message_id": 11622
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/522-GHEKOROSH/23-GHEKOROSH_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
