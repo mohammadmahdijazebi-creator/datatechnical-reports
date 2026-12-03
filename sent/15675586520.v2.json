@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/275-CoalMining/12-CoalMining_SAT_04_Combined_Time.jpg",
       "message_id": 6579
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/275-CoalMining/13-CoalMining_SAT_05_Neely_Channel.jpg",
+      "message_id": 6580
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/275-CoalMining/13-CoalMining_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
