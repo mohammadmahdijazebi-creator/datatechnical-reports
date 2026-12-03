@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/395-FALAT/16-FALAT_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 8672
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/395-FALAT/17-FALAT_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 8673
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/395-FALAT/17-FALAT_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
