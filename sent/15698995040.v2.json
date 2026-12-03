@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/373-ESTARZ/22-ESTARZ_SAT.csv",
       "message_id": 8408
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/373-ESTARZ/23-ESTARZ_SAT_04_Combined_Time.txt",
+      "message_id": 8409
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/373-ESTARZ/23-ESTARZ_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
