@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/461-FETOLOU/24-FETOLOU_SAT_06_CashData.csv",
       "message_id": 10219
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/461-FETOLOU/25-FETOLOU_SAT_07_Equilibrium_history.csv",
+      "message_id": 10220
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/461-FETOLOU/25-FETOLOU_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
