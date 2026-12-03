@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/331-DESINA/22-DESINA_SAT.csv",
       "message_id": 7805
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/331-DESINA/23-DESINA_SAT_04_Combined_Time.txt",
+      "message_id": 7806
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/331-DESINA/23-DESINA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
