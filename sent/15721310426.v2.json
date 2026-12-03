@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/467-FirstMarket/27-FirstMarket_SAT_07_Equilibrium_zones.csv",
       "message_id": 10339
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/468-FJAM/01-FJAM_Dashboard.png",
+      "message_id": 10340
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/468-FJAM/01-FJAM_Dashboard.png"
+  "in_flight": null
 }
