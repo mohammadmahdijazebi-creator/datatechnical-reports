@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/16-CITIP2N07_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 5989
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/17-CITIP2N07_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 5990
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/240-CITIP2N07/17-CITIP2N07_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
