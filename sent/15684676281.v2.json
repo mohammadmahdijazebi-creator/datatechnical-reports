@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/10-DEOSVEH_SAT_02_Data.jpg",
       "message_id": 7523
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/11-DEOSVEH_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 7524
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/320-DEOSVEH/11-DEOSVEH_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
