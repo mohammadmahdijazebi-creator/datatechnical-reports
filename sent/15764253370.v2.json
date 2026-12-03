@@ -258,7 +258,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/10-GHEKOROSH_SAT_02_Data.jpg",
       "message_id": 11609
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/522-GHEKOROSH/11-GHEKOROSH_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 11610
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/522-GHEKOROSH/11-GHEKOROSH_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
