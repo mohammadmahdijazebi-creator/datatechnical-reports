@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/466-FIROZEH/23-FIROZEH_SAT_04_Combined_Time.txt",
       "message_id": 10308
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/466-FIROZEH/24-FIROZEH_SAT_06_CashData.csv",
+      "message_id": 10309
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/466-FIROZEH/24-FIROZEH_SAT_06_CashData.csv"
+  "in_flight": null
 }
