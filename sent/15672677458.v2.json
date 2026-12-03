@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/263-CITIP2N32/20-CITIP2N32_Dashboard_Final.xlsx",
       "message_id": 6371
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/263-CITIP2N32/21-CITIP2N32_SAT.xlsx",
+      "message_id": 6372
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/263-CITIP2N32/21-CITIP2N32_SAT.xlsx"
+  "in_flight": null
 }
