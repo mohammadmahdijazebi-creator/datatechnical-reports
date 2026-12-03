@@ -2,6 +2,11 @@
   "artifact": "15680530392",
   "fingerprint": "abee8943288c8fa4b96f0f55b78c60f9145164560dc3869cf742d765816c9323",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/304-DEAMIN/01-DEAMIN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/304-DEAMIN/01-DEAMIN_Dashboard.png",
+      "message_id": 7081
+    }
+  ],
+  "in_flight": null
 }
