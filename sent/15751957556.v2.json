@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/514-GHEDIS/14-GHEDIS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 11379
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/514-GHEDIS/15-GHEDIS_SAT_07_Equilibrium.png",
+      "message_id": 11380
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/514-GHEDIS/15-GHEDIS_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
