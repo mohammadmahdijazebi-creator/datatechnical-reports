@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/406-FARAVAR/27-FARAVAR_SAT_07_Equilibrium_zones.csv",
       "message_id": 8989
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/407-FARAZ/01-FARAZ_Dashboard.png",
+      "message_id": 8990
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/407-FARAZ/01-FARAZ_Dashboard.png"
+  "in_flight": null
 }
