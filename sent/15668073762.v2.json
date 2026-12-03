@@ -290,7 +290,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/18-CITIP2N07_Integrated_Report.pdf",
       "message_id": 5991
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/19-CITIP2N07_Integrated_Report.docx",
+      "message_id": 5992
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/240-CITIP2N07/19-CITIP2N07_Integrated_Report.docx"
+  "in_flight": null
 }
