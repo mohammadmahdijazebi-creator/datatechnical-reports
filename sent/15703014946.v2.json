@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/404-FARAK/16-FARAK_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 8924
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/404-FARAK/17-FARAK_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 8925
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/404-FARAK/17-FARAK_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
