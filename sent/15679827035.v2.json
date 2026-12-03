@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/308-DEFARA/26-DEFARA_SAT_07_Equilibrium_summary.json",
       "message_id": 7215
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/308-DEFARA/27-DEFARA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 7216
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/308-DEFARA/27-DEFARA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
