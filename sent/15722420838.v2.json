@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/478-GANJ/16-GANJ_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 10490
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/478-GANJ/17-GANJ_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 10491
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/478-GANJ/17-GANJ_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
