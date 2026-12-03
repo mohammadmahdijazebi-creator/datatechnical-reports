@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/401-FaniVaMohandesi/27-FaniVaMohandesi_SAT_07_Equilibrium_zones.csv",
       "message_id": 8845
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/01-FARAALGORITHM_Dashboard.png",
+      "message_id": 8846
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/402-FARAALGORITHM/01-FARAALGORITHM_Dashboard.png"
+  "in_flight": null
 }
