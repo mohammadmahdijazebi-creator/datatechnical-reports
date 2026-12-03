@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/283-DANIK/20-DANIK_Dashboard_Final.xlsx",
       "message_id": 6695
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/283-DANIK/21-DANIK_SAT.xlsx",
+      "message_id": 6696
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/283-DANIK/21-DANIK_SAT.xlsx"
+  "in_flight": null
 }
