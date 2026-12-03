@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/517-GHEGOLESTA/10-GHEGOLESTA_SAT_02_Data.jpg",
       "message_id": 11465
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/517-GHEGOLESTA/11-GHEGOLESTA_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 11466
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/517-GHEGOLESTA/11-GHEGOLESTA_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
