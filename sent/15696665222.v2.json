@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/355-DORSA/09-DORSA_SAT_01_Chart.jpg",
       "message_id": 8179
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/355-DORSA/10-DORSA_SAT_02_Data.jpg",
+      "message_id": 8180
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/355-DORSA/10-DORSA_SAT_02_Data.jpg"
+  "in_flight": null
 }
