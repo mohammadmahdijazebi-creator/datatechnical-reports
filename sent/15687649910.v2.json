@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/341-DEZAHRAVI/22-DEZAHRAVI_SAT.csv",
       "message_id": 8048
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/341-DEZAHRAVI/23-DEZAHRAVI_SAT_04_Combined_Time.txt",
+      "message_id": 8049
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/341-DEZAHRAVI/23-DEZAHRAVI_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
