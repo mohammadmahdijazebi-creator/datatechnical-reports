@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/278-DAFINEH/10-DAFINEH_SAT_02_Data.jpg",
       "message_id": 6604
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/278-DAFINEH/11-DAFINEH_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 6605
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/278-DAFINEH/11-DAFINEH_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
