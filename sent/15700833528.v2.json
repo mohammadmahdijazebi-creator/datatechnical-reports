@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/392-FAJR/16-FAJR_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 8645
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/392-FAJR/17-FAJR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 8646
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/392-FAJR/17-FAJR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
