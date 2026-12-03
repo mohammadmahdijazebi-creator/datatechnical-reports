@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/358-EHYA/27-EHYA_SAT_07_Equilibrium_zones.csv",
       "message_id": 8251
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/359-EKALA/01-EKALA_Dashboard.png",
+      "message_id": 8252
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/359-EKALA/01-EKALA_Dashboard.png"
+  "in_flight": null
 }
