@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/395-FALAT/17-FALAT_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 8673
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/395-FALAT/18-FALAT_Integrated_Report.pdf",
+      "message_id": 8674
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/395-FALAT/18-FALAT_Integrated_Report.pdf"
+  "in_flight": null
 }
