@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/517-GHEGOLESTA/27-GHEGOLESTA_SAT_07_Equilibrium_zones.csv",
       "message_id": 11482
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/518-GHEGOL/01-GHEGOL_Dashboard.png",
+      "message_id": 11483
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/518-GHEGOL/01-GHEGOL_Dashboard.png"
+  "in_flight": null
 }
