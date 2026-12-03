@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/529-GHENAB/24-GHENAB_SAT_06_CashData.csv",
       "message_id": 11821
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/529-GHENAB/25-GHENAB_SAT_07_Equilibrium_history.csv",
+      "message_id": 11822
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/529-GHENAB/25-GHENAB_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
