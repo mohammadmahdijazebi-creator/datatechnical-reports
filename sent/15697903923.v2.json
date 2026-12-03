@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/380-ETEKAM/01-ETEKAM_Dashboard.png",
       "message_id": 8495
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/380-ETEKAM/02-00_Structure.png",
+      "message_id": 8496
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/380-ETEKAM/02-00_Structure.png"
+  "in_flight": null
 }
