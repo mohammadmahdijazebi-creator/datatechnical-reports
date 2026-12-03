@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/499-GharadadAtiNoghre/27-GharadadAtiNoghre_SAT_07_Equilibrium_zones.csv",
       "message_id": 10951
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/501-GharardadSandoghTalaJavaher/01-GharardadSandoghTalaJavaher_Dashboard.png",
+      "message_id": 10952
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/501-GharardadSandoghTalaJavaher/01-GharardadSandoghTalaJavaher_Dashboard.png"
+  "in_flight": null
 }
