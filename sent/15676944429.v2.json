@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/301-DEABID/24-DEABID_SAT_06_CashData.csv",
       "message_id": 7023
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/301-DEABID/25-DEABID_SAT_07_Equilibrium_history.csv",
+      "message_id": 7024
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/301-DEABID/25-DEABID_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
