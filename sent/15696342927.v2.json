@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/359-EKALA/21-EKALA_SAT.xlsx",
       "message_id": 8272
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/359-EKALA/22-EKALA_SAT.csv",
+      "message_id": 8273
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/359-EKALA/22-EKALA_SAT.csv"
+  "in_flight": null
 }
