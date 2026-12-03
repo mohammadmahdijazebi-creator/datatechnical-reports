@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/445-FEPANTA/08-28_Image_Atlas.png",
       "message_id": 9897
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/445-FEPANTA/09-FEPANTA_SAT_01_Chart.jpg",
+      "message_id": 9898
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/445-FEPANTA/09-FEPANTA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
