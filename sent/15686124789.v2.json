@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/329-DESHIMI/12-DESHIMI_SAT_04_Combined_Time.jpg",
       "message_id": 7741
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/329-DESHIMI/13-DESHIMI_SAT_05_Neely_Channel.jpg",
+      "message_id": 7742
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/329-DESHIMI/13-DESHIMI_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
