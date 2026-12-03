@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/18-DEOSVEH_Integrated_Report.pdf",
       "message_id": 7531
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/19-DEOSVEH_Integrated_Report.docx",
+      "message_id": 7532
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/320-DEOSVEH/19-DEOSVEH_Integrated_Report.docx"
+  "in_flight": null
 }
