@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/470-FLAMI/17-FLAMI_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 10410
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/470-FLAMI/18-FLAMI_Integrated_Report.pdf",
+      "message_id": 10411
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/470-FLAMI/18-FLAMI_Integrated_Report.pdf"
+  "in_flight": null
 }
