@@ -258,7 +258,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/504-GHAZVIN/10-GHAZVIN_SAT_02_Data.jpg",
       "message_id": 11051
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/504-GHAZVIN/11-GHAZVIN_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 11052
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/504-GHAZVIN/11-GHAZVIN_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
