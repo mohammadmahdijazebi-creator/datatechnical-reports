@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/304-DEAMIN/23-DEAMIN_SAT_04_Combined_Time.txt",
       "message_id": 7103
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/304-DEAMIN/24-DEAMIN_SAT_06_CashData.csv",
+      "message_id": 7104
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/304-DEAMIN/24-DEAMIN_SAT_06_CashData.csv"
+  "in_flight": null
 }
