@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/291-DAROO/16-DAROO_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 6853
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/291-DAROO/17-DAROO_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 6854
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/291-DAROO/17-DAROO_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
