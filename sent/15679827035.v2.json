@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/308-DEFARA/17-DEFARA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 7206
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/308-DEFARA/18-DEFARA_Integrated_Report.pdf",
+      "message_id": 7207
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/308-DEFARA/18-DEFARA_Integrated_Report.pdf"
+  "in_flight": null
 }
