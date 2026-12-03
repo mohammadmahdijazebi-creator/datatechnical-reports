@@ -258,7 +258,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/10-CITIP2N07_SAT_02_Data.jpg",
       "message_id": 5983
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/240-CITIP2N07/11-CITIP2N07_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 5984
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/240-CITIP2N07/11-CITIP2N07_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
