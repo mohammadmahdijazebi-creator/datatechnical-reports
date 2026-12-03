@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/238-CITIP2N05/08-28_Image_Atlas.png",
       "message_id": 5927
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/238-CITIP2N05/09-CITIP2N05_SAT_01_Chart.jpg",
+      "message_id": 5928
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/238-CITIP2N05/09-CITIP2N05_SAT_01_Chart.jpg"
+  "in_flight": null
 }
