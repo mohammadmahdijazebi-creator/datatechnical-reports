@@ -2,6 +2,11 @@
   "artifact": "15678650280",
   "fingerprint": "160323c9e7abf1a91c526cad78ca1812cd44109b168877f7efef14a969443912",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/298-DATRA/01-DATRA_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/298-DATRA/01-DATRA_Dashboard.png",
+      "message_id": 6919
+    }
+  ],
+  "in_flight": null
 }
