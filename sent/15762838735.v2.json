@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/518-GHEGOL/24-GHEGOL_SAT_06_CashData.csv",
       "message_id": 11506
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/518-GHEGOL/25-GHEGOL_SAT_07_Equilibrium_history.csv",
+      "message_id": 11507
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/518-GHEGOL/25-GHEGOL_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
