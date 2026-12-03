@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/514-GHEDIS/24-GHEDIS_SAT_06_CashData.csv",
       "message_id": 11389
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/514-GHEDIS/25-GHEDIS_SAT_07_Equilibrium_history.csv",
+      "message_id": 11390
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/514-GHEDIS/25-GHEDIS_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
