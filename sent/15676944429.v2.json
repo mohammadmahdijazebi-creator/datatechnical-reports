@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/303-DEALBOR/09-DEALBOR_SAT_01_Chart.jpg",
       "message_id": 7062
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/303-DEALBOR/10-DEALBOR_SAT_02_Data.jpg",
+      "message_id": 7063
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/303-DEALBOR/10-DEALBOR_SAT_02_Data.jpg"
+  "in_flight": null
 }
