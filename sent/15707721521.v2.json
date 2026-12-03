@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/415-FBIRA/13-FBIRA_SAT_05_Neely_Channel.jpg",
       "message_id": 9200
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/415-FBIRA/14-FBIRA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 9201
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/415-FBIRA/14-FBIRA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
