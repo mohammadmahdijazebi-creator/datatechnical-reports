@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/09-DEOSVEH_SAT_01_Chart.jpg",
       "message_id": 7522
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/320-DEOSVEH/10-DEOSVEH_SAT_02_Data.jpg",
+      "message_id": 7523
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/320-DEOSVEH/10-DEOSVEH_SAT_02_Data.jpg"
+  "in_flight": null
 }
