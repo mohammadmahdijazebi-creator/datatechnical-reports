@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/331-DESINA/12-DESINA_SAT_04_Combined_Time.jpg",
       "message_id": 7795
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/331-DESINA/13-DESINA_SAT_05_Neely_Channel.jpg",
+      "message_id": 7796
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/331-DESINA/13-DESINA_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
