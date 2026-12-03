@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/323-DERAKHSHAN/27-DERAKHSHAN_SAT_07_Equilibrium_zones.csv",
       "message_id": 7621
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/324-DERAZAK/01-DERAZAK_Dashboard.png",
+      "message_id": 7622
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/324-DERAZAK/01-DERAZAK_Dashboard.png"
+  "in_flight": null
 }
