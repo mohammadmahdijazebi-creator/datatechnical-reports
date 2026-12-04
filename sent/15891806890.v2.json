@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/830-LATIF/14-LATIF_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 17278
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/830-LATIF/15-LATIF_SAT_07_Equilibrium.jpg",
+      "message_id": 17279
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/830-LATIF/15-LATIF_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
