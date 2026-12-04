@@ -290,7 +290,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/753-KETRAM/18-KETRAM_Integrated_Report.pdf",
       "message_id": 16244
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/753-KETRAM/19-KETRAM_Integrated_Report.docx",
+      "message_id": 16245
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/753-KETRAM/19-KETRAM_Integrated_Report.docx"
+  "in_flight": null
 }
