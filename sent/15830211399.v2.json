@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/589-HAMTA/20-HAMTA_Dashboard_Final.xlsx",
       "message_id": 13311
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/589-HAMTA/21-HAMTA_SAT.xlsx",
+      "message_id": 13312
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/589-HAMTA/21-HAMTA_SAT.xlsx"
+  "in_flight": null
 }
