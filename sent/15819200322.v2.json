@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/540-GHESALEM/13-GHESALEM_SAT_05_Neely_Channel.jpg",
       "message_id": 12260
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/540-GHESALEM/14-GHESALEM_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 12261
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/540-GHESALEM/14-GHESALEM_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
