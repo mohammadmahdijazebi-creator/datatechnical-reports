@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/01-JapaneseYen_Dashboard.png",
       "message_id": 14426
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/02-00_Structure.png",
+      "message_id": 14427
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/02-00_Structure.png"
+  "in_flight": null
 }
