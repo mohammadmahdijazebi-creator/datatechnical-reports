@@ -2,6 +2,11 @@
   "artifact": "15876042617",
   "fingerprint": "3a6153592ee86247ee7606325d64bb90eeebdf73b8c9000d8959592ea2a1c22f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/761-KHAZIN/01-KHAZIN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/761-KHAZIN/01-KHAZIN_Dashboard.png",
+      "message_id": 16398
+    }
+  ],
+  "in_flight": null
 }
