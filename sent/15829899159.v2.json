@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/593-HASIR/20-HASIR_Dashboard_Final.xlsx",
       "message_id": 13428
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/593-HASIR/21-HASIR_SAT.xlsx",
+      "message_id": 13429
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/593-HASIR/21-HASIR_SAT.xlsx"
+  "in_flight": null
 }
