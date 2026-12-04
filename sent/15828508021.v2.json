@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/575-GOVAHIZARFIAT/09-GOVAHIZARFIAT_SAT_01_Chart.jpg",
       "message_id": 13129
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/575-GOVAHIZARFIAT/10-GOVAHIZARFIAT_SAT_02_Data.jpg",
+      "message_id": 13130
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/575-GOVAHIZARFIAT/10-GOVAHIZARFIAT_SAT_02_Data.jpg"
+  "in_flight": null
 }
