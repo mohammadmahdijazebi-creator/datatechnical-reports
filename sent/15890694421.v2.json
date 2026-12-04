@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/843-MADARAN/01-MADARAN_Dashboard.jpg",
       "message_id": 17434
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/843-MADARAN/02-00_Structure.jpg",
+      "message_id": 17435
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/843-MADARAN/02-00_Structure.jpg"
+  "in_flight": null
 }
