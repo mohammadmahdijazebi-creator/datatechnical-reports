@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/715-KEGOL/21-KEGOL_SAT.xlsx",
       "message_id": 15463
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/715-KEGOL/22-KEGOL_SAT.csv",
+      "message_id": 15464
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/715-KEGOL/22-KEGOL_SAT.csv"
+  "in_flight": null
 }
