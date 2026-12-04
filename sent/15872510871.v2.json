@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/753-KETRAM/24-KETRAM_SAT_06_CashData.csv",
       "message_id": 16250
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/753-KETRAM/25-KETRAM_SAT_07_Equilibrium_history.csv",
+      "message_id": 16251
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/753-KETRAM/25-KETRAM_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
