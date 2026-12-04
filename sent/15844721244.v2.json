@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/672-KAHROBA/25-KAHROBA_SAT_07_Equilibrium_history.csv",
       "message_id": 14594
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/672-KAHROBA/26-KAHROBA_SAT_07_Equilibrium_summary.json",
+      "message_id": 14595
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/672-KAHROBA/26-KAHROBA_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
