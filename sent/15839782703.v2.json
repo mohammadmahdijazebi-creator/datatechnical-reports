@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/623-IndianRupee/27-IndianRupee_SAT_07_Equilibrium_zones.csv",
       "message_id": 14200
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/624-Industry/01-Industry_Dashboard.png",
+      "message_id": 14201
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/624-Industry/01-Industry_Dashboard.png"
+  "in_flight": null
 }
