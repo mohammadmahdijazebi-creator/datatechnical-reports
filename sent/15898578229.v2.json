@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/882-MEYAR/15-MEYAR_SAT_07_Equilibrium.jpg",
       "message_id": 17762
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/882-MEYAR/17-MEYAR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17763
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/882-MEYAR/17-MEYAR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
