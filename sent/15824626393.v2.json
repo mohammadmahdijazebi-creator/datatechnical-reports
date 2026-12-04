@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/556-GHEYSTOO/25-GHEYSTOO_SAT_07_Equilibrium_history.csv",
       "message_id": 12731
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/556-GHEYSTOO/26-GHEYSTOO_SAT_07_Equilibrium_summary.json",
+      "message_id": 12732
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/556-GHEYSTOO/26-GHEYSTOO_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
