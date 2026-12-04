@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/918-NARIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 18044
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/918-NARIN/06-26_NARIN_Cash_Long_Term.jpg",
+      "message_id": 18045
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/918-NARIN/06-26_NARIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
