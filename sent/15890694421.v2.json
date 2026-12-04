@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/843-MADARAN/15-MADARAN_SAT_07_Equilibrium.jpg",
       "message_id": 17444
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/843-MADARAN/17-MADARAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17445
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/843-MADARAN/17-MADARAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
