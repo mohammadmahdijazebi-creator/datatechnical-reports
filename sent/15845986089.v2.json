@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/675-KALA/22-KALA_SAT.csv",
       "message_id": 14645
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/675-KALA/23-KALA_SAT_04_Combined_Time.txt",
+      "message_id": 14646
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/675-KALA/23-KALA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
