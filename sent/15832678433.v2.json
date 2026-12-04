@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/605-HEPARSA/23-HEPARSA_SAT_04_Combined_Time.txt",
       "message_id": 13719
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/605-HEPARSA/24-HEPARSA_SAT_06_CashData.csv",
+      "message_id": 13720
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/605-HEPARSA/24-HEPARSA_SAT_06_CashData.csv"
+  "in_flight": null
 }
