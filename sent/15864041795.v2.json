@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/735-KEPERSEPOLIS/21-KEPERSEPOLIS_SAT.xlsx",
       "message_id": 15878
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/735-KEPERSEPOLIS/22-KEPERSEPOLIS_SAT.csv",
+      "message_id": 15879
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/735-KEPERSEPOLIS/22-KEPERSEPOLIS_SAT.csv"
+  "in_flight": null
 }
