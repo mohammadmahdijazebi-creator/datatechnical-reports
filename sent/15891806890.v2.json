@@ -2,6 +2,11 @@
   "artifact": "15891806890",
   "fingerprint": "33a8b6bfae4fbd0033cf4f4e73a233d2e0008beffadad4f42e7cc385fda22f9d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/829-Lastik/01-Lastik_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/829-Lastik/01-Lastik_Dashboard.jpg",
+      "message_id": 17257
+    }
+  ],
+  "in_flight": null
 }
