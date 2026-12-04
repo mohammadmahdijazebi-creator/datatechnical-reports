@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/741-KESADAF/09-KESADAF_SAT_01_Chart.jpg",
       "message_id": 16010
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/741-KESADAF/10-KESADAF_SAT_02_Data.jpg",
+      "message_id": 16011
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/741-KESADAF/10-KESADAF_SAT_02_Data.jpg"
+  "in_flight": null
 }
