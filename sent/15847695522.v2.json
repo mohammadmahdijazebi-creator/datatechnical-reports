@@ -154,7 +154,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/684-KARDAN/11-KARDAN_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 14751
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/684-KARDAN/12-KARDAN_SAT_04_Combined_Time.jpg",
+      "message_id": 14752
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/684-KARDAN/12-KARDAN_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
