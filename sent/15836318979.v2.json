@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/614-HIVA/16-HIVA_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 13964
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/614-HIVA/17-HIVA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 13965
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/614-HIVA/17-HIVA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
