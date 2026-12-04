@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/807-KHTRAK/15-KHTRAK_SAT_07_Equilibrium.jpg",
       "message_id": 17066
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/807-KHTRAK/17-KHTRAK_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17067
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/807-KHTRAK/17-KHTRAK_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
