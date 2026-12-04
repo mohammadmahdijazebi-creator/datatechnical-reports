@@ -2,6 +2,11 @@
   "artifact": "15901186674",
   "fingerprint": "cf7a288933b0f701dd5b7da8e43b4ad4464b6151e4958870d1d4cac0fe7912fb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/906-NAFTODARIUSH/01-NAFTODARIUSH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/906-NAFTODARIUSH/01-NAFTODARIUSH_Dashboard.jpg",
+      "message_id": 17932
+    }
+  ],
+  "in_flight": null
 }
