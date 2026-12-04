@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/697-KBC/18-KBC_Integrated_Report.pdf",
       "message_id": 15010
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/697-KBC/19-KBC_Integrated_Report.docx",
+      "message_id": 15011
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/697-KBC/19-KBC_Integrated_Report.docx"
+  "in_flight": null
 }
