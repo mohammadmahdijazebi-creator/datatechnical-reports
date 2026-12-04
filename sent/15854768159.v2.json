@@ -294,7 +294,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/723-KELID/19-KELID_Integrated_Report.docx",
       "message_id": 15623
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/723-KELID/20-KELID_Dashboard_Final.xlsx",
+      "message_id": 15624
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/723-KELID/20-KELID_Dashboard_Final.xlsx"
+  "in_flight": null
 }
