@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/768-KHEFOLA/20-KHEFOLA_Dashboard_Final.xlsx",
       "message_id": 16606
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/768-KHEFOLA/21-KHEFOLA_SAT.xlsx",
+      "message_id": 16607
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/768-KHEFOLA/21-KHEFOLA_SAT.xlsx"
+  "in_flight": null
 }
