@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/593-HASIR/22-HASIR_SAT.csv",
       "message_id": 13430
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/593-HASIR/23-HASIR_SAT_04_Combined_Time.txt",
+      "message_id": 13431
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/593-HASIR/23-HASIR_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
