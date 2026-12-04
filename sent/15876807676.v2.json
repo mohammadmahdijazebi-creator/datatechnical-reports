@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/764-KHDIZEL/27-KHDIZEL_SAT_07_Equilibrium_zones.csv",
       "message_id": 16505
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/765-KHEBAZRES/01-KHEBAZRES_Dashboard.png",
+      "message_id": 16506
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/765-KHEBAZRES/01-KHEBAZRES_Dashboard.png"
+  "in_flight": null
 }
