@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/698-KBOURSE/26-KBOURSE_SAT_07_Equilibrium_summary.json",
       "message_id": 15045
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/698-KBOURSE/27-KBOURSE_SAT_07_Equilibrium_zones.csv",
+      "message_id": 15046
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/698-KBOURSE/27-KBOURSE_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
