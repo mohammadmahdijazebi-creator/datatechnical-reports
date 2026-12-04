@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/559-GHEZAR/12-GHEZAR_SAT_04_Combined_Time.jpg",
       "message_id": 12745
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/559-GHEZAR/13-GHEZAR_SAT_05_Neely_Channel.jpg",
+      "message_id": 12746
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/559-GHEZAR/13-GHEZAR_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
