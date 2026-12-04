@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/601-HEJRAT/25-HEJRAT_SAT_07_Equilibrium_history.csv",
       "message_id": 13604
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/601-HEJRAT/26-HEJRAT_SAT_07_Equilibrium_summary.json",
+      "message_id": 13605
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/601-HEJRAT/26-HEJRAT_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
