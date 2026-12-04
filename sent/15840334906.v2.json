@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/641-JAVDAN/24-JAVDAN_SAT_06_CashData.csv",
       "message_id": 14530
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/641-JAVDAN/25-JAVDAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 14531
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/641-JAVDAN/25-JAVDAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
