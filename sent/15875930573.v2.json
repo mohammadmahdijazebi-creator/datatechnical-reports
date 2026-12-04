@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/759-KHAVAR/09-KHAVAR_SAT_01_Chart.jpg",
       "message_id": 16370
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/759-KHAVAR/10-KHAVAR_SAT_02_Data.jpg",
+      "message_id": 16371
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/759-KHAVAR/10-KHAVAR_SAT_02_Data.jpg"
+  "in_flight": null
 }
