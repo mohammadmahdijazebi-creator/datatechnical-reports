@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/632-JAHESH/16-JAHESH_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 14270
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/632-JAHESH/17-JAHESH_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 14271
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/632-JAHESH/17-JAHESH_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
