@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/614-HIVA/01-HIVA_Dashboard.png",
       "message_id": 13949
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/614-HIVA/02-00_Structure.png",
+      "message_id": 13950
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/614-HIVA/02-00_Structure.png"
+  "in_flight": null
 }
