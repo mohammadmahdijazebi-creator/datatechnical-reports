@@ -2,6 +2,11 @@
   "artifact": "15887774032",
   "fingerprint": "7710e9b74805e505bd6968d6869021d94dcad998e01dc734f2b6c43ebb32a8e1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/815-KIMIA/01-KIMIA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/815-KIMIA/01-KIMIA_Dashboard.jpg",
+      "message_id": 17128
+    }
+  ],
+  "in_flight": null
 }
