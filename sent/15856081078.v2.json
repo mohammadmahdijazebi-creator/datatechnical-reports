@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/716-KEHAFEZ/21-KEHAFEZ_SAT.xlsx",
       "message_id": 15490
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/716-KEHAFEZ/22-KEHAFEZ_SAT.csv",
+      "message_id": 15491
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/716-KEHAFEZ/22-KEHAFEZ_SAT.csv"
+  "in_flight": null
 }
