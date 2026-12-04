@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/09-HEGARDESH_SAT_01_Chart.jpg",
       "message_id": 13525
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/10-HEGARDESH_SAT_02_Data.jpg",
+      "message_id": 13526
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/599-HEGARDESH/10-HEGARDESH_SAT_02_Data.jpg"
+  "in_flight": null
 }
