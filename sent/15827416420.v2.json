@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/568-GOHAR/17-GOHAR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 13002
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/568-GOHAR/18-GOHAR_Integrated_Report.pdf",
+      "message_id": 13003
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/568-GOHAR/18-GOHAR_Integrated_Report.pdf"
+  "in_flight": null
 }
