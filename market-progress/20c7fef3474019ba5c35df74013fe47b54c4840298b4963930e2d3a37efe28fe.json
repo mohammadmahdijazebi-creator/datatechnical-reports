@@ -1,5 +1,5 @@
 {
-  "next": 870,
+  "next": 873,
   "failed": [
     [
       "ABI_D.txt",
@@ -672,8 +672,13 @@
     [
       "MaskanTehran_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpj_zpxeod/tmp35sx4dpx/build/MaskanTehran_20240821_error_20261204_222052_359310.log\npj_zpxeod/tmp35sx4dpx/build/tmpo5kcfkpl/program/main.py\", line 30, in <listcomp>\n    jobs=[prepare(f) for f in sorted((root/'inputs').glob('*.txt'))];(work/'jobs.json').write_text(json.dumps({s:[name,str(w/'input.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmpj_zpxeod/tmp35sx4dpx/build/tmpo5kcfkpl/program/main.py\", line 14, in prepare\n    if missing.all():raise ValueError('No usable volume observations')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: No usable volume observations"
+    ],
+    [
+      "Melligold_D.txt",
+      "کندل روزانهٔ تکراری: 2026-04-14"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15897405644"
 }
