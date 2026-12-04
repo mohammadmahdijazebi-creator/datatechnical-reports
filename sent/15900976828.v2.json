@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/912-NAMAK/15-NAMAK_SAT_07_Equilibrium.jpg",
       "message_id": 18002
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/912-NAMAK/17-NAMAK_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18003
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/912-NAMAK/17-NAMAK_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
