@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/621-HUSHYAR/23-HUSHYAR_SAT_04_Combined_Time.txt",
       "message_id": 14142
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/621-HUSHYAR/24-HUSHYAR_SAT_06_CashData.csv",
+      "message_id": 14143
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/621-HUSHYAR/24-HUSHYAR_SAT_06_CashData.csv"
+  "in_flight": null
 }
