@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/737-KERAZI/23-KERAZI_SAT_04_Combined_Time.txt",
       "message_id": 15934
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/737-KERAZI/24-KERAZI_SAT_06_CashData.csv",
+      "message_id": 15935
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/737-KERAZI/24-KERAZI_SAT_06_CashData.csv"
+  "in_flight": null
 }
