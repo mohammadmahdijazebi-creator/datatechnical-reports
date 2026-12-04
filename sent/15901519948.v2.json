@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/916-NARANJAHROM/15-NARANJAHROM_SAT_07_Equilibrium.jpg",
       "message_id": 18038
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/916-NARANJAHROM/17-NARANJAHROM_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18039
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/916-NARANJAHROM/17-NARANJAHROM_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
