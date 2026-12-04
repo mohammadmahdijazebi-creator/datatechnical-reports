@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/709-KEFARAVAR/12-KEFARAVAR_SAT_04_Combined_Time.jpg",
       "message_id": 15283
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/709-KEFARAVAR/13-KEFARAVAR_SAT_05_Neely_Channel.jpg",
+      "message_id": 15284
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/709-KEFARAVAR/13-KEFARAVAR_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
