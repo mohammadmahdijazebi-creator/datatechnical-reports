@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/699-KEABGEN/09-KEABGEN_SAT_01_Chart.jpg",
       "message_id": 15055
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/699-KEABGEN/10-KEABGEN_SAT_02_Data.jpg",
+      "message_id": 15056
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/699-KEABGEN/10-KEABGEN_SAT_02_Data.jpg"
+  "in_flight": null
 }
