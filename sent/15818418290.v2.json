@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/543-GHESHAHD/25-GHESHAHD_SAT_07_Equilibrium_history.csv",
       "message_id": 12371
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/543-GHESHAHD/26-GHESHAHD_SAT_07_Equilibrium_summary.json",
+      "message_id": 12372
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/543-GHESHAHD/26-GHESHAHD_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
