@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/560-GHGOLPA/22-GHGOLPA_SAT.csv",
       "message_id": 12782
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/560-GHGOLPA/23-GHGOLPA_SAT_04_Combined_Time.txt",
+      "message_id": 12783
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/560-GHGOLPA/23-GHGOLPA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
