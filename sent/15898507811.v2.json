@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/890-MOBIN/01-MOBIN_Dashboard.jpg",
       "message_id": 17812
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/890-MOBIN/02-00_Structure.jpg",
+      "message_id": 17813
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/890-MOBIN/02-00_Structure.jpg"
+  "in_flight": null
 }
