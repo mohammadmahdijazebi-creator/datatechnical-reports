@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/601-HEJRAT/20-HEJRAT_Dashboard_Final.xlsx",
       "message_id": 13599
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/601-HEJRAT/21-HEJRAT_SAT.xlsx",
+      "message_id": 13600
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/601-HEJRAT/21-HEJRAT_SAT.xlsx"
+  "in_flight": null
 }
