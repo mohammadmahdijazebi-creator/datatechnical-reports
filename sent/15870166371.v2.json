@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/743-KESAPA/21-KESAPA_SAT.xlsx",
       "message_id": 16076
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/743-KESAPA/22-KESAPA_SAT.csv",
+      "message_id": 16077
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/743-KESAPA/22-KESAPA_SAT.csv"
+  "in_flight": null
 }
