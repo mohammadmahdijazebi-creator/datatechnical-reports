@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/614-HIVA/23-HIVA_SAT_04_Combined_Time.txt",
       "message_id": 13971
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/614-HIVA/24-HIVA_SAT_06_CashData.csv",
+      "message_id": 13972
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/614-HIVA/24-HIVA_SAT_06_CashData.csv"
+  "in_flight": null
 }
