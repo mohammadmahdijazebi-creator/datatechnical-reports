@@ -226,7 +226,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/606-HEPARTO/02-00_Structure.png",
       "message_id": 13725
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/606-HEPARTO/03-01_Price_Confluence.png",
+      "message_id": 13726
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/606-HEPARTO/03-01_Price_Confluence.png"
+  "in_flight": null
 }
