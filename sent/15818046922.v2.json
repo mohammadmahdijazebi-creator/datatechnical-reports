@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/534-GHEPAK/09-GHEPAK_SAT_01_Chart.jpg",
       "message_id": 12094
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/534-GHEPAK/10-GHEPAK_SAT_02_Data.jpg",
+      "message_id": 12095
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/534-GHEPAK/10-GHEPAK_SAT_02_Data.jpg"
+  "in_flight": null
 }
