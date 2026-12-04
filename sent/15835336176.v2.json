@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/609-HEREYL/01-HEREYL_Dashboard.png",
       "message_id": 13805
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/609-HEREYL/02-00_Structure.png",
+      "message_id": 13806
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/609-HEREYL/02-00_Structure.png"
+  "in_flight": null
 }
