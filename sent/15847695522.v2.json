@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/683-KARBON/26-KARBON_SAT_07_Equilibrium_summary.json",
       "message_id": 14739
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/683-KARBON/27-KARBON_SAT_07_Equilibrium_zones.csv",
+      "message_id": 14740
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/683-KARBON/27-KARBON_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
