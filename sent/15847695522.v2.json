@@ -2,6 +2,11 @@
   "artifact": "15847695522",
   "fingerprint": "d073594ff0ca0cf7c71a19d00ba05d802cd82d3634daeb15626b2b8edc1a8e0f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/683-KARBON/01-KARBON_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/683-KARBON/01-KARBON_Dashboard.png",
+      "message_id": 14714
+    }
+  ],
+  "in_flight": null
 }
