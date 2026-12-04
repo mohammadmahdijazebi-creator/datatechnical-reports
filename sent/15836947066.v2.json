@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/610-HESHOKOH/27-HESHOKOH_SAT_07_Equilibrium_zones.csv",
       "message_id": 13858
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/611-HESINA/01-HESINA_Dashboard.png",
+      "message_id": 13859
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/611-HESINA/01-HESINA_Dashboard.png"
+  "in_flight": null
 }
