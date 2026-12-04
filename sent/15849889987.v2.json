@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/703-KEBADE/23-KEBADE_SAT_04_Combined_Time.txt",
       "message_id": 15159
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/703-KEBADE/24-KEBADE_SAT_06_CashData.csv",
+      "message_id": 15160
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/703-KEBADE/24-KEBADE_SAT_06_CashData.csv"
+  "in_flight": null
 }
