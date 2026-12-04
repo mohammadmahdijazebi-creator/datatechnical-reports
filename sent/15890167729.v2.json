@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/812-KIA/13-KIA_SAT_05_Neely_Channel.jpg",
       "message_id": 17112
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/812-KIA/14-KIA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 17113
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/812-KIA/14-KIA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
