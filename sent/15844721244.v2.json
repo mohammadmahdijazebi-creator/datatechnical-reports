@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/671-JOVIN/27-JOVIN_SAT_07_Equilibrium_zones.csv",
       "message_id": 14569
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/672-KAHROBA/01-KAHROBA_Dashboard.png",
+      "message_id": 14570
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/672-KAHROBA/01-KAHROBA_Dashboard.png"
+  "in_flight": null
 }
