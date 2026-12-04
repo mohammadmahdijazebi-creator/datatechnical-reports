@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/708-KEDAMA/08-28_Image_Atlas.png",
       "message_id": 15252
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/708-KEDAMA/09-KEDAMA_SAT_01_Chart.jpg",
+      "message_id": 15253
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/708-KEDAMA/09-KEDAMA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
