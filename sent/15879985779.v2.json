@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/773-KHESADRA/01-KHESADRA_Dashboard.jpg",
       "message_id": 16659
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/773-KHESADRA/02-00_Structure.jpg",
+      "message_id": 16660
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/773-KHESADRA/02-00_Structure.jpg"
+  "in_flight": null
 }
