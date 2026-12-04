@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/804-KHSAPA/13-KHSAPA_SAT_05_Neely_Channel.jpg",
       "message_id": 17028
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/804-KHSAPA/14-KHSAPA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 17029
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/804-KHSAPA/14-KHSAPA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
