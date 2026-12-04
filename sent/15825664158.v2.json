@@ -290,7 +290,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/567-GOHARAN/18-GOHARAN_Integrated_Report.pdf",
       "message_id": 12976
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/567-GOHARAN/19-GOHARAN_Integrated_Report.docx",
+      "message_id": 12977
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/567-GOHARAN/19-GOHARAN_Integrated_Report.docx"
+  "in_flight": null
 }
