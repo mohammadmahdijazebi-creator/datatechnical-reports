@@ -1,5 +1,5 @@
 {
-  "next": 726,
+  "next": 729,
   "failed": [
     [
       "ABI_D.txt",
@@ -576,8 +576,13 @@
     [
       "KEISFA_Share_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpm5fpyfmg/tmpn89gvy89/build/KEISFA_20261128_error_20261204_151517_086598.log\n.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmpm5fpyfmg/tmpn89gvy89/build/tmpt0_l5mai/program/main.py\", line 11, in prepare\n    m=mask[:,k];a[m,k]=np.interp(x[m],x[~m],a[~m,k]) if m.any() else []\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py\", line 1675, in interp\n    return interp_func(x, xp, fp, left, right)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: array of sample points is empty"
+    ],
+    [
+      "KENEGAR_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpbdtbc1_a/tmpqklv07xw/build/KENEGAR_20261125_error_20261204_154401_329067.log\n.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmpbdtbc1_a/tmpqklv07xw/build/tmp0ujsqi22/program/main.py\", line 11, in prepare\n    m=mask[:,k];a[m,k]=np.interp(x[m],x[~m],a[~m,k]) if m.any() else []\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py\", line 1675, in interp\n    return interp_func(x, xp, fp, left, right)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: array of sample points is empty"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15858802779"
 }
