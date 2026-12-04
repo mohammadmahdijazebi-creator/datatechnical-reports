@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/869-MEHRGOLD/02-00_Structure.jpg",
       "message_id": 17645
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/869-MEHRGOLD/03-01_Price_Confluence.jpg",
+      "message_id": 17646
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/869-MEHRGOLD/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
