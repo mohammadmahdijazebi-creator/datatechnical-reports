@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/26-JapaneseYen_SAT_07_Equilibrium_summary.json",
       "message_id": 14451
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/27-JapaneseYen_SAT_07_Equilibrium_zones.csv",
+      "message_id": 14452
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/27-JapaneseYen_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
