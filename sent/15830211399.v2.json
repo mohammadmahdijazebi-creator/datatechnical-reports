@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/590-HAMVAZN/22-HAMVAZN_SAT.csv",
       "message_id": 13340
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/590-HAMVAZN/23-HAMVAZN_SAT_04_Combined_Time.txt",
+      "message_id": 13341
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/590-HAMVAZN/23-HAMVAZN_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
