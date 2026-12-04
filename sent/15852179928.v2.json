@@ -2,6 +2,11 @@
   "artifact": "15852179928",
   "fingerprint": "cf4cc27bbcbba316d664a6d59bb2021ed4d2cf0e3f556c339727e709a761f7da",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/712-KEGAZ/01-KEGAZ_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/712-KEGAZ/01-KEGAZ_Dashboard.png",
+      "message_id": 15353
+    }
+  ],
+  "in_flight": null
 }
