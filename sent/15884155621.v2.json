@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/786-KHMOHAREKE/01-KHMOHAREKE_Dashboard.jpg",
       "message_id": 16830
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/786-KHMOHAREKE/02-00_Structure.jpg",
+      "message_id": 16831
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/786-KHMOHAREKE/02-00_Structure.jpg"
+  "in_flight": null
 }
