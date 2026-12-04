@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/815-KIMIA/15-KIMIA_SAT_07_Equilibrium.jpg",
       "message_id": 17147
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/815-KIMIA/17-KIMIA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17148
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/815-KIMIA/17-KIMIA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
