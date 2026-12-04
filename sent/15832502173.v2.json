@@ -266,7 +266,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/600-HEGOHAR/12-HEGOHAR_SAT_04_Combined_Time.jpg",
       "message_id": 13564
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/600-HEGOHAR/13-HEGOHAR_SAT_05_Neely_Channel.jpg",
+      "message_id": 13565
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/600-HEGOHAR/13-HEGOHAR_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
