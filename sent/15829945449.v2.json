@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/584-HAMOUN/23-HAMOUN_SAT_04_Combined_Time.txt",
       "message_id": 13233
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/584-HAMOUN/24-HAMOUN_SAT_06_CashData.csv",
+      "message_id": 13234
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/584-HAMOUN/24-HAMOUN_SAT_06_CashData.csv"
+  "in_flight": null
 }
