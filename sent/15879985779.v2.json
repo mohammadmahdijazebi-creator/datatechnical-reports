@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/774-KHETOGHA/01-KHETOGHA_Dashboard.jpg",
       "message_id": 16671
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/774-KHETOGHA/02-00_Structure.jpg",
+      "message_id": 16672
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/774-KHETOGHA/02-00_Structure.jpg"
+  "in_flight": null
 }
