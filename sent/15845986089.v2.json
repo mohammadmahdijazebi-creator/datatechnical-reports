@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/674-KAKH/10-KAKH_SAT_02_Data.jpg",
       "message_id": 14606
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/674-KAKH/11-KAKH_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 14607
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/674-KAKH/11-KAKH_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
