@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/17-JapaneseYen_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 14442
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/18-JapaneseYen_Integrated_Report.pdf",
+      "message_id": 14443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/18-JapaneseYen_Integrated_Report.pdf"
+  "in_flight": null
 }
