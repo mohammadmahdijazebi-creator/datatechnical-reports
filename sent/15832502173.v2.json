@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/12-HEGARDESH_SAT_04_Combined_Time.jpg",
       "message_id": 13528
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/13-HEGARDESH_SAT_05_Neely_Channel.jpg",
+      "message_id": 13529
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/599-HEGARDESH/13-HEGARDESH_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
