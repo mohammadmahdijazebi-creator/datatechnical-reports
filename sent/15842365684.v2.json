@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/639-JAVAHER/09-JAVAHER_SAT_01_Chart.jpg",
       "message_id": 14461
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/639-JAVAHER/10-JAVAHER_SAT_02_Data.jpg",
+      "message_id": 14462
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/639-JAVAHER/10-JAVAHER_SAT_02_Data.jpg"
+  "in_flight": null
 }
