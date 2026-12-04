@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/722-KEKHAKH/09-KEKHAKH_SAT_01_Chart.jpg",
       "message_id": 15586
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/722-KEKHAKH/10-KEKHAKH_SAT_02_Data.jpg",
+      "message_id": 15587
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/722-KEKHAKH/10-KEKHAKH_SAT_02_Data.jpg"
+  "in_flight": null
 }
