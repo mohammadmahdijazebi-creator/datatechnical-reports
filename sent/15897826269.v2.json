@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/878-METAL/08-28_Image_Atlas.jpg",
       "message_id": 17723
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/878-METAL/13-METAL_SAT_05_Neely_Channel.jpg",
+      "message_id": 17724
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/878-METAL/13-METAL_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
