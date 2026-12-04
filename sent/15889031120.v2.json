@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/810-KIANA/14-KIANA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 17101
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/810-KIANA/15-KIANA_SAT_07_Equilibrium.jpg",
+      "message_id": 17102
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/810-KIANA/15-KIANA_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
