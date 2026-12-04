@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/605-HEPARSA/24-HEPARSA_SAT_06_CashData.csv",
       "message_id": 13720
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/605-HEPARSA/25-HEPARSA_SAT_07_Equilibrium_history.csv",
+      "message_id": 13721
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/605-HEPARSA/25-HEPARSA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
