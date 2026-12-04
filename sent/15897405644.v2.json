@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/872-MELAT/08-28_Image_Atlas.jpg",
       "message_id": 17687
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/872-MELAT/13-MELAT_SAT_05_Neely_Channel.jpg",
+      "message_id": 17688
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/872-MELAT/13-MELAT_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
