@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/711-KEFRA/09-KEFRA_SAT_01_Chart.jpg",
       "message_id": 15334
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/711-KEFRA/10-KEFRA_SAT_02_Data.jpg",
+      "message_id": 15335
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/711-KEFRA/10-KEFRA_SAT_02_Data.jpg"
+  "in_flight": null
 }
