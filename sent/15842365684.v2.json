@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/09-JapaneseYen_SAT_01_Chart.jpg",
       "message_id": 14434
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/10-JapaneseYen_SAT_02_Data.jpg",
+      "message_id": 14435
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/10-JapaneseYen_SAT_02_Data.jpg"
+  "in_flight": null
 }
