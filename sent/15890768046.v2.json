@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/837-LEPARS/14-LEPARS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 17371
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/837-LEPARS/15-LEPARS_SAT_07_Equilibrium.jpg",
+      "message_id": 17372
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/837-LEPARS/15-LEPARS_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
