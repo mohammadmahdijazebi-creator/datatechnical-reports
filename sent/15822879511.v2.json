@@ -2,6 +2,11 @@
   "artifact": "15822879511",
   "fingerprint": "50eb65dbc2e6f349e60f4ec9b0cab2129d20d3fd9e003203f44ba50ca6111387",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/01-GheymatHamVaznIFB_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/01-GheymatHamVaznIFB_Dashboard.png",
+      "message_id": 12617
+    }
+  ],
+  "in_flight": null
 }
