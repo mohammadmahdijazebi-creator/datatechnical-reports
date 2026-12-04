@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/578-HAFARI/20-HAFARI_Dashboard_Final.xlsx",
       "message_id": 13167
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/578-HAFARI/21-HAFARI_SAT.xlsx",
+      "message_id": 13168
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/578-HAFARI/21-HAFARI_SAT.xlsx"
+  "in_flight": null
 }
