@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/550-GHESINOO/20-GHESINOO_Dashboard_Final.xlsx",
       "message_id": 12555
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/550-GHESINOO/21-GHESINOO_SAT.xlsx",
+      "message_id": 12556
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/550-GHESINOO/21-GHESINOO_SAT.xlsx"
+  "in_flight": null
 }
