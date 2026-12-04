@@ -266,7 +266,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/540-GHESALEM/12-GHESALEM_SAT_04_Combined_Time.jpg",
       "message_id": 12259
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/540-GHESALEM/13-GHESALEM_SAT_05_Neely_Channel.jpg",
+      "message_id": 12260
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/540-GHESALEM/13-GHESALEM_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
