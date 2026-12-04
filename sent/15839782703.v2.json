@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/623-IndianRupee/17-IndianRupee_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 14190
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/623-IndianRupee/18-IndianRupee_Integrated_Report.pdf",
+      "message_id": 14191
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/623-IndianRupee/18-IndianRupee_Integrated_Report.pdf"
+  "in_flight": null
 }
