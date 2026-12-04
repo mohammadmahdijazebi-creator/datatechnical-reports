@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/823-KOSAR/17-KOSAR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17244
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/824-KuwaitiDinar/01-KuwaitiDinar_Dashboard.jpg",
+      "message_id": 17245
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/824-KuwaitiDinar/01-KuwaitiDinar_Dashboard.jpg"
+  "in_flight": null
 }
