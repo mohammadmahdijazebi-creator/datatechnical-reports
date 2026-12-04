@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/713-KEGHAZVI/23-KEGHAZVI_SAT_04_Combined_Time.txt",
       "message_id": 15402
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/713-KEGHAZVI/24-KEGHAZVI_SAT_06_CashData.csv",
+      "message_id": 15403
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/713-KEGHAZVI/24-KEGHAZVI_SAT_06_CashData.csv"
+  "in_flight": null
 }
