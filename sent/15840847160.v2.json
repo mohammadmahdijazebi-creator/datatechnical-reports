@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/634-JAMPILEN/26-JAMPILEN_SAT_07_Equilibrium_summary.json",
       "message_id": 14343
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/634-JAMPILEN/27-JAMPILEN_SAT_07_Equilibrium_zones.csv",
+      "message_id": 14344
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/634-JAMPILEN/27-JAMPILEN_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
