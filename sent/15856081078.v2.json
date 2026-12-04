@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/716-KEHAFEZ/09-KEHAFEZ_SAT_01_Chart.jpg",
       "message_id": 15478
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/716-KEHAFEZ/10-KEHAFEZ_SAT_02_Data.jpg",
+      "message_id": 15479
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/716-KEHAFEZ/10-KEHAFEZ_SAT_02_Data.jpg"
+  "in_flight": null
 }
