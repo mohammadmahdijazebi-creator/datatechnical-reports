@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/697-KBC/23-KBC_SAT_04_Combined_Time.txt",
       "message_id": 15015
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/697-KBC/24-KBC_SAT_06_CashData.csv",
+      "message_id": 15016
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/697-KBC/24-KBC_SAT_06_CashData.csv"
+  "in_flight": null
 }
