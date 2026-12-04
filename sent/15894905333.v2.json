@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/845-MAFAKHER/08-28_Image_Atlas.jpg",
       "message_id": 17465
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/845-MAFAKHER/13-MAFAKHER_SAT_05_Neely_Channel.jpg",
+      "message_id": 17466
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/845-MAFAKHER/13-MAFAKHER_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
