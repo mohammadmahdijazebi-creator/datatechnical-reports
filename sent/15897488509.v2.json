@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/884-MIHAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 17780
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/884-MIHAN/06-26_MIHAN_Cash_Long_Term.jpg",
+      "message_id": 17781
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/884-MIHAN/06-26_MIHAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
