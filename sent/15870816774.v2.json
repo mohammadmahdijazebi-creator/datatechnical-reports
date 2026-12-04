@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/750-KETABAS/17-KETABAS_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 16153
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/750-KETABAS/18-KETABAS_Integrated_Report.pdf",
+      "message_id": 16154
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/750-KETABAS/18-KETABAS_Integrated_Report.pdf"
+  "in_flight": null
 }
