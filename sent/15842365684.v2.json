@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/12-JapaneseYen_SAT_04_Combined_Time.jpg",
       "message_id": 14437
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/13-JapaneseYen_SAT_05_Neely_Channel.jpg",
+      "message_id": 14438
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/13-JapaneseYen_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
