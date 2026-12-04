@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/586-HAMRAH/27-HAMRAH_SAT_07_Equilibrium_zones.csv",
       "message_id": 13264
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/588-HAMTARAZ/01-HAMTARAZ_Dashboard.png",
+      "message_id": 13265
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/588-HAMTARAZ/01-HAMTARAZ_Dashboard.png"
+  "in_flight": null
 }
