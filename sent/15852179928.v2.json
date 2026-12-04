@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/714-KEGOHAR/23-KEGOHAR_SAT_04_Combined_Time.txt",
       "message_id": 15438
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/714-KEGOHAR/24-KEGOHAR_SAT_06_CashData.csv",
+      "message_id": 15439
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/714-KEGOHAR/24-KEGOHAR_SAT_06_CashData.csv"
+  "in_flight": null
 }
