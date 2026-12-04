@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/822-KOOLAN/01-KOOLAN_Dashboard.jpg",
       "message_id": 17221
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/822-KOOLAN/02-00_Structure.jpg",
+      "message_id": 17222
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/822-KOOLAN/02-00_Structure.jpg"
+  "in_flight": null
 }
