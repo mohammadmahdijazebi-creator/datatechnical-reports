@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/761-KHAZIN/27-KHAZIN_SAT_07_Equilibrium_zones.csv",
       "message_id": 16424
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/762-KHBAHMAN/01-KHBAHMAN_Dashboard.png",
+      "message_id": 16425
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/762-KHBAHMAN/01-KHBAHMAN_Dashboard.png"
+  "in_flight": null
 }
