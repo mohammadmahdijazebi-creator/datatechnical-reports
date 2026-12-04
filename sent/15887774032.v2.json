@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/815-KIMIA/01-KIMIA_Dashboard.jpg",
       "message_id": 17128
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/815-KIMIA/02-00_Structure.jpg",
+      "message_id": 17129
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/815-KIMIA/02-00_Structure.jpg"
+  "in_flight": null
 }
