@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/602-HEKESHTI/22-HEKESHTI_SAT.csv",
       "message_id": 13628
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/602-HEKESHTI/23-HEKESHTI_SAT_04_Combined_Time.txt",
+      "message_id": 13629
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/602-HEKESHTI/23-HEKESHTI_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
