@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/911-NAMAD/04-02_Combined_Time_Confluence.jpg",
       "message_id": 17983
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/911-NAMAD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 17984
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/911-NAMAD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
