@@ -25,10 +25,10 @@ jobs:
           set -euo pipefail
           stop() { echo "$*" >> "$GITHUB_STEP_SUMMARY"; exit 0; }
           idle() {
-            for status in queued in_progress pending waiting requested; do
-              gh api -X GET "repos/$REPO/actions/workflows/archive.yml/runs" -f status="$status" -F per_page=1 > runs.json
-              jq -e '.total_count == 0' runs.json >/dev/null || stop 'Archive workflow is busy; no dispatch.'
-            done
+            gh api --paginate "repos/$REPO/actions/workflows/archive.yml/runs?per_page=100" > pages.json
+            jq -es 'length>0 and all(.[]; (.workflow_runs|type)=="array") and ([.[].workflow_runs[]] as $r | all(.[]; .total_count==($r|length)) and ($r|map(.id)|unique|length)==($r|length) and all($r[]; (.id|type)=="number" and (.status|type)=="string"))' pages.json >/dev/null || { echo '::error::Incomplete archive history; no dispatch.'; exit 1; }
+            busy=$(jq -sr '[.[].workflow_runs[] | select(.status!="completed") | "run \(.id) (\(.status))"] | join(", ")' pages.json)
+            if [[ -n "$busy" ]]; then stop "Archive busy: $busy; no dispatch."; fi
           }
           idle
           # Follow the archive being recovered, not an unrelated newer release.
