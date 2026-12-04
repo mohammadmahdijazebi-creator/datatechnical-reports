@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/711-KEFRA/06-26_KEFRA_Cash_Long_Term.png",
       "message_id": 15331
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/711-KEFRA/07-27_Log_Waves.png",
+      "message_id": 15332
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/711-KEFRA/07-27_Log_Waves.png"
+  "in_flight": null
 }
