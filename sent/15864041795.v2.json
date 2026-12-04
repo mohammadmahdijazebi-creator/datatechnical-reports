@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/733-KEPARS/22-KEPARS_SAT.csv",
       "message_id": 15815
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/733-KEPARS/23-KEPARS_SAT_04_Combined_Time.txt",
+      "message_id": 15816
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/733-KEPARS/23-KEPARS_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
