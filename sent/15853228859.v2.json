@@ -186,7 +186,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/710-KEFPARS/19-KEFPARS_Integrated_Report.docx",
       "message_id": 15317
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/710-KEFPARS/20-KEFPARS_Dashboard_Final.xlsx",
+      "message_id": 15318
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/710-KEFPARS/20-KEFPARS_Dashboard_Final.xlsx"
+  "in_flight": null
 }
