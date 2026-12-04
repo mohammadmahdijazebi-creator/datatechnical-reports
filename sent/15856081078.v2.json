@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/717-KEHAMEDA/23-KEHAMEDA_SAT_04_Combined_Time.txt",
       "message_id": 15519
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/717-KEHAMEDA/24-KEHAMEDA_SAT_06_CashData.csv",
+      "message_id": 15520
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/717-KEHAMEDA/24-KEHAMEDA_SAT_06_CashData.csv"
+  "in_flight": null
 }
