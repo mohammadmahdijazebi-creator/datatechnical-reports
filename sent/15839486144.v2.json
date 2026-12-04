@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/619-HORMOZ/09-HORMOZ_SAT_01_Chart.jpg",
       "message_id": 14065
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/619-HORMOZ/10-HORMOZ_SAT_02_Data.jpg",
+      "message_id": 14066
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/619-HORMOZ/10-HORMOZ_SAT_02_Data.jpg"
+  "in_flight": null
 }
