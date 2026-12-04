@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/721-KEITA/21-KEITA_SAT.xlsx",
       "message_id": 15571
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/721-KEITA/22-KEITA_SAT.csv",
+      "message_id": 15572
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/721-KEITA/22-KEITA_SAT.csv"
+  "in_flight": null
 }
