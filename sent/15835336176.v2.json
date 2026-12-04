@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/607-HEPETRO/20-HEPETRO_Dashboard_Final.xlsx",
       "message_id": 13770
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/607-HEPETRO/21-HEPETRO_SAT.xlsx",
+      "message_id": 13771
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/607-HEPETRO/21-HEPETRO_SAT.xlsx"
+  "in_flight": null
 }
