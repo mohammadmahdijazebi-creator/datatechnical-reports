@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/551-GHETORBAT/25-GHETORBAT_SAT_07_Equilibrium_history.csv",
       "message_id": 12587
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/551-GHETORBAT/26-GHETORBAT_SAT_07_Equilibrium_summary.json",
+      "message_id": 12588
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/551-GHETORBAT/26-GHETORBAT_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
