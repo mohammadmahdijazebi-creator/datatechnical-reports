@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/723-KELID/24-KELID_SAT_06_CashData.csv",
       "message_id": 15628
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/723-KELID/25-KELID_SAT_07_Equilibrium_history.csv",
+      "message_id": 15629
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/723-KELID/25-KELID_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
