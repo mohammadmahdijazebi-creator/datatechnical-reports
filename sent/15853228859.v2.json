@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/709-KEFARAVAR/21-KEFARAVAR_SAT.xlsx",
       "message_id": 15292
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/709-KEFARAVAR/22-KEFARAVAR_SAT.csv",
+      "message_id": 15293
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/709-KEFARAVAR/22-KEFARAVAR_SAT.csv"
+  "in_flight": null
 }
