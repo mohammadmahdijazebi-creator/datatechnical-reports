@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/571-GOLDIS/11-GOLDIS_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 13077
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/571-GOLDIS/12-GOLDIS_SAT_04_Combined_Time.jpg",
+      "message_id": 13078
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/571-GOLDIS/12-GOLDIS_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
