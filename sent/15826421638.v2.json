@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/562-GHIR/27-GHIR_SAT_07_Equilibrium_zones.csv",
       "message_id": 12841
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/563-GHNILI/01-GHNILI_Dashboard.png",
+      "message_id": 12842
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/563-GHNILI/01-GHNILI_Dashboard.png"
+  "in_flight": null
 }
