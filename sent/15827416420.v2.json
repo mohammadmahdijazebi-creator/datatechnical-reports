@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/569-GOLDA/17-GOLDA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 13029
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/569-GOLDA/18-GOLDA_Integrated_Report.pdf",
+      "message_id": 13030
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/569-GOLDA/18-GOLDA_Integrated_Report.pdf"
+  "in_flight": null
 }
