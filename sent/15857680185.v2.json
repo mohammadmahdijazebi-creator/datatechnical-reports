@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/724-KELVAND/27-KELVAND_SAT_07_Equilibrium_zones.csv",
       "message_id": 15658
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/725-KEMANGANEZ/01-KEMANGANEZ_Dashboard.png",
+      "message_id": 15659
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/725-KEMANGANEZ/01-KEMANGANEZ_Dashboard.png"
+  "in_flight": null
 }
