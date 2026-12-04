@@ -150,7 +150,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/764-KHDIZEL/10-KHDIZEL_SAT_02_Data.jpg",
       "message_id": 16488
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/764-KHDIZEL/11-KHDIZEL_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 16489
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/764-KHDIZEL/11-KHDIZEL_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
