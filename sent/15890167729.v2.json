@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/813-KIMIATAK/15-KIMIATAK_SAT_07_Equilibrium.jpg",
       "message_id": 17126
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/813-KIMIATAK/17-KIMIATAK_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17127
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/813-KIMIATAK/17-KIMIATAK_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
