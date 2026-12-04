@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/757-KHALIJ/25-KHALIJ_SAT_07_Equilibrium_history.csv",
       "message_id": 16359
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/757-KHALIJ/26-KHALIJ_SAT_07_Equilibrium_summary.json",
+      "message_id": 16360
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/757-KHALIJ/26-KHALIJ_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
