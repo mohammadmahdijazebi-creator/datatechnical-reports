@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/785-KHMEHVAR/03-01_Price_Confluence.jpg",
       "message_id": 16820
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/785-KHMEHVAR/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 16821
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/785-KHMEHVAR/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
