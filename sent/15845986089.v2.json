@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/674-KAKH/22-KAKH_SAT.csv",
       "message_id": 14618
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/674-KAKH/23-KAKH_SAT_04_Combined_Time.txt",
+      "message_id": 14619
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/674-KAKH/23-KAKH_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
