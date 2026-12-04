@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/690-KashiVaSeramik/09-KashiVaSeramik_SAT_01_Chart.jpg",
       "message_id": 14830
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/690-KashiVaSeramik/10-KashiVaSeramik_SAT_02_Data.jpg",
+      "message_id": 14831
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/690-KashiVaSeramik/10-KashiVaSeramik_SAT_02_Data.jpg"
+  "in_flight": null
 }
