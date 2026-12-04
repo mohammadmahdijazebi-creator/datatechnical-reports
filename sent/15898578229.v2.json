@@ -2,6 +2,11 @@
   "artifact": "15898578229",
   "fingerprint": "32a96c9d667f851b0a5a125903ff0d765dd0f54196f86895cb060f392e9f8838",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/881-METHANOLNORTHAMERICA/01-METHANOLNORTHAMERICA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/881-METHANOLNORTHAMERICA/01-METHANOLNORTHAMERICA_Dashboard.jpg",
+      "message_id": 17740
+    }
+  ],
+  "in_flight": null
 }
