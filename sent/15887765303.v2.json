@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/805-KHSHARGH/17-KHSHARGH_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17043
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/806-KHTOUR/01-KHTOUR_Dashboard.jpg",
+      "message_id": 17044
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/806-KHTOUR/01-KHTOUR_Dashboard.jpg"
+  "in_flight": null
 }
