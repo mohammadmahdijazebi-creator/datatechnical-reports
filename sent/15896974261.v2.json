@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/887-MILGERD/08-28_Image_Atlas.jpg",
       "message_id": 17795
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/887-MILGERD/13-MILGERD_SAT_05_Neely_Channel.jpg",
+      "message_id": 17796
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/887-MILGERD/13-MILGERD_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
