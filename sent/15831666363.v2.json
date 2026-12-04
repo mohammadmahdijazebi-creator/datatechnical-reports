@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/597-HEBANDAR/17-HEBANDAR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 13479
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/597-HEBANDAR/18-HEBANDAR_Integrated_Report.pdf",
+      "message_id": 13480
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/597-HEBANDAR/18-HEBANDAR_Integrated_Report.pdf"
+  "in_flight": null
 }
