@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/763-KHCHARKESH/09-KHCHARKESH_SAT_01_Chart.jpg",
       "message_id": 16460
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/763-KHCHARKESH/10-KHCHARKESH_SAT_02_Data.jpg",
+      "message_id": 16461
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/763-KHCHARKESH/10-KHCHARKESH_SAT_02_Data.jpg"
+  "in_flight": null
 }
