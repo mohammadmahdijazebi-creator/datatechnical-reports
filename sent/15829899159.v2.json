@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/593-HASIR/17-HASIR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 13416
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/593-HASIR/18-HASIR_Integrated_Report.pdf",
+      "message_id": 13417
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/593-HASIR/18-HASIR_Integrated_Report.pdf"
+  "in_flight": null
 }
