@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/723-KELID/16-KELID_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 15620
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/723-KELID/17-KELID_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 15621
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/723-KELID/17-KELID_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
