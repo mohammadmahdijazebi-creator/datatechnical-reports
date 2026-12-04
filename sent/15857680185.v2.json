@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/725-KEMANGANEZ/20-KEMANGANEZ_Dashboard_Final.xlsx",
       "message_id": 15678
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/725-KEMANGANEZ/21-KEMANGANEZ_SAT.xlsx",
+      "message_id": 15679
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/725-KEMANGANEZ/21-KEMANGANEZ_SAT.xlsx"
+  "in_flight": null
 }
