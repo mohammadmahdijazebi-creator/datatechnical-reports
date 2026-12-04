@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/675-KALA/09-KALA_SAT_01_Chart.jpg",
       "message_id": 14632
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/675-KALA/10-KALA_SAT_02_Data.jpg",
+      "message_id": 14633
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/675-KALA/10-KALA_SAT_02_Data.jpg"
+  "in_flight": null
 }
