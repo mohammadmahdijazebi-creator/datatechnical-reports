@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/586-HAMRAH/21-HAMRAH_SAT.xlsx",
       "message_id": 13258
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/586-HAMRAH/22-HAMRAH_SAT.csv",
+      "message_id": 13259
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/586-HAMRAH/22-HAMRAH_SAT.csv"
+  "in_flight": null
 }
