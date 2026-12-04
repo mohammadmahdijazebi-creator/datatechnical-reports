@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/569-GOLDA/16-GOLDA_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 13028
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/569-GOLDA/17-GOLDA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 13029
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/569-GOLDA/17-GOLDA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
