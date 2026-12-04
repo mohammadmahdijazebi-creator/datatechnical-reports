@@ -8,7 +8,8 @@ import tempfile
 import traceback
 
 from inventory import inventory
-from package_reports import bundle, finish  # also configures program import path
+import channel_run  # configures the shared program import path
+from archive_photos import package
 from studio_service import single
 from full26 import build
 
@@ -45,17 +46,16 @@ def run():
                     if len(data['1day']) < 52:
                         short.append(name); continue
                     (_, image), _ = build(data, label, Path(work)/'build', print)
-                    _, target = bundle(image.parent, label, stage, iso, i+1)
                 except (MemoryError, OSError) as exc:
                     if isinstance(exc, MemoryError) or exc.errno in (28, 12, 30): raise
                     traceback.print_exc(); failed.append([name, str(exc)[-1500:]]); continue
                 except Exception as exc:
                     traceback.print_exc(); failed.append([name, str(exc)[-1500:]]); continue
+                target = stage/'Ready-to-Send'/iso/f'{i+1:03d}-{label}'
+                package(image.parent, label, target)  # fail before checkpoint on an incomplete photo set
                 dest = root/target.relative_to(stage)
                 dest.parent.mkdir(parents=True, exist_ok=True); target.rename(dest)
-                shutil.copytree(stage/'Four-Photos', root/'Four-Photos', dirs_exist_ok=True)
                 deliveries.append((label, dest))
-        finish(root, iso, deliveries)
         info = dict(date=date, sha=digest, start=start, next=end, total=len(rows), built=len(deliveries), failed=failed, short_history=short, excluded=excluded)
         Path('batch-info.json').write_text(json.dumps(info, ensure_ascii=False, indent=2))
         state.setdefault('failed', []).extend(failed)

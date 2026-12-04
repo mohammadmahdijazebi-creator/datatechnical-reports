@@ -2,6 +2,7 @@
 import hashlib, json, os, re, subprocess, time
 from pathlib import Path
 import requests
+from archive_photos import names
 
 
 def stop(msg):
@@ -9,16 +10,16 @@ def stop(msg):
 
 
 def plan(root):
-    manifest = json.loads(Path('manifest.json').read_text())
     result = []
     for folder in sorted((root/'Ready-to-Send').glob('*/*'), key=lambda p: int(p.name.split('-', 1)[0])):
         label = folder.name.split('-', 1)[1]
         docs = sorted(folder.iterdir())
-        expected = {s.replace('{symbol}', label) for s in manifest if not s.startswith('Audit/')}
-        if len(docs) != 27 or {p.name[3:] for p in docs} != expected: stop('Manifest mismatch')
+        if [p.name for p in docs] != names(label): stop('Expected exactly the 12 approved photos; legacy or incomplete bundle. Nothing sent.')
         for i, p in enumerate(docs, 1):
-            if not p.is_file() or not 0 < p.stat().st_size < 50_000_000 or not p.name.startswith(f'{i:02d}-'): stop('Invalid bundle')
-            result.append((p, f'{label} · {i}/27 · {p.name}', p.relative_to(root).as_posix(), hashlib.sha256(p.read_bytes()).hexdigest()))
+            if not p.is_file() or not 0 < p.stat().st_size <= 9_500_000: stop('Invalid photo')
+            data = p.read_bytes()
+            if not data.startswith(b'\xff\xd8') or not data.endswith(b'\xff\xd9'): stop('Invalid JPEG')
+            result.append((p, f'{label} · {i}/12 · {p.name}', p.relative_to(root).as_posix(), hashlib.sha256(data).hexdigest()))
     if not result: stop('Empty bundle')
     return result
 
@@ -92,8 +93,8 @@ def main():
     if fresh: receipt.write_bytes(started); checkpoint()
     for p, caption, key, _ in docs[len(done):]:
         j['in_flight']=key; checkpoint()  # must reach main before making any sending request
-        with p.open('rb') as f: msg=api(session,token,'sendDocument',{'chat_id':cid,'caption':caption},{'document':(p.name,f)})
-        if msg['chat']['id'] != cid or msg['document']['file_name'] != p.name or type(msg['message_id']) is not int or msg['message_id']<=0: stop('Unverified reply')
+        with p.open('rb') as f: msg=api(session,token,'sendPhoto',{'chat_id':cid,'caption':caption},{'photo':(p.name,f,'image/jpeg')})
+        if msg['chat']['id'] != cid or not msg.get('photo') or msg.get('caption') != caption or type(msg['message_id']) is not int or msg['message_id']<=0: stop('Unverified photo reply')
         done.append({'file':key,'message_id':msg['message_id']}); j['in_flight']=None; checkpoint(); print('Confirmed:',caption,flush=True); time.sleep(1.5)
     receipt.write_bytes(b'complete\n'); checkpoint()
 
