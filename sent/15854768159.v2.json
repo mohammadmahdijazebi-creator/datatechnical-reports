@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/723-KELID/22-KELID_SAT.csv",
       "message_id": 15626
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/723-KELID/23-KELID_SAT_04_Combined_Time.txt",
+      "message_id": 15627
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/723-KELID/23-KELID_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
