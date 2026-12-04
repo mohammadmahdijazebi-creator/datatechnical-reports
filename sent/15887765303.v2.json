@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/807-KHTRAK/03-01_Price_Confluence.jpg",
       "message_id": 17058
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/807-KHTRAK/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 17059
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/807-KHTRAK/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
