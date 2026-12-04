@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/723-KELID/09-KELID_SAT_01_Chart.jpg",
       "message_id": 15613
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/723-KELID/10-KELID_SAT_02_Data.jpg",
+      "message_id": 15614
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/723-KELID/10-KELID_SAT_02_Data.jpg"
+  "in_flight": null
 }
