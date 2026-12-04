@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/752-KETOSE/20-KETOSE_Dashboard_Final.xlsx",
       "message_id": 16219
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/752-KETOSE/21-KETOSE_SAT.xlsx",
+      "message_id": 16220
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/752-KETOSE/21-KETOSE_SAT.xlsx"
+  "in_flight": null
 }
