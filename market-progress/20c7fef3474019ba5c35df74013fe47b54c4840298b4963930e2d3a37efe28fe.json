@@ -1,5 +1,5 @@
 {
-  "next": 915,
+  "next": 918,
   "failed": [
     [
       "ABI_D.txt",
@@ -708,8 +708,13 @@
     [
       "NAKHL_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpugsvj2na/tmp1q8w_1m_/build/NAKHL_20261129_error_20261204_233355_474093.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpugsvj2na/tmp1q8w_1m_/build/tmp6pgac2we/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "narenjnormal_D.txt",
+      "کندل روزانهٔ تکراری: 2024-06-25"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15901519948"
 }
