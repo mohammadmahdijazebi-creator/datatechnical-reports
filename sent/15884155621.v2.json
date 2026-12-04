@@ -118,7 +118,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/786-KHMOHAREKE/05-03_Regression_Fibonacci.jpg",
       "message_id": 16834
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/786-KHMOHAREKE/06-26_KHMOHAREKE_Cash_Long_Term.jpg",
+      "message_id": 16835
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/786-KHMOHAREKE/06-26_KHMOHAREKE_Cash_Long_Term.jpg"
+  "in_flight": null
 }
