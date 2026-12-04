@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/628-IraqiDinar/25-IraqiDinar_SAT_07_Equilibrium_history.csv",
       "message_id": 14252
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/628-IraqiDinar/26-IraqiDinar_SAT_07_Equilibrium_summary.json",
+      "message_id": 14253
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/628-IraqiDinar/26-IraqiDinar_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
