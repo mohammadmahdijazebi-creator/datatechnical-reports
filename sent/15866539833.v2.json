@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/739-KERMASHA/24-KERMASHA_SAT_06_CashData.csv",
       "message_id": 15998
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/739-KERMASHA/25-KERMASHA_SAT_07_Equilibrium_history.csv",
+      "message_id": 15999
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/739-KERMASHA/25-KERMASHA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
