@@ -1,5 +1,5 @@
 {
-  "next": 630,
+  "next": 633,
   "failed": [
     [
       "ABI_D.txt",
@@ -524,8 +524,13 @@
     [
       "IslamicTreasuryBon_D.txt",
       "کندل روزانهٔ تکراری: 2023-04-17"
+    ],
+    [
+      "jaheshnormal_D.txt",
+      "کندل روزانهٔ تکراری: 2023-07-12"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15840485959"
 }
