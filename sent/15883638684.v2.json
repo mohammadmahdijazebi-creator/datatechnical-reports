@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/794-KHOMRA/02-00_Structure.jpg",
       "message_id": 16915
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/794-KHOMRA/03-01_Price_Confluence.jpg",
+      "message_id": 16916
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/794-KHOMRA/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
