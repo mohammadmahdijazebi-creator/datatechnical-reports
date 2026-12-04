@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/547-GHESHESFA/21-GHESHESFA_SAT.xlsx",
       "message_id": 12475
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/547-GHESHESFA/22-GHESHESFA_SAT.csv",
+      "message_id": 12476
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/547-GHESHESFA/22-GHESHESFA_SAT.csv"
+  "in_flight": null
 }
