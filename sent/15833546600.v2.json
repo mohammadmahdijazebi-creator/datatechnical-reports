@@ -286,7 +286,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/603-HEKHAZAR/17-HEKHAZAR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 13650
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/603-HEKHAZAR/18-HEKHAZAR_Integrated_Report.pdf",
+      "message_id": 13651
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/603-HEKHAZAR/18-HEKHAZAR_Integrated_Report.pdf"
+  "in_flight": null
 }
