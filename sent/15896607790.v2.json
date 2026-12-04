@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/869-MEHRGOLD/01-MEHRGOLD_Dashboard.jpg",
       "message_id": 17644
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/869-MEHRGOLD/02-00_Structure.jpg",
+      "message_id": 17645
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/869-MEHRGOLD/02-00_Structure.jpg"
+  "in_flight": null
 }
