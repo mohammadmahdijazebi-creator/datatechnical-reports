@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/725-KEMANGANEZ/09-KEMANGANEZ_SAT_01_Chart.jpg",
       "message_id": 15667
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/725-KEMANGANEZ/10-KEMANGANEZ_SAT_02_Data.jpg",
+      "message_id": 15668
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/725-KEMANGANEZ/10-KEMANGANEZ_SAT_02_Data.jpg"
+  "in_flight": null
 }
