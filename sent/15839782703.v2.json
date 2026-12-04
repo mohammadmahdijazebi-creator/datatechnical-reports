@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/622-HYBRID/23-HYBRID_SAT_04_Combined_Time.txt",
       "message_id": 14169
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/622-HYBRID/24-HYBRID_SAT_06_CashData.csv",
+      "message_id": 14170
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/622-HYBRID/24-HYBRID_SAT_06_CashData.csv"
+  "in_flight": null
 }
