@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/23-GheymatHamVaznIFB_SAT_04_Combined_Time.txt",
       "message_id": 12639
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/24-GheymatHamVaznIFB_SAT_06_CashData.csv",
+      "message_id": 12640
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/24-GheymatHamVaznIFB_SAT_06_CashData.csv"
+  "in_flight": null
 }
