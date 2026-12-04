@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/898-MORVARID/15-MORVARID_SAT_07_Equilibrium.jpg",
       "message_id": 17894
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/898-MORVARID/17-MORVARID_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17895
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/898-MORVARID/17-MORVARID_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
