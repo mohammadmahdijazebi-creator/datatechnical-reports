@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/778-KHGOSTAR/15-KHGOSTAR_SAT_07_Equilibrium.jpg",
       "message_id": 16729
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/778-KHGOSTAR/17-KHGOSTAR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 16730
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/778-KHGOSTAR/17-KHGOSTAR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
