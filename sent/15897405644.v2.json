@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/871-MEHR/08-28_Image_Atlas.jpg",
       "message_id": 17675
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/871-MEHR/13-MEHR_SAT_05_Neely_Channel.jpg",
+      "message_id": 17676
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/871-MEHR/13-MEHR_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
