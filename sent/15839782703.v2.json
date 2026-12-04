@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/624-Industry/21-Industry_SAT.xlsx",
       "message_id": 14221
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/624-Industry/22-Industry_SAT.csv",
+      "message_id": 14222
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/624-Industry/22-Industry_SAT.csv"
+  "in_flight": null
 }
