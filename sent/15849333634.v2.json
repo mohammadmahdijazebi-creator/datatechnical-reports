@@ -286,7 +286,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/699-KEABGEN/17-KEABGEN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 15063
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/699-KEABGEN/18-KEABGEN_Integrated_Report.pdf",
+      "message_id": 15064
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/699-KEABGEN/18-KEABGEN_Integrated_Report.pdf"
+  "in_flight": null
 }
