@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/674-KAKH/27-KAKH_SAT_07_Equilibrium_zones.csv",
       "message_id": 14623
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/675-KALA/01-KALA_Dashboard.png",
+      "message_id": 14624
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/675-KALA/01-KALA_Dashboard.png"
+  "in_flight": null
 }
