@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/05-03_Regression_Fibonacci.png",
       "message_id": 14430
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/06-26_JapaneseYen_Cash_Long_Term.png",
+      "message_id": 14431
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/06-26_JapaneseYen_Cash_Long_Term.png"
+  "in_flight": null
 }
