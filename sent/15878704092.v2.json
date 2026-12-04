@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/778-KHGOSTAR/08-28_Image_Atlas.jpg",
       "message_id": 16726
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/778-KHGOSTAR/13-KHGOSTAR_SAT_05_Neely_Channel.jpg",
+      "message_id": 16727
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/778-KHGOSTAR/13-KHGOSTAR_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
