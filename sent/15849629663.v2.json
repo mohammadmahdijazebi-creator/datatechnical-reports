@@ -2,6 +2,11 @@
   "artifact": "15849629663",
   "fingerprint": "3a4be3e5d6f2ada52fce1f87f555d939228fc866e75b356d8edd9a497a08886a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/700-KEAMA/01-KEAMA_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/700-KEAMA/01-KEAMA_Dashboard.png",
+      "message_id": 15074
+    }
+  ],
+  "in_flight": null
 }
