@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/22-JapaneseYen_SAT.csv",
       "message_id": 14447
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/23-JapaneseYen_SAT_04_Combined_Time.txt",
+      "message_id": 14448
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/23-JapaneseYen_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
