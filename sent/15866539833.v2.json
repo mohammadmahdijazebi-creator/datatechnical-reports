@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/739-KERMASHA/27-KERMASHA_SAT_07_Equilibrium_zones.csv",
       "message_id": 16001
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/741-KESADAF/01-KESADAF_Dashboard.png",
+      "message_id": 16002
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/741-KESADAF/01-KESADAF_Dashboard.png"
+  "in_flight": null
 }
