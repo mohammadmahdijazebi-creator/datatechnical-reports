@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/737-KERAZI/27-KERAZI_SAT_07_Equilibrium_zones.csv",
       "message_id": 15938
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/738-KERMAN/01-KERMAN_Dashboard.png",
+      "message_id": 15939
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/738-KERMAN/01-KERMAN_Dashboard.png"
+  "in_flight": null
 }
