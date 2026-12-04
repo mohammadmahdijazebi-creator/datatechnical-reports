@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/761-KHAZIN/04-02_Combined_Time_Confluence.png",
       "message_id": 16401
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/761-KHAZIN/05-03_Regression_Fibonacci.png",
+      "message_id": 16402
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/761-KHAZIN/05-03_Regression_Fibonacci.png"
+  "in_flight": null
 }
