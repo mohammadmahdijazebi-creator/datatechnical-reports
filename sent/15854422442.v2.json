@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/718-KEHRAM/17-KEHRAM_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 15540
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/718-KEHRAM/18-KEHRAM_Integrated_Report.pdf",
+      "message_id": 15541
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/718-KEHRAM/18-KEHRAM_Integrated_Report.pdf"
+  "in_flight": null
 }
