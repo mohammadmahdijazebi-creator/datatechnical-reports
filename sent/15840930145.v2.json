@@ -2,6 +2,11 @@
   "artifact": "15840930145",
   "fingerprint": "3c9d33680d8cebc3384b3da272a44382f2c1dc3da66e4073f2c8f4654bc28b0e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/628-IraqiDinar/01-IraqiDinar_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/628-IraqiDinar/01-IraqiDinar_Dashboard.png",
+      "message_id": 14228
+    }
+  ],
+  "in_flight": null
 }
