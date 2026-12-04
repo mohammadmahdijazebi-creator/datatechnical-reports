@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/739-KERMASHA/23-KERMASHA_SAT_04_Combined_Time.txt",
       "message_id": 15997
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/739-KERMASHA/24-KERMASHA_SAT_06_CashData.csv",
+      "message_id": 15998
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/739-KERMASHA/24-KERMASHA_SAT_06_CashData.csv"
+  "in_flight": null
 }
