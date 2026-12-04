@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/698-KBOURSE/21-KBOURSE_SAT.xlsx",
       "message_id": 15040
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/698-KBOURSE/22-KBOURSE_SAT.csv",
+      "message_id": 15041
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/698-KBOURSE/22-KBOURSE_SAT.csv"
+  "in_flight": null
 }
