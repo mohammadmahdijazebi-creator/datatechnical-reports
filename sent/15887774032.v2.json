@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/816-KISOUN/15-KISOUN_SAT_07_Equilibrium.jpg",
       "message_id": 17159
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/816-KISOUN/17-KISOUN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17160
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/816-KISOUN/17-KISOUN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
