@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/697-KBC/27-KBC_SAT_07_Equilibrium_zones.csv",
       "message_id": 15019
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/698-KBOURSE/01-KBOURSE_Dashboard.png",
+      "message_id": 15020
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/698-KBOURSE/01-KBOURSE_Dashboard.png"
+  "in_flight": null
 }
