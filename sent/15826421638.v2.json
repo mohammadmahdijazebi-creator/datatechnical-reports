@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/563-GHNILI/21-GHNILI_SAT.xlsx",
       "message_id": 12862
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/563-GHNILI/22-GHNILI_SAT.csv",
+      "message_id": 12863
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/563-GHNILI/22-GHNILI_SAT.csv"
+  "in_flight": null
 }
