@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/695-KAYAZD/21-KAYAZD_SAT.xlsx",
       "message_id": 14959
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/695-KAYAZD/22-KAYAZD_SAT.csv",
+      "message_id": 14960
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/695-KAYAZD/22-KAYAZD_SAT.csv"
+  "in_flight": null
 }
