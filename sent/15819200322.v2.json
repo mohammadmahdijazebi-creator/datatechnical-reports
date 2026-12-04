@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/538-GHEPONE/09-GHEPONE_SAT_01_Chart.jpg",
       "message_id": 12202
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/538-GHEPONE/10-GHEPONE_SAT_02_Data.jpg",
+      "message_id": 12203
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/538-GHEPONE/10-GHEPONE_SAT_02_Data.jpg"
+  "in_flight": null
 }
