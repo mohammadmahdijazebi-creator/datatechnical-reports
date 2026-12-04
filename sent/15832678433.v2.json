@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/605-HEPARSA/27-HEPARSA_SAT_07_Equilibrium_zones.csv",
       "message_id": 13723
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/606-HEPARTO/01-HEPARTO_Dashboard.png",
+      "message_id": 13724
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/606-HEPARTO/01-HEPARTO_Dashboard.png"
+  "in_flight": null
 }
