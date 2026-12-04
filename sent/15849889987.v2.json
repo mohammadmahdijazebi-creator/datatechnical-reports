@@ -2,6 +2,11 @@
   "artifact": "15849889987",
   "fingerprint": "4a714066983bc4c0f8ed1c5ed6055e1bcafba12563abf95359213adb90e5d9d5",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/703-KEBADE/01-KEBADE_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/703-KEBADE/01-KEBADE_Dashboard.png",
+      "message_id": 15128
+    }
+  ],
+  "in_flight": null
 }
