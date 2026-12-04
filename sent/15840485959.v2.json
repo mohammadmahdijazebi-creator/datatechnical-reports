@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/633-JAHROM/16-JAHROM_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 14297
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/633-JAHROM/17-JAHROM_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 14298
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/633-JAHROM/17-JAHROM_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
