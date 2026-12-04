@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/852-Mali/01-Mali_Dashboard.jpg",
       "message_id": 17527
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/852-Mali/02-00_Structure.jpg",
+      "message_id": 17528
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/852-Mali/02-00_Structure.jpg"
+  "in_flight": null
 }
