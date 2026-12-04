@@ -274,7 +274,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/753-KETRAM/14-KETRAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 16240
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/753-KETRAM/15-KETRAM_SAT_07_Equilibrium.png",
+      "message_id": 16241
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/753-KETRAM/15-KETRAM_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
