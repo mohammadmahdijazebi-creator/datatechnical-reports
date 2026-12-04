@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/568-GOHAR/23-GOHAR_SAT_04_Combined_Time.txt",
       "message_id": 13008
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/568-GOHAR/24-GOHAR_SAT_06_CashData.csv",
+      "message_id": 13009
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/568-GOHAR/24-GOHAR_SAT_06_CashData.csv"
+  "in_flight": null
 }
