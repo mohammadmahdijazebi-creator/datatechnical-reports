@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/766-KHEBONYAN/27-KHEBONYAN_SAT_07_Equilibrium_zones.csv",
       "message_id": 16559
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/767-KHEBORNA/01-KHEBORNA_Dashboard.png",
+      "message_id": 16560
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/767-KHEBORNA/01-KHEBORNA_Dashboard.png"
+  "in_flight": null
 }
