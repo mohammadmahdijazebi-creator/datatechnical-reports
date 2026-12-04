@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/705-KECERA/09-KECERA_SAT_01_Chart.jpg",
       "message_id": 15199
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/705-KECERA/10-KECERA_SAT_02_Data.jpg",
+      "message_id": 15200
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/705-KECERA/10-KECERA_SAT_02_Data.jpg"
+  "in_flight": null
 }
