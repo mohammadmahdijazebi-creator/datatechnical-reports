@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/887-MILGERD/04-02_Combined_Time_Confluence.jpg",
       "message_id": 17791
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/887-MILGERD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 17792
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/887-MILGERD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
