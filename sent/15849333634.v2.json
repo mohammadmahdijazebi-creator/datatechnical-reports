@@ -238,7 +238,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/699-KEABGEN/05-03_Regression_Fibonacci.png",
       "message_id": 15051
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/699-KEABGEN/06-26_KEABGEN_Cash_Long_Term.png",
+      "message_id": 15052
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/699-KEABGEN/06-26_KEABGEN_Cash_Long_Term.png"
+  "in_flight": null
 }
