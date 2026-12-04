@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/907-Naft-WTI/15-Naft-WTI_SAT_07_Equilibrium.jpg",
       "message_id": 17954
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/907-Naft-WTI/17-Naft-WTI_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17955
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/907-Naft-WTI/17-Naft-WTI_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
