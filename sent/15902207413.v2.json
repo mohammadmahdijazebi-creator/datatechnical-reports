@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/925-NEGINFARS/05-03_Regression_Fibonacci.jpg",
       "message_id": 18080
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/925-NEGINFARS/06-26_NEGINFARS_Cash_Long_Term.jpg",
+      "message_id": 18081
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/925-NEGINFARS/06-26_NEGINFARS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
