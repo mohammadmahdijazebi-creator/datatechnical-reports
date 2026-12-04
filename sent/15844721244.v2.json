@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/672-KAHROBA/13-KAHROBA_SAT_05_Neely_Channel.jpg",
       "message_id": 14582
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/672-KAHROBA/14-KAHROBA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 14583
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/672-KAHROBA/14-KAHROBA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
