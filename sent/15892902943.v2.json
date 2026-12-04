@@ -2,6 +2,11 @@
   "artifact": "15892902943",
   "fingerprint": "e48a9c84abfc7c1ab777b844e6d2e6b88dd259a9cdc732830c50c6c3ad3666fa",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/838-LEPAYAM/01-LEPAYAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/838-LEPAYAM/01-LEPAYAM_Dashboard.jpg",
+      "message_id": 17374
+    }
+  ],
+  "in_flight": null
 }
