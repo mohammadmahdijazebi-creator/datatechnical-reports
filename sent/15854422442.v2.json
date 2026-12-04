@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/718-KEHRAM/08-28_Image_Atlas.png",
       "message_id": 15531
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/718-KEHRAM/09-KEHRAM_SAT_01_Chart.jpg",
+      "message_id": 15532
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/718-KEHRAM/09-KEHRAM_SAT_01_Chart.jpg"
+  "in_flight": null
 }
