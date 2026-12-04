@@ -154,7 +154,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/728-KEMIN/11-KEMIN_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 15750
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/728-KEMIN/12-KEMIN_SAT_04_Combined_Time.jpg",
+      "message_id": 15751
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/728-KEMIN/12-KEMIN_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
