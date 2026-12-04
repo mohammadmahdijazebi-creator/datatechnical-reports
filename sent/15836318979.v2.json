@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/613-HETOOKA/20-HETOOKA_Dashboard_Final.xlsx",
       "message_id": 13941
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/613-HETOOKA/21-HETOOKA_SAT.xlsx",
+      "message_id": 13942
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/613-HETOOKA/21-HETOOKA_SAT.xlsx"
+  "in_flight": null
 }
