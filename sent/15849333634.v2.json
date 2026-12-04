@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/697-KBC/14-KBC_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 15006
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/697-KBC/15-KBC_SAT_07_Equilibrium.png",
+      "message_id": 15007
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/697-KBC/15-KBC_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
