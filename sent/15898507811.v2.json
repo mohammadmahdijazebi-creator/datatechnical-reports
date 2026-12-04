@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/891-MODIRIAT/01-MODIRIAT_Dashboard.jpg",
       "message_id": 17824
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/891-MODIRIAT/02-00_Structure.jpg",
+      "message_id": 17825
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/891-MODIRIAT/02-00_Structure.jpg"
+  "in_flight": null
 }
