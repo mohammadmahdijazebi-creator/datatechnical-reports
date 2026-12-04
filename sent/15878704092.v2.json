@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/779-KHKAR/14-KHKAR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 16740
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/779-KHKAR/15-KHKAR_SAT_07_Equilibrium.jpg",
+      "message_id": 16741
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/779-KHKAR/15-KHKAR_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
