@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/639-JAVAHER/23-JAVAHER_SAT_04_Combined_Time.txt",
       "message_id": 14475
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/639-JAVAHER/24-JAVAHER_SAT_06_CashData.csv",
+      "message_id": 14476
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/639-JAVAHER/24-JAVAHER_SAT_06_CashData.csv"
+  "in_flight": null
 }
