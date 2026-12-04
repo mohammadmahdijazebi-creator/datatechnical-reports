@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/806-KHTOUR/02-00_Structure.jpg",
       "message_id": 17045
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/806-KHTOUR/03-01_Price_Confluence.jpg",
+      "message_id": 17046
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/806-KHTOUR/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
