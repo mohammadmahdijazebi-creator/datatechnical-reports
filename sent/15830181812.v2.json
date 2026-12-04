@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/586-HAMRAH/09-HAMRAH_SAT_01_Chart.jpg",
       "message_id": 13246
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/586-HAMRAH/10-HAMRAH_SAT_02_Data.jpg",
+      "message_id": 13247
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/586-HAMRAH/10-HAMRAH_SAT_02_Data.jpg"
+  "in_flight": null
 }
