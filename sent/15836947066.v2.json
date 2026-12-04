@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/610-HESHOKOH/20-HESHOKOH_Dashboard_Final.xlsx",
       "message_id": 13851
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/610-HESHOKOH/21-HESHOKOH_SAT.xlsx",
+      "message_id": 13852
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/610-HESHOKOH/21-HESHOKOH_SAT.xlsx"
+  "in_flight": null
 }
