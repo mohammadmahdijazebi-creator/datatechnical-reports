@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/837-LEPARS/15-LEPARS_SAT_07_Equilibrium.jpg",
       "message_id": 17372
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/837-LEPARS/17-LEPARS_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17373
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/837-LEPARS/17-LEPARS_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
