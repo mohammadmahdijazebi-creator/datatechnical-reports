@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/560-GHGOLPA/17-GHGOLPA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 12777
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/560-GHGOLPA/18-GHGOLPA_Integrated_Report.pdf",
+      "message_id": 12778
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/560-GHGOLPA/18-GHGOLPA_Integrated_Report.pdf"
+  "in_flight": null
 }
