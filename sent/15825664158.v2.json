@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/565-GHSHAHD/21-GHSHAHD_SAT.xlsx",
       "message_id": 12916
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/565-GHSHAHD/22-GHSHAHD_SAT.csv",
+      "message_id": 12917
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/565-GHSHAHD/22-GHSHAHD_SAT.csv"
+  "in_flight": null
 }
