@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/764-KHDIZEL/12-KHDIZEL_SAT_04_Combined_Time.jpg",
       "message_id": 16490
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/764-KHDIZEL/13-KHDIZEL_SAT_05_Neely_Channel.jpg",
+      "message_id": 16491
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/764-KHDIZEL/13-KHDIZEL_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
