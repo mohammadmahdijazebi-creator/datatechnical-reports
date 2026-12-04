@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/592-HASA/23-HASA_SAT_04_Combined_Time.txt",
       "message_id": 13395
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/592-HASA/24-HASA_SAT_06_CashData.csv",
+      "message_id": 13396
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/592-HASA/24-HASA_SAT_06_CashData.csv"
+  "in_flight": null
 }
