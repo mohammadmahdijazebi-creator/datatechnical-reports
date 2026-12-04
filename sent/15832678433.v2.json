@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/606-HEPARTO/22-HEPARTO_SAT.csv",
       "message_id": 13745
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/606-HEPARTO/23-HEPARTO_SAT_04_Combined_Time.txt",
+      "message_id": 13746
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/606-HEPARTO/23-HEPARTO_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
