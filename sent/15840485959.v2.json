@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/632-JAHESH/23-JAHESH_SAT_04_Combined_Time.txt",
       "message_id": 14277
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/632-JAHESH/24-JAHESH_SAT_06_CashData.csv",
+      "message_id": 14278
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/632-JAHESH/24-JAHESH_SAT_06_CashData.csv"
+  "in_flight": null
 }
