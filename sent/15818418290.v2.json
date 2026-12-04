@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/542-GHESHAHDAB/23-GHESHAHDAB_SAT_04_Combined_Time.txt",
       "message_id": 12333
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/542-GHESHAHDAB/24-GHESHAHDAB_SAT_06_CashData.csv",
+      "message_id": 12334
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/542-GHESHAHDAB/24-GHESHAHDAB_SAT_06_CashData.csv"
+  "in_flight": null
 }
