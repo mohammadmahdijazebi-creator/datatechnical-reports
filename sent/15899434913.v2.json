@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/902-NAFIS/05-03_Regression_Fibonacci.jpg",
       "message_id": 17924
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/902-NAFIS/06-26_NAFIS_Cash_Long_Term.jpg",
+      "message_id": 17925
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/902-NAFIS/06-26_NAFIS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
