@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/717-KEHAMEDA/09-KEHAMEDA_SAT_01_Chart.jpg",
       "message_id": 15505
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/717-KEHAMEDA/10-KEHAMEDA_SAT_02_Data.jpg",
+      "message_id": 15506
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/717-KEHAMEDA/10-KEHAMEDA_SAT_02_Data.jpg"
+  "in_flight": null
 }
