@@ -250,7 +250,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/609-HEREYL/08-28_Image_Atlas.png",
       "message_id": 13812
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/609-HEREYL/09-HEREYL_SAT_01_Chart.jpg",
+      "message_id": 13813
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/609-HEREYL/09-HEREYL_SAT_01_Chart.jpg"
+  "in_flight": null
 }
