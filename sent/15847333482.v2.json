@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/689-KASHANEH/27-KASHANEH_SAT_07_Equilibrium_zones.csv",
       "message_id": 14821
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/690-KashiVaSeramik/01-KashiVaSeramik_Dashboard.png",
+      "message_id": 14822
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/690-KashiVaSeramik/01-KashiVaSeramik_Dashboard.png"
+  "in_flight": null
 }
