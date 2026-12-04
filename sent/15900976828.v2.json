@@ -2,6 +2,11 @@
   "artifact": "15900976828",
   "fingerprint": "4767435796c47843877f21c3c41910f9e701b2b94a07145e338eea70b18c51c0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/910-NAKHRIS/01-NAKHRIS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/910-NAKHRIS/01-NAKHRIS_Dashboard.jpg",
+      "message_id": 17968
+    }
+  ],
+  "in_flight": null
 }
