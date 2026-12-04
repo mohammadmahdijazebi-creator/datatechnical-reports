@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/913-NAMA/15-NAMA_SAT_07_Equilibrium.jpg",
       "message_id": 18014
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/913-NAMA/17-NAMA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18015
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/913-NAMA/17-NAMA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
