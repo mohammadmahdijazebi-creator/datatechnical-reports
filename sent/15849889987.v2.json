@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/705-KECERA/20-KECERA_Dashboard_Final.xlsx",
       "message_id": 15210
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/705-KECERA/21-KECERA_SAT.xlsx",
+      "message_id": 15211
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/705-KECERA/21-KECERA_SAT.xlsx"
+  "in_flight": null
 }
