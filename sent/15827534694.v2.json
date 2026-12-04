@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/582-HamlVaNaghl/21-HamlVaNaghl_SAT.xlsx",
       "message_id": 13204
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/582-HamlVaNaghl/22-HamlVaNaghl_SAT.csv",
+      "message_id": 13205
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/582-HamlVaNaghl/22-HamlVaNaghl_SAT.csv"
+  "in_flight": null
 }
