@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/704-KEBAFGH/21-KEBAFGH_SAT.xlsx",
       "message_id": 15184
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/704-KEBAFGH/22-KEBAFGH_SAT.csv",
+      "message_id": 15185
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/704-KEBAFGH/22-KEBAFGH_SAT.csv"
+  "in_flight": null
 }
