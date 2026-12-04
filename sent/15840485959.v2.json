@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/632-JAHESH/25-JAHESH_SAT_07_Equilibrium_history.csv",
       "message_id": 14279
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/632-JAHESH/26-JAHESH_SAT_07_Equilibrium_summary.json",
+      "message_id": 14280
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/632-JAHESH/26-JAHESH_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
