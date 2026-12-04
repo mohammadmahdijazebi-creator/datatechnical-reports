@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/694-KAVIR/09-KAVIR_SAT_01_Chart.jpg",
       "message_id": 14920
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/694-KAVIR/10-KAVIR_SAT_02_Data.jpg",
+      "message_id": 14921
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/694-KAVIR/10-KAVIR_SAT_02_Data.jpg"
+  "in_flight": null
 }
