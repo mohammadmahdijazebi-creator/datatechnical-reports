@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/552-GHEVITA/24-GHEVITA_SAT_06_CashData.csv",
       "message_id": 12613
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/552-GHEVITA/25-GHEVITA_SAT_07_Equilibrium_history.csv",
+      "message_id": 12614
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/552-GHEVITA/25-GHEVITA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
