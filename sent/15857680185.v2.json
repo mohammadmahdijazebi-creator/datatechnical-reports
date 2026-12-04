@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/724-KELVAND/20-KELVAND_Dashboard_Final.xlsx",
       "message_id": 15651
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/724-KELVAND/21-KELVAND_SAT.xlsx",
+      "message_id": 15652
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/724-KELVAND/21-KELVAND_SAT.xlsx"
+  "in_flight": null
 }
