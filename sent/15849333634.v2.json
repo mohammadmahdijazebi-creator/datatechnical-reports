@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/698-KBOURSE/22-KBOURSE_SAT.csv",
       "message_id": 15041
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/698-KBOURSE/23-KBOURSE_SAT_04_Combined_Time.txt",
+      "message_id": 15042
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/698-KBOURSE/23-KBOURSE_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
