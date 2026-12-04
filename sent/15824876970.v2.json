@@ -290,7 +290,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/561-GHIRAT/18-GHIRAT_Integrated_Report.pdf",
       "message_id": 12805
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/561-GHIRAT/19-GHIRAT_Integrated_Report.docx",
+      "message_id": 12806
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/561-GHIRAT/19-GHIRAT_Integrated_Report.docx"
+  "in_flight": null
 }
