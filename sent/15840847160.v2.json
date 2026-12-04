@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/635-JAMSABZ/27-JAMSABZ_SAT_07_Equilibrium_zones.csv",
       "message_id": 14371
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/636-JAMTALA/01-JAMTALA_Dashboard.png",
+      "message_id": 14372
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/636-JAMTALA/01-JAMTALA_Dashboard.png"
+  "in_flight": null
 }
