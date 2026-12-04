@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/715-KEGOL/25-KEGOL_SAT_07_Equilibrium_history.csv",
       "message_id": 15467
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/715-KEGOL/26-KEGOL_SAT_07_Equilibrium_summary.json",
+      "message_id": 15468
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/715-KEGOL/26-KEGOL_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
