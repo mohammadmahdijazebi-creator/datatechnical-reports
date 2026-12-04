@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/813-KIMIATAK/01-KIMIATAK_Dashboard.jpg",
       "message_id": 17116
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/813-KIMIATAK/02-00_Structure.jpg",
+      "message_id": 17117
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/813-KIMIATAK/02-00_Structure.jpg"
+  "in_flight": null
 }
