@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/767-KHEBORNA/22-KHEBORNA_SAT.csv",
       "message_id": 16581
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/767-KHEBORNA/23-KHEBORNA_SAT_04_Combined_Time.txt",
+      "message_id": 16582
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/767-KHEBORNA/23-KHEBORNA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
