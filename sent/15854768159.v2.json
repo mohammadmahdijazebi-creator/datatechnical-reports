@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/723-KELID/13-KELID_SAT_05_Neely_Channel.jpg",
       "message_id": 15617
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/723-KELID/14-KELID_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 15618
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/723-KELID/14-KELID_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
