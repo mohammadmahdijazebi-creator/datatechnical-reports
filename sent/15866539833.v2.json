@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/741-KESADAF/17-KESADAF_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 16018
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/741-KESADAF/18-KESADAF_Integrated_Report.pdf",
+      "message_id": 16019
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/741-KESADAF/18-KESADAF_Integrated_Report.pdf"
+  "in_flight": null
 }
