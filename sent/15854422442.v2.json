@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/718-KEHRAM/12-KEHRAM_SAT_04_Combined_Time.jpg",
       "message_id": 15535
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/718-KEHRAM/13-KEHRAM_SAT_05_Neely_Channel.jpg",
+      "message_id": 15536
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/718-KEHRAM/13-KEHRAM_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
