@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/686-KARIS/17-KARIS_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 14784
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/686-KARIS/18-KARIS_Integrated_Report.pdf",
+      "message_id": 14785
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/686-KARIS/18-KARIS_Integrated_Report.pdf"
+  "in_flight": null
 }
