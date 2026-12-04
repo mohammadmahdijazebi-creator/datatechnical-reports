@@ -290,7 +290,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/705-KECERA/18-KECERA_Integrated_Report.pdf",
       "message_id": 15208
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/705-KECERA/19-KECERA_Integrated_Report.docx",
+      "message_id": 15209
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/705-KECERA/19-KECERA_Integrated_Report.docx"
+  "in_flight": null
 }
