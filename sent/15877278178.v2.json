@@ -2,6 +2,11 @@
   "artifact": "15877278178",
   "fingerprint": "b782b6af4f492468aba53eda519cc5e2e4c6dc02520b6fb1f8aad92ccf81d533",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/770-KHEKERMAN/01-KHEKERMAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/770-KHEKERMAN/01-KHEKERMAN_Dashboard.jpg",
+      "message_id": 16623
+    }
+  ],
+  "in_flight": null
 }
