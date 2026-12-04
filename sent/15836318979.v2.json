@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/613-HETOOKA/08-28_Image_Atlas.png",
       "message_id": 13929
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/613-HETOOKA/09-HETOOKA_SAT_01_Chart.jpg",
+      "message_id": 13930
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/613-HETOOKA/09-HETOOKA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
