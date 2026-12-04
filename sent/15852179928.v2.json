@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/714-KEGOHAR/20-KEGOHAR_Dashboard_Final.xlsx",
       "message_id": 15435
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/714-KEGOHAR/21-KEGOHAR_SAT.xlsx",
+      "message_id": 15436
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/714-KEGOHAR/21-KEGOHAR_SAT.xlsx"
+  "in_flight": null
 }
