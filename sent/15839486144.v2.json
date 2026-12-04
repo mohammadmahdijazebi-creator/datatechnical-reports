@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/620-HUMAAN/23-HUMAAN_SAT_04_Combined_Time.txt",
       "message_id": 14106
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/620-HUMAAN/24-HUMAAN_SAT_06_CashData.csv",
+      "message_id": 14107
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/620-HUMAAN/24-HUMAAN_SAT_06_CashData.csv"
+  "in_flight": null
 }
