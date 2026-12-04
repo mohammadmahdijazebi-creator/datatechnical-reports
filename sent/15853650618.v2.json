@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/706-KECHAD/20-KECHAD_Dashboard_Final.xlsx",
       "message_id": 15237
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/706-KECHAD/21-KECHAD_SAT.xlsx",
+      "message_id": 15238
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/706-KECHAD/21-KECHAD_SAT.xlsx"
+  "in_flight": null
 }
