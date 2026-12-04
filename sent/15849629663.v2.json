@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/700-KEAMA/23-KEAMA_SAT_04_Combined_Time.txt",
       "message_id": 15096
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/700-KEAMA/24-KEAMA_SAT_06_CashData.csv",
+      "message_id": 15097
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/700-KEAMA/24-KEAMA_SAT_06_CashData.csv"
+  "in_flight": null
 }
