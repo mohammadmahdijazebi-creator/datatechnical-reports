@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/742-KESADI/16-KESADI_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 16044
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/742-KESADI/17-KESADI_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 16045
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/742-KESADI/17-KESADI_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
