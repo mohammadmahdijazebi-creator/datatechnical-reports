@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/672-KAHROBA/09-KAHROBA_SAT_01_Chart.jpg",
       "message_id": 14578
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/672-KAHROBA/10-KAHROBA_SAT_02_Data.jpg",
+      "message_id": 14579
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/672-KAHROBA/10-KAHROBA_SAT_02_Data.jpg"
+  "in_flight": null
 }
