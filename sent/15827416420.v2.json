@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/570-GOLDIRA/20-GOLDIRA_Dashboard_Final.xlsx",
       "message_id": 13059
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/570-GOLDIRA/21-GOLDIRA_SAT.xlsx",
+      "message_id": 13060
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/570-GOLDIRA/21-GOLDIRA_SAT.xlsx"
+  "in_flight": null
 }
