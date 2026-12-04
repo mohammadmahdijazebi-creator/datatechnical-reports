@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/593-HASIR/26-HASIR_SAT_07_Equilibrium_summary.json",
       "message_id": 13434
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/593-HASIR/27-HASIR_SAT_07_Equilibrium_zones.csv",
+      "message_id": 13435
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/593-HASIR/27-HASIR_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
