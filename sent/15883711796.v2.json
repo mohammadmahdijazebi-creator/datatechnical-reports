@@ -2,6 +2,11 @@
   "artifact": "15883711796",
   "fingerprint": "fc5657f8d686468eb8147dc82a7bd084e18918878fad3bbf4bb98807bcff65ac",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/788-KHNASIR/01-KHNASIR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/788-KHNASIR/01-KHNASIR_Dashboard.jpg",
+      "message_id": 16842
+    }
+  ],
+  "in_flight": null
 }
