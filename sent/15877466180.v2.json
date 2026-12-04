@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/768-KHEFOLA/24-KHEFOLA_SAT_06_CashData.csv",
       "message_id": 16610
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/768-KHEFOLA/25-KHEFOLA_SAT_07_Equilibrium_history.csv",
+      "message_id": 16611
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/768-KHEFOLA/25-KHEFOLA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
