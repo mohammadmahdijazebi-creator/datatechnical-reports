@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/753-KETRAM/06-26_KETRAM_Cash_Long_Term.png",
       "message_id": 16232
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/753-KETRAM/07-27_Log_Waves.png",
+      "message_id": 16233
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/753-KETRAM/07-27_Log_Waves.png"
+  "in_flight": null
 }
