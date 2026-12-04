@@ -1,5 +1,5 @@
 {
-  "next": 894,
+  "next": 897,
   "failed": [
     [
       "ABI_D.txt",
@@ -692,8 +692,17 @@
     [
       "MIliGold_D.txt",
       "کندل روزانهٔ تکراری: 2025-11-25"
+    ],
+    [
+      "mojnormal_D.txt",
+      "کندل روزانهٔ تکراری: 2023-11-19"
+    ],
+    [
+      "MOKHTALET_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpxy8kx8ny/tmplgm_q7yf/build/MOKHTALET_20261129_error_20261204_231734_321913.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpxy8kx8ny/tmplgm_q7yf/build/tmprc8x4k1a/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15897744839"
 }
