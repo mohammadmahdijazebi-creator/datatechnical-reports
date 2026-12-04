@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/535-GHEPAZAR/26-GHEPAZAR_SAT_07_Equilibrium_summary.json",
       "message_id": 12138
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/535-GHEPAZAR/27-GHEPAZAR_SAT_07_Equilibrium_zones.csv",
+      "message_id": 12139
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/535-GHEPAZAR/27-GHEPAZAR_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
