@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/592-HASA/08-28_Image_Atlas.png",
       "message_id": 13380
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/592-HASA/09-HASA_SAT_01_Chart.jpg",
+      "message_id": 13381
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/592-HASA/09-HASA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
