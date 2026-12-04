@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/833-LEBOTAN/15-LEBOTAN_SAT_07_Equilibrium.jpg",
       "message_id": 17324
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/833-LEBOTAN/17-LEBOTAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17325
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/833-LEBOTAN/17-LEBOTAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
