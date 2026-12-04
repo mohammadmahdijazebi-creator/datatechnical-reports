@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/539-GHESABET/24-GHESABET_SAT_06_CashData.csv",
       "message_id": 12244
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/539-GHESABET/25-GHESABET_SAT_07_Equilibrium_history.csv",
+      "message_id": 12245
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/539-GHESABET/25-GHESABET_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
