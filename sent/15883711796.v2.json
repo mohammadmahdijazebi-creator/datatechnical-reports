@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/789-KHOBREGAN/15-KHOBREGAN_SAT_07_Equilibrium.jpg",
       "message_id": 16864
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/789-KHOBREGAN/17-KHOBREGAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 16865
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/789-KHOBREGAN/17-KHOBREGAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
