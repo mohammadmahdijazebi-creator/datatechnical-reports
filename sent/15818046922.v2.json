@@ -2,6 +2,11 @@
   "artifact": "15818046922",
   "fingerprint": "298701a035db995852f153f417c72696b48dbf33c72c1d0443a66982d33a1410",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/532-GHENOOSH/01-GHENOOSH_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/532-GHENOOSH/01-GHENOOSH_Dashboard.png",
+      "message_id": 12059
+    }
+  ],
+  "in_flight": null
 }
