@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/23-HEGARDESH_SAT_04_Combined_Time.txt",
       "message_id": 13548
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/24-HEGARDESH_SAT_06_CashData.csv",
+      "message_id": 13549
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/599-HEGARDESH/24-HEGARDESH_SAT_06_CashData.csv"
+  "in_flight": null
 }
