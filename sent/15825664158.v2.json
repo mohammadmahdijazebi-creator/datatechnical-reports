@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/567-GOHARAN/22-GOHARAN_SAT.csv",
       "message_id": 12980
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/567-GOHARAN/23-GOHARAN_SAT_04_Combined_Time.txt",
+      "message_id": 12981
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/567-GOHARAN/23-GOHARAN_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
