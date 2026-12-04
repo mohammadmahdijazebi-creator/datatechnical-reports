@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/709-KEFARAVAR/17-KEFARAVAR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 15288
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/709-KEFARAVAR/18-KEFARAVAR_Integrated_Report.pdf",
+      "message_id": 15289
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/709-KEFARAVAR/18-KEFARAVAR_Integrated_Report.pdf"
+  "in_flight": null
 }
