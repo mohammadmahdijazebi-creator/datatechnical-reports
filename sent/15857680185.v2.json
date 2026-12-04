@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/726-KEMARJAN/22-KEMARJAN_SAT.csv",
       "message_id": 15707
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/726-KEMARJAN/23-KEMARJAN_SAT_04_Combined_Time.txt",
+      "message_id": 15708
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/726-KEMARJAN/23-KEMARJAN_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
