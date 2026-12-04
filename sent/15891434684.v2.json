@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/834-LEKEMA/01-LEKEMA_Dashboard.jpg",
       "message_id": 17326
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/834-LEKEMA/02-00_Structure.jpg",
+      "message_id": 17327
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/834-LEKEMA/02-00_Structure.jpg"
+  "in_flight": null
 }
