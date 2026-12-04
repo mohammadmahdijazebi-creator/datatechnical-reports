@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/765-KHEBAZRES/21-KHEBAZRES_SAT.xlsx",
       "message_id": 16526
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/765-KHEBAZRES/22-KHEBAZRES_SAT.csv",
+      "message_id": 16527
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/765-KHEBAZRES/22-KHEBAZRES_SAT.csv"
+  "in_flight": null
 }
