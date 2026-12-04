@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/695-KAYAZD/27-KAYAZD_SAT_07_Equilibrium_zones.csv",
       "message_id": 14965
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/696-KAZERO/01-KAZERO_Dashboard.png",
+      "message_id": 14966
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/696-KAZERO/01-KAZERO_Dashboard.png"
+  "in_flight": null
 }
