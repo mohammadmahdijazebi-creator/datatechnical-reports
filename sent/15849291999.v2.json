@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/696-KAZERO/26-KAZERO_SAT_07_Equilibrium_summary.json",
       "message_id": 14991
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/696-KAZERO/27-KAZERO_SAT_07_Equilibrium_zones.csv",
+      "message_id": 14992
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/696-KAZERO/27-KAZERO_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
