@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/741-KESADAF/16-KESADAF_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 16017
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/741-KESADAF/17-KESADAF_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 16018
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/741-KESADAF/17-KESADAF_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
