@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/868-MEHRGAN/04-02_Combined_Time_Confluence.jpg",
       "message_id": 17626
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/868-MEHRGAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 17627
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/868-MEHRGAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
