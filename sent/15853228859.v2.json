@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/711-KEFRA/01-KEFRA_Dashboard.png",
       "message_id": 15326
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/711-KEFRA/02-00_Structure.png",
+      "message_id": 15327
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/711-KEFRA/02-00_Structure.png"
+  "in_flight": null
 }
