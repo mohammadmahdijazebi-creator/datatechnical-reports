@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/543-GHESHAHD/09-GHESHAHD_SAT_01_Chart.jpg",
       "message_id": 12355
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/543-GHESHAHD/10-GHESHAHD_SAT_02_Data.jpg",
+      "message_id": 12356
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/543-GHESHAHD/10-GHESHAHD_SAT_02_Data.jpg"
+  "in_flight": null
 }
