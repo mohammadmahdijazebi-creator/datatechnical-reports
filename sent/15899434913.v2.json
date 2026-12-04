@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/902-NAFIS/07-27_Log_Waves.jpg",
       "message_id": 17926
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/902-NAFIS/08-28_Image_Atlas.jpg",
+      "message_id": 17927
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/902-NAFIS/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
