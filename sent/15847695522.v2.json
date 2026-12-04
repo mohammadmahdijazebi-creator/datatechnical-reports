@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/684-KARDAN/24-KARDAN_SAT_06_CashData.csv",
       "message_id": 14764
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/684-KARDAN/25-KARDAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 14765
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/684-KARDAN/25-KARDAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
