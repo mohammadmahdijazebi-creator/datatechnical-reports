@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/701-KEARA/09-KEARA_SAT_01_Chart.jpg",
       "message_id": 15109
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/701-KEARA/10-KEARA_SAT_02_Data.jpg",
+      "message_id": 15110
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/701-KEARA/10-KEARA_SAT_02_Data.jpg"
+  "in_flight": null
 }
