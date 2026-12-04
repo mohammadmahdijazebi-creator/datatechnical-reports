@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/821-KOOCHIN/15-KOOCHIN_SAT_07_Equilibrium.jpg",
       "message_id": 17219
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/821-KOOCHIN/17-KOOCHIN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17220
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/821-KOOCHIN/17-KOOCHIN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
