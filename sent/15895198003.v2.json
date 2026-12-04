@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/867-MA/14-MA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 17620
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/867-MA/15-MA_SAT_07_Equilibrium.jpg",
+      "message_id": 17621
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/867-MA/15-MA_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
