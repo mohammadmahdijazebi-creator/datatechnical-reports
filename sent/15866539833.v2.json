@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/741-KESADAF/26-KESADAF_SAT_07_Equilibrium_summary.json",
       "message_id": 16027
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/741-KESADAF/27-KESADAF_SAT_07_Equilibrium_zones.csv",
+      "message_id": 16028
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/741-KESADAF/27-KESADAF_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
