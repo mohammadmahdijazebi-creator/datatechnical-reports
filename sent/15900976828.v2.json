@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/911-NAMAD/02-00_Structure.jpg",
       "message_id": 17981
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/911-NAMAD/03-01_Price_Confluence.jpg",
+      "message_id": 17982
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/911-NAMAD/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
