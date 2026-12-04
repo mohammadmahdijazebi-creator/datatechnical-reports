@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/794-KHOMRA/15-KHOMRA_SAT_07_Equilibrium.jpg",
       "message_id": 16924
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/794-KHOMRA/17-KHOMRA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 16925
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/794-KHOMRA/17-KHOMRA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
