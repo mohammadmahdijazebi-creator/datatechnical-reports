@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/636-JAMTALA/13-JAMTALA_SAT_05_Neely_Channel.jpg",
       "message_id": 14384
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/636-JAMTALA/14-JAMTALA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 14385
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/636-JAMTALA/14-JAMTALA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
