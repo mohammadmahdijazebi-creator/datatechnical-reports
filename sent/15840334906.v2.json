@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/641-JAVDAN/16-JAVDAN_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 14522
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/641-JAVDAN/17-JAVDAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 14523
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/641-JAVDAN/17-JAVDAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
