@@ -258,7 +258,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/714-KEGOHAR/10-KEGOHAR_SAT_02_Data.jpg",
       "message_id": 15425
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/714-KEGOHAR/11-KEGOHAR_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 15426
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/714-KEGOHAR/11-KEGOHAR_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
