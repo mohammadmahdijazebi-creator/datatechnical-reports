@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/607-HEPETRO/27-HEPETRO_SAT_07_Equilibrium_zones.csv",
       "message_id": 13777
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/608-HERAHSHA/01-HERAHSHA_Dashboard.png",
+      "message_id": 13778
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/608-HERAHSHA/01-HERAHSHA_Dashboard.png"
+  "in_flight": null
 }
