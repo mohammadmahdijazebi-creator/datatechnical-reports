@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/819-KolHamVaznIFB/15-KolHamVaznIFB_SAT_07_Equilibrium.jpg",
       "message_id": 17195
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/819-KolHamVaznIFB/17-KolHamVaznIFB_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17196
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/819-KolHamVaznIFB/17-KolHamVaznIFB_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
