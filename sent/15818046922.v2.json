@@ -166,7 +166,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/534-GHEPAK/14-GHEPAK_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 12099
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/534-GHEPAK/15-GHEPAK_SAT_07_Equilibrium.png",
+      "message_id": 12100
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/534-GHEPAK/15-GHEPAK_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
