@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/754-KEVARZ/24-KEVARZ_SAT_06_CashData.csv",
       "message_id": 16277
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/754-KEVARZ/25-KEVARZ_SAT_07_Equilibrium_history.csv",
+      "message_id": 16278
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/754-KEVARZ/25-KEVARZ_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
