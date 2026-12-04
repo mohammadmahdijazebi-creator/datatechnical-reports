@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/597-HEBANDAR/21-HEBANDAR_SAT.xlsx",
       "message_id": 13483
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/597-HEBANDAR/22-HEBANDAR_SAT.csv",
+      "message_id": 13484
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/597-HEBANDAR/22-HEBANDAR_SAT.csv"
+  "in_flight": null
 }
