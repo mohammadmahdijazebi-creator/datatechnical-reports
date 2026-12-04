@@ -2,6 +2,11 @@
   "artifact": "15899434913",
   "fingerprint": "528f9ae59b779739df357c77d179aa2d72646d3e814b5ddda88e9912de96f2c1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/901-NABAT/01-NABAT_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/901-NABAT/01-NABAT_Dashboard.jpg",
+      "message_id": 17908
+    }
+  ],
+  "in_flight": null
 }
