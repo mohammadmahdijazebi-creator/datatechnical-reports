@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/550-GHESINOO/09-GHESINOO_SAT_01_Chart.jpg",
       "message_id": 12544
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/550-GHESINOO/10-GHESINOO_SAT_02_Data.jpg",
+      "message_id": 12545
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/550-GHESINOO/10-GHESINOO_SAT_02_Data.jpg"
+  "in_flight": null
 }
