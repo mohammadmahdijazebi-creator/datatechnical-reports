@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/571-GOLDIS/20-GOLDIS_Dashboard_Final.xlsx",
       "message_id": 13086
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/571-GOLDIS/21-GOLDIS_SAT.xlsx",
+      "message_id": 13087
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/571-GOLDIS/21-GOLDIS_SAT.xlsx"
+  "in_flight": null
 }
