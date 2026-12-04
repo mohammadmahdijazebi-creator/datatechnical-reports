@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/21-HEGARDESH_SAT.xlsx",
       "message_id": 13546
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/22-HEGARDESH_SAT.csv",
+      "message_id": 13547
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/599-HEGARDESH/22-HEGARDESH_SAT.csv"
+  "in_flight": null
 }
