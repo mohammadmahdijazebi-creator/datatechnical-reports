@@ -1,8 +1,12 @@
 name: Charsoo midnight sticker
 on:
-  schedule:
-    - cron: '30 20 * * *' # 00:00 Asia/Tehran, following local day
-  workflow_dispatch: {} # preview only; never publishes
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Calendar action (default is preview only)
+        type: choice
+        default: preview
+        options: [preview, publish]
 permissions:
   contents: write
 concurrency:
@@ -10,6 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   calendar:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -24,15 +29,16 @@ jobs:
           echo "CALENDAR_DAY=$day" >> "$GITHUB_ENV"
           /usr/bin/python3 sticker/render.py "$day" calendar.webm preview.png
       - uses: actions/upload-artifact@v4
-        if: github.event_name == 'workflow_dispatch'
+        if: inputs.mode == 'preview'
         with:
           name: calendar-preview
           path: |
             calendar.webm
             preview.png
-      - name: Publish once to the public channel
-        if: github.event_name == 'schedule' && github.run_attempt == '1'
+      - name: Publish once to the main reports channel
+        if: inputs.mode == 'publish' && github.run_attempt == '1'
         env:
           GH_TOKEN: ${{ github.token }}
           BOT: ${{ secrets.REPORT_BOT_TOKEN }}
+          REPORT_CHANNEL_ID: ${{ secrets.REPORT_CHANNEL_ID }}
         run: /usr/bin/python3 sticker/publish.py send "$CALENDAR_DAY"
