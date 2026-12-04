@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/696-KAZERO/06-26_KAZERO_Cash_Long_Term.png",
       "message_id": 14971
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/696-KAZERO/07-27_Log_Waves.png",
+      "message_id": 14972
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/696-KAZERO/07-27_Log_Waves.png"
+  "in_flight": null
 }
