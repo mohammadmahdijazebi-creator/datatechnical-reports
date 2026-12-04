@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/565-GHSHAHD/10-GHSHAHD_SAT_02_Data.jpg",
       "message_id": 12905
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/565-GHSHAHD/11-GHSHAHD_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 12906
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/565-GHSHAHD/11-GHSHAHD_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
