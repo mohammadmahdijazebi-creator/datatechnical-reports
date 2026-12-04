@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/551-GHETORBAT/23-GHETORBAT_SAT_04_Combined_Time.txt",
       "message_id": 12585
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/551-GHETORBAT/24-GHETORBAT_SAT_06_CashData.csv",
+      "message_id": 12586
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/551-GHETORBAT/24-GHETORBAT_SAT_06_CashData.csv"
+  "in_flight": null
 }
