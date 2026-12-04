@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/842-MADAN/01-MADAN_Dashboard.jpg",
       "message_id": 17422
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/842-MADAN/02-00_Structure.jpg",
+      "message_id": 17423
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/842-MADAN/02-00_Structure.jpg"
+  "in_flight": null
 }
