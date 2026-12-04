@@ -154,7 +154,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/767-KHEBORNA/11-KHEBORNA_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 16570
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/767-KHEBORNA/12-KHEBORNA_SAT_04_Combined_Time.jpg",
+      "message_id": 16571
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/767-KHEBORNA/12-KHEBORNA_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
