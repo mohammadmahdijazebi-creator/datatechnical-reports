@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/588-HAMTARAZ/17-HAMTARAZ_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 13281
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/588-HAMTARAZ/18-HAMTARAZ_Integrated_Report.pdf",
+      "message_id": 13282
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/588-HAMTARAZ/18-HAMTARAZ_Integrated_Report.pdf"
+  "in_flight": null
 }
