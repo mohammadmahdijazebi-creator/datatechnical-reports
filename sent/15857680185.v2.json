@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/724-KELVAND/04-02_Combined_Time_Confluence.png",
       "message_id": 15635
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/724-KELVAND/05-03_Regression_Fibonacci.png",
+      "message_id": 15636
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/724-KELVAND/05-03_Regression_Fibonacci.png"
+  "in_flight": null
 }
