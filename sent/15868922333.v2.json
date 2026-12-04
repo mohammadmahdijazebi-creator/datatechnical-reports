@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/737-KERAZI/17-KERAZI_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 15928
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/737-KERAZI/18-KERAZI_Integrated_Report.pdf",
+      "message_id": 15929
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/737-KERAZI/18-KERAZI_Integrated_Report.pdf"
+  "in_flight": null
 }
