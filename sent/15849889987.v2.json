@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/705-KECERA/25-KECERA_SAT_07_Equilibrium_history.csv",
       "message_id": 15215
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/705-KECERA/26-KECERA_SAT_07_Equilibrium_summary.json",
+      "message_id": 15216
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/705-KECERA/26-KECERA_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
