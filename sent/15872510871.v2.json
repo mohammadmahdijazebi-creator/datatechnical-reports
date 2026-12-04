@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/753-KETRAM/21-KETRAM_SAT.xlsx",
       "message_id": 16247
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/753-KETRAM/22-KETRAM_SAT.csv",
+      "message_id": 16248
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/753-KETRAM/22-KETRAM_SAT.csv"
+  "in_flight": null
 }
