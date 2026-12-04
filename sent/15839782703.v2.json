@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/623-IndianRupee/21-IndianRupee_SAT.xlsx",
       "message_id": 14194
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/623-IndianRupee/22-IndianRupee_SAT.csv",
+      "message_id": 14195
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/623-IndianRupee/22-IndianRupee_SAT.csv"
+  "in_flight": null
 }
