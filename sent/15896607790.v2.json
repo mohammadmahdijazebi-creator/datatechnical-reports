@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/868-MEHRGAN/17-MEHRGAN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17643
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/869-MEHRGOLD/01-MEHRGOLD_Dashboard.jpg",
+      "message_id": 17644
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/869-MEHRGOLD/01-MEHRGOLD_Dashboard.jpg"
+  "in_flight": null
 }
