@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/759-KHAVAR/25-KHAVAR_SAT_07_Equilibrium_history.csv",
       "message_id": 16386
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/759-KHAVAR/26-KHAVAR_SAT_07_Equilibrium_summary.json",
+      "message_id": 16387
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/759-KHAVAR/26-KHAVAR_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
