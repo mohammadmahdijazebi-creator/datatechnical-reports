@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/845-MAFAKHER/01-MAFAKHER_Dashboard.jpg",
       "message_id": 17458
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/845-MAFAKHER/02-00_Structure.jpg",
+      "message_id": 17459
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/845-MAFAKHER/02-00_Structure.jpg"
+  "in_flight": null
 }
