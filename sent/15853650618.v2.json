@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/708-KEDAMA/22-KEDAMA_SAT.csv",
       "message_id": 15266
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/708-KEDAMA/23-KEDAMA_SAT_04_Combined_Time.txt",
+      "message_id": 15267
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/708-KEDAMA/23-KEDAMA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
