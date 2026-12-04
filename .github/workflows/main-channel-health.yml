@@ -56,8 +56,28 @@ jobs:
               elif kind=='album':
                   raw=call('api','-H','Accept: application/vnd.github.raw+json',base+'/contents/monthly-markets/channel-state.json?ref=main')
                   state=json.loads(raw)
-                  if not isinstance(state,dict) or not isinstance(state.get('last'),dict) or not isinstance(state.get('receipt'),dict) or state.get('pending') is not None: raise ValueError('uncertain or invalid album journal; inspect; no retry')
-                  if age<55: summary(w+': recent run; keeping regular schedule.'); return
+                  if not isinstance(state,dict) or not isinstance(state.get('last'),dict) or not isinstance(state.get('receipt'),dict): raise ValueError('invalid album journal; no dispatch')
+                  pending=state.get('pending')
+                  if pending is not None:
+                      bid=pending.get('id','unknown') if isinstance(pending,dict) else 'unknown'
+                      raise ValueError('album '+str(bid)+' has an uncertain receipt; inspect Telegram; no dispatch')
+                  # A green resolution run clears an intent but does not send an album.
+                  # Even a normal success may mean unchanged quotes, not a delivery.
+                  receipt=state['receipt'].get('album','unknown')
+                  summary('Last recorded album receipt: '+str(receipt))
+                  failed=latest is not None and latest['conclusion'] in ('failure','timed_out','cancelled')
+                  if failed:
+                      # Recover only a failed scheduled run, once. A recovery dispatch
+                      # cannot trigger another immediate recovery. Never retry a job
+                      # while Telegram delivery is uncertain.
+                      if latest['event']!='schedule' and age<55:
+                          raise ValueError('failed manual/recovery run; wait for regular schedule; no immediate retry')
+                      if age<10: summary(w+': recent failure; waiting for journal to settle.'); return
+                  elif age<55: summary(w+': recent run; keeping regular schedule.'); return
+                  # Prefer the native 7,37 schedule near its expected start. Outside
+                  # this small buffer the existing health cron can cover a missed run.
+                  if min((m-now.minute)%60 for m in (7,37))<=5:
+                      summary(w+': regular schedule due shortly; no dispatch.'); return
                   fields={'resolution':'normal'}
               else:
                   if age<90: summary(w+': hourly watchdog recently ran.'); return
