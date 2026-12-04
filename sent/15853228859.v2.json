@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/710-KEFPARS/21-KEFPARS_SAT.xlsx",
       "message_id": 15319
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/710-KEFPARS/22-KEFPARS_SAT.csv",
+      "message_id": 15320
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/710-KEFPARS/22-KEFPARS_SAT.csv"
+  "in_flight": null
 }
