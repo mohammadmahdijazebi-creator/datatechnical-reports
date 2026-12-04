@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/829-Lastik/15-Lastik_SAT_07_Equilibrium.jpg",
       "message_id": 17267
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/829-Lastik/17-Lastik_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17268
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/829-Lastik/17-Lastik_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
