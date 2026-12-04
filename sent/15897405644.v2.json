@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/871-MEHR/17-MEHR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17679
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/872-MELAT/01-MELAT_Dashboard.jpg",
+      "message_id": 17680
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/872-MELAT/01-MELAT_Dashboard.jpg"
+  "in_flight": null
 }
