@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/617-HongKongDollar/27-HongKongDollar_SAT_07_Equilibrium_zones.csv",
       "message_id": 14029
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/618-HOOSHMAND/01-HOOSHMAND_Dashboard.png",
+      "message_id": 14030
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/618-HOOSHMAND/01-HOOSHMAND_Dashboard.png"
+  "in_flight": null
 }
