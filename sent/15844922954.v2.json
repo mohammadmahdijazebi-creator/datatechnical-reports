@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/677-KAMAN/21-KAMAN_SAT.xlsx",
       "message_id": 14671
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/677-KAMAN/22-KAMAN_SAT.csv",
+      "message_id": 14672
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/677-KAMAN/22-KAMAN_SAT.csv"
+  "in_flight": null
 }
