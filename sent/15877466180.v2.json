@@ -250,7 +250,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/768-KHEFOLA/08-28_Image_Atlas.png",
       "message_id": 16594
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/768-KHEFOLA/09-KHEFOLA_SAT_01_Chart.jpg",
+      "message_id": 16595
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/768-KHEFOLA/09-KHEFOLA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
