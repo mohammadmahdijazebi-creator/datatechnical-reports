@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/690-KashiVaSeramik/23-KashiVaSeramik_SAT_04_Combined_Time.txt",
       "message_id": 14844
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/690-KashiVaSeramik/24-KashiVaSeramik_SAT_06_CashData.csv",
+      "message_id": 14845
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/690-KashiVaSeramik/24-KashiVaSeramik_SAT_06_CashData.csv"
+  "in_flight": null
 }
