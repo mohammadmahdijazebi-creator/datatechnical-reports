@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/555-GheymatVazniArzeshi/22-GheymatVazniArzeshi_SAT.csv",
       "message_id": 12692
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/555-GheymatVazniArzeshi/23-GheymatVazniArzeshi_SAT_04_Combined_Time.txt",
+      "message_id": 12693
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/555-GheymatVazniArzeshi/23-GheymatVazniArzeshi_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
