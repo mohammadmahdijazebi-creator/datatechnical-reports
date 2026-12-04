@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/672-KAHROBA/21-KAHROBA_SAT.xlsx",
       "message_id": 14590
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/672-KAHROBA/22-KAHROBA_SAT.csv",
+      "message_id": 14591
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/672-KAHROBA/22-KAHROBA_SAT.csv"
+  "in_flight": null
 }
