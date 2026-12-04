@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/598-HEFARS/21-HEFARS_SAT.xlsx",
       "message_id": 13510
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/598-HEFARS/22-HEFARS_SAT.csv",
+      "message_id": 13511
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/598-HEFARS/22-HEFARS_SAT.csv"
+  "in_flight": null
 }
