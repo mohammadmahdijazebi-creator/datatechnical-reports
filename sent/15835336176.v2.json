@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/608-HERAHSHA/27-HERAHSHA_SAT_07_Equilibrium_zones.csv",
       "message_id": 13804
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/609-HEREYL/01-HEREYL_Dashboard.png",
+      "message_id": 13805
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/609-HEREYL/01-HEREYL_Dashboard.png"
+  "in_flight": null
 }
