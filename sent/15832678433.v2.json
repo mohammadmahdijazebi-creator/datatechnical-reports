@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/606-HEPARTO/01-HEPARTO_Dashboard.png",
       "message_id": 13724
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/606-HEPARTO/02-00_Structure.png",
+      "message_id": 13725
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/606-HEPARTO/02-00_Structure.png"
+  "in_flight": null
 }
