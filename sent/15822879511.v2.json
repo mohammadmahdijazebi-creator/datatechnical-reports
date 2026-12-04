@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/554-GheymatHamVazn/26-GheymatHamVazn_SAT_07_Equilibrium_summary.json",
       "message_id": 12669
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/554-GheymatHamVazn/27-GheymatHamVazn_SAT_07_Equilibrium_zones.csv",
+      "message_id": 12670
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/554-GheymatHamVazn/27-GheymatHamVazn_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
