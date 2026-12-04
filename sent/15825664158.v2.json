@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/566-GHSHEKAR/21-GHSHEKAR_SAT.xlsx",
       "message_id": 12943
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/566-GHSHEKAR/22-GHSHEKAR_SAT.csv",
+      "message_id": 12944
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/566-GHSHEKAR/22-GHSHEKAR_SAT.csv"
+  "in_flight": null
 }
