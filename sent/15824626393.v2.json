@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/556-GHEYSTOO/22-GHEYSTOO_SAT.csv",
       "message_id": 12728
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/556-GHEYSTOO/23-GHEYSTOO_SAT_04_Combined_Time.txt",
+      "message_id": 12729
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/556-GHEYSTOO/23-GHEYSTOO_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
