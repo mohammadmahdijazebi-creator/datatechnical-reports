@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/887-MILGERD/05-03_Regression_Fibonacci.jpg",
       "message_id": 17792
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/887-MILGERD/06-26_MILGERD_Cash_Long_Term.jpg",
+      "message_id": 17793
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/887-MILGERD/06-26_MILGERD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
