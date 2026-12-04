@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/551-GHETORBAT/20-GHETORBAT_Dashboard_Final.xlsx",
       "message_id": 12582
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/551-GHETORBAT/21-GHETORBAT_SAT.xlsx",
+      "message_id": 12583
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/551-GHETORBAT/21-GHETORBAT_SAT.xlsx"
+  "in_flight": null
 }
