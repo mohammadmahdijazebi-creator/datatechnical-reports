@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/622-HYBRID/14-HYBRID_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 14160
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/622-HYBRID/15-HYBRID_SAT_07_Equilibrium.png",
+      "message_id": 14161
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/622-HYBRID/15-HYBRID_SAT_07_Equilibrium.png"
+  "in_flight": null
 }
