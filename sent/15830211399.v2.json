@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/589-HAMTA/25-HAMTA_SAT_07_Equilibrium_history.csv",
       "message_id": 13316
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/589-HAMTA/26-HAMTA_SAT_07_Equilibrium_summary.json",
+      "message_id": 13317
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/589-HAMTA/26-HAMTA_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
