@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/598-HEFARS/09-HEFARS_SAT_01_Chart.jpg",
       "message_id": 13498
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/598-HEFARS/10-HEFARS_SAT_02_Data.jpg",
+      "message_id": 13499
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/598-HEFARS/10-HEFARS_SAT_02_Data.jpg"
+  "in_flight": null
 }
