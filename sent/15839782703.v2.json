@@ -294,7 +294,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/624-Industry/19-Industry_Integrated_Report.docx",
       "message_id": 14219
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/624-Industry/20-Industry_Dashboard_Final.xlsx",
+      "message_id": 14220
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/624-Industry/20-Industry_Dashboard_Final.xlsx"
+  "in_flight": null
 }
