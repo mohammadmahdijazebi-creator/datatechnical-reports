@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/706-KECHAD/22-KECHAD_SAT.csv",
       "message_id": 15239
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/706-KECHAD/23-KECHAD_SAT_04_Combined_Time.txt",
+      "message_id": 15240
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/706-KECHAD/23-KECHAD_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
