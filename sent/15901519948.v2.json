@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/918-NARIN/04-02_Combined_Time_Confluence.jpg",
       "message_id": 18043
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/918-NARIN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 18044
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/918-NARIN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
