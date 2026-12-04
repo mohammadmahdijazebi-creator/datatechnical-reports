@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/752-KETOSE/24-KETOSE_SAT_06_CashData.csv",
       "message_id": 16223
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/752-KETOSE/25-KETOSE_SAT_07_Equilibrium_history.csv",
+      "message_id": 16224
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/752-KETOSE/25-KETOSE_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
