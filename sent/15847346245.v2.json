@@ -2,6 +2,11 @@
   "artifact": "15847346245",
   "fingerprint": "76f96cd75ec035b2835b8214d2dd5894f75e485c2cca70dce50d35c2a927858a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/680-KANSAR/01-KANSAR_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/680-KANSAR/01-KANSAR_Dashboard.png",
+      "message_id": 14678
+    }
+  ],
+  "in_flight": null
 }
