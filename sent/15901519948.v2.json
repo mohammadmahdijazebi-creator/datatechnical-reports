@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/918-NARIN/02-00_Structure.jpg",
       "message_id": 18041
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/918-NARIN/03-01_Price_Confluence.jpg",
+      "message_id": 18042
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/918-NARIN/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
