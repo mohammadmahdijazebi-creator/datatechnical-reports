@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/718-KEHRAM/21-KEHRAM_SAT.xlsx",
       "message_id": 15544
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/718-KEHRAM/22-KEHRAM_SAT.csv",
+      "message_id": 15545
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/718-KEHRAM/22-KEHRAM_SAT.csv"
+  "in_flight": null
 }
