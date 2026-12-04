@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/756-KHAHAN/20-KHAHAN_Dashboard_Final.xlsx",
       "message_id": 16327
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/756-KHAHAN/21-KHAHAN_SAT.xlsx",
+      "message_id": 16328
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/756-KHAHAN/21-KHAHAN_SAT.xlsx"
+  "in_flight": null
 }
