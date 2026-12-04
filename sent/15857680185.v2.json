@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/724-KELVAND/22-KELVAND_SAT.csv",
       "message_id": 15653
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/724-KELVAND/23-KELVAND_SAT_04_Combined_Time.txt",
+      "message_id": 15654
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/724-KELVAND/23-KELVAND_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
