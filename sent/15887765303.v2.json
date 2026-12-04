@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/805-KHSHARGH/15-KHSHARGH_SAT_07_Equilibrium.jpg",
       "message_id": 17042
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/805-KHSHARGH/17-KHSHARGH_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17043
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/805-KHSHARGH/17-KHSHARGH_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
