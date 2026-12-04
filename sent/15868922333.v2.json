@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/737-KERAZI/20-KERAZI_Dashboard_Final.xlsx",
       "message_id": 15931
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/737-KERAZI/21-KERAZI_SAT.xlsx",
+      "message_id": 15932
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/737-KERAZI/21-KERAZI_SAT.xlsx"
+  "in_flight": null
 }
