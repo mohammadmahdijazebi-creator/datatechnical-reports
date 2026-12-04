@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/762-KHBAHMAN/17-KHBAHMAN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 16441
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/762-KHBAHMAN/18-KHBAHMAN_Integrated_Report.pdf",
+      "message_id": 16442
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/762-KHBAHMAN/18-KHBAHMAN_Integrated_Report.pdf"
+  "in_flight": null
 }
