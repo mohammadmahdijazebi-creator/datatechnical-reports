@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/741-KESADAF/23-KESADAF_SAT_04_Combined_Time.txt",
       "message_id": 16024
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/741-KESADAF/24-KESADAF_SAT_06_CashData.csv",
+      "message_id": 16025
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/741-KESADAF/24-KESADAF_SAT_06_CashData.csv"
+  "in_flight": null
 }
