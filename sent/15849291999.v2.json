@@ -286,7 +286,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/696-KAZERO/17-KAZERO_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 14982
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/696-KAZERO/18-KAZERO_Integrated_Report.pdf",
+      "message_id": 14983
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/696-KAZERO/18-KAZERO_Integrated_Report.pdf"
+  "in_flight": null
 }
