@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/726-KEMARJAN/26-KEMARJAN_SAT_07_Equilibrium_summary.json",
       "message_id": 15711
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/726-KEMARJAN/27-KEMARJAN_SAT_07_Equilibrium_zones.csv",
+      "message_id": 15712
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/726-KEMARJAN/27-KEMARJAN_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
