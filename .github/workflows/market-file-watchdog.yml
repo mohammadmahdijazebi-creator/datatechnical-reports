@@ -1,0 +1,70 @@
+name: Market file watchdog
+on:
+  schedule:
+    - cron: '19 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: market-file-watchdog
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      MAIN: ${{ github.event.repository.default_branch }}
+    steps:
+      - name: Resume only a known idle and unfinished archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          stop() { echo "$*" >> "$GITHUB_STEP_SUMMARY"; exit 0; }
+          idle() {
+            for status in queued in_progress pending waiting requested; do
+              gh api -X GET "repos/$REPO/actions/workflows/archive.yml/runs" -f status="$status" -F per_page=1 > runs.json
+              jq -e '.total_count == 0' runs.json >/dev/null || stop 'Archive workflow is busy; no dispatch.'
+            done
+          }
+          idle
+          # Follow the archive being recovered, not an unrelated newer release.
+          tag=market-20261129
+          gh api "repos/$REPO/releases/tags/$tag" > release.json
+          jq -e --arg tag "$tag" '.tag_name==$tag' release.json >/dev/null
+          digest=$(jq -er '[.assets[] | select(.name=="BoorsData.rar" and .state=="uploaded")] | select(length==1) | .[0].digest | select(test("^sha256:[0-9a-f]{64}$"))' release.json)
+          [[ "$digest" == 'sha256:20c7fef3474019ba5c35df74013fe47b54c4840298b4963930e2d3a37efe28fe' ]]
+          sha=$(gh api "repos/$REPO/commits/$MAIN" --jq '.sha')
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          raw() { gh api -X GET "repos/$REPO/contents/$1" -f ref="$sha" -H 'Accept: application/vnd.github.raw+json'; }
+          raw "market-progress/${digest#sha256:}.json" > state.json
+          # Switch to the latest known archive only after recovery is fully complete.
+          if jq -e '.complete==true and .next==.total and .pending_delivery==null' state.json >/dev/null; then
+            gh api "repos/$REPO/releases/latest" > release.json
+            tag=$(jq -er '.tag_name | select(test("^market-[0-9]{8}$"))' release.json)
+            digest=$(jq -er '[.assets[] | select(.name=="BoorsData.rar" and .state=="uploaded")] | select(length==1) | .[0].digest | select(test("^sha256:[0-9a-f]{64}$"))' release.json)
+            raw "market-progress/${digest#sha256:}.json" > state.json
+          fi
+          jq -e 'type=="object" and (.complete|type=="boolean") and (.next|type=="number") and (.total|type=="number") and .next>=0 and .next<=.total' state.json >/dev/null
+          if jq -e '.pending_delivery != null' state.json >/dev/null; then
+            id=$(jq -er '.pending_delivery | select(type=="string" and test("^[0-9]+$"))' state.json)
+            raw "sent/$id.txt" > receipt
+            if ! cmp -s receipt <(printf 'complete\n'); then
+              cmp -s receipt <(printf 'started; do not retry automatically\n')
+              raw "sent/$id.v2.json" > journal
+              jq -e --arg id "$id" '.artifact==$id and has("in_flight") and (.confirmed|type=="array")' journal >/dev/null
+              if ! jq -e '.in_flight==null' journal >/dev/null; then
+                echo "::error::Check Telegram before reconciling sent/$id.v2.json; nothing resent."
+                exit 1
+              fi
+            fi
+          else
+            if jq -e '.complete' state.json >/dev/null; then stop 'Already complete.'; fi
+            jq -e '.next > 0 and .next < .total' state.json >/dev/null
+          fi
+          idle
+          gh workflow run archive.yml --repo "$REPO" --ref "$MAIN" -f release_tag="$tag"
+          echo "Requested continuation for $tag." >> "$GITHUB_STEP_SUMMARY"
