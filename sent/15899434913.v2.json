@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/902-NAFIS/02-00_Structure.jpg",
       "message_id": 17921
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/902-NAFIS/03-01_Price_Confluence.jpg",
+      "message_id": 17922
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/902-NAFIS/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
