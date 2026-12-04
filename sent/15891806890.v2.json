@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/830-LATIF/07-27_Log_Waves.jpg",
       "message_id": 17275
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/830-LATIF/08-28_Image_Atlas.jpg",
+      "message_id": 17276
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/830-LATIF/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
