@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/549-GHESHOCO/22-GHESHOCO_SAT.csv",
       "message_id": 12530
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/549-GHESHOCO/23-GHESHOCO_SAT_04_Combined_Time.txt",
+      "message_id": 12531
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/549-GHESHOCO/23-GHESHOCO_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
