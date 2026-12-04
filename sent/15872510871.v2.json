@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/751-KETOOKA/27-KETOOKA_SAT_07_Equilibrium_zones.csv",
       "message_id": 16199
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/752-KETOSE/01-KETOSE_Dashboard.png",
+      "message_id": 16200
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/752-KETOSE/01-KETOSE_Dashboard.png"
+  "in_flight": null
 }
