@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/540-GHESALEM/22-GHESALEM_SAT.csv",
       "message_id": 12269
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/540-GHESALEM/23-GHESALEM_SAT_04_Combined_Time.txt",
+      "message_id": 12270
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/540-GHESALEM/23-GHESALEM_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
