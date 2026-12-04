@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/686-KARIS/23-KARIS_SAT_04_Combined_Time.txt",
       "message_id": 14790
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/686-KARIS/24-KARIS_SAT_06_CashData.csv",
+      "message_id": 14791
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/686-KARIS/24-KARIS_SAT_06_CashData.csv"
+  "in_flight": null
 }
