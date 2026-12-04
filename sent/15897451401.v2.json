@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/874-MESEKATOD/17-MESEKATOD_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17703
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/875-MESGHAL/01-MESGHAL_Dashboard.jpg",
+      "message_id": 17704
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/875-MESGHAL/01-MESGHAL_Dashboard.jpg"
+  "in_flight": null
 }
