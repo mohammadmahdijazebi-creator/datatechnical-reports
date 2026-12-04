@@ -2,6 +2,11 @@
   "artifact": "15870166371",
   "fingerprint": "5a3599f4a9dcbaf326e4a5117fa0e9df914f70d1baa63c00a2725155819cde2b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/742-KESADI/01-KESADI_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/742-KESADI/01-KESADI_Dashboard.png",
+      "message_id": 16029
+    }
+  ],
+  "in_flight": null
 }
