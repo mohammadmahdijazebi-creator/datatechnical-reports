@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/695-KAYAZD/16-KAYAZD_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 14954
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/695-KAYAZD/17-KAYAZD_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 14955
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/695-KAYAZD/17-KAYAZD_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
