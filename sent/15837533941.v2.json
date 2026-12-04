@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/617-HongKongDollar/22-HongKongDollar_SAT.csv",
       "message_id": 14024
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/617-HongKongDollar/23-HongKongDollar_SAT_04_Combined_Time.txt",
+      "message_id": 14025
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/617-HongKongDollar/23-HongKongDollar_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
