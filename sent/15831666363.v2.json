@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/595-HEAFARIN/27-HEAFARIN_SAT_07_Equilibrium_zones.csv",
       "message_id": 13462
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/597-HEBANDAR/01-HEBANDAR_Dashboard.png",
+      "message_id": 13463
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/597-HEBANDAR/01-HEBANDAR_Dashboard.png"
+  "in_flight": null
 }
