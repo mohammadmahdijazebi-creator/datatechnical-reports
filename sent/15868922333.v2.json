@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/738-KERMAN/16-KERMAN_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 15963
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/738-KERMAN/17-KERMAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 15964
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/738-KERMAN/17-KERMAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
