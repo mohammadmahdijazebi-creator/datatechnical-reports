@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/608-HERAHSHA/24-HERAHSHA_SAT_06_CashData.csv",
       "message_id": 13801
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/608-HERAHSHA/25-HERAHSHA_SAT_07_Equilibrium_history.csv",
+      "message_id": 13802
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/608-HERAHSHA/25-HERAHSHA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
