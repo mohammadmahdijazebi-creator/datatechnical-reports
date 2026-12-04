@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/540-GHESALEM/16-GHESALEM_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 12263
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/540-GHESALEM/17-GHESALEM_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 12264
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/540-GHESALEM/17-GHESALEM_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
