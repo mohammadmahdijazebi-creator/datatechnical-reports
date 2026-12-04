@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/568-GOHAR/13-GOHAR_SAT_05_Neely_Channel.jpg",
       "message_id": 12998
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/568-GOHAR/14-GOHAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 12999
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/568-GOHAR/14-GOHAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
