@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/24-GheymatHamVaznIFB_SAT_06_CashData.csv",
       "message_id": 12640
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/25-GheymatHamVaznIFB_SAT_07_Equilibrium_history.csv",
+      "message_id": 12641
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/25-GheymatHamVaznIFB_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
