@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/605-HEPARSA/16-HEPARSA_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 13712
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/605-HEPARSA/17-HEPARSA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 13713
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/605-HEPARSA/17-HEPARSA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
