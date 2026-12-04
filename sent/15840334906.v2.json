@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/640-JAVANEHKOUCHAK/23-JAVANEHKOUCHAK_SAT_04_Combined_Time.txt",
       "message_id": 14502
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/640-JAVANEHKOUCHAK/24-JAVANEHKOUCHAK_SAT_06_CashData.csv",
+      "message_id": 14503
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/640-JAVANEHKOUCHAK/24-JAVANEHKOUCHAK_SAT_06_CashData.csv"
+  "in_flight": null
 }
