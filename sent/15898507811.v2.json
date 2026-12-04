@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/889-MIRAS/17-MIRAS_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17811
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/890-MOBIN/01-MOBIN_Dashboard.jpg",
+      "message_id": 17812
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/890-MOBIN/01-MOBIN_Dashboard.jpg"
+  "in_flight": null
 }
