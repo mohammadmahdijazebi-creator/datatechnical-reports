@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/742-KESADI/21-KESADI_SAT.xlsx",
       "message_id": 16049
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/742-KESADI/22-KESADI_SAT.csv",
+      "message_id": 16050
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/742-KESADI/22-KESADI_SAT.csv"
+  "in_flight": null
 }
