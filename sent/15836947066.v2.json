@@ -246,7 +246,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/612-HETAYD/07-27_Log_Waves.png",
       "message_id": 13901
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/612-HETAYD/08-28_Image_Atlas.png",
+      "message_id": 13902
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/612-HETAYD/08-28_Image_Atlas.png"
+  "in_flight": null
 }
