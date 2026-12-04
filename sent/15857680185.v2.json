@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/726-KEMARJAN/13-KEMARJAN_SAT_05_Neely_Channel.jpg",
       "message_id": 15698
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/726-KEMARJAN/14-KEMARJAN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 15699
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/726-KEMARJAN/14-KEMARJAN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
