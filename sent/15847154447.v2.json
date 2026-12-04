@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/691-KASPIAN/17-KASPIAN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 14865
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/691-KASPIAN/18-KASPIAN_Integrated_Report.pdf",
+      "message_id": 14866
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/691-KASPIAN/18-KASPIAN_Integrated_Report.pdf"
+  "in_flight": null
 }
