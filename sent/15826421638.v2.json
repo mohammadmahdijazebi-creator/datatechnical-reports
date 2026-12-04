@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/562-GHIR/20-GHIR_Dashboard_Final.xlsx",
       "message_id": 12834
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/562-GHIR/21-GHIR_SAT.xlsx",
+      "message_id": 12835
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/562-GHIR/21-GHIR_SAT.xlsx"
+  "in_flight": null
 }
