@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/569-GOLDA/21-GOLDA_SAT.xlsx",
       "message_id": 13033
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/569-GOLDA/22-GOLDA_SAT.csv",
+      "message_id": 13034
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/569-GOLDA/22-GOLDA_SAT.csv"
+  "in_flight": null
 }
