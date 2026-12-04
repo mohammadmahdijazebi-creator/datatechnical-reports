@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/570-GOLDIRA/13-GOLDIRA_SAT_05_Neely_Channel.jpg",
       "message_id": 13052
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/570-GOLDIRA/14-GOLDIRA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 13053
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/570-GOLDIRA/14-GOLDIRA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
