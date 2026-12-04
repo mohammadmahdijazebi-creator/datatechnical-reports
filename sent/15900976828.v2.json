@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/912-NAMAK/14-NAMAK_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 18001
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/912-NAMAK/15-NAMAK_SAT_07_Equilibrium.jpg",
+      "message_id": 18002
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/912-NAMAK/15-NAMAK_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
