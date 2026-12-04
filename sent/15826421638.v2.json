@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/563-GHNILI/27-GHNILI_SAT_07_Equilibrium_zones.csv",
       "message_id": 12868
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/564-GHOLAKGOLD/01-GHOLAKGOLD_Dashboard.png",
+      "message_id": 12869
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/564-GHOLAKGOLD/01-GHOLAKGOLD_Dashboard.png"
+  "in_flight": null
 }
