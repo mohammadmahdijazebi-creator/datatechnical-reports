@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/619-HORMOZ/11-HORMOZ_SAT_03_Tenkan_9_7_3.jpg",
       "message_id": 14067
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/619-HORMOZ/12-HORMOZ_SAT_04_Combined_Time.jpg",
+      "message_id": 14068
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/619-HORMOZ/12-HORMOZ_SAT_04_Combined_Time.jpg"
+  "in_flight": null
 }
