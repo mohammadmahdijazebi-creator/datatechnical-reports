@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/866-MAZEH/17-MAZEH_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17610
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/867-MA/01-MA_Dashboard.jpg",
+      "message_id": 17611
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/867-MA/01-MA_Dashboard.jpg"
+  "in_flight": null
 }
