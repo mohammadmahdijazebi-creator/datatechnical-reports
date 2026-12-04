@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/571-GOLDIS/17-GOLDIS_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 13083
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/571-GOLDIS/18-GOLDIS_Integrated_Report.pdf",
+      "message_id": 13084
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/571-GOLDIS/18-GOLDIS_Integrated_Report.pdf"
+  "in_flight": null
 }
