@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/715-KEGOL/27-KEGOL_SAT_07_Equilibrium_zones.csv",
       "message_id": 15469
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/716-KEHAFEZ/01-KEHAFEZ_Dashboard.png",
+      "message_id": 15470
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/716-KEHAFEZ/01-KEHAFEZ_Dashboard.png"
+  "in_flight": null
 }
