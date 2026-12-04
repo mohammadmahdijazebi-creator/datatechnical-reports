@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/611-HESINA/27-HESINA_SAT_07_Equilibrium_zones.csv",
       "message_id": 13894
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/612-HETAYD/01-HETAYD_Dashboard.png",
+      "message_id": 13895
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/612-HETAYD/01-HETAYD_Dashboard.png"
+  "in_flight": null
 }
