@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/615-HIWEB/24-HIWEB_SAT_06_CashData.csv",
       "message_id": 13999
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/615-HIWEB/25-HIWEB_SAT_07_Equilibrium_history.csv",
+      "message_id": 14000
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/615-HIWEB/25-HIWEB_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
