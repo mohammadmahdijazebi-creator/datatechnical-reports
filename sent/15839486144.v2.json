@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/621-HUSHYAR/16-HUSHYAR_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 14135
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/621-HUSHYAR/17-HUSHYAR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 14136
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/621-HUSHYAR/17-HUSHYAR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
