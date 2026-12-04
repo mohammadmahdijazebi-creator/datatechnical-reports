@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/728-KEMIN/09-KEMIN_SAT_01_Chart.jpg",
       "message_id": 15748
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/728-KEMIN/10-KEMIN_SAT_02_Data.jpg",
+      "message_id": 15749
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/728-KEMIN/10-KEMIN_SAT_02_Data.jpg"
+  "in_flight": null
 }
