@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/728-KEMIN/05-03_Regression_Fibonacci.png",
       "message_id": 15744
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/728-KEMIN/06-26_KEMIN_Cash_Long_Term.png",
+      "message_id": 15745
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/728-KEMIN/06-26_KEMIN_Cash_Long_Term.png"
+  "in_flight": null
 }
