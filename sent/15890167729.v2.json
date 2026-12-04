@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/813-KIMIATAK/02-00_Structure.jpg",
       "message_id": 17117
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/813-KIMIATAK/03-01_Price_Confluence.jpg",
+      "message_id": 17118
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/813-KIMIATAK/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
