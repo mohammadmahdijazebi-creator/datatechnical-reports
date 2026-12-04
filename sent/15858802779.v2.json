@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/727-KEMASEH/08-28_Image_Atlas.png",
       "message_id": 15720
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/727-KEMASEH/09-KEMASEH_SAT_01_Chart.jpg",
+      "message_id": 15721
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/727-KEMASEH/09-KEMASEH_SAT_01_Chart.jpg"
+  "in_flight": null
 }
