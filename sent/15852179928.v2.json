@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/713-KEGHAZVI/27-KEGHAZVI_SAT_07_Equilibrium_zones.csv",
       "message_id": 15415
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/714-KEGOHAR/01-KEGOHAR_Dashboard.png",
+      "message_id": 15416
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/714-KEGOHAR/01-KEGOHAR_Dashboard.png"
+  "in_flight": null
 }
