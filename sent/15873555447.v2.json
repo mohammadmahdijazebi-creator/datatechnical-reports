@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/755-KEZOGHAL/23-KEZOGHAL_SAT_04_Combined_Time.txt",
       "message_id": 16303
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/755-KEZOGHAL/24-KEZOGHAL_SAT_06_CashData.csv",
+      "message_id": 16304
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/755-KEZOGHAL/24-KEZOGHAL_SAT_06_CashData.csv"
+  "in_flight": null
 }
