@@ -2,6 +2,11 @@
   "artifact": "15853228859",
   "fingerprint": "7e07f5acc045734ca85028061ae3d7dd518c7999af12b8c57252aafcbd2b5ba6",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/709-KEFARAVAR/01-KEFARAVAR_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/709-KEFARAVAR/01-KEFARAVAR_Dashboard.png",
+      "message_id": 15272
+    }
+  ],
+  "in_flight": null
 }
