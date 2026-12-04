@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/590-HAMVAZN/09-HAMVAZN_SAT_01_Chart.jpg",
       "message_id": 13327
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/590-HAMVAZN/10-HAMVAZN_SAT_02_Data.jpg",
+      "message_id": 13328
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/590-HAMVAZN/10-HAMVAZN_SAT_02_Data.jpg"
+  "in_flight": null
 }
