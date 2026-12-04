@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/570-GOLDIRA/16-GOLDIRA_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 13055
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/570-GOLDIRA/17-GOLDIRA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 13056
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/570-GOLDIRA/17-GOLDIRA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
