@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/900-NAAB/14-NAAB_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 17905
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/900-NAAB/15-NAAB_SAT_07_Equilibrium.jpg",
+      "message_id": 17906
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/900-NAAB/15-NAAB_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
