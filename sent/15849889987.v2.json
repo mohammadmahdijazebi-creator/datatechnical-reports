@@ -238,7 +238,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/705-KECERA/05-03_Regression_Fibonacci.png",
       "message_id": 15195
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/705-KECERA/06-26_KECERA_Cash_Long_Term.png",
+      "message_id": 15196
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/705-KECERA/06-26_KECERA_Cash_Long_Term.png"
+  "in_flight": null
 }
