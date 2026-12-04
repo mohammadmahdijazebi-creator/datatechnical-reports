@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/900-NAAB/01-NAAB_Dashboard.jpg",
       "message_id": 17896
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/900-NAAB/02-00_Structure.jpg",
+      "message_id": 17897
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/900-NAAB/02-00_Structure.jpg"
+  "in_flight": null
 }
