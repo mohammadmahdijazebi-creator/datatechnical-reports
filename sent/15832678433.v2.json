@@ -2,6 +2,11 @@
   "artifact": "15832678433",
   "fingerprint": "6f3bf2318cdcaa2e2ba2e1909eee0219ea88aa6b7216fee20c55edb38b814948",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/604-HEKMAT/01-HEKMAT_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/604-HEKMAT/01-HEKMAT_Dashboard.png",
+      "message_id": 13670
+    }
+  ],
+  "in_flight": null
 }
