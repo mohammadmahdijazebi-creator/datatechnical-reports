@@ -258,7 +258,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/591-HANICO/10-HANICO_SAT_02_Data.jpg",
       "message_id": 13355
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/591-HANICO/11-HANICO_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 13356
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/591-HANICO/11-HANICO_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
