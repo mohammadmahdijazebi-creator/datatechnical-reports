@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/560-GHGOLPA/09-GHGOLPA_SAT_01_Chart.jpg",
       "message_id": 12769
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/560-GHGOLPA/10-GHGOLPA_SAT_02_Data.jpg",
+      "message_id": 12770
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/560-GHGOLPA/10-GHGOLPA_SAT_02_Data.jpg"
+  "in_flight": null
 }
