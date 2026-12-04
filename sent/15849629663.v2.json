@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/700-KEAMA/09-KEAMA_SAT_01_Chart.jpg",
       "message_id": 15082
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/700-KEAMA/10-KEAMA_SAT_02_Data.jpg",
+      "message_id": 15083
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/700-KEAMA/10-KEAMA_SAT_02_Data.jpg"
+  "in_flight": null
 }
