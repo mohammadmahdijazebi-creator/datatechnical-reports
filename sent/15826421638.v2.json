@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/563-GHNILI/17-GHNILI_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 12858
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/563-GHNILI/18-GHNILI_Integrated_Report.pdf",
+      "message_id": 12859
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/563-GHNILI/18-GHNILI_Integrated_Report.pdf"
+  "in_flight": null
 }
