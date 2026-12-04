@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/586-HAMRAH/10-HAMRAH_SAT_02_Data.jpg",
       "message_id": 13247
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/586-HAMRAH/11-HAMRAH_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 13248
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/586-HAMRAH/11-HAMRAH_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
