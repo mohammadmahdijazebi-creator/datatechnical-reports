@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/767-KHEBORNA/24-KHEBORNA_SAT_06_CashData.csv",
       "message_id": 16583
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/767-KHEBORNA/25-KHEBORNA_SAT_07_Equilibrium_history.csv",
+      "message_id": 16584
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/767-KHEBORNA/25-KHEBORNA_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
