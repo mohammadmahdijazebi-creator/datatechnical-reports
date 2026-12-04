@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/703-KEBADE/27-KEBADE_SAT_07_Equilibrium_zones.csv",
       "message_id": 15163
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/704-KEBAFGH/01-KEBAFGH_Dashboard.png",
+      "message_id": 15164
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/704-KEBAFGH/01-KEBAFGH_Dashboard.png"
+  "in_flight": null
 }
