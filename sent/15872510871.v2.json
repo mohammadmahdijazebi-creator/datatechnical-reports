@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/752-KETOSE/08-28_Image_Atlas.png",
       "message_id": 16207
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/752-KETOSE/09-KETOSE_SAT_01_Chart.jpg",
+      "message_id": 16208
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/752-KETOSE/09-KETOSE_SAT_01_Chart.jpg"
+  "in_flight": null
 }
