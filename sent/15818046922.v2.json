@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/534-GHEPAK/20-GHEPAK_Dashboard_Final.xlsx",
       "message_id": 12105
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/534-GHEPAK/21-GHEPAK_SAT.xlsx",
+      "message_id": 12106
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/534-GHEPAK/21-GHEPAK_SAT.xlsx"
+  "in_flight": null
 }
