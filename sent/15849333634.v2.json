@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/698-KBOURSE/24-KBOURSE_SAT_06_CashData.csv",
       "message_id": 15043
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/698-KBOURSE/25-KBOURSE_SAT_07_Equilibrium_history.csv",
+      "message_id": 15044
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/698-KBOURSE/25-KBOURSE_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
