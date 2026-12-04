@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/601-HEJRAT/24-HEJRAT_SAT_06_CashData.csv",
       "message_id": 13603
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/601-HEJRAT/25-HEJRAT_SAT_07_Equilibrium_history.csv",
+      "message_id": 13604
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/601-HEJRAT/25-HEJRAT_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
