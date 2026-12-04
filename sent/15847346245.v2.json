@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/680-KANSAR/25-KANSAR_SAT_07_Equilibrium_history.csv",
       "message_id": 14711
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/680-KANSAR/26-KANSAR_SAT_07_Equilibrium_summary.json",
+      "message_id": 14712
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/680-KANSAR/26-KANSAR_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
