@@ -286,7 +286,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/606-HEPARTO/17-HEPARTO_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 13740
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/606-HEPARTO/18-HEPARTO_Integrated_Report.pdf",
+      "message_id": 13741
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/606-HEPARTO/18-HEPARTO_Integrated_Report.pdf"
+  "in_flight": null
 }
