@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/550-GHESINOO/27-GHESINOO_SAT_07_Equilibrium_zones.csv",
       "message_id": 12562
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/551-GHETORBAT/01-GHETORBAT_Dashboard.png",
+      "message_id": 12563
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/551-GHETORBAT/01-GHETORBAT_Dashboard.png"
+  "in_flight": null
 }
