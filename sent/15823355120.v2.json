@@ -174,7 +174,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/545-GHESHAZAR/16-GHESHAZAR_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 12416
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/545-GHESHAZAR/17-GHESHAZAR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 12417
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/545-GHESHAZAR/17-GHESHAZAR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
