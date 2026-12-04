@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/792-khodrosazi/04-02_Combined_Time_Confluence.jpg",
       "message_id": 16893
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/792-khodrosazi/05-03_Regression_Fibonacci.jpg",
+      "message_id": 16894
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/792-khodrosazi/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
