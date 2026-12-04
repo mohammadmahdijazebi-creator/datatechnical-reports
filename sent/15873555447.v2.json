@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/754-KEVARZ/26-KEVARZ_SAT_07_Equilibrium_summary.json",
       "message_id": 16279
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/754-KEVARZ/27-KEVARZ_SAT_07_Equilibrium_zones.csv",
+      "message_id": 16280
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/754-KEVARZ/27-KEVARZ_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
