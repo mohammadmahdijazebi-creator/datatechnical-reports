@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/698-KBOURSE/17-KBOURSE_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 15036
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/698-KBOURSE/18-KBOURSE_Integrated_Report.pdf",
+      "message_id": 15037
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/698-KBOURSE/18-KBOURSE_Integrated_Report.pdf"
+  "in_flight": null
 }
