@@ -258,7 +258,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/612-HETAYD/10-HETAYD_SAT_02_Data.jpg",
       "message_id": 13904
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/612-HETAYD/11-HETAYD_SAT_03_Tenkan_9_7_3.jpg",
+      "message_id": 13905
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/612-HETAYD/11-HETAYD_SAT_03_Tenkan_9_7_3.jpg"
+  "in_flight": null
 }
