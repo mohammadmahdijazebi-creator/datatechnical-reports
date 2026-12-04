@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/711-KEFRA/20-KEFRA_Dashboard_Final.xlsx",
       "message_id": 15345
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/711-KEFRA/21-KEFRA_SAT.xlsx",
+      "message_id": 15346
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/711-KEFRA/21-KEFRA_SAT.xlsx"
+  "in_flight": null
 }
