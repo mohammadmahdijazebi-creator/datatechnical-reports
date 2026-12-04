@@ -322,7 +322,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/561-GHIRAT/26-GHIRAT_SAT_07_Equilibrium_summary.json",
       "message_id": 12813
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/561-GHIRAT/27-GHIRAT_SAT_07_Equilibrium_zones.csv",
+      "message_id": 12814
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/561-GHIRAT/27-GHIRAT_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
