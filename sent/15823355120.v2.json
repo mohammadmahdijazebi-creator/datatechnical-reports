@@ -250,7 +250,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/546-GHESHERIN/08-28_Image_Atlas.png",
       "message_id": 12435
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/546-GHESHERIN/09-GHESHERIN_SAT_01_Chart.jpg",
+      "message_id": 12436
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/546-GHESHERIN/09-GHESHERIN_SAT_01_Chart.jpg"
+  "in_flight": null
 }
