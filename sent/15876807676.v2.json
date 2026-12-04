@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/764-KHDIZEL/20-KHDIZEL_Dashboard_Final.xlsx",
       "message_id": 16498
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/764-KHDIZEL/21-KHDIZEL_SAT.xlsx",
+      "message_id": 16499
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/764-KHDIZEL/21-KHDIZEL_SAT.xlsx"
+  "in_flight": null
 }
