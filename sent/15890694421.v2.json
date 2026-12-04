@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/841-LOTOS/08-28_Image_Atlas.jpg",
       "message_id": 17417
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/841-LOTOS/13-LOTOS_SAT_05_Neely_Channel.jpg",
+      "message_id": 17418
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/841-LOTOS/13-LOTOS_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
