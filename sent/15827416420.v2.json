@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/569-GOLDA/25-GOLDA_SAT_07_Equilibrium_history.csv",
       "message_id": 13037
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/569-GOLDA/26-GOLDA_SAT_07_Equilibrium_summary.json",
+      "message_id": 13038
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/569-GOLDA/26-GOLDA_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
