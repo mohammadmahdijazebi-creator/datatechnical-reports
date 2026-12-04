@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/694-KAVIR/21-KAVIR_SAT.xlsx",
       "message_id": 14932
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/694-KAVIR/22-KAVIR_SAT.csv",
+      "message_id": 14933
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/694-KAVIR/22-KAVIR_SAT.csv"
+  "in_flight": null
 }
