@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/549-GHESHOCO/20-GHESHOCO_Dashboard_Final.xlsx",
       "message_id": 12528
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/549-GHESHOCO/21-GHESHOCO_SAT.xlsx",
+      "message_id": 12529
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/549-GHESHOCO/21-GHESHOCO_SAT.xlsx"
+  "in_flight": null
 }
