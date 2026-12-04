@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/552-GHEVITA/13-GHEVITA_SAT_05_Neely_Channel.jpg",
       "message_id": 12602
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/552-GHEVITA/14-GHEVITA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 12603
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/552-GHEVITA/14-GHEVITA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
