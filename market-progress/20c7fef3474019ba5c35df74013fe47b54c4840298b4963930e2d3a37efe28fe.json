@@ -1,5 +1,5 @@
 {
-  "next": 861,
+  "next": 864,
   "failed": [
     [
       "ABI_D.txt",
@@ -668,6 +668,10 @@
     [
       "MARGHAM_Share_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp4hp8ajm6/tmpzfn4jq4r/build/MARGHAM_20261129_error_20261204_221531_815110.log\nf._make_engine(f, self.engine)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/readers.py\", line 1898, in _make_engine\n    return mapping[engine](f, **self.options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py\", line 93, in __init__\n    self._reader = parsers.TextReader(src, **kwds)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pandas/_libs/parsers.pyx\", line 581, in pandas._libs.parsers.TextReader.__cinit__\npandas.errors.EmptyDataError: No columns to parse from file"
+    ],
+    [
+      "MaskanTehran_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpj_zpxeod/tmp35sx4dpx/build/MaskanTehran_20240821_error_20261204_222052_359310.log\npj_zpxeod/tmp35sx4dpx/build/tmpo5kcfkpl/program/main.py\", line 30, in <listcomp>\n    jobs=[prepare(f) for f in sorted((root/'inputs').glob('*.txt'))];(work/'jobs.json').write_text(json.dumps({s:[name,str(w/'input.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmpj_zpxeod/tmp35sx4dpx/build/tmpo5kcfkpl/program/main.py\", line 14, in prepare\n    if missing.all():raise ValueError('No usable volume observations')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: No usable volume observations"
     ]
   ],
   "total": 2073,
