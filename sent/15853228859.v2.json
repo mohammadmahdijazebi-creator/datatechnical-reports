@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/710-KEFPARS/27-KEFPARS_SAT_07_Equilibrium_zones.csv",
       "message_id": 15325
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/711-KEFRA/01-KEFRA_Dashboard.png",
+      "message_id": 15326
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/711-KEFRA/01-KEFRA_Dashboard.png"
+  "in_flight": null
 }
