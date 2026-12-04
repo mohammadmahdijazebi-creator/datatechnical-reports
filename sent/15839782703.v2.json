@@ -270,7 +270,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/624-Industry/13-Industry_SAT_05_Neely_Channel.jpg",
       "message_id": 14213
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/624-Industry/14-Industry_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 14214
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/624-Industry/14-Industry_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
