@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/689-KASHANEH/21-KASHANEH_SAT.xlsx",
       "message_id": 14815
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/689-KASHANEH/22-KASHANEH_SAT.csv",
+      "message_id": 14816
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/689-KASHANEH/22-KASHANEH_SAT.csv"
+  "in_flight": null
 }
