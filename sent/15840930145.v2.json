@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/628-IraqiDinar/23-IraqiDinar_SAT_04_Combined_Time.txt",
       "message_id": 14250
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/628-IraqiDinar/24-IraqiDinar_SAT_06_CashData.csv",
+      "message_id": 14251
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/628-IraqiDinar/24-IraqiDinar_SAT_06_CashData.csv"
+  "in_flight": null
 }
