@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/823-KOSAR/02-00_Structure.jpg",
       "message_id": 17234
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/823-KOSAR/03-01_Price_Confluence.jpg",
+      "message_id": 17235
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/823-KOSAR/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
