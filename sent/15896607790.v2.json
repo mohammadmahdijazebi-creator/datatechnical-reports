@@ -2,6 +2,11 @@
   "artifact": "15896607790",
   "fingerprint": "d6ad49c89def7b6319fda168f209df55d510b3c843922f025e9685e0a7a598d7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/868-MEHRGAN/01-MEHRGAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/868-MEHRGAN/01-MEHRGAN_Dashboard.jpg",
+      "message_id": 17623
+    }
+  ],
+  "in_flight": null
 }
