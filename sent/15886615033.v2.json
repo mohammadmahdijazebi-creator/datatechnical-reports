@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/800-KHPARS/15-KHPARS_SAT_07_Equilibrium.jpg",
       "message_id": 16982
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/800-KHPARS/17-KHPARS_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 16983
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/800-KHPARS/17-KHPARS_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
