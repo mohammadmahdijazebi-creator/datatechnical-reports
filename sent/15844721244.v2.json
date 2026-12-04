@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/671-JOVIN/24-JOVIN_SAT_06_CashData.csv",
       "message_id": 14566
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/671-JOVIN/25-JOVIN_SAT_07_Equilibrium_history.csv",
+      "message_id": 14567
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/671-JOVIN/25-JOVIN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
