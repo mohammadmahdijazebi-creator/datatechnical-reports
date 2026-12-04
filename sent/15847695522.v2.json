@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/684-KARDAN/20-KARDAN_Dashboard_Final.xlsx",
       "message_id": 14760
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/684-KARDAN/21-KARDAN_SAT.xlsx",
+      "message_id": 14761
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/684-KARDAN/21-KARDAN_SAT.xlsx"
+  "in_flight": null
 }
