@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/708-KEDAMA/23-KEDAMA_SAT_04_Combined_Time.txt",
       "message_id": 15267
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/708-KEDAMA/24-KEDAMA_SAT_06_CashData.csv",
+      "message_id": 15268
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/708-KEDAMA/24-KEDAMA_SAT_06_CashData.csv"
+  "in_flight": null
 }
