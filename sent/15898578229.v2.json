@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/881-METHANOLNORTHAMERICA/17-METHANOLNORTHAMERICA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17751
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/882-MEYAR/01-MEYAR_Dashboard.jpg",
+      "message_id": 17752
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/882-MEYAR/01-MEYAR_Dashboard.jpg"
+  "in_flight": null
 }
