@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/609-HEREYL/21-HEREYL_SAT.xlsx",
       "message_id": 13825
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/609-HEREYL/22-HEREYL_SAT.csv",
+      "message_id": 13826
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/609-HEREYL/22-HEREYL_SAT.csv"
+  "in_flight": null
 }
