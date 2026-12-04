@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/600-HEGOHAR/22-HEGOHAR_SAT.csv",
       "message_id": 13574
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/600-HEGOHAR/23-HEGOHAR_SAT_04_Combined_Time.txt",
+      "message_id": 13575
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/600-HEGOHAR/23-HEGOHAR_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
