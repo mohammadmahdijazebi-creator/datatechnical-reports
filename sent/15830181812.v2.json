@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/586-HAMRAH/20-HAMRAH_Dashboard_Final.xlsx",
       "message_id": 13257
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/586-HAMRAH/21-HAMRAH_SAT.xlsx",
+      "message_id": 13258
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/586-HAMRAH/21-HAMRAH_SAT.xlsx"
+  "in_flight": null
 }
