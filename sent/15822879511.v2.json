@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/554-GheymatHamVazn/09-GheymatHamVazn_SAT_01_Chart.jpg",
       "message_id": 12652
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/554-GheymatHamVazn/10-GheymatHamVazn_SAT_02_Data.jpg",
+      "message_id": 12653
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/554-GheymatHamVazn/10-GheymatHamVazn_SAT_02_Data.jpg"
+  "in_flight": null
 }
