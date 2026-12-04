@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/735-KEPERSEPOLIS/09-KEPERSEPOLIS_SAT_01_Chart.jpg",
       "message_id": 15866
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/735-KEPERSEPOLIS/10-KEPERSEPOLIS_SAT_02_Data.jpg",
+      "message_id": 15867
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/735-KEPERSEPOLIS/10-KEPERSEPOLIS_SAT_02_Data.jpg"
+  "in_flight": null
 }
