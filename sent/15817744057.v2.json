@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/536-GHEPINO/21-GHEPINO_SAT.xlsx",
       "message_id": 12160
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/536-GHEPINO/22-GHEPINO_SAT.csv",
+      "message_id": 12161
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/536-GHEPINO/22-GHEPINO_SAT.csv"
+  "in_flight": null
 }
