@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/584-HAMOUN/09-HAMOUN_SAT_01_Chart.jpg",
       "message_id": 13219
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/584-HAMOUN/10-HAMOUN_SAT_02_Data.jpg",
+      "message_id": 13220
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/584-HAMOUN/10-HAMOUN_SAT_02_Data.jpg"
+  "in_flight": null
 }
