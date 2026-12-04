@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/845-MAFAKHER/02-00_Structure.jpg",
       "message_id": 17459
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/845-MAFAKHER/03-01_Price_Confluence.jpg",
+      "message_id": 17460
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/845-MAFAKHER/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
