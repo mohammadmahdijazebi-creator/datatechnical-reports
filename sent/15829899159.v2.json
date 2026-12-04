@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/593-HASIR/09-HASIR_SAT_01_Chart.jpg",
       "message_id": 13408
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/593-HASIR/10-HASIR_SAT_02_Data.jpg",
+      "message_id": 13409
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/593-HASIR/10-HASIR_SAT_02_Data.jpg"
+  "in_flight": null
 }
