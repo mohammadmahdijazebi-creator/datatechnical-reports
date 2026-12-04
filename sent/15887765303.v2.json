@@ -2,6 +2,11 @@
   "artifact": "15887765303",
   "fingerprint": "6ed3854bd5da71e7ad4c519959b86ef43f6e57aafa9cb5f0892d967798c5deb9",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/805-KHSHARGH/01-KHSHARGH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/805-KHSHARGH/01-KHSHARGH_Dashboard.jpg",
+      "message_id": 17032
+    }
+  ],
+  "in_flight": null
 }
