@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/565-GHSHAHD/17-GHSHAHD_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 12912
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/565-GHSHAHD/18-GHSHAHD_Integrated_Report.pdf",
+      "message_id": 12913
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/565-GHSHAHD/18-GHSHAHD_Integrated_Report.pdf"
+  "in_flight": null
 }
