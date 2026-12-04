@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/891-MODIRIAT/15-MODIRIAT_SAT_07_Equilibrium.jpg",
       "message_id": 17834
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/891-MODIRIAT/17-MODIRIAT_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17835
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/891-MODIRIAT/17-MODIRIAT_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
