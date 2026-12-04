@@ -2,6 +2,11 @@
   "artifact": "15879985779",
   "fingerprint": "88df6e3aa7fd217d73fc12085c4f0efaa2a1a526fe815332acc5bd12f85df1f2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/772-KHENOOR/01-KHENOOR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/772-KHENOOR/01-KHENOOR_Dashboard.jpg",
+      "message_id": 16647
+    }
+  ],
+  "in_flight": null
 }
