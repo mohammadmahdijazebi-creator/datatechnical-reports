@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/613-HETOOKA/27-HETOOKA_SAT_07_Equilibrium_zones.csv",
       "message_id": 13948
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/614-HIVA/01-HIVA_Dashboard.png",
+      "message_id": 13949
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/614-HIVA/01-HIVA_Dashboard.png"
+  "in_flight": null
 }
