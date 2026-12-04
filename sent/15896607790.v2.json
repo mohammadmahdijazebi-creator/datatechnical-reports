@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/870-MEHRMOM/03-01_Price_Confluence.jpg",
       "message_id": 17658
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/870-MEHRMOM/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 17659
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/870-MEHRMOM/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
