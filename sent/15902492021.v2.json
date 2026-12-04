@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/922-NBOURSE/15-NBOURSE_SAT_07_Equilibrium.jpg",
       "message_id": 18074
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/922-NBOURSE/17-NBOURSE_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18075
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/922-NBOURSE/17-NBOURSE_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
