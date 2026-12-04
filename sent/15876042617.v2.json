@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/762-KHBAHMAN/09-KHBAHMAN_SAT_01_Chart.jpg",
       "message_id": 16433
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/762-KHBAHMAN/10-KHBAHMAN_SAT_02_Data.jpg",
+      "message_id": 16434
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/762-KHBAHMAN/10-KHBAHMAN_SAT_02_Data.jpg"
+  "in_flight": null
 }
