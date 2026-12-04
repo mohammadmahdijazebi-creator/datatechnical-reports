@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/901-NABAT/05-03_Regression_Fibonacci.jpg",
       "message_id": 17912
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/901-NABAT/06-26_NABAT_Cash_Long_Term.jpg",
+      "message_id": 17913
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/901-NABAT/06-26_NABAT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
