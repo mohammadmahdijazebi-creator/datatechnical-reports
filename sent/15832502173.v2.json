@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/27-HEGARDESH_SAT_07_Equilibrium_zones.csv",
       "message_id": 13552
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/600-HEGOHAR/01-HEGOHAR_Dashboard.png",
+      "message_id": 13553
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/600-HEGOHAR/01-HEGOHAR_Dashboard.png"
+  "in_flight": null
 }
