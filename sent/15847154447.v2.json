@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/691-KASPIAN/12-KASPIAN_SAT_04_Combined_Time.jpg",
       "message_id": 14860
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/691-KASPIAN/13-KASPIAN_SAT_05_Neely_Channel.jpg",
+      "message_id": 14861
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/691-KASPIAN/13-KASPIAN_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
