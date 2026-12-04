@@ -286,7 +286,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/600-HEGOHAR/17-HEGOHAR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 13569
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/600-HEGOHAR/18-HEGOHAR_Integrated_Report.pdf",
+      "message_id": 13570
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/600-HEGOHAR/18-HEGOHAR_Integrated_Report.pdf"
+  "in_flight": null
 }
