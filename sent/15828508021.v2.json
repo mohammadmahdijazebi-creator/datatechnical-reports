@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/575-GOVAHIZARFIAT/26-GOVAHIZARFIAT_SAT_07_Equilibrium_summary.json",
       "message_id": 13146
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/575-GOVAHIZARFIAT/27-GOVAHIZARFIAT_SAT_07_Equilibrium_zones.csv",
+      "message_id": 13147
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/575-GOVAHIZARFIAT/27-GOVAHIZARFIAT_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
