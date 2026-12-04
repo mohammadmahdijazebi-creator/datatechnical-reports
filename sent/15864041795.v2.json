@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/734-KEPARVAR/20-KEPARVAR_Dashboard_Final.xlsx",
       "message_id": 15850
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/734-KEPARVAR/21-KEPARVAR_SAT.xlsx",
+      "message_id": 15851
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/734-KEPARVAR/21-KEPARVAR_SAT.xlsx"
+  "in_flight": null
 }
