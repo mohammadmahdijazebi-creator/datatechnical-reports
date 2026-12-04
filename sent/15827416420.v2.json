@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/569-GOLDA/27-GOLDA_SAT_07_Equilibrium_zones.csv",
       "message_id": 13039
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/570-GOLDIRA/01-GOLDIRA_Dashboard.png",
+      "message_id": 13040
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/570-GOLDIRA/01-GOLDIRA_Dashboard.png"
+  "in_flight": null
 }
