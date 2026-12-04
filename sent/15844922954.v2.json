@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/677-KAMAN/09-KAMAN_SAT_01_Chart.jpg",
       "message_id": 14659
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/677-KAMAN/10-KAMAN_SAT_02_Data.jpg",
+      "message_id": 14660
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/677-KAMAN/10-KAMAN_SAT_02_Data.jpg"
+  "in_flight": null
 }
