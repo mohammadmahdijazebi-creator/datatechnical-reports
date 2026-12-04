@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/614-HIVA/08-28_Image_Atlas.png",
       "message_id": 13956
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/614-HIVA/09-HIVA_SAT_01_Chart.jpg",
+      "message_id": 13957
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/614-HIVA/09-HIVA_SAT_01_Chart.jpg"
+  "in_flight": null
 }
