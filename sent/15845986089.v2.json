@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/675-KALA/26-KALA_SAT_07_Equilibrium_summary.json",
       "message_id": 14649
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/675-KALA/27-KALA_SAT_07_Equilibrium_zones.csv",
+      "message_id": 14650
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/675-KALA/27-KALA_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
