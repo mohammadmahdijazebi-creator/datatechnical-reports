@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/852-Mali/15-Mali_SAT_07_Equilibrium.jpg",
       "message_id": 17537
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/852-Mali/17-Mali_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17538
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/852-Mali/17-Mali_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
