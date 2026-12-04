@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/686-KARIS/26-KARIS_SAT_07_Equilibrium_summary.json",
       "message_id": 14793
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/686-KARIS/27-KARIS_SAT_07_Equilibrium_zones.csv",
+      "message_id": 14794
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/686-KARIS/27-KARIS_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
