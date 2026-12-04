@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/20-JapaneseYen_Dashboard_Final.xlsx",
       "message_id": 14445
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/21-JapaneseYen_SAT.xlsx",
+      "message_id": 14446
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/21-JapaneseYen_SAT.xlsx"
+  "in_flight": null
 }
