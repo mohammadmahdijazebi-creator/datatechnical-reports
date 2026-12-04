@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/756-KHAHAN/09-KHAHAN_SAT_01_Chart.jpg",
       "message_id": 16316
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/756-KHAHAN/10-KHAHAN_SAT_02_Data.jpg",
+      "message_id": 16317
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/756-KHAHAN/10-KHAHAN_SAT_02_Data.jpg"
+  "in_flight": null
 }
