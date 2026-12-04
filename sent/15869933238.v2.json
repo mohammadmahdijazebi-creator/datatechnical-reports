@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/745-KESERAM/23-KESERAM_SAT_04_Combined_Time.txt",
       "message_id": 16105
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/745-KESERAM/24-KESERAM_SAT_06_CashData.csv",
+      "message_id": 16106
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/745-KESERAM/24-KESERAM_SAT_06_CashData.csv"
+  "in_flight": null
 }
