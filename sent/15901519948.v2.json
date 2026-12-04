@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/918-NARIN/01-NARIN_Dashboard.jpg",
       "message_id": 18040
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/918-NARIN/02-00_Structure.jpg",
+      "message_id": 18041
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/918-NARIN/02-00_Structure.jpg"
+  "in_flight": null
 }
