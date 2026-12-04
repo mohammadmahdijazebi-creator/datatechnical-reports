@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/738-KERMAN/20-KERMAN_Dashboard_Final.xlsx",
       "message_id": 15967
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/738-KERMAN/21-KERMAN_SAT.xlsx",
+      "message_id": 15968
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/738-KERMAN/21-KERMAN_SAT.xlsx"
+  "in_flight": null
 }
