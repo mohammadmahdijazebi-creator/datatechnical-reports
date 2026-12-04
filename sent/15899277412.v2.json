@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/892-MODIR/15-MODIR_SAT_07_Equilibrium.jpg",
       "message_id": 17846
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/892-MODIR/17-MODIR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17847
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/892-MODIR/17-MODIR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
