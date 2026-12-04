@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/568-GOHAR/25-GOHAR_SAT_07_Equilibrium_history.csv",
       "message_id": 13010
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/568-GOHAR/26-GOHAR_SAT_07_Equilibrium_summary.json",
+      "message_id": 13011
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/568-GOHAR/26-GOHAR_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
