@@ -302,7 +302,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/738-KERMAN/21-KERMAN_SAT.xlsx",
       "message_id": 15968
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/738-KERMAN/22-KERMAN_SAT.csv",
+      "message_id": 15969
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/738-KERMAN/22-KERMAN_SAT.csv"
+  "in_flight": null
 }
