@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/607-HEPETRO/26-HEPETRO_SAT_07_Equilibrium_summary.json",
       "message_id": 13776
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/607-HEPETRO/27-HEPETRO_SAT_07_Equilibrium_zones.csv",
+      "message_id": 13777
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/607-HEPETRO/27-HEPETRO_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
