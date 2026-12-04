@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/713-KEGHAZVI/22-KEGHAZVI_SAT.csv",
       "message_id": 15401
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/713-KEGHAZVI/23-KEGHAZVI_SAT_04_Combined_Time.txt",
+      "message_id": 15402
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/713-KEGHAZVI/23-KEGHAZVI_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
