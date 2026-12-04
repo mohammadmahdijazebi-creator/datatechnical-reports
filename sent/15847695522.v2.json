@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/683-KARBON/09-KARBON_SAT_01_Chart.jpg",
       "message_id": 14722
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/683-KARBON/10-KARBON_SAT_02_Data.jpg",
+      "message_id": 14723
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/683-KARBON/10-KARBON_SAT_02_Data.jpg"
+  "in_flight": null
 }
