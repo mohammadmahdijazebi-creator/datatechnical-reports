@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/637-JAM/25-JAM_SAT_07_Equilibrium_history.csv",
       "message_id": 14423
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/637-JAM/26-JAM_SAT_07_Equilibrium_summary.json",
+      "message_id": 14424
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/637-JAM/26-JAM_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
