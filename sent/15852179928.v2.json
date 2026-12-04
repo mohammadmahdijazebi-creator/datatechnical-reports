@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/712-KEGAZ/17-KEGAZ_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 15369
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/712-KEGAZ/18-KEGAZ_Integrated_Report.pdf",
+      "message_id": 15370
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/712-KEGAZ/18-KEGAZ_Integrated_Report.pdf"
+  "in_flight": null
 }
