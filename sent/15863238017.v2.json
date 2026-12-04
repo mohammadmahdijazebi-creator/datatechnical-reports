@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/731-KENOOR/24-KENOOR_SAT_06_CashData.csv",
       "message_id": 15790
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/731-KENOOR/25-KENOOR_SAT_07_Equilibrium_history.csv",
+      "message_id": 15791
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/731-KENOOR/25-KENOOR_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
