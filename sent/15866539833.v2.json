@@ -198,7 +198,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/741-KESADAF/22-KESADAF_SAT.csv",
       "message_id": 16023
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/741-KESADAF/23-KESADAF_SAT_04_Combined_Time.txt",
+      "message_id": 16024
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/741-KESADAF/23-KESADAF_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
