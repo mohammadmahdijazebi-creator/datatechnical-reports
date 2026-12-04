@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/696-KAZERO/23-KAZERO_SAT_04_Combined_Time.txt",
       "message_id": 14988
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/696-KAZERO/24-KAZERO_SAT_06_CashData.csv",
+      "message_id": 14989
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/696-KAZERO/24-KAZERO_SAT_06_CashData.csv"
+  "in_flight": null
 }
