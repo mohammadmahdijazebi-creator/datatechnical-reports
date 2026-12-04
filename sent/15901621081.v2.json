@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/908-NAHAL/15-NAHAL_SAT_07_Equilibrium.jpg",
       "message_id": 17966
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/908-NAHAL/17-NAHAL_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17967
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/908-NAHAL/17-NAHAL_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
