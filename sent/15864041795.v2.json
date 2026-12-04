@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/733-KEPARS/09-KEPARS_SAT_01_Chart.jpg",
       "message_id": 15802
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/733-KEPARS/10-KEPARS_SAT_02_Data.jpg",
+      "message_id": 15803
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/733-KEPARS/10-KEPARS_SAT_02_Data.jpg"
+  "in_flight": null
 }
