@@ -2,6 +2,11 @@
   "artifact": "15844922954",
   "fingerprint": "aa70755daf0e761693afcb73435ea96c5a14dcea3076abbf92e43e2c1add0428",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/677-KAMAN/01-KAMAN_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/677-KAMAN/01-KAMAN_Dashboard.png",
+      "message_id": 14651
+    }
+  ],
+  "in_flight": null
 }
