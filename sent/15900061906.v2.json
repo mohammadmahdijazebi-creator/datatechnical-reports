@@ -2,6 +2,11 @@
   "artifact": "15900061906",
   "fingerprint": "ddb3635ec3c16084d1812c414559e3c06072cd857c7c72eaa75f64281997aa33",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/898-MORVARID/01-MORVARID_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/898-MORVARID/01-MORVARID_Dashboard.jpg",
+      "message_id": 17884
+    }
+  ],
+  "in_flight": null
 }
