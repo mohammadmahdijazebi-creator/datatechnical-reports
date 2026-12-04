@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/598-HEFARS/27-HEFARS_SAT_07_Equilibrium_zones.csv",
       "message_id": 13516
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/599-HEGARDESH/01-HEGARDESH_Dashboard.png",
+      "message_id": 13517
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/599-HEGARDESH/01-HEGARDESH_Dashboard.png"
+  "in_flight": null
 }
