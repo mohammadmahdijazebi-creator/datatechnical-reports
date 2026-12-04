@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/799-KHOSAZ/17-KHOSAZ_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 16970
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/800-KHPARS/01-KHPARS_Dashboard.jpg",
+      "message_id": 16971
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/800-KHPARS/01-KHPARS_Dashboard.jpg"
+  "in_flight": null
 }
