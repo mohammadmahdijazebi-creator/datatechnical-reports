@@ -310,7 +310,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/765-KHEBAZRES/23-KHEBAZRES_SAT_04_Combined_Time.txt",
       "message_id": 16528
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/765-KHEBAZRES/24-KHEBAZRES_SAT_06_CashData.csv",
+      "message_id": 16529
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/765-KHEBAZRES/24-KHEBAZRES_SAT_06_CashData.csv"
+  "in_flight": null
 }
