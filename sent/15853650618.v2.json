@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/706-KECHAD/27-KECHAD_SAT_07_Equilibrium_zones.csv",
       "message_id": 15244
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/708-KEDAMA/01-KEDAMA_Dashboard.png",
+      "message_id": 15245
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/708-KEDAMA/01-KEDAMA_Dashboard.png"
+  "in_flight": null
 }
