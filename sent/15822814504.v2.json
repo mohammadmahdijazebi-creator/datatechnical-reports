@@ -178,7 +178,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/548-GHESHIR/17-GHESHIR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 12498
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/548-GHESHIR/18-GHESHIR_Integrated_Report.pdf",
+      "message_id": 12499
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/548-GHESHIR/18-GHESHIR_Integrated_Report.pdf"
+  "in_flight": null
 }
