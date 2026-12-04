@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/593-HASIR/07-27_Log_Waves.png",
       "message_id": 13406
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/593-HASIR/08-28_Image_Atlas.png",
+      "message_id": 13407
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/593-HASIR/08-28_Image_Atlas.png"
+  "in_flight": null
 }
