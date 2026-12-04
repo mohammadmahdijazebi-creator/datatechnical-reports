@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/755-KEZOGHAL/09-KEZOGHAL_SAT_01_Chart.jpg",
       "message_id": 16289
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/755-KEZOGHAL/10-KEZOGHAL_SAT_02_Data.jpg",
+      "message_id": 16290
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/755-KEZOGHAL/10-KEZOGHAL_SAT_02_Data.jpg"
+  "in_flight": null
 }
