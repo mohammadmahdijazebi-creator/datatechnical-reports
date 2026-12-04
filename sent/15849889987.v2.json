@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/705-KECERA/06-26_KECERA_Cash_Long_Term.png",
       "message_id": 15196
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/705-KECERA/07-27_Log_Waves.png",
+      "message_id": 15197
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/705-KECERA/07-27_Log_Waves.png"
+  "in_flight": null
 }
