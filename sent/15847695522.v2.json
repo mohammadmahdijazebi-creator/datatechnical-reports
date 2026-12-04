@@ -202,7 +202,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/684-KARDAN/23-KARDAN_SAT_04_Combined_Time.txt",
       "message_id": 14763
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/684-KARDAN/24-KARDAN_SAT_06_CashData.csv",
+      "message_id": 14764
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/684-KARDAN/24-KARDAN_SAT_06_CashData.csv"
+  "in_flight": null
 }
