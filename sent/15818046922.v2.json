@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/534-GHEPAK/24-GHEPAK_SAT_06_CashData.csv",
       "message_id": 12109
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/534-GHEPAK/25-GHEPAK_SAT_07_Equilibrium_history.csv",
+      "message_id": 12110
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/534-GHEPAK/25-GHEPAK_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
