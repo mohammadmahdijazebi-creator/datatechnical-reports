@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/551-GHETORBAT/07-27_Log_Waves.png",
       "message_id": 12569
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/551-GHETORBAT/08-28_Image_Atlas.png",
+      "message_id": 12570
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/551-GHETORBAT/08-28_Image_Atlas.png"
+  "in_flight": null
 }
