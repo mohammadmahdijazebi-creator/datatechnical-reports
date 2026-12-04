@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/617-HongKongDollar/21-HongKongDollar_SAT.xlsx",
       "message_id": 14023
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/617-HongKongDollar/22-HongKongDollar_SAT.csv",
+      "message_id": 14024
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/617-HongKongDollar/22-HongKongDollar_SAT.csv"
+  "in_flight": null
 }
