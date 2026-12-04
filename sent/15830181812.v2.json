@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/588-HAMTARAZ/20-HAMTARAZ_Dashboard_Final.xlsx",
       "message_id": 13284
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/588-HAMTARAZ/21-HAMTARAZ_SAT.xlsx",
+      "message_id": 13285
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/588-HAMTARAZ/21-HAMTARAZ_SAT.xlsx"
+  "in_flight": null
 }
