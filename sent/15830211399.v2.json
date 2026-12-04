@@ -266,7 +266,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/591-HANICO/12-HANICO_SAT_04_Combined_Time.jpg",
       "message_id": 13357
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/591-HANICO/13-HANICO_SAT_05_Neely_Channel.jpg",
+      "message_id": 13358
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/591-HANICO/13-HANICO_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
