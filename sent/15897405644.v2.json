@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/872-MELAT/13-MELAT_SAT_05_Neely_Channel.jpg",
       "message_id": 17688
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/872-MELAT/14-MELAT_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 17689
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/872-MELAT/14-MELAT_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
