@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/21-GheymatHamVaznIFB_SAT.xlsx",
       "message_id": 12637
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/22-GheymatHamVaznIFB_SAT.csv",
+      "message_id": 12638
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/553-GheymatHamVaznIFB/22-GheymatHamVaznIFB_SAT.csv"
+  "in_flight": null
 }
