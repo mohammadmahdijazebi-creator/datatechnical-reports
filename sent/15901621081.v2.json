@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/907-Naft-WTI/05-03_Regression_Fibonacci.jpg",
       "message_id": 17948
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/907-Naft-WTI/06-26_Naft-WTI_Cash_Long_Term.jpg",
+      "message_id": 17949
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/907-Naft-WTI/06-26_Naft-WTI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
