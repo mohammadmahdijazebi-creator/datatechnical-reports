@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/539-GHESABET/21-GHESABET_SAT.xlsx",
       "message_id": 12241
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/539-GHESABET/22-GHESABET_SAT.csv",
+      "message_id": 12242
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/539-GHESABET/22-GHESABET_SAT.csv"
+  "in_flight": null
 }
