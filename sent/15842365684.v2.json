@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/637-JAM/21-JAM_SAT.xlsx",
       "message_id": 14419
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/637-JAM/22-JAM_SAT.csv",
+      "message_id": 14420
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/637-JAM/22-JAM_SAT.csv"
+  "in_flight": null
 }
