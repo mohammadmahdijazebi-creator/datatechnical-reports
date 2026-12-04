@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/911-NAMAD/17-NAMAD_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17991
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/912-NAMAK/01-NAMAK_Dashboard.jpg",
+      "message_id": 17992
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/912-NAMAK/01-NAMAK_Dashboard.jpg"
+  "in_flight": null
 }
