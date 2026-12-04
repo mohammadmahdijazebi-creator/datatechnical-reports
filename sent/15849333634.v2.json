@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/699-KEABGEN/20-KEABGEN_Dashboard_Final.xlsx",
       "message_id": 15066
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/699-KEABGEN/21-KEABGEN_SAT.xlsx",
+      "message_id": 15067
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/699-KEABGEN/21-KEABGEN_SAT.xlsx"
+  "in_flight": null
 }
