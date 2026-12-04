@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/21-JapaneseYen_SAT.xlsx",
       "message_id": 14446
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/22-JapaneseYen_SAT.csv",
+      "message_id": 14447
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/22-JapaneseYen_SAT.csv"
+  "in_flight": null
 }
