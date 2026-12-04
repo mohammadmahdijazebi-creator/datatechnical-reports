@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/712-KEGAZ/22-KEGAZ_SAT.csv",
       "message_id": 15374
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/712-KEGAZ/23-KEGAZ_SAT_04_Combined_Time.txt",
+      "message_id": 15375
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/712-KEGAZ/23-KEGAZ_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
