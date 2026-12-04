@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/830-LATIF/15-LATIF_SAT_07_Equilibrium.jpg",
       "message_id": 17279
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/830-LATIF/17-LATIF_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 17280
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/830-LATIF/17-LATIF_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
