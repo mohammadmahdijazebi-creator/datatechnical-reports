@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/592-HASA/20-HASA_Dashboard_Final.xlsx",
       "message_id": 13392
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/592-HASA/21-HASA_SAT.xlsx",
+      "message_id": 13393
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/592-HASA/21-HASA_SAT.xlsx"
+  "in_flight": null
 }
