@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/808-KHZAMYA/17-KHZAMYA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17079
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/809-KHZAR/01-KHZAR_Dashboard.jpg",
+      "message_id": 17080
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/809-KHZAR/01-KHZAR_Dashboard.jpg"
+  "in_flight": null
 }
