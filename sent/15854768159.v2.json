@@ -222,7 +222,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/723-KELID/01-KELID_Dashboard.png",
       "message_id": 15605
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/723-KELID/02-00_Structure.png",
+      "message_id": 15606
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/723-KELID/02-00_Structure.png"
+  "in_flight": null
 }
