@@ -2,6 +2,11 @@
   "artifact": "15856081078",
   "fingerprint": "0a9061ab9545c55ae5a849bb0a1bf707f544a66a4a59801e03be69e6d0cae6db",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/715-KEGOL/01-KEGOL_Dashboard.png"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/715-KEGOL/01-KEGOL_Dashboard.png",
+      "message_id": 15443
+    }
+  ],
+  "in_flight": null
 }
