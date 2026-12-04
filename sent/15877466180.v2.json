@@ -282,7 +282,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/768-KHEFOLA/16-KHEFOLA_SAT_09_Ichimoku_Regression.jpg",
       "message_id": 16602
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/768-KHEFOLA/17-KHEFOLA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 16603
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/768-KHEFOLA/17-KHEFOLA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
