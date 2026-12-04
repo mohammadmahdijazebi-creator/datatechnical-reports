@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/675-KALA/25-KALA_SAT_07_Equilibrium_history.csv",
       "message_id": 14648
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/675-KALA/26-KALA_SAT_07_Equilibrium_summary.json",
+      "message_id": 14649
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/675-KALA/26-KALA_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
