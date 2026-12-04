@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/532-GHENOOSH/23-GHENOOSH_SAT_04_Combined_Time.txt",
       "message_id": 12081
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/532-GHENOOSH/24-GHENOOSH_SAT_06_CashData.csv",
+      "message_id": 12082
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/532-GHENOOSH/24-GHENOOSH_SAT_06_CashData.csv"
+  "in_flight": null
 }
