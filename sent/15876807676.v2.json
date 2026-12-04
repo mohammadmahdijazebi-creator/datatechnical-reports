@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/764-KHDIZEL/09-KHDIZEL_SAT_01_Chart.jpg",
       "message_id": 16487
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/764-KHDIZEL/10-KHDIZEL_SAT_02_Data.jpg",
+      "message_id": 16488
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/764-KHDIZEL/10-KHDIZEL_SAT_02_Data.jpg"
+  "in_flight": null
 }
