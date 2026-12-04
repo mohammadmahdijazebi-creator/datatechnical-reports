@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/582-HamlVaNaghl/23-HamlVaNaghl_SAT_04_Combined_Time.txt",
       "message_id": 13206
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/582-HamlVaNaghl/24-HamlVaNaghl_SAT_06_CashData.csv",
+      "message_id": 13207
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/582-HamlVaNaghl/24-HamlVaNaghl_SAT_06_CashData.csv"
+  "in_flight": null
 }
