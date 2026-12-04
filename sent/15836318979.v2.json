@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/614-HIVA/25-HIVA_SAT_07_Equilibrium_history.csv",
       "message_id": 13973
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/614-HIVA/26-HIVA_SAT_07_Equilibrium_summary.json",
+      "message_id": 13974
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/614-HIVA/26-HIVA_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
