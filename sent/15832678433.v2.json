@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/605-HEPARSA/07-27_Log_Waves.png",
       "message_id": 13703
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/605-HEPARSA/08-28_Image_Atlas.png",
+      "message_id": 13704
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/605-HEPARSA/08-28_Image_Atlas.png"
+  "in_flight": null
 }
