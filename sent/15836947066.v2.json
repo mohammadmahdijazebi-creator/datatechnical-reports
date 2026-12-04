@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/612-HETAYD/24-HETAYD_SAT_06_CashData.csv",
       "message_id": 13918
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/612-HETAYD/25-HETAYD_SAT_07_Equilibrium_history.csv",
+      "message_id": 13919
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/612-HETAYD/25-HETAYD_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
