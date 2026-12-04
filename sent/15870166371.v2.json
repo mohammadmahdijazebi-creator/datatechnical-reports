@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/742-KESADI/26-KESADI_SAT_07_Equilibrium_summary.json",
       "message_id": 16054
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/742-KESADI/27-KESADI_SAT_07_Equilibrium_zones.csv",
+      "message_id": 16055
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/742-KESADI/27-KESADI_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
