@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/595-HEAFARIN/25-HEAFARIN_SAT_07_Equilibrium_history.csv",
       "message_id": 13460
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/595-HEAFARIN/26-HEAFARIN_SAT_07_Equilibrium_summary.json",
+      "message_id": 13461
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/595-HEAFARIN/26-HEAFARIN_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
