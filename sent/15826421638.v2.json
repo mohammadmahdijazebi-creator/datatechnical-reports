@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/564-GHOLAKGOLD/25-GHOLAKGOLD_SAT_07_Equilibrium_history.csv",
       "message_id": 12893
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/564-GHOLAKGOLD/26-GHOLAKGOLD_SAT_07_Equilibrium_summary.json",
+      "message_id": 12894
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/564-GHOLAKGOLD/26-GHOLAKGOLD_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
