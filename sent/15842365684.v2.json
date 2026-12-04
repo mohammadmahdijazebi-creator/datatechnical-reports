@@ -182,7 +182,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/18-JapaneseYen_Integrated_Report.pdf",
       "message_id": 14443
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/638-JapaneseYen/19-JapaneseYen_Integrated_Report.docx",
+      "message_id": 14444
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/638-JapaneseYen/19-JapaneseYen_Integrated_Report.docx"
+  "in_flight": null
 }
