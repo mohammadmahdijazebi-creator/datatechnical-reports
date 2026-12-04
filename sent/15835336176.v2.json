@@ -314,7 +314,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/609-HEREYL/24-HEREYL_SAT_06_CashData.csv",
       "message_id": 13828
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/609-HEREYL/25-HEREYL_SAT_07_Equilibrium_history.csv",
+      "message_id": 13829
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/609-HEREYL/25-HEREYL_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
