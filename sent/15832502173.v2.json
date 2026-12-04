@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/598-HEFARS/13-HEFARS_SAT_05_Neely_Channel.jpg",
       "message_id": 13502
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/598-HEFARS/14-HEFARS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 13503
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/598-HEFARS/14-HEFARS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
