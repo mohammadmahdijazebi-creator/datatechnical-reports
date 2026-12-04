@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/618-HOOSHMAND/26-HOOSHMAND_SAT_07_Equilibrium_summary.json",
       "message_id": 14055
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/618-HOOSHMAND/27-HOOSHMAND_SAT_07_Equilibrium_zones.csv",
+      "message_id": 14056
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/618-HOOSHMAND/27-HOOSHMAND_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
