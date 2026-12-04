@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/763-KHCHARKESH/21-KHCHARKESH_SAT.xlsx",
       "message_id": 16472
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/763-KHCHARKESH/22-KHCHARKESH_SAT.csv",
+      "message_id": 16473
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/763-KHCHARKESH/22-KHCHARKESH_SAT.csv"
+  "in_flight": null
 }
