@@ -146,7 +146,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/641-JAVDAN/09-JAVDAN_SAT_01_Chart.jpg",
       "message_id": 14515
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/641-JAVDAN/10-JAVDAN_SAT_02_Data.jpg",
+      "message_id": 14516
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/641-JAVDAN/10-JAVDAN_SAT_02_Data.jpg"
+  "in_flight": null
 }
