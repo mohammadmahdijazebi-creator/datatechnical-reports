@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/547-GHESHESFA/17-GHESHESFA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 12471
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/547-GHESHESFA/18-GHESHESFA_Integrated_Report.pdf",
+      "message_id": 12472
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/547-GHESHESFA/18-GHESHESFA_Integrated_Report.pdf"
+  "in_flight": null
 }
