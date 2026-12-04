@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/882-MEYAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 17756
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/882-MEYAR/06-26_MEYAR_Cash_Long_Term.jpg",
+      "message_id": 17757
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/882-MEYAR/06-26_MEYAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
