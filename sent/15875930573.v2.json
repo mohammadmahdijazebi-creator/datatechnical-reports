@@ -158,7 +158,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/759-KHAVAR/12-KHAVAR_SAT_04_Combined_Time.jpg",
       "message_id": 16373
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/759-KHAVAR/13-KHAVAR_SAT_05_Neely_Channel.jpg",
+      "message_id": 16374
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/759-KHAVAR/13-KHAVAR_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
