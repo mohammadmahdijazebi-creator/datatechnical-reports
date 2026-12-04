@@ -206,7 +206,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/620-HUMAAN/24-HUMAAN_SAT_06_CashData.csv",
       "message_id": 14107
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/620-HUMAAN/25-HUMAAN_SAT_07_Equilibrium_history.csv",
+      "message_id": 14108
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/620-HUMAAN/25-HUMAAN_SAT_07_Equilibrium_history.csv"
+  "in_flight": null
 }
