@@ -306,7 +306,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/705-KECERA/22-KECERA_SAT.csv",
       "message_id": 15212
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/705-KECERA/23-KECERA_SAT_04_Combined_Time.txt",
+      "message_id": 15213
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/705-KECERA/23-KECERA_SAT_04_Combined_Time.txt"
+  "in_flight": null
 }
