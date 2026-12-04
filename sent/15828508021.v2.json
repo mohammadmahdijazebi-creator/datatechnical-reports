@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/574-GONDOLESANGAHAN/20-GONDOLESANGAHAN_Dashboard_Final.xlsx",
       "message_id": 13113
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/574-GONDOLESANGAHAN/21-GONDOLESANGAHAN_SAT.xlsx",
+      "message_id": 13114
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/574-GONDOLESANGAHAN/21-GONDOLESANGAHAN_SAT.xlsx"
+  "in_flight": null
 }
