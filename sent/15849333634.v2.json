@@ -190,7 +190,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/698-KBOURSE/20-KBOURSE_Dashboard_Final.xlsx",
       "message_id": 15039
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/698-KBOURSE/21-KBOURSE_SAT.xlsx",
+      "message_id": 15040
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/698-KBOURSE/21-KBOURSE_SAT.xlsx"
+  "in_flight": null
 }
