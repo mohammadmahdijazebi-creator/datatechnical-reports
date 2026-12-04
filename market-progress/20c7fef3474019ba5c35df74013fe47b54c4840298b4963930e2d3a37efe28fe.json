@@ -1,5 +1,5 @@
 {
-  "next": 918,
+  "next": 921,
   "failed": [
     [
       "ABI_D.txt",
@@ -712,8 +712,17 @@
     [
       "narenjnormal_D.txt",
       "کندل روزانهٔ تکراری: 2024-06-25"
+    ],
+    [
+      "NAROON_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpv0e8hy4s/tmpyv5xd258/build/NAROON_20180818_error_20261204_235208_356442.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpv0e8hy4s/tmpyv5xd258/build/tmpr_0j0_w3/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "NAVGAN_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpv0e8hy4s/tmpd58xqicr/build/NAVGAN_20261129_error_20261204_235250_811930.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpv0e8hy4s/tmpd58xqicr/build/tmp8ez25cq4/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15901936629"
 }
