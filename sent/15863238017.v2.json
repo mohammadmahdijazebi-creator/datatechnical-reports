@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/731-KENOOR/26-KENOOR_SAT_07_Equilibrium_summary.json",
       "message_id": 15792
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/731-KENOOR/27-KENOOR_SAT_07_Equilibrium_zones.csv",
+      "message_id": 15793
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/731-KENOOR/27-KENOOR_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
