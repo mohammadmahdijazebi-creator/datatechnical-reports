@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/721-KEITA/17-KEITA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 15567
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/721-KEITA/18-KEITA_Integrated_Report.pdf",
+      "message_id": 15568
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/721-KEITA/18-KEITA_Integrated_Report.pdf"
+  "in_flight": null
 }
