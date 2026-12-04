@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/715-KEGOL/09-KEGOL_SAT_01_Chart.jpg",
       "message_id": 15451
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/715-KEGOL/10-KEGOL_SAT_02_Data.jpg",
+      "message_id": 15452
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/715-KEGOL/10-KEGOL_SAT_02_Data.jpg"
+  "in_flight": null
 }
