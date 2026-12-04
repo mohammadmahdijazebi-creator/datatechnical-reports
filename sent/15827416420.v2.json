@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/568-GOHAR/20-GOHAR_Dashboard_Final.xlsx",
       "message_id": 13005
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/568-GOHAR/21-GOHAR_SAT.xlsx",
+      "message_id": 13006
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/568-GOHAR/21-GOHAR_SAT.xlsx"
+  "in_flight": null
 }
