@@ -218,7 +218,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/536-GHEPINO/27-GHEPINO_SAT_07_Equilibrium_zones.csv",
       "message_id": 12166
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/537-GHEPIRA/01-GHEPIRA_Dashboard.png",
+      "message_id": 12167
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/537-GHEPIRA/01-GHEPIRA_Dashboard.png"
+  "in_flight": null
 }
