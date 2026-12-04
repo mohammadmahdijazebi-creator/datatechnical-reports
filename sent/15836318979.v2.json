@@ -162,7 +162,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/614-HIVA/13-HIVA_SAT_05_Neely_Channel.jpg",
       "message_id": 13961
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/614-HIVA/14-HIVA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 13962
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/614-HIVA/14-HIVA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
