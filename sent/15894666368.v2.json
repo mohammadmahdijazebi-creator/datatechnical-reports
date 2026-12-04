@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/851-MALEKATIE/17-MALEKATIE_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 17526
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/852-Mali/01-Mali_Dashboard.jpg",
+      "message_id": 17527
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/852-Mali/01-Mali_Dashboard.jpg"
+  "in_flight": null
 }
