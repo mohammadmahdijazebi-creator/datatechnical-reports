@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/575-GOVAHIZARFIAT/21-GOVAHIZARFIAT_SAT.xlsx",
       "message_id": 13141
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/575-GOVAHIZARFIAT/22-GOVAHIZARFIAT_SAT.csv",
+      "message_id": 13142
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/575-GOVAHIZARFIAT/22-GOVAHIZARFIAT_SAT.csv"
+  "in_flight": null
 }
