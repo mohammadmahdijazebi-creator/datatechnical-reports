@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/736-KEPSHIR/27-KEPSHIR_SAT_07_Equilibrium_zones.csv",
       "message_id": 15911
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/737-KERAZI/01-KERAZI_Dashboard.png",
+      "message_id": 15912
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/737-KERAZI/01-KERAZI_Dashboard.png"
+  "in_flight": null
 }
