@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/619-HORMOZ/20-HORMOZ_Dashboard_Final.xlsx",
       "message_id": 14076
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/619-HORMOZ/21-HORMOZ_SAT.xlsx",
+      "message_id": 14077
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/619-HORMOZ/21-HORMOZ_SAT.xlsx"
+  "in_flight": null
 }
