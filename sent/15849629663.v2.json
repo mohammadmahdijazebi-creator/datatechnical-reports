@@ -210,7 +210,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/701-KEARA/25-KEARA_SAT_07_Equilibrium_history.csv",
       "message_id": 15125
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/701-KEARA/26-KEARA_SAT_07_Equilibrium_summary.json",
+      "message_id": 15126
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/701-KEARA/26-KEARA_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
