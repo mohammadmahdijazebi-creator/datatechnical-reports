@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/698-KBOURSE/06-26_KBOURSE_Cash_Long_Term.png",
       "message_id": 15025
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/698-KBOURSE/07-27_Log_Waves.png",
+      "message_id": 15026
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/698-KBOURSE/07-27_Log_Waves.png"
+  "in_flight": null
 }
