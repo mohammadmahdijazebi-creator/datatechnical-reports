@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/750-KETABAS/21-KETABAS_SAT.xlsx",
       "message_id": 16157
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/750-KETABAS/22-KETABAS_SAT.csv",
+      "message_id": 16158
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/750-KETABAS/22-KETABAS_SAT.csv"
+  "in_flight": null
 }
