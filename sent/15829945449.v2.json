@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/584-HAMOUN/04-02_Combined_Time_Confluence.png",
       "message_id": 13214
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/584-HAMOUN/05-03_Regression_Fibonacci.png",
+      "message_id": 13215
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/584-HAMOUN/05-03_Regression_Fibonacci.png"
+  "in_flight": null
 }
