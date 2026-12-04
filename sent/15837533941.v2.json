@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/617-HongKongDollar/25-HongKongDollar_SAT_07_Equilibrium_history.csv",
       "message_id": 14027
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/617-HongKongDollar/26-HongKongDollar_SAT_07_Equilibrium_summary.json",
+      "message_id": 14028
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/617-HongKongDollar/26-HongKongDollar_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
