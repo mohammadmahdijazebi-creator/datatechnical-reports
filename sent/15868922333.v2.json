@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/736-KEPSHIR/20-KEPSHIR_Dashboard_Final.xlsx",
       "message_id": 15904
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/736-KEPSHIR/21-KEPSHIR_SAT.xlsx",
+      "message_id": 15905
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/736-KEPSHIR/21-KEPSHIR_SAT.xlsx"
+  "in_flight": null
 }
