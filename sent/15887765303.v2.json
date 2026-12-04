@@ -126,7 +126,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/807-KHTRAK/07-27_Log_Waves.jpg",
       "message_id": 17062
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/807-KHTRAK/08-28_Image_Atlas.jpg",
+      "message_id": 17063
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/807-KHTRAK/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
