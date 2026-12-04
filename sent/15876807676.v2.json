@@ -318,7 +318,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/765-KHEBAZRES/25-KHEBAZRES_SAT_07_Equilibrium_history.csv",
       "message_id": 16530
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/765-KHEBAZRES/26-KHEBAZRES_SAT_07_Equilibrium_summary.json",
+      "message_id": 16531
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/765-KHEBAZRES/26-KHEBAZRES_SAT_07_Equilibrium_summary.json"
+  "in_flight": null
 }
