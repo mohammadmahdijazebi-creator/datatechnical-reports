@@ -254,7 +254,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/549-GHESHOCO/09-GHESHOCO_SAT_01_Chart.jpg",
       "message_id": 12517
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/549-GHESHOCO/10-GHESHOCO_SAT_02_Data.jpg",
+      "message_id": 12518
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/549-GHESHOCO/10-GHESHOCO_SAT_02_Data.jpg"
+  "in_flight": null
 }
