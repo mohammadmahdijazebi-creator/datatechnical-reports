@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/703-KEBADE/20-KEBADE_Dashboard_Final.xlsx",
       "message_id": 15156
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/703-KEBADE/21-KEBADE_SAT.xlsx",
+      "message_id": 15157
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/703-KEBADE/21-KEBADE_SAT.xlsx"
+  "in_flight": null
 }
