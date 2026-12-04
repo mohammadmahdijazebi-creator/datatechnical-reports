@@ -242,7 +242,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/567-GOHARAN/06-26_GOHARAN_Cash_Long_Term.png",
       "message_id": 12964
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/567-GOHARAN/07-27_Log_Waves.png",
+      "message_id": 12965
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/567-GOHARAN/07-27_Log_Waves.png"
+  "in_flight": null
 }
