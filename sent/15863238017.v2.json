@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/731-KENOOR/21-KENOOR_SAT.xlsx",
       "message_id": 15787
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/731-KENOOR/22-KENOOR_SAT.csv",
+      "message_id": 15788
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/731-KENOOR/22-KENOOR_SAT.csv"
+  "in_flight": null
 }
