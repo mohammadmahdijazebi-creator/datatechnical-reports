@@ -214,7 +214,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/588-HAMTARAZ/26-HAMTARAZ_SAT_07_Equilibrium_summary.json",
       "message_id": 13290
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/588-HAMTARAZ/27-HAMTARAZ_SAT_07_Equilibrium_zones.csv",
+      "message_id": 13291
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/588-HAMTARAZ/27-HAMTARAZ_SAT_07_Equilibrium_zones.csv"
+  "in_flight": null
 }
