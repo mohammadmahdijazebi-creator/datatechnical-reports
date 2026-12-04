@@ -298,7 +298,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/723-KELID/20-KELID_Dashboard_Final.xlsx",
       "message_id": 15624
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/723-KELID/21-KELID_SAT.xlsx",
+      "message_id": 15625
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/723-KELID/21-KELID_SAT.xlsx"
+  "in_flight": null
 }
