@@ -194,7 +194,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/701-KEARA/21-KEARA_SAT.xlsx",
       "message_id": 15121
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/701-KEARA/22-KEARA_SAT.csv",
+      "message_id": 15122
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/701-KEARA/22-KEARA_SAT.csv"
+  "in_flight": null
 }
