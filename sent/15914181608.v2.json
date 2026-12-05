@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1095-ROZGOLD/04-02_Combined_Time_Confluence.jpg",
       "message_id": 19252
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1095-ROZGOLD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 19253
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1095-ROZGOLD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
