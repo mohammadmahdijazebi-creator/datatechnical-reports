@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1767-VAGARDESH/01-VAGARDESH_Dashboard.jpg",
       "message_id": 22830
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1767-VAGARDESH/02-00_Structure.jpg",
+      "message_id": 22831
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1767-VAGARDESH/02-00_Structure.jpg"
+  "in_flight": null
 }
