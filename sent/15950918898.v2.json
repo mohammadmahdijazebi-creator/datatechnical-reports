@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1806-VAMOSHAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 23063
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1806-VAMOSHAN/06-26_VAMOSHAN_Cash_Long_Term.jpg",
+      "message_id": 23064
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1806-VAMOSHAN/06-26_VAMOSHAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
