@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1778-VAKEBAHMAN/02-00_Structure.jpg",
       "message_id": 22901
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1778-VAKEBAHMAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 22902
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1778-VAKEBAHMAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
