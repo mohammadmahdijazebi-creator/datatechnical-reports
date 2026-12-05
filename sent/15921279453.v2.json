@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1232-SandoghNoandishan/01-SandoghNoandishan_Dashboard.jpg",
       "message_id": 20305
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1232-SandoghNoandishan/02-00_Structure.jpg",
+      "message_id": 20306
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1232-SandoghNoandishan/02-00_Structure.jpg"
+  "in_flight": null
 }
