@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/992-PARTOSA/05-03_Regression_Fibonacci.jpg",
       "message_id": 18569
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/992-PARTOSA/06-26_PARTOSA_Cash_Long_Term.jpg",
+      "message_id": 18570
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/992-PARTOSA/06-26_PARTOSA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
