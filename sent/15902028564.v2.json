@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/931-NETOUS/05-03_Regression_Fibonacci.jpg",
       "message_id": 18125
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/931-NETOUS/06-26_NETOUS_Cash_Long_Term.jpg",
+      "message_id": 18126
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/931-NETOUS/06-26_NETOUS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
