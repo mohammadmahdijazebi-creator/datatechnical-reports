@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1652-SISCO/01-SISCO_Dashboard.jpg",
       "message_id": 22284
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1652-SISCO/02-00_Structure.jpg",
+      "message_id": 22285
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1652-SISCO/02-00_Structure.jpg"
+  "in_flight": null
 }
