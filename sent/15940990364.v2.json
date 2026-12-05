@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1613-SHNAFT/07-27_Log_Waves.jpg",
       "message_id": 22099
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1613-SHNAFT/08-28_Image_Atlas.jpg",
+      "message_id": 22100
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1613-SHNAFT/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
