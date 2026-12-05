@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1644-Siman/08-28_Image_Atlas.jpg",
       "message_id": 22254
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1644-Siman/14-Siman_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 22255
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1644-Siman/14-Siman_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
