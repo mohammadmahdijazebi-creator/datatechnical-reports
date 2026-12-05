@@ -2,6 +2,11 @@
   "artifact": "15944356296",
   "fingerprint": "f7bfea6a873d71d11b5bf8e4d767ce7b46330c0633695c439913b2d872469c93",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1678-TAKNAR/01-TAKNAR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1678-TAKNAR/01-TAKNAR_Dashboard.jpg",
+      "message_id": 22410
+    }
+  ],
+  "in_flight": null
 }
