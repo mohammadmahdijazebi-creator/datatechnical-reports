@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1390-SEPARDIS/15-SEPARDIS_SAT_07_Equilibrium.jpg",
       "message_id": 21527
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1390-SEPARDIS/17-SEPARDIS_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21528
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1390-SEPARDIS/17-SEPARDIS_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
