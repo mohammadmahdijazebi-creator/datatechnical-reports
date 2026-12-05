@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1035-PETROFARS/06-26_PETROFARS_Cash_Long_Term.jpg",
       "message_id": 18858
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1035-PETROFARS/07-27_Log_Waves.jpg",
+      "message_id": 18859
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1035-PETROFARS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
