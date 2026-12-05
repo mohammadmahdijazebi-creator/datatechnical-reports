@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1005-PELOLEH/15-PELOLEH_SAT_07_Equilibrium.jpg",
       "message_id": 18683
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1005-PELOLEH/17-PELOLEH_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18684
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1005-PELOLEH/17-PELOLEH_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
