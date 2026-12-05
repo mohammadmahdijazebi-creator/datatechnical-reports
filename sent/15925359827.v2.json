@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1317-SAVEH/01-SAVEH_Dashboard.jpg",
       "message_id": 20977
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1317-SAVEH/02-00_Structure.jpg",
+      "message_id": 20978
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1317-SAVEH/02-00_Structure.jpg"
+  "in_flight": null
 }
