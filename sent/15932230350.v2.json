@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1415-SEZAGROS/01-SEZAGROS_Dashboard.jpg",
       "message_id": 21709
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1415-SEZAGROS/02-00_Structure.jpg",
+      "message_id": 21710
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1415-SEZAGROS/02-00_Structure.jpg"
+  "in_flight": null
 }
