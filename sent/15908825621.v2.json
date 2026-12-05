@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1008-PESHAHEN/05-03_Regression_Fibonacci.jpg",
       "message_id": 18701
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1008-PESHAHEN/06-26_PESHAHEN_Cash_Long_Term.jpg",
+      "message_id": 18702
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1008-PESHAHEN/06-26_PESHAHEN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
