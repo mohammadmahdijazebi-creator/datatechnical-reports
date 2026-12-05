@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1293-SandoghTooseMeli/15-SandoghTooseMeli_SAT_07_Equilibrium.jpg",
       "message_id": 20807
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1293-SandoghTooseMeli/17-SandoghTooseMeli_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20808
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1293-SandoghTooseMeli/17-SandoghTooseMeli_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
