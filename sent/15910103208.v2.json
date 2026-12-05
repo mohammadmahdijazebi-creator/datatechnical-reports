@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1029-PETIRE/02-00_Structure.jpg",
       "message_id": 18794
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1029-PETIRE/03-01_Price_Confluence.jpg",
+      "message_id": 18795
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1029-PETIRE/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
