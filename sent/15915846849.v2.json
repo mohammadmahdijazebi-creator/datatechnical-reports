@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1128-SandoghAminGlobal/15-SandoghAminGlobal_SAT_07_Equilibrium.jpg",
       "message_id": 19556
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1128-SandoghAminGlobal/17-SandoghAminGlobal_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19557
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1128-SandoghAminGlobal/17-SandoghAminGlobal_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
