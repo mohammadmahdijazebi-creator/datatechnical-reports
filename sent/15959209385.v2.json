@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1971-ZAF0410P20/06-26_ZAF0410P20_Cash_Long_Term.jpg",
       "message_id": 23891
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1971-ZAF0410P20/07-27_Log_Waves.jpg",
+      "message_id": 23892
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1971-ZAF0410P20/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
