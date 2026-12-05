@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/959-NOVIN/15-NOVIN_SAT_07_Equilibrium.jpg",
       "message_id": 18275
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/959-NOVIN/17-NOVIN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18276
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/959-NOVIN/17-NOVIN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
