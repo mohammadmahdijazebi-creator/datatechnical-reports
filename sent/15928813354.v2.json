@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1364-SEKE971201/05-03_Regression_Fibonacci.jpg",
       "message_id": 21353
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1364-SEKE971201/06-26_SEKE971201_Cash_Long_Term.jpg",
+      "message_id": 21354
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1364-SEKE971201/06-26_SEKE971201_Cash_Long_Term.jpg"
+  "in_flight": null
 }
