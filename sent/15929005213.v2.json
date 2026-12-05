@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1355-SEKE0111P05/14-SEKE0111P05_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 21262
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1355-SEKE0111P05/15-SEKE0111P05_SAT_07_Equilibrium.jpg",
+      "message_id": 21263
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1355-SEKE0111P05/15-SEKE0111P05_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
