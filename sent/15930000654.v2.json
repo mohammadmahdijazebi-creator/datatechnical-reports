@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1378-SEMEGA/08-28_Image_Atlas.jpg",
       "message_id": 21428
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1378-SEMEGA/13-SEMEGA_SAT_05_Neely_Channel.jpg",
+      "message_id": 21429
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1378-SEMEGA/13-SEMEGA_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
