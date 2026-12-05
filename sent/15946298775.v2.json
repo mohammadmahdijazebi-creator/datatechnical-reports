@@ -2,6 +2,11 @@
   "artifact": "15946298775",
   "fingerprint": "2cade3a343c45664db5b987acb04189f9a92a7a6899c7531b3d94651fc9d5a80",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1726-TIRA/01-TIRA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1726-TIRA/01-TIRA_Dashboard.jpg",
+      "message_id": 22648
+    }
+  ],
+  "in_flight": null
 }
