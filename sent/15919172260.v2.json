@@ -2,6 +2,11 @@
   "artifact": "15919172260",
   "fingerprint": "d5dd614efd67929bd54403a251a8ea63e05cb41c952d9f409adbe6a282be3d85",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1190-SandoghHekmatIranian/01-SandoghHekmatIranian_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1190-SandoghHekmatIranian/01-SandoghHekmatIranian_Dashboard.jpg",
+      "message_id": 19993
+    }
+  ],
+  "in_flight": null
 }
