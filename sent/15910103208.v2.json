@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1029-PETIRE/01-PETIRE_Dashboard.jpg",
       "message_id": 18793
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1029-PETIRE/02-00_Structure.jpg",
+      "message_id": 18794
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1029-PETIRE/02-00_Structure.jpg"
+  "in_flight": null
 }
