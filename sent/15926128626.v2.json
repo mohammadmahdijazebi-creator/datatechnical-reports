@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1313-SarmayeGozari/08-28_Image_Atlas.jpg",
       "message_id": 20936
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1313-SarmayeGozari/13-SarmayeGozari_SAT_05_Neely_Channel.jpg",
+      "message_id": 20937
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1313-SarmayeGozari/13-SarmayeGozari_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
