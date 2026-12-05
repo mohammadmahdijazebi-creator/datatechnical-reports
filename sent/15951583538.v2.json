@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1819-VAPOST/08-28_Image_Atlas.jpg",
       "message_id": 23151
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1819-VAPOST/14-VAPOST_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 23152
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1819-VAPOST/14-VAPOST_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
