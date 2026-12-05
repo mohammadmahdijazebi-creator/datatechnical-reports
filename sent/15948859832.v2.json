@@ -2,6 +2,11 @@
   "artifact": "15948859832",
   "fingerprint": "6d36403dde4fef08e0706c8c1fc0668de6c3cdcc9a9459140695d96250a86823",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1774-VAIRA/01-VAIRA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1774-VAIRA/01-VAIRA_Dashboard.jpg",
+      "message_id": 22872
+    }
+  ],
+  "in_flight": null
 }
