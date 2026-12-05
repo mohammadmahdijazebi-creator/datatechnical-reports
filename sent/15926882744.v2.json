@@ -118,7 +118,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1326-SEAZARI/05-03_Regression_Fibonacci.jpg",
       "message_id": 21065
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1326-SEAZARI/06-26_SEAZARI_Cash_Long_Term.jpg",
+      "message_id": 21066
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1326-SEAZARI/06-26_SEAZARI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
