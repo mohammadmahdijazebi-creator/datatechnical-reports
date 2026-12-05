@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1430-SHBANDAR/01-SHBANDAR_Dashboard.jpg",
       "message_id": 21850
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1430-SHBANDAR/02-00_Structure.jpg",
+      "message_id": 21851
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1430-SHBANDAR/02-00_Structure.jpg"
+  "in_flight": null
 }
