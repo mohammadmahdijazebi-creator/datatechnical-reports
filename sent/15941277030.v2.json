@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1623-SHRANOL/08-28_Image_Atlas.jpg",
       "message_id": 22156
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1623-SHRANOL/14-SHRANOL_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 22157
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1623-SHRANOL/14-SHRANOL_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
