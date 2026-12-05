@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1250-SandoghPars/01-SandoghPars_Dashboard.jpg",
       "message_id": 20461
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1250-SandoghPars/02-00_Structure.jpg",
+      "message_id": 20462
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1250-SandoghPars/02-00_Structure.jpg"
+  "in_flight": null
 }
