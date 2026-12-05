@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1455-SHIFTEH/02-00_Structure.jpg",
       "message_id": 21991
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1455-SHIFTEH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 21992
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1455-SHIFTEH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
