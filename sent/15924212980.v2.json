@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1283-SandoghSobhan/01-SandoghSobhan_Dashboard.jpg",
       "message_id": 20701
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1283-SandoghSobhan/02-00_Structure.jpg",
+      "message_id": 20702
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1283-SandoghSobhan/02-00_Structure.jpg"
+  "in_flight": null
 }
