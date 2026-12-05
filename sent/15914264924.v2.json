@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1107-SAHARKHIZ/03-01_Price_Confluence.jpg",
       "message_id": 19380
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1107-SAHARKHIZ/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 19381
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1107-SAHARKHIZ/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
