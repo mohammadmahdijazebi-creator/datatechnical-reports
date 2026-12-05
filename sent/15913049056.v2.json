@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1086-RONAGH/01-RONAGH_Dashboard.jpg",
       "message_id": 19201
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1086-RONAGH/02-00_Structure.jpg",
+      "message_id": 19202
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1086-RONAGH/02-00_Structure.jpg"
+  "in_flight": null
 }
