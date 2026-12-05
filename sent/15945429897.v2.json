@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1716-TEPCO/05-03_Regression_Fibonacci.jpg",
       "message_id": 22594
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1716-TEPCO/06-26_TEPCO_Cash_Long_Term.jpg",
+      "message_id": 22595
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1716-TEPCO/06-26_TEPCO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
