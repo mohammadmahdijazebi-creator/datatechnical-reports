@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/932-NETRIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 18137
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/932-NETRIN/06-26_NETRIN_Cash_Long_Term.jpg",
+      "message_id": 18138
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/932-NETRIN/06-26_NETRIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
