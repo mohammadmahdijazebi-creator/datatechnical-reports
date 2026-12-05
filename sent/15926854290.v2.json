@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1340-SEFASI/07-27_Log_Waves.jpg",
       "message_id": 21163
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1340-SEFASI/08-28_Image_Atlas.jpg",
+      "message_id": 21164
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1340-SEFASI/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
