@@ -2,6 +2,11 @@
   "artifact": "15941900244",
   "fingerprint": "6454893dc56ebf2408974f01bc047638b71ff92c427c19473514a17399bd50a4",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1631-SHVASH/01-SHVASH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1631-SHVASH/01-SHVASH_Dashboard.jpg",
+      "message_id": 22186
+    }
+  ],
+  "in_flight": null
 }
