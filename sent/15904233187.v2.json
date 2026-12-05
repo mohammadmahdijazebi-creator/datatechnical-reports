@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/959-NOVIN/13-NOVIN_SAT_05_Neely_Channel.jpg",
       "message_id": 18273
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/959-NOVIN/14-NOVIN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 18274
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/959-NOVIN/14-NOVIN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
