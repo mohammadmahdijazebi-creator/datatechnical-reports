@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1057-QatariRial/05-03_Regression_Fibonacci.jpg",
       "message_id": 19001
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1057-QatariRial/06-26_QatariRial_Cash_Long_Term.jpg",
+      "message_id": 19002
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1057-QatariRial/06-26_QatariRial_Cash_Long_Term.jpg"
+  "in_flight": null
 }
