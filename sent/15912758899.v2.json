@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1083-RETAP/02-00_Structure.jpg",
       "message_id": 19178
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1083-RETAP/03-01_Price_Confluence.jpg",
+      "message_id": 19179
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1083-RETAP/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
