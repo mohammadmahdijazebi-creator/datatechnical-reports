@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1051-PISHRAN/15-PISHRAN_SAT_07_Equilibrium.jpg",
       "message_id": 18971
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1051-PISHRAN/17-PISHRAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18972
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1051-PISHRAN/17-PISHRAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
