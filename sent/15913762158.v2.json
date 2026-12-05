@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1096-RUIN/15-RUIN_SAT_07_Equilibrium.jpg",
       "message_id": 19271
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1096-RUIN/17-RUIN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19272
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1096-RUIN/17-RUIN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
