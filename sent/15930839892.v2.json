@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1411-SETEMA/17-SETEMA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21684
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1412-SETOOSA/01-SETOOSA_Dashboard.jpg",
+      "message_id": 21685
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1412-SETOOSA/01-SETOOSA_Dashboard.jpg"
+  "in_flight": null
 }
