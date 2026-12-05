@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/993-PARTO/02-00_Structure.jpg",
       "message_id": 18578
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/993-PARTO/03-01_Price_Confluence.jpg",
+      "message_id": 18579
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/993-PARTO/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
