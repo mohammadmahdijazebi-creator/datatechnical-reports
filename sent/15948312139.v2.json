@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1758-VABIMEH/01-VABIMEH_Dashboard.jpg",
       "message_id": 22781
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1758-VABIMEH/02-00_Structure.jpg",
+      "message_id": 22782
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1758-VABIMEH/02-00_Structure.jpg"
+  "in_flight": null
 }
