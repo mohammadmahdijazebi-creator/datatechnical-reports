@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1449-SHETRAN/01-SHETRAN_Dashboard.jpg",
       "message_id": 21948
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1449-SHETRAN/02-00_Structure.jpg",
+      "message_id": 21949
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1449-SHETRAN/02-00_Structure.jpg"
+  "in_flight": null
 }
