@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/931-NETOUS/01-NETOUS_Dashboard.jpg",
       "message_id": 18121
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/931-NETOUS/02-00_Structure.jpg",
+      "message_id": 18122
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/931-NETOUS/02-00_Structure.jpg"
+  "in_flight": null
 }
