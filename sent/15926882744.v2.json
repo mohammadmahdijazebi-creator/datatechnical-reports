@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1325-SEALVAND/03-01_Price_Confluence.jpg",
       "message_id": 21051
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1325-SEALVAND/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 21052
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1325-SEALVAND/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
