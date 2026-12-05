@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1107-SAHARKHIZ/01-SAHARKHIZ_Dashboard.jpg",
       "message_id": 19378
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1107-SAHARKHIZ/02-00_Structure.jpg",
+      "message_id": 19379
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1107-SAHARKHIZ/02-00_Structure.jpg"
+  "in_flight": null
 }
