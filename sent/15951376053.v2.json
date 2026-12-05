@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1803-VAMELAT/05-03_Regression_Fibonacci.jpg",
       "message_id": 23042
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1803-VAMELAT/06-26_VAMELAT_Cash_Long_Term.jpg",
+      "message_id": 23043
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1803-VAMELAT/06-26_VAMELAT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
