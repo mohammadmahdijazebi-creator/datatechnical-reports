@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1424-SHARAK/17-SHARAK_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21816
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1425-SHAROM/01-SHAROM_Dashboard.jpg",
+      "message_id": 21817
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1425-SHAROM/01-SHAROM_Dashboard.jpg"
+  "in_flight": null
 }
