@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1335-SecondMarket/02-00_Structure.jpg",
       "message_id": 21098
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1335-SecondMarket/03-01_Price_Confluence.jpg",
+      "message_id": 21099
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1335-SecondMarket/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
