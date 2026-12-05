@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1098-SABAD/04-02_Combined_Time_Confluence.jpg",
       "message_id": 19288
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1098-SABAD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 19289
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1098-SABAD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
