@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1880-VATOOSHE/05-03_Regression_Fibonacci.jpg",
       "message_id": 23393
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1880-VATOOSHE/06-26_VATOOSHE_Cash_Long_Term.jpg",
+      "message_id": 23394
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1880-VATOOSHE/06-26_VATOOSHE_Cash_Long_Term.jpg"
+  "in_flight": null
 }
