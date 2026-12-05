@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1065-RAKHSH/15-RAKHSH_SAT_07_Equilibrium.jpg",
       "message_id": 19043
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1065-RAKHSH/17-RAKHSH_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19044
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1065-RAKHSH/17-RAKHSH_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
