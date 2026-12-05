@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1833-VASANDOGH/01-VASANDOGH_Dashboard.jpg",
       "message_id": 23223
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1833-VASANDOGH/02-00_Structure.jpg",
+      "message_id": 23224
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1833-VASANDOGH/02-00_Structure.jpg"
+  "in_flight": null
 }
