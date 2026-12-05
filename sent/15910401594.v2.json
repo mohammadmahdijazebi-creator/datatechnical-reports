@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1034-PETRODARIUSH/15-PETRODARIUSH_SAT_07_Equilibrium.jpg",
       "message_id": 18851
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1034-PETRODARIUSH/17-PETRODARIUSH_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18852
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1034-PETRODARIUSH/17-PETRODARIUSH_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
