@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1400-Sepordeseke/17-Sepordeseke_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21576
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1401-SEPORDE/01-SEPORDE_Dashboard.jpg",
+      "message_id": 21577
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1401-SEPORDE/01-SEPORDE_Dashboard.jpg"
+  "in_flight": null
 }
