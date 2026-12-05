@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1415-SEZAGROS/05-03_Regression_Fibonacci.jpg",
       "message_id": 21713
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1415-SEZAGROS/06-26_SEZAGROS_Cash_Long_Term.jpg",
+      "message_id": 21714
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1415-SEZAGROS/06-26_SEZAGROS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
