@@ -2,6 +2,11 @@
   "artifact": "15945240659",
   "fingerprint": "43065b02a00f1a2d086e72f4211ca6acec7c227e1feae908891aa7cafd84a9b3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1699-TECNO/01-TECNO_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1699-TECNO/01-TECNO_Dashboard.jpg",
+      "message_id": 22508
+    }
+  ],
+  "in_flight": null
 }
