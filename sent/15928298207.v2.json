@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1361-SEKE0411P05/15-SEKE0411P05_SAT_07_Equilibrium.jpg",
       "message_id": 21323
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1361-SEKE0411P05/17-SEKE0411P05_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21324
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1361-SEKE0411P05/17-SEKE0411P05_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
