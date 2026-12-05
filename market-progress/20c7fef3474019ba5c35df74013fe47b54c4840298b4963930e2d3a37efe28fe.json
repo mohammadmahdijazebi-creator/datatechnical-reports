@@ -1,5 +1,5 @@
 {
-  "next": 1557,
+  "next": 1560,
   "failed": [
     [
       "ABI_D.txt",
@@ -1424,6 +1424,10 @@
     [
       "SHISHE50N_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpki0vlp39/tmpg4y2zddc/build/SHISHE50N_20260202_error_20261205_151823_873516.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpki0vlp39/tmpg4y2zddc/build/tmp6jbve3f1/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SHISHE52N_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpcjp28a3_/tmp08lrx3w_/build/SHISHE52N_20260202_error_20261205_151945_000484.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpcjp28a3_/tmp08lrx3w_/build/tmpvu0pdfm1/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
