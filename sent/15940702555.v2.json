@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1620-SHPETRO/05-03_Regression_Fibonacci.jpg",
       "message_id": 22132
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1620-SHPETRO/06-26_SHPETRO_Cash_Long_Term.jpg",
+      "message_id": 22133
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1620-SHPETRO/06-26_SHPETRO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
