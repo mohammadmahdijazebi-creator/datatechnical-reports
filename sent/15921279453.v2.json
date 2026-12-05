@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1233-SandoghNovinNegar/15-SandoghNovinNegar_SAT_07_Equilibrium.jpg",
       "message_id": 20327
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1233-SandoghNovinNegar/17-SandoghNovinNegar_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20328
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1233-SandoghNovinNegar/17-SandoghNovinNegar_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
