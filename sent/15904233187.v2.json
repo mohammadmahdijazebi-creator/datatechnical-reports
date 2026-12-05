@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/960-OFOGHMELLAT/04-02_Combined_Time_Confluence.jpg",
       "message_id": 18280
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/960-OFOGHMELLAT/05-03_Regression_Fibonacci.jpg",
+      "message_id": 18281
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/960-OFOGHMELLAT/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
