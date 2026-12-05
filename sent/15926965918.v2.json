@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1321-SayerMali/01-SayerMali_Dashboard.jpg",
       "message_id": 21001
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1321-SayerMali/02-00_Structure.jpg",
+      "message_id": 21002
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1321-SayerMali/02-00_Structure.jpg"
+  "in_flight": null
 }
