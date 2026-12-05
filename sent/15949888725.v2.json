@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1787-VALEETEMAD/05-03_Regression_Fibonacci.jpg",
       "message_id": 22951
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1787-VALEETEMAD/06-26_VALEETEMAD_Cash_Long_Term.jpg",
+      "message_id": 22952
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1787-VALEETEMAD/06-26_VALEETEMAD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
