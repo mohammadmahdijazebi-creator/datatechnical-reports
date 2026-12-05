@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1086-RONAGH/15-RONAGH_SAT_07_Equilibrium.jpg",
       "message_id": 19211
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1086-RONAGH/17-RONAGH_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19212
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1086-RONAGH/17-RONAGH_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
