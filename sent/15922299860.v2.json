@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1263-SandoghSabaGostarTamin/15-SandoghSabaGostarTamin_SAT_07_Equilibrium.jpg",
       "message_id": 20567
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1263-SandoghSabaGostarTamin/17-SandoghSabaGostarTamin_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20568
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1263-SandoghSabaGostarTamin/17-SandoghSabaGostarTamin_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
