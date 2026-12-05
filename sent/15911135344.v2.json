@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1038-PETROMA/14-PETROMA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 18886
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1038-PETROMA/15-PETROMA_SAT_07_Equilibrium.jpg",
+      "message_id": 18887
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1038-PETROMA/15-PETROMA_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
