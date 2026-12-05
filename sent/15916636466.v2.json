@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1137-SandoghArmanAndish/01-SandoghArmanAndish_Dashboard.jpg",
       "message_id": 19627
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1137-SandoghArmanAndish/02-00_Structure.jpg",
+      "message_id": 19628
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1137-SandoghArmanAndish/02-00_Structure.jpg"
+  "in_flight": null
 }
