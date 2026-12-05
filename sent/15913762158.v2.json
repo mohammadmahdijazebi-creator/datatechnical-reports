@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1097-RussianRuble/13-RussianRuble_SAT_05_Neely_Channel.jpg",
       "message_id": 19281
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1097-RussianRuble/14-RussianRuble_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 19282
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1097-RussianRuble/14-RussianRuble_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
