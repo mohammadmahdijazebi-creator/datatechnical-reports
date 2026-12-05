@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1282-SandoghSina/17-SandoghSina_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 20700
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1283-SandoghSobhan/01-SandoghSobhan_Dashboard.jpg",
+      "message_id": 20701
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1283-SandoghSobhan/01-SandoghSobhan_Dashboard.jpg"
+  "in_flight": null
 }
