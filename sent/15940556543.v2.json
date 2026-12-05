@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1610-SHLORD/05-03_Regression_Fibonacci.jpg",
       "message_id": 22076
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1610-SHLORD/06-26_SHLORD_Cash_Long_Term.jpg",
+      "message_id": 22077
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1610-SHLORD/06-26_SHLORD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
