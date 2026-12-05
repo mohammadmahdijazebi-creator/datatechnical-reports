@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1057-QatariRial/17-QatariRial_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19008
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1058-QUANTUM/01-QUANTUM_Dashboard.jpg",
+      "message_id": 19009
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1058-QUANTUM/01-QUANTUM_Dashboard.jpg"
+  "in_flight": null
 }
