@@ -2,6 +2,11 @@
   "artifact": "15931238579",
   "fingerprint": "f244ce84bdf1fc9d44a8b30cff6d089e7137651fff0d2992d3d333457f3d287c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1408-SESHAHED/01-SESHAHED_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1408-SESHAHED/01-SESHAHED_Dashboard.jpg",
+      "message_id": 21649
+    }
+  ],
+  "in_flight": null
 }
