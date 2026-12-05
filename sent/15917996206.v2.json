@@ -2,6 +2,11 @@
   "artifact": "15917996206",
   "fingerprint": "5ad39451c0c21e0823fffa018b5bf099af5fa7c8bf7435ee77d3519f4376a5e3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1153-SandoghBankKeshvarzi/01-SandoghBankKeshvarzi_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1153-SandoghBankKeshvarzi/01-SandoghBankKeshvarzi_Dashboard.jpg",
+      "message_id": 19768
+    }
+  ],
+  "in_flight": null
 }
