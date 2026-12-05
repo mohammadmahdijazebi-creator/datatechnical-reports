@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1425-SHAROM/01-SHAROM_Dashboard.jpg",
       "message_id": 21817
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1425-SHAROM/02-00_Structure.jpg",
+      "message_id": 21818
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1425-SHAROM/02-00_Structure.jpg"
+  "in_flight": null
 }
