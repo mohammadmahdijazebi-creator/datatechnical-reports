@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1151-SandoghBankEghtesadNovin/17-SandoghBankEghtesadNovin_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19746
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1152-SandoghBankeMeli/01-SandoghBankeMeli_Dashboard.jpg",
+      "message_id": 19747
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1152-SandoghBankeMeli/01-SandoghBankeMeli_Dashboard.jpg"
+  "in_flight": null
 }
