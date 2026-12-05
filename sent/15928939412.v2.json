@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1366-SEKE9912P04/13-SEKE9912P04_SAT_05_Neely_Channel.jpg",
       "message_id": 21381
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1366-SEKE9912P04/14-SEKE9912P04_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 21382
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1366-SEKE9912P04/14-SEKE9912P04_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
