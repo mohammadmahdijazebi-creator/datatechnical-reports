@@ -2,6 +2,11 @@
   "artifact": "15937595276",
   "fingerprint": "a45c5fab89994d070fd48ecfda016d43c096d11fb8da4ee8093ac8ca321b3a95",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1457-Shimiyaee/01-Shimiyaee_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1457-Shimiyaee/01-Shimiyaee_Dashboard.jpg",
+      "message_id": 21997
+    }
+  ],
+  "in_flight": null
 }
