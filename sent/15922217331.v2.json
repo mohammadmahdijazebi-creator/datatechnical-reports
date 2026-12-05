@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/04-02_Combined_Time_Confluence.jpg",
       "message_id": 20416
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/05-03_Regression_Fibonacci.jpg",
+      "message_id": 20417
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
