@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1053-POOLAD/04-02_Combined_Time_Confluence.jpg",
       "message_id": 18988
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1053-POOLAD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 18989
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1053-POOLAD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
