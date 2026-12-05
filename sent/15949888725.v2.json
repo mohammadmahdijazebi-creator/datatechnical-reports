@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1788-VALEKAR/01-VALEKAR_Dashboard.jpg",
       "message_id": 22956
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1788-VALEKAR/02-00_Structure.jpg",
+      "message_id": 22957
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1788-VALEKAR/02-00_Structure.jpg"
+  "in_flight": null
 }
