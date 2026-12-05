@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1844-VASEGILA/05-03_Regression_Fibonacci.jpg",
       "message_id": 23267
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1844-VASEGILA/06-26_VASEGILA_Cash_Long_Term.jpg",
+      "message_id": 23268
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1844-VASEGILA/06-26_VASEGILA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
