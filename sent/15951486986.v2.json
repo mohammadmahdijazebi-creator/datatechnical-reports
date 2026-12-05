@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1814-VAPAKHSH/08-28_Image_Atlas.jpg",
       "message_id": 23115
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1814-VAPAKHSH/14-VAPAKHSH_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 23116
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1814-VAPAKHSH/14-VAPAKHSH_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
