@@ -2,6 +2,11 @@
   "artifact": "15954981649",
   "fingerprint": "4c3a9868b6ead2b59a958b0e11bd615099f3db8a308664ec6dd170eb7f58f61e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1879-VATOOKA/01-VATOOKA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1879-VATOOKA/01-VATOOKA_Dashboard.jpg",
+      "message_id": 23384
+    }
+  ],
+  "in_flight": null
 }
