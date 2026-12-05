@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1004-PELAST/08-28_Image_Atlas.jpg",
       "message_id": 18668
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1004-PELAST/13-PELAST_SAT_05_Neely_Channel.jpg",
+      "message_id": 18669
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1004-PELAST/13-PELAST_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
