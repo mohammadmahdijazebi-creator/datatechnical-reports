@@ -2,6 +2,11 @@
   "artifact": "15955721197",
   "fingerprint": "d470e070545bab05cf0c6afb7453d8abdbcba38b1b7331ce6fc11f5c591ed45b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1888-VEAVA/01-VEAVA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1888-VEAVA/01-VEAVA_Dashboard.jpg",
+      "message_id": 23440
+    }
+  ],
+  "in_flight": null
 }
