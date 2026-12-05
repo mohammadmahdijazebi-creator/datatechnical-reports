@@ -118,7 +118,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/960-OFOGHMELLAT/05-03_Regression_Fibonacci.jpg",
       "message_id": 18281
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/960-OFOGHMELLAT/06-26_OFOGHMELLAT_Cash_Long_Term.jpg",
+      "message_id": 18282
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/960-OFOGHMELLAT/06-26_OFOGHMELLAT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
