@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1006-PERSPOLIS/17-PERSPOLIS_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 18696
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1008-PESHAHEN/01-PESHAHEN_Dashboard.jpg",
+      "message_id": 18697
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1008-PESHAHEN/01-PESHAHEN_Dashboard.jpg"
+  "in_flight": null
 }
