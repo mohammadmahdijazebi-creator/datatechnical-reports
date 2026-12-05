@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1716-TEPCO/01-TEPCO_Dashboard.jpg",
       "message_id": 22592
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1716-TEPCO/02-00_Structure.jpg",
+      "message_id": 22593
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1716-TEPCO/02-00_Structure.jpg"
+  "in_flight": null
 }
