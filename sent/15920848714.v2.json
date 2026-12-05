@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1223-SandoghNahayatNegar/02-00_Structure.jpg",
       "message_id": 20234
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1223-SandoghNahayatNegar/03-01_Price_Confluence.jpg",
+      "message_id": 20235
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1223-SandoghNahayatNegar/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
