@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1003-PELASK/15-PELASK_SAT_07_Equilibrium.jpg",
       "message_id": 18659
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1003-PELASK/17-PELASK_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18660
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1003-PELASK/17-PELASK_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
