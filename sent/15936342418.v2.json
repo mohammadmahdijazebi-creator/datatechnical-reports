@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1443-SHESADAF/01-SHESADAF_Dashboard.jpg",
       "message_id": 21920
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1443-SHESADAF/02-00_Structure.jpg",
+      "message_id": 21921
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1443-SHESADAF/02-00_Structure.jpg"
+  "in_flight": null
 }
