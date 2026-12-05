@@ -2,6 +2,11 @@
   "artifact": "15924988824",
   "fingerprint": "04fe246dff1ae13a2444be5842f1b369894f02aab0f712eff146cf5e4f0eb118",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1296-SandoghToseMeli/01-SandoghToseMeli_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1296-SandoghToseMeli/01-SandoghToseMeli_Dashboard.jpg",
+      "message_id": 20809
+    }
+  ],
+  "in_flight": null
 }
