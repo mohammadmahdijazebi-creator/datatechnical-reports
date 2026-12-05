@@ -1,5 +1,5 @@
 {
-  "next": 1593,
+  "next": 1596,
   "failed": [
     [
       "ABI_D.txt",
@@ -1508,6 +1508,14 @@
     [
       "SHISHE91N_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp97gm5l55/tmpd8uikt4x/build/SHISHE91N_20260126_error_20261205_153459_594239.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp97gm5l55/tmpd8uikt4x/build/tmpac0kylpy/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SHISHE92N_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpiedcpvcz/tmphzdboqmi/build/SHISHE92N_20260126_error_20261205_153633_673079.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpiedcpvcz/tmphzdboqmi/build/tmpj3456qet/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SHISHE93N_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpiedcpvcz/tmpq69ju6uq/build/SHISHE93N_20260202_error_20261205_153634_301871.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpiedcpvcz/tmpq69ju6uq/build/tmpq_z1lnyu/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
