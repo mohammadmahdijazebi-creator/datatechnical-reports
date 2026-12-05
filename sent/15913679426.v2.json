@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1103-SADAF/03-01_Price_Confluence.jpg",
       "message_id": 19332
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1103-SADAF/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 19333
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1103-SADAF/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
