@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1421-SHAMS/17-SHAMS_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21780
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1422-SHAPDIS/01-SHAPDIS_Dashboard.jpg",
+      "message_id": 21781
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1422-SHAPDIS/01-SHAPDIS_Dashboard.jpg"
+  "in_flight": null
 }
