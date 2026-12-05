@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1414-SETRAN/17-SETRAN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21708
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1415-SEZAGROS/01-SEZAGROS_Dashboard.jpg",
+      "message_id": 21709
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1415-SEZAGROS/01-SEZAGROS_Dashboard.jpg"
+  "in_flight": null
 }
