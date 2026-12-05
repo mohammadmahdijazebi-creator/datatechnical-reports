@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1339-SEFARS/01-SEFARS_Dashboard.jpg",
       "message_id": 21145
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1339-SEFARS/02-00_Structure.jpg",
+      "message_id": 21146
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1339-SEFARS/02-00_Structure.jpg"
+  "in_flight": null
 }
