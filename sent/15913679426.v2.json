@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1104-SAF0410P16/14-SAF0410P16_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 19351
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1104-SAF0410P16/15-SAF0410P16_SAT_07_Equilibrium.jpg",
+      "message_id": 19352
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1104-SAF0410P16/15-SAF0410P16_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
