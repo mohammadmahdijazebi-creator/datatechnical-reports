@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1890-VEBAZAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 23456
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1890-VEBAZAR/06-26_VEBAZAR_Cash_Long_Term.jpg",
+      "message_id": 23457
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1890-VEBAZAR/06-26_VEBAZAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
