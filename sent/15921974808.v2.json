@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1249-SandoghParsianZarin/17-SandoghParsianZarin_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 20460
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1250-SandoghPars/01-SandoghPars_Dashboard.jpg",
+      "message_id": 20461
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1250-SandoghPars/01-SandoghPars_Dashboard.jpg"
+  "in_flight": null
 }
