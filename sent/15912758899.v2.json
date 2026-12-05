@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1083-RETAP/14-RETAP_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 19186
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1083-RETAP/15-RETAP_SAT_07_Equilibrium.jpg",
+      "message_id": 19187
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1083-RETAP/15-RETAP_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
