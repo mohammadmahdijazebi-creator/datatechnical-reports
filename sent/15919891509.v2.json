@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1192-SandoghIranPostbank/17-SandoghIranPostbank_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 20028
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1194-SandoghIsatisPouyaYazd/01-SandoghIsatisPouyaYazd_Dashboard.jpg",
+      "message_id": 20029
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1194-SandoghIsatisPouyaYazd/01-SandoghIsatisPouyaYazd_Dashboard.jpg"
+  "in_flight": null
 }
