@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1037-PETROL/04-02_Combined_Time_Confluence.jpg",
       "message_id": 18868
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1037-PETROL/05-03_Regression_Fibonacci.jpg",
+      "message_id": 18869
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1037-PETROL/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
