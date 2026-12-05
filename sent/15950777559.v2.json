@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1798-VALIZ/01-VALIZ_Dashboard.jpg",
       "message_id": 23019
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1798-VALIZ/02-00_Structure.jpg",
+      "message_id": 23020
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1798-VALIZ/02-00_Structure.jpg"
+  "in_flight": null
 }
