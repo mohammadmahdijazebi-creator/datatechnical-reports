@@ -2,6 +2,11 @@
   "artifact": "15920375797",
   "fingerprint": "64b72ff0671ff7a259dd24b41245953fe507bce5425543f717b3592c518ac14a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1198-SandoghKargozariSepah/01-SandoghKargozariSepah_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1198-SandoghKargozariSepah/01-SandoghKargozariSepah_Dashboard.jpg",
+      "message_id": 20065
+    }
+  ],
+  "in_flight": null
 }
