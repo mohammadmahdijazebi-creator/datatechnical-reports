@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1047-PIROOZ/02-00_Structure.jpg",
       "message_id": 18950
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1047-PIROOZ/03-01_Price_Confluence.jpg",
+      "message_id": 18951
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1047-PIROOZ/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
