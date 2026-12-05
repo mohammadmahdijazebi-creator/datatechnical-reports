@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1829-VASALAT/05-03_Regression_Fibonacci.jpg",
       "message_id": 23204
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1829-VASALAT/06-26_VASALAT_Cash_Long_Term.jpg",
+      "message_id": 23205
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1829-VASALAT/06-26_VASALAT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
