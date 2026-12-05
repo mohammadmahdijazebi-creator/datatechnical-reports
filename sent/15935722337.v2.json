@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1431-SHBASIR/01-SHBASIR_Dashboard.jpg",
       "message_id": 21857
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1431-SHBASIR/02-00_Structure.jpg",
+      "message_id": 21858
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1431-SHBASIR/02-00_Structure.jpg"
+  "in_flight": null
 }
