@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1881-VATOOS/01-VATOOS_Dashboard.jpg",
       "message_id": 23398
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1881-VATOOS/02-00_Structure.jpg",
+      "message_id": 23399
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1881-VATOOS/02-00_Structure.jpg"
+  "in_flight": null
 }
