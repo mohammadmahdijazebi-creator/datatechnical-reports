@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1316-SaudiRiyal/02-00_Structure.jpg",
       "message_id": 20966
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1316-SaudiRiyal/03-01_Price_Confluence.jpg",
+      "message_id": 20967
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1316-SaudiRiyal/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
