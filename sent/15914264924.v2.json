@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1105-SAHAMDAR/17-SAHAMDAR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19365
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1106-SahamGabelSarmayeGozari/01-SahamGabelSarmayeGozari_Dashboard.jpg",
+      "message_id": 19366
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1106-SahamGabelSarmayeGozari/01-SahamGabelSarmayeGozari_Dashboard.jpg"
+  "in_flight": null
 }
