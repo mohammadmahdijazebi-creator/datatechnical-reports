@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1032-PETROABAN/01-PETROABAN_Dashboard.jpg",
       "message_id": 18817
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1032-PETROABAN/02-00_Structure.jpg",
+      "message_id": 18818
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1032-PETROABAN/02-00_Structure.jpg"
+  "in_flight": null
 }
