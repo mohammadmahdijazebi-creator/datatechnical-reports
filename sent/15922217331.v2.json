@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/06-26_SandoghPadashPoshtibanPars_Cash_Long_Term.jpg",
       "message_id": 20418
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/07-27_Log_Waves.jpg",
+      "message_id": 20419
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
