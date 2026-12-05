@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/993-PARTO/15-PARTO_SAT_07_Equilibrium.jpg",
       "message_id": 18587
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/993-PARTO/17-PARTO_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18588
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/993-PARTO/17-PARTO_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
