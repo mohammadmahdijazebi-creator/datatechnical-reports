@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1355-SEKE0111P05/02-00_Structure.jpg",
       "message_id": 21254
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1355-SEKE0111P05/03-01_Price_Confluence.jpg",
+      "message_id": 21255
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1355-SEKE0111P05/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
