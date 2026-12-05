@@ -1,5 +1,5 @@
 {
-  "next": 1047,
+  "next": 1050,
   "failed": [
     [
       "ABI_D.txt",
@@ -844,6 +844,10 @@
     [
       "Peymankari_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpi6zci8jw/tmph5b53uzc/build/Peymankari_20261128_error_20261205_024655_909676.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpi6zci8jw/tmph5b53uzc/build/tmps0hmv2tj/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "pishrannormal_D.txt",
+      "کندل روزانهٔ تکراری: 2025-05-18"
     ]
   ],
   "total": 2073,
