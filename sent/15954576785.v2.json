@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1869-VASINA/07-27_Log_Waves.jpg",
       "message_id": 23346
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1869-VASINA/08-28_Image_Atlas.jpg",
+      "message_id": 23347
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1869-VASINA/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
