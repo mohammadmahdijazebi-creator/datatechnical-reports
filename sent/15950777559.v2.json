@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1800-VAMAPNA/06-26_VAMAPNA_Cash_Long_Term.jpg",
       "message_id": 23036
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1800-VAMAPNA/07-27_Log_Waves.jpg",
+      "message_id": 23037
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1800-VAMAPNA/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
