@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/952-NOGHRIN/15-NOGHRIN_SAT_07_Equilibrium.jpg",
       "message_id": 18239
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/952-NOGHRIN/17-NOGHRIN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18240
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/952-NOGHRIN/17-NOGHRIN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
