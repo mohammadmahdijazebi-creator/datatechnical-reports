@@ -2,6 +2,11 @@
   "artifact": "15911559904",
   "fingerprint": "e7d595e2cbc3a3180302e43f2fb457b08e5ccdc366c596145440185c0dd25047",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1065-RAKHSH/01-RAKHSH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1065-RAKHSH/01-RAKHSH_Dashboard.jpg",
+      "message_id": 19033
+    }
+  ],
+  "in_flight": null
 }
