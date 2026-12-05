@@ -1,5 +1,5 @@
 {
-  "next": 1173,
+  "next": 1176,
   "failed": [
     [
       "ABI_D.txt",
@@ -1012,8 +1012,17 @@
     [
       "SandoghGanjineAlma.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpn42eln4a/tmpb1l0z2jb/build/SandoghGanjineAlmas_20260612_error_20261205_055836_166177.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpn42eln4a/tmpb1l0z2jb/build/tmpa30i9tah/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGanjinehOmi.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpc4lji5dj/tmpfxmb2vg2/build/SandoghGanjinehOmidIranian_20261128_error_20261205_060352_916248.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpc4lji5dj/tmpfxmb2vg2/build/tmpxc63x6ub/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGanjineZari.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpc4lji5dj/tmptqhb0qgh/build/SandoghGanjineZarinShahr_20260112_error_20261205_060353_633031.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpc4lji5dj/tmptqhb0qgh/build/tmpwltysnpa/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15918915998"
 }
