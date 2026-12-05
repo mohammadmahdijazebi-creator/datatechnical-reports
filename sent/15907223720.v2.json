@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1002-PEKERMAN/01-PEKERMAN_Dashboard.jpg",
       "message_id": 18637
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1002-PEKERMAN/02-00_Structure.jpg",
+      "message_id": 18638
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1002-PEKERMAN/02-00_Structure.jpg"
+  "in_flight": null
 }
