@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1097-RussianRuble/02-00_Structure.jpg",
       "message_id": 19274
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1097-RussianRuble/03-01_Price_Confluence.jpg",
+      "message_id": 19275
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1097-RussianRuble/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
