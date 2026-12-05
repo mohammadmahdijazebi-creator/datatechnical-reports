@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1334-SEBEHSAZ/15-SEBEHSAZ_SAT_07_Equilibrium.jpg",
       "message_id": 21095
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1334-SEBEHSAZ/17-SEBEHSAZ_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21096
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1334-SEBEHSAZ/17-SEBEHSAZ_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
