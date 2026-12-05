@@ -2,6 +2,11 @@
   "artifact": "15955520194",
   "fingerprint": "b523f7e17f224ada33e3d424d6b07c61bd8c342a721027259f5e81cfd8bed016",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1882-VATOSAM/01-VATOSAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1882-VATOSAM/01-VATOSAM_Dashboard.jpg",
+      "message_id": 23405
+    }
+  ],
+  "in_flight": null
 }
