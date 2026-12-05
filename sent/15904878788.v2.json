@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/978-PAKHSH/02-00_Structure.jpg",
       "message_id": 18422
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/978-PAKHSH/03-01_Price_Confluence.jpg",
+      "message_id": 18423
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/978-PAKHSH/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
