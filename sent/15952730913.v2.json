@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1827-VASAKHOZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 23190
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1827-VASAKHOZ/06-26_VASAKHOZ_Cash_Long_Term.jpg",
+      "message_id": 23191
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1827-VASAKHOZ/06-26_VASAKHOZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
