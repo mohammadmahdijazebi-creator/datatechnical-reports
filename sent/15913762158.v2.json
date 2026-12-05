@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1097-RussianRuble/17-RussianRuble_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19284
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1098-SABAD/01-SABAD_Dashboard.jpg",
+      "message_id": 19285
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1098-SABAD/01-SABAD_Dashboard.jpg"
+  "in_flight": null
 }
