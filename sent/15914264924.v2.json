@@ -2,6 +2,11 @@
   "artifact": "15914264924",
   "fingerprint": "dcbab7de34d8478d29a36f2bf38d6fce6348c4c5eeaa606281d33c64efafa8d2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1105-SAHAMDAR/01-SAHAMDAR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1105-SAHAMDAR/01-SAHAMDAR_Dashboard.jpg",
+      "message_id": 19354
+    }
+  ],
+  "in_flight": null
 }
