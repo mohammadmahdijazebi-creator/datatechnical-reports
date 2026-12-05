@@ -122,7 +122,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1224-SandoghNavidAnsar/06-26_SandoghNavidAnsar_Cash_Long_Term.jpg",
       "message_id": 20250
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1224-SandoghNavidAnsar/07-27_Log_Waves.jpg",
+      "message_id": 20251
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1224-SandoghNavidAnsar/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
