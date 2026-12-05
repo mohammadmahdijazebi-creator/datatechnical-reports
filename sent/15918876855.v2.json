@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1179-SandoghGolchin/05-03_Regression_Fibonacci.jpg",
       "message_id": 19937
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1179-SandoghGolchin/06-26_SandoghGolchin_Cash_Long_Term.jpg",
+      "message_id": 19938
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1179-SandoghGolchin/06-26_SandoghGolchin_Cash_Long_Term.jpg"
+  "in_flight": null
 }
