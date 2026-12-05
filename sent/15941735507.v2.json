@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1629-SHTOOKA/01-SHTOOKA_Dashboard.jpg",
       "message_id": 22179
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1629-SHTOOKA/02-00_Structure.jpg",
+      "message_id": 22180
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1629-SHTOOKA/02-00_Structure.jpg"
+  "in_flight": null
 }
