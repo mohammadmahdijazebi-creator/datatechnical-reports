@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/981-PALAYESH/01-PALAYESH_Dashboard.jpg",
       "message_id": 18457
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/981-PALAYESH/02-00_Structure.jpg",
+      "message_id": 18458
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/981-PALAYESH/02-00_Structure.jpg"
+  "in_flight": null
 }
