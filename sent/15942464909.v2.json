@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1670-TABA/02-00_Structure.jpg",
       "message_id": 22369
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1670-TABA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 22370
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1670-TABA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
