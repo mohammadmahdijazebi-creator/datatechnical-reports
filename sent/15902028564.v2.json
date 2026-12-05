@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/04-02_Combined_Time_Confluence.jpg",
       "message_id": 18148
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/05-03_Regression_Fibonacci.jpg",
+      "message_id": 18149
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/933-NewZealandDollar/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
