@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1325-SEALVAND/01-SEALVAND_Dashboard.jpg",
       "message_id": 21049
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1325-SEALVAND/02-00_Structure.jpg",
+      "message_id": 21050
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1325-SEALVAND/02-00_Structure.jpg"
+  "in_flight": null
 }
