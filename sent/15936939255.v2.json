@@ -2,6 +2,11 @@
   "artifact": "15936939255",
   "fingerprint": "1381d6e4977295e1bd3579e9d16f7ca819cd04a07a5bda6079d5628555c288fc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1459-SHIRAZ/01-SHIRAZ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1459-SHIRAZ/01-SHIRAZ_Dashboard.jpg",
+      "message_id": 22011
+    }
+  ],
+  "in_flight": null
 }
