@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1312-SARCHESHME/15-SARCHESHME_SAT_07_Equilibrium.jpg",
       "message_id": 20927
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1312-SARCHESHME/17-SARCHESHME_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20928
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1312-SARCHESHME/17-SARCHESHME_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
