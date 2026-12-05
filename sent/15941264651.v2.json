@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1641-SIMANA/05-03_Regression_Fibonacci.jpg",
       "message_id": 22230
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1641-SIMANA/06-26_SIMANA_Cash_Long_Term.jpg",
+      "message_id": 22231
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1641-SIMANA/06-26_SIMANA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
