@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/963-OJ/05-03_Regression_Fibonacci.jpg",
       "message_id": 18305
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/963-OJ/06-26_OJ_Cash_Long_Term.jpg",
+      "message_id": 18306
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/963-OJ/06-26_OJ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
