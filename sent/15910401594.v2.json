@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1035-PETROFARS/08-28_Image_Atlas.jpg",
       "message_id": 18860
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1035-PETROFARS/13-PETROFARS_SAT_05_Neely_Channel.jpg",
+      "message_id": 18861
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1035-PETROFARS/13-PETROFARS_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
