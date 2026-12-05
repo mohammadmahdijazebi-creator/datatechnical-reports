@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1458-SHIRAN/08-28_Image_Atlas.jpg",
       "message_id": 22009
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1458-SHIRAN/14-SHIRAN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 22010
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1458-SHIRAN/14-SHIRAN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
