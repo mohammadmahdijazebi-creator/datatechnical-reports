@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1028-PEST990808/17-PEST990808_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 18792
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1029-PETIRE/01-PETIRE_Dashboard.jpg",
+      "message_id": 18793
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1029-PETIRE/01-PETIRE_Dashboard.jpg"
+  "in_flight": null
 }
