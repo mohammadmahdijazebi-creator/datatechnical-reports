@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1365-SEKE981203/08-28_Image_Atlas.jpg",
       "message_id": 21368
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1365-SEKE981203/13-SEKE981203_SAT_05_Neely_Channel.jpg",
+      "message_id": 21369
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1365-SEKE981203/13-SEKE981203_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
