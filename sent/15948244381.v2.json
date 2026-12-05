@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1767-VAGARDESH/02-00_Structure.jpg",
       "message_id": 22831
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1767-VAGARDESH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 22832
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1767-VAGARDESH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
