@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1635-SIDKO/05-03_Regression_Fibonacci.jpg",
       "message_id": 22202
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1635-SIDKO/06-26_SIDKO_Cash_Long_Term.jpg",
+      "message_id": 22203
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1635-SIDKO/06-26_SIDKO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
