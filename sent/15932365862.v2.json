@@ -2,6 +2,11 @@
   "artifact": "15932365862",
   "fingerprint": "316fa5d9484bfd0679afd7c6cfbdf3887bf8f9306f8f45f5f37e58d6a6d91dba",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1417-SHAFA/01-SHAFA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1417-SHAFA/01-SHAFA_Dashboard.jpg",
+      "message_id": 21733
+    }
+  ],
+  "in_flight": null
 }
