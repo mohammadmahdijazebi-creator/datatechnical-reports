@@ -2,6 +2,11 @@
   "artifact": "15915547121",
   "fingerprint": "e7274c1b5b4d14a79dc14424d4082dab18d699813982d64d2cc00c26282183ba",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1118-SAMIN/01-SAMIN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1118-SAMIN/01-SAMIN_Dashboard.jpg",
+      "message_id": 19474
+    }
+  ],
+  "in_flight": null
 }
