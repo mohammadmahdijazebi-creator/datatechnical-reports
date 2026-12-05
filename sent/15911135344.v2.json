@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1037-PETROL/15-PETROL_SAT_07_Equilibrium.jpg",
       "message_id": 18875
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1037-PETROL/17-PETROL_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18876
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1037-PETROL/17-PETROL_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
