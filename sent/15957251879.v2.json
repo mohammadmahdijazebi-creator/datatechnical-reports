@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1924-ZAF0110P09/07-27_Log_Waves.jpg",
       "message_id": 23647
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1924-ZAF0110P09/08-28_Image_Atlas.jpg",
+      "message_id": 23648
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1924-ZAF0110P09/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
