@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1111-SAKHT/17-SAKHT_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19413
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1112-SALAM/01-SALAM_Dashboard.jpg",
+      "message_id": 19414
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1112-SALAM/01-SALAM_Dashboard.jpg"
+  "in_flight": null
 }
