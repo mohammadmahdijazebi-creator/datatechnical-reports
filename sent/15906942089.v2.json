@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/987-PARIZ/01-PARIZ_Dashboard.jpg",
       "message_id": 18517
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/987-PARIZ/02-00_Structure.jpg",
+      "message_id": 18518
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/987-PARIZ/02-00_Structure.jpg"
+  "in_flight": null
 }
