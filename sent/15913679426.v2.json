@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1104-SAF0410P16/03-01_Price_Confluence.jpg",
       "message_id": 19344
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1104-SAF0410P16/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 19345
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1104-SAF0410P16/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
