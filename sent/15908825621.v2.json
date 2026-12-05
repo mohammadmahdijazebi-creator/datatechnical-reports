@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1006-PERSPOLIS/15-PERSPOLIS_SAT_07_Equilibrium.jpg",
       "message_id": 18695
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1006-PERSPOLIS/17-PERSPOLIS_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18696
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1006-PERSPOLIS/17-PERSPOLIS_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
