@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1315-SARV/15-SARV_SAT_07_Equilibrium.jpg",
       "message_id": 20963
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1315-SARV/17-SARV_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20964
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1315-SARV/17-SARV_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
