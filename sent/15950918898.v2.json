@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1804-VAMELLI/02-00_Structure.jpg",
       "message_id": 23048
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1804-VAMELLI/05-03_Regression_Fibonacci.jpg",
+      "message_id": 23049
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1804-VAMELLI/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
