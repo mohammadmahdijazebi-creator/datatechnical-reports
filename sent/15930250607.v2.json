@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1383-SENOOR/01-SENOOR_Dashboard.jpg",
       "message_id": 21457
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1383-SENOOR/02-00_Structure.jpg",
+      "message_id": 21458
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1383-SENOOR/02-00_Structure.jpg"
+  "in_flight": null
 }
