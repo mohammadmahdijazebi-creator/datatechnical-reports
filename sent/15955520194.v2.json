@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1882-VATOSAM/14-VATOSAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 23411
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1883-VATOSA/01-VATOSA_Dashboard.jpg",
+      "message_id": 23412
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1883-VATOSA/01-VATOSA_Dashboard.jpg"
+  "in_flight": null
 }
