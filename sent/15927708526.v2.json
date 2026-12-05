@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1343-SEGHADIR/15-SEGHADIR_SAT_07_Equilibrium.jpg",
       "message_id": 21191
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1343-SEGHADIR/17-SEGHADIR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21192
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1343-SEGHADIR/17-SEGHADIR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
