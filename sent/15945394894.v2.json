@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1719-TEPUMPI/01-TEPUMPI_Dashboard.jpg",
       "message_id": 22606
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1719-TEPUMPI/02-00_Structure.jpg",
+      "message_id": 22607
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1719-TEPUMPI/02-00_Structure.jpg"
+  "in_flight": null
 }
