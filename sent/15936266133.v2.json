@@ -2,6 +2,11 @@
   "artifact": "15936266133",
   "fingerprint": "33c2faa7af0db9806b6ea620b83a5bd4e1b8b146e4e25336736b4a43bc40ccb3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1436-SHEGOOYA/01-SHEGOOYA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1436-SHEGOOYA/01-SHEGOOYA_Dashboard.jpg",
+      "message_id": 21885
+    }
+  ],
+  "in_flight": null
 }
