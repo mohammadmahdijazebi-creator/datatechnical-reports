@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1717-TEPIX/05-03_Regression_Fibonacci.jpg",
       "message_id": 22601
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1717-TEPIX/06-26_TEPIX_Cash_Long_Term.jpg",
+      "message_id": 22602
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1717-TEPIX/06-26_TEPIX_Cash_Long_Term.jpg"
+  "in_flight": null
 }
