@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1323-sd/15-sd_SAT_07_Equilibrium.jpg",
       "message_id": 21035
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1323-sd/17-sd_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21036
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1323-sd/17-sd_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
