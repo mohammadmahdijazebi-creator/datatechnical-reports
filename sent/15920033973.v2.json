@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1205-SandoghLajevardDamavand/15-SandoghLajevardDamavand_SAT_07_Equilibrium.jpg",
       "message_id": 20123
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1205-SandoghLajevardDamavand/17-SandoghLajevardDamavand_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20124
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1205-SandoghLajevardDamavand/17-SandoghLajevardDamavand_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
