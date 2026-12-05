@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1919-ZAF0008P18/08-28_Image_Atlas.jpg",
       "message_id": 23613
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1919-ZAF0008P18/14-ZAF0008P18_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 23614
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1919-ZAF0008P18/14-ZAF0008P18_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
