@@ -2,6 +2,11 @@
   "artifact": "15931317047",
   "fingerprint": "b04d04c64233826f1cb89988262b6b2b37e7778fbdd275c554974562ca791c04",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1405-SERVATSAZ/01-SERVATSAZ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1405-SERVATSAZ/01-SERVATSAZ_Dashboard.jpg",
+      "message_id": 21625
+    }
+  ],
+  "in_flight": null
 }
