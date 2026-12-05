@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1324-SEABYEK/15-SEABYEK_SAT_07_Equilibrium.jpg",
       "message_id": 21047
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1324-SEABYEK/17-SEABYEK_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21048
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1324-SEABYEK/17-SEABYEK_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
