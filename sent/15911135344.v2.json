@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1038-PETROMA/08-28_Image_Atlas.jpg",
       "message_id": 18884
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1038-PETROMA/13-PETROMA_SAT_05_Neely_Channel.jpg",
+      "message_id": 18885
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1038-PETROMA/13-PETROMA_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
