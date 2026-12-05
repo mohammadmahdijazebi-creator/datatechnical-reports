@@ -2,6 +2,11 @@
   "artifact": "15919609047",
   "fingerprint": "250c8b76021e6da792ef5297010e5d3e852a37dc1bc330e9da9d5c10dc64eb84",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1195-SandoghKarafarinanBartarAyande/01-SandoghKarafarinanBartarAyande_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1195-SandoghKarafarinanBartarAyande/01-SandoghKarafarinanBartarAyande_Dashboard.jpg",
+      "message_id": 20041
+    }
+  ],
+  "in_flight": null
 }
