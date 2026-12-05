@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1018-PEST0307P09/05-03_Regression_Fibonacci.jpg",
       "message_id": 18749
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1018-PEST0307P09/06-26_PEST0307P09_Cash_Long_Term.jpg",
+      "message_id": 18750
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1018-PEST0307P09/06-26_PEST0307P09_Cash_Long_Term.jpg"
+  "in_flight": null
 }
