@@ -138,7 +138,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1053-POOLAD/14-POOLAD_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 18994
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1053-POOLAD/15-POOLAD_SAT_07_Equilibrium.jpg",
+      "message_id": 18995
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1053-POOLAD/15-POOLAD_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
