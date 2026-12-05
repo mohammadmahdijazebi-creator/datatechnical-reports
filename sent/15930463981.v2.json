@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1395-SEPIDAR/01-SEPIDAR_Dashboard.jpg",
       "message_id": 21529
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1395-SEPIDAR/02-00_Structure.jpg",
+      "message_id": 21530
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1395-SEPIDAR/02-00_Structure.jpg"
+  "in_flight": null
 }
