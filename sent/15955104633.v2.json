@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1902-VISA/05-03_Regression_Fibonacci.jpg",
       "message_id": 23519
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1902-VISA/06-26_VISA_Cash_Long_Term.jpg",
+      "message_id": 23520
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1902-VISA/06-26_VISA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
