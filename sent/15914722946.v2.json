@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1111-SAKHT/05-03_Regression_Fibonacci.jpg",
       "message_id": 19406
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1111-SAKHT/06-26_SAKHT_Cash_Long_Term.jpg",
+      "message_id": 19407
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1111-SAKHT/06-26_SAKHT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
