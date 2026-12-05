@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1223-SandoghNahayatNegar/01-SandoghNahayatNegar_Dashboard.jpg",
       "message_id": 20233
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1223-SandoghNahayatNegar/02-00_Structure.jpg",
+      "message_id": 20234
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1223-SandoghNahayatNegar/02-00_Structure.jpg"
+  "in_flight": null
 }
