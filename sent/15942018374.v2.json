@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1652-SISCO/08-28_Image_Atlas.jpg",
       "message_id": 22289
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1652-SISCO/14-SISCO_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 22290
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1652-SISCO/14-SISCO_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
