@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/957-NOORI/05-03_Regression_Fibonacci.jpg",
       "message_id": 18245
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/957-NOORI/06-26_NOORI_Cash_Long_Term.jpg",
+      "message_id": 18246
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/957-NOORI/06-26_NOORI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
