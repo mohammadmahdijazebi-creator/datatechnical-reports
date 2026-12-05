@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1046-PIPAD/03-01_Price_Confluence.jpg",
       "message_id": 18939
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1046-PIPAD/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 18940
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1046-PIPAD/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
