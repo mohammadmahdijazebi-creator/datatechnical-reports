@@ -1,5 +1,5 @@
 {
-  "next": 1665,
+  "next": 1668,
   "failed": [
     [
       "ABI_D.txt",
@@ -1572,8 +1572,13 @@
     [
       "SYSTEM_Share_D.txt",
       "کندل روزانهٔ تکراری: 2015-09-16"
+    ],
+    [
+      "TABAN_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpd8djk0sd/tmp_hbsuvqu/build/TABAN_20261129_error_20261205_170236_596368.log\nin main\n    out=root/'Outputs'/tag;out.mkdir(exist_ok=True,parents=True);paths,note=generate_bundle({'1day':rows},{'1day'},name,w);src=paths[0].parent;assert len(list(src.iterdir()))==18,note;shutil.copytree(src,out,dirs_exist_ok=True);subprocess.run([sys.executable,str(base/'build_report.py'),str(w/'input.txt'),'--symbol',s,'--out',str(w/'fib')],check=True);shutil.copy(base/'output'/f'{s}_Structure.png',out/'00_Structure.png');\n                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: دو خروجی اصلی ساخته شد؛ مجموعهٔ کامل SAT حداقل ۷۸ کندل روزانه لازم دارد."
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15943581077"
 }
