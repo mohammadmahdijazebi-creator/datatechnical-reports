@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/970-OPECOil/15-OPECOil_SAT_07_Equilibrium.jpg",
       "message_id": 18383
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/970-OPECOil/17-OPECOil_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18384
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/970-OPECOil/17-OPECOil_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
