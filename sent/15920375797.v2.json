@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1199-SandoghKhobreganAhdaf/15-SandoghKhobreganAhdaf_SAT_07_Equilibrium.jpg",
       "message_id": 20087
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1199-SandoghKhobreganAhdaf/17-SandoghKhobreganAhdaf_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20088
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1199-SandoghKhobreganAhdaf/17-SandoghKhobreganAhdaf_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
