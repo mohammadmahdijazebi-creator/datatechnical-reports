@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1434-SHEFAM/01-SHEFAM_Dashboard.jpg",
       "message_id": 21878
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1434-SHEFAM/02-00_Structure.jpg",
+      "message_id": 21879
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1434-SHEFAM/02-00_Structure.jpg"
+  "in_flight": null
 }
