@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/932-NETRIN/01-NETRIN_Dashboard.jpg",
       "message_id": 18133
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/932-NETRIN/02-00_Structure.jpg",
+      "message_id": 18134
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/932-NETRIN/02-00_Structure.jpg"
+  "in_flight": null
 }
