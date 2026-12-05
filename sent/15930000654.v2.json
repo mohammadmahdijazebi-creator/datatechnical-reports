@@ -2,6 +2,11 @@
   "artifact": "15930000654",
   "fingerprint": "79a88ae6741f93902d793249e8fbd500ff73ab92c13b33d2577cbd2ba58bbfaf",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1378-SEMEGA/01-SEMEGA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1378-SEMEGA/01-SEMEGA_Dashboard.jpg",
+      "message_id": 21421
+    }
+  ],
+  "in_flight": null
 }
