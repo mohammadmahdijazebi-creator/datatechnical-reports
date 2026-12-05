@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1257-SandoghPouya/02-00_Structure.jpg",
       "message_id": 20510
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1257-SandoghPouya/03-01_Price_Confluence.jpg",
+      "message_id": 20511
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1257-SandoghPouya/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
