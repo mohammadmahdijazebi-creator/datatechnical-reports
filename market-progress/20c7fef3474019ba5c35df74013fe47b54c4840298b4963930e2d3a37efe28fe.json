@@ -1,5 +1,5 @@
 {
-  "next": 1179,
+  "next": 1182,
   "failed": [
     [
       "ABI_D.txt",
@@ -1024,6 +1024,18 @@
     [
       "SandoghGardeshgari.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpk9wxhr2x/tmphbiz0kuc/build/SandoghGardeshgariBank_20261128_error_20261205_060625_144768.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpk9wxhr2x/tmphbiz0kuc/build/tmpqglwdu61/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGolrang_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp1cn_zm7p/tmp0889ab09/build/SandoghGolrang_20250420_error_20261205_061122_881988.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp1cn_zm7p/tmp0889ab09/build/tmpvxsjs0f4/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGoshtareshS.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp1cn_zm7p/tmpes7e3tv3/build/SandoghGoshtareshSanaateDarou_20260628_error_20261205_061123_645447.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp1cn_zm7p/tmpes7e3tv3/build/tmp5sxlkd2d/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGostareshFa.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp1cn_zm7p/tmpkxchdq6g/build/SandoghGostareshFardaieIranian_20261128_error_20261205_061124_447748.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp1cn_zm7p/tmpkxchdq6g/build/tmpslhdmru0/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
