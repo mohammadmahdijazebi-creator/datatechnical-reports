@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1433-SHDOOS/01-SHDOOS_Dashboard.jpg",
       "message_id": 21871
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1433-SHDOOS/02-00_Structure.jpg",
+      "message_id": 21872
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1433-SHDOOS/02-00_Structure.jpg"
+  "in_flight": null
 }
