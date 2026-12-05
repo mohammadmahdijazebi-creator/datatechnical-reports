@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1127-SandoghAminAvid/15-SandoghAminAvid_SAT_07_Equilibrium.jpg",
       "message_id": 19544
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1127-SandoghAminAvid/17-SandoghAminAvid_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19545
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1127-SandoghAminAvid/17-SandoghAminAvid_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
