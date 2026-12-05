@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1868-VASHOMAL/05-03_Regression_Fibonacci.jpg",
       "message_id": 23337
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1868-VASHOMAL/06-26_VASHOMAL_Cash_Long_Term.jpg",
+      "message_id": 23338
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1868-VASHOMAL/06-26_VASHOMAL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
