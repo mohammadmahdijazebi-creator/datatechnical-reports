@@ -2,6 +2,11 @@
   "artifact": "15922126484",
   "fingerprint": "38fbad135fe738708ac392c2c0e0f0c33556ef11c7d406907ec14297914e5c25",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1237-SandoghOfogh/01-SandoghOfogh_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1237-SandoghOfogh/01-SandoghOfogh_Dashboard.jpg",
+      "message_id": 20341
+    }
+  ],
+  "in_flight": null
 }
