@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1851-VASEKERMAN/01-VASEKERMAN_Dashboard.jpg",
       "message_id": 23279
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1851-VASEKERMAN/02-00_Structure.jpg",
+      "message_id": 23280
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1851-VASEKERMAN/02-00_Structure.jpg"
+  "in_flight": null
 }
