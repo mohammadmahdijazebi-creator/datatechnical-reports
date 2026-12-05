@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1420-SHAMLA/17-SHAMLA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21768
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1421-SHAMS/01-SHAMS_Dashboard.jpg",
+      "message_id": 21769
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1421-SHAMS/01-SHAMS_Dashboard.jpg"
+  "in_flight": null
 }
