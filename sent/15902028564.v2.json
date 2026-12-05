@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/932-NETRIN/04-02_Combined_Time_Confluence.jpg",
       "message_id": 18136
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/932-NETRIN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 18137
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/932-NETRIN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
