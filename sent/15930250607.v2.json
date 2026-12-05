@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1382-SENEZAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 21449
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1382-SENEZAM/06-26_SENEZAM_Cash_Long_Term.jpg",
+      "message_id": 21450
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1382-SENEZAM/06-26_SENEZAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
