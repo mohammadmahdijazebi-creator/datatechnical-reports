@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1241-SandoghOmidIranian/17-SandoghOmidIranian_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 20376
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1242-SandoghOmidLotusParsian/01-SandoghOmidLotusParsian_Dashboard.jpg",
+      "message_id": 20377
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1242-SandoghOmidLotusParsian/01-SandoghOmidLotusParsian_Dashboard.jpg"
+  "in_flight": null
 }
