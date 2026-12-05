@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1077-REMAS/03-01_Price_Confluence.jpg",
       "message_id": 19119
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1077-REMAS/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 19120
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1077-REMAS/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
