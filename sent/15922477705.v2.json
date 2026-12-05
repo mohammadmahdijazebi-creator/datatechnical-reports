@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1248-SandoghPargar/08-28_Image_Atlas.jpg",
       "message_id": 20444
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1248-SandoghPargar/13-SandoghPargar_SAT_05_Neely_Channel.jpg",
+      "message_id": 20445
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1248-SandoghPargar/13-SandoghPargar_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
