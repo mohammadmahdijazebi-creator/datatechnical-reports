@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1001-PEKAVIR/17-PEKAVIR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 18636
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1002-PEKERMAN/01-PEKERMAN_Dashboard.jpg",
+      "message_id": 18637
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1002-PEKERMAN/01-PEKERMAN_Dashboard.jpg"
+  "in_flight": null
 }
