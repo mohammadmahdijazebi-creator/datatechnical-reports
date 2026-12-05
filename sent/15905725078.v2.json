@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/965-OmaniRial/01-OmaniRial_Dashboard.jpg",
       "message_id": 18325
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/965-OmaniRial/02-00_Structure.jpg",
+      "message_id": 18326
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/965-OmaniRial/02-00_Structure.jpg"
+  "in_flight": null
 }
