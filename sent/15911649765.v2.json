@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1076-REMAPNA/06-26_REMAPNA_Cash_Long_Term.jpg",
       "message_id": 19110
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1076-REMAPNA/07-27_Log_Waves.jpg",
+      "message_id": 19111
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1076-REMAPNA/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
