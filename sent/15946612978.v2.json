@@ -2,6 +2,11 @@
   "artifact": "15946612978",
   "fingerprint": "48308ad9a49e19850ea85d58090055052e3eaf06e2a4efbe71924ba3a006266f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1731-TOREYL/01-TOREYL_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1731-TOREYL/01-TOREYL_Dashboard.jpg",
+      "message_id": 22655
+    }
+  ],
+  "in_flight": null
 }
