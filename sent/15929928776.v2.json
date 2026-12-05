@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1388-SEOMRA/01-SEOMRA_Dashboard.jpg",
       "message_id": 21505
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1388-SEOMRA/02-00_Structure.jpg",
+      "message_id": 21506
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1388-SEOMRA/02-00_Structure.jpg"
+  "in_flight": null
 }
