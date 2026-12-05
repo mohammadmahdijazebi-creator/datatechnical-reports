@@ -2,6 +2,11 @@
   "artifact": "15926055281",
   "fingerprint": "4528f67c8903ff30129117237611b5bc612b19efba44e7cce66e8bd7a05c7594",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1297-SandoghToseSahamNiki/01-SandoghToseSahamNiki_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1297-SandoghToseSahamNiki/01-SandoghToseSahamNiki_Dashboard.jpg",
+      "message_id": 20821
+    }
+  ],
+  "in_flight": null
 }
