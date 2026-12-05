@@ -2,6 +2,11 @@
   "artifact": "15936342418",
   "fingerprint": "676229ab0b665cab1bab54f3cb49aeab761602e9abe5e51f47f13396adb651c6",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1441-SHEMSHEROY/01-SHEMSHEROY_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1441-SHEMSHEROY/01-SHEMSHEROY_Dashboard.jpg",
+      "message_id": 21906
+    }
+  ],
+  "in_flight": null
 }
