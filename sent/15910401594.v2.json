@@ -2,6 +2,11 @@
   "artifact": "15910401594",
   "fingerprint": "17639e32d085b8defc749e2f74b1e807f5a6e9d7d77577a158b8dc1d4c251024",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1033-PETROAGAH/01-PETROAGAH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1033-PETROAGAH/01-PETROAGAH_Dashboard.jpg",
+      "message_id": 18829
+    }
+  ],
+  "in_flight": null
 }
