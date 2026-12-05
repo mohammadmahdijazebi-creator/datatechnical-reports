@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1886-VEAMIN/01-VEAMIN_Dashboard.jpg",
       "message_id": 23426
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1886-VEAMIN/02-00_Structure.jpg",
+      "message_id": 23427
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1886-VEAMIN/02-00_Structure.jpg"
+  "in_flight": null
 }
