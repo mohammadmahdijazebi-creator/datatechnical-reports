@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1776-VAKADO/05-03_Regression_Fibonacci.jpg",
       "message_id": 22888
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1776-VAKADO/06-26_VAKADO_Cash_Long_Term.jpg",
+      "message_id": 22889
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1776-VAKADO/06-26_VAKADO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
