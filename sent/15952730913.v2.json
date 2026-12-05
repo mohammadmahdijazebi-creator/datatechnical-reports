@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1826-VASADID/01-VASADID_Dashboard.jpg",
       "message_id": 23181
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1826-VASADID/02-00_Structure.jpg",
+      "message_id": 23182
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1826-VASADID/02-00_Structure.jpg"
+  "in_flight": null
 }
