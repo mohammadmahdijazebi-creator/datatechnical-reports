@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1334-SEBEHSAZ/17-SEBEHSAZ_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21096
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1335-SecondMarket/01-SecondMarket_Dashboard.jpg",
+      "message_id": 21097
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1335-SecondMarket/01-SecondMarket_Dashboard.jpg"
+  "in_flight": null
 }
