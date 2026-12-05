@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/989-PARSIAN/02-00_Structure.jpg",
       "message_id": 18542
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/989-PARSIAN/03-01_Price_Confluence.jpg",
+      "message_id": 18543
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/989-PARSIAN/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
