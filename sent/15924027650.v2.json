@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1271-SandoghSanaatMes/15-SandoghSanaatMes_SAT_07_Equilibrium.jpg",
       "message_id": 20639
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1271-SandoghSanaatMes/17-SandoghSanaatMes_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20640
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1271-SandoghSanaatMes/17-SandoghSanaatMes_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
