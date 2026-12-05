@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1347-SEHAM/08-28_Image_Atlas.jpg",
       "message_id": 21212
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1347-SEHAM/13-SEHAM_SAT_05_Neely_Channel.jpg",
+      "message_id": 21213
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1347-SEHAM/13-SEHAM_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
