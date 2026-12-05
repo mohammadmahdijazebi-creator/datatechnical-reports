@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1754-VABARGH/01-VABARGH_Dashboard.jpg",
       "message_id": 22753
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1754-VABARGH/02-00_Structure.jpg",
+      "message_id": 22754
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1754-VABARGH/02-00_Structure.jpg"
+  "in_flight": null
 }
