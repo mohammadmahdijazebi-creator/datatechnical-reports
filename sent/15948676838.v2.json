@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1770-VAGOSTAR/01-VAGOSTAR_Dashboard.jpg",
       "message_id": 22844
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1770-VAGOSTAR/02-00_Structure.jpg",
+      "message_id": 22845
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1770-VAGOSTAR/02-00_Structure.jpg"
+  "in_flight": null
 }
