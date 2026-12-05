@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1862-VASEPEHR/01-VASEPEHR_Dashboard.jpg",
       "message_id": 23321
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1862-VASEPEHR/02-00_Structure.jpg",
+      "message_id": 23322
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1862-VASEPEHR/02-00_Structure.jpg"
+  "in_flight": null
 }
