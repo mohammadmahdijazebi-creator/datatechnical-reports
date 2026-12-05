@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1398-SEPINUD/01-SEPINUD_Dashboard.jpg",
       "message_id": 21553
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1398-SEPINUD/02-00_Structure.jpg",
+      "message_id": 21554
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1398-SEPINUD/02-00_Structure.jpg"
+  "in_flight": null
 }
