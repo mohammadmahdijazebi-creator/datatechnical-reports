@@ -2,6 +2,11 @@
   "artifact": "15906691329",
   "fingerprint": "ab88cec7e06612e4e937a109abcc84793158db88ec46add91ce5cea889a59a97",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/973-OUTOAGAH/01-OUTOAGAH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/973-OUTOAGAH/01-OUTOAGAH_Dashboard.jpg",
+      "message_id": 18385
+    }
+  ],
+  "in_flight": null
 }
