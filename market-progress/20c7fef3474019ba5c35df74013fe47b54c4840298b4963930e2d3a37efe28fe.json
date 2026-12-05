@@ -1,5 +1,5 @@
 {
-  "next": 954,
+  "next": 957,
   "failed": [
     [
       "ABI_D.txt",
@@ -776,8 +776,13 @@
     [
       "NOGHRSA_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpdrdk_qmw/tmpjz9qqovu/build/NOGHRSA_20261129_error_20261205_003034_486248.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpdrdk_qmw/tmpjz9qqovu/build/tmpttmq8jw0/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "NonGovernmentBonds_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-17"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15904557263"
 }
