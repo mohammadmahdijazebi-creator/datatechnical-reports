@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1817-VAPAYA/01-VAPAYA_Dashboard.jpg",
       "message_id": 23131
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1817-VAPAYA/02-00_Structure.jpg",
+      "message_id": 23132
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1817-VAPAYA/02-00_Structure.jpg"
+  "in_flight": null
 }
