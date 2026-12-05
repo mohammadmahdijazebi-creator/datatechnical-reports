@@ -2,6 +2,11 @@
   "artifact": "15950777559",
   "fingerprint": "558703e36fd23b0d2099b0eb482ccf7576a3f1f8ca06aa74fad4848a4977fcd4",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1798-VALIZ/01-VALIZ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1798-VALIZ/01-VALIZ_Dashboard.jpg",
+      "message_id": 23019
+    }
+  ],
+  "in_flight": null
 }
