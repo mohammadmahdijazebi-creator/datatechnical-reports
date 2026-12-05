@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1340-SEFASI/08-28_Image_Atlas.jpg",
       "message_id": 21164
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1340-SEFASI/13-SEFASI_SAT_05_Neely_Channel.jpg",
+      "message_id": 21165
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1340-SEFASI/13-SEFASI_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
