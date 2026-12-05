@@ -118,7 +118,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1323-sd/05-03_Regression_Fibonacci.jpg",
       "message_id": 21029
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1323-sd/06-26_sd_Cash_Long_Term.jpg",
+      "message_id": 21030
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1323-sd/06-26_sd_Cash_Long_Term.jpg"
+  "in_flight": null
 }
