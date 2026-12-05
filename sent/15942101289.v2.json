@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1638-SilverFutureContract/02-00_Structure.jpg",
       "message_id": 22215
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1638-SilverFutureContract/05-03_Regression_Fibonacci.jpg",
+      "message_id": 22216
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1638-SilverFutureContract/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
