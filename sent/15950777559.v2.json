@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1800-VAMAPNA/01-VAMAPNA_Dashboard.jpg",
       "message_id": 23033
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1800-VAMAPNA/02-00_Structure.jpg",
+      "message_id": 23034
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1800-VAMAPNA/02-00_Structure.jpg"
+  "in_flight": null
 }
