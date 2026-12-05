@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/985-PARDAKHT/17-PARDAKHT_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 18504
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/986-PARDIS/01-PARDIS_Dashboard.jpg",
+      "message_id": 18505
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/986-PARDIS/01-PARDIS_Dashboard.jpg"
+  "in_flight": null
 }
