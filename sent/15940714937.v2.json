@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1635-SIDKO/01-SIDKO_Dashboard.jpg",
       "message_id": 22200
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1635-SIDKO/02-00_Structure.jpg",
+      "message_id": 22201
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1635-SIDKO/02-00_Structure.jpg"
+  "in_flight": null
 }
