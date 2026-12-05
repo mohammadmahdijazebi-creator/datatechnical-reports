@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1803-VAMELAT/01-VAMELAT_Dashboard.jpg",
       "message_id": 23040
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1803-VAMELAT/02-00_Structure.jpg",
+      "message_id": 23041
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1803-VAMELAT/02-00_Structure.jpg"
+  "in_flight": null
 }
