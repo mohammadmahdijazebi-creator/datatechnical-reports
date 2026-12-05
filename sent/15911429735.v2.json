@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1073-REANFOR/15-REANFOR_SAT_07_Equilibrium.jpg",
       "message_id": 19091
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1073-REANFOR/17-REANFOR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19092
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1073-REANFOR/17-REANFOR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
