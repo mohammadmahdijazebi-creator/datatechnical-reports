@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/986-PARDIS/17-PARDIS_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 18516
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/987-PARIZ/01-PARIZ_Dashboard.jpg",
+      "message_id": 18517
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/987-PARIZ/01-PARIZ_Dashboard.jpg"
+  "in_flight": null
 }
