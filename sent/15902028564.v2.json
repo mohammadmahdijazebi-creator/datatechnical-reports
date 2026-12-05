@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/931-NETOUS/04-02_Combined_Time_Confluence.jpg",
       "message_id": 18124
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/931-NETOUS/05-03_Regression_Fibonacci.jpg",
+      "message_id": 18125
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/931-NETOUS/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
