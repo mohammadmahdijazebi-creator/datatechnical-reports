@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1098-SABAD/01-SABAD_Dashboard.jpg",
       "message_id": 19285
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1098-SABAD/02-00_Structure.jpg",
+      "message_id": 19286
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1098-SABAD/02-00_Structure.jpg"
+  "in_flight": null
 }
