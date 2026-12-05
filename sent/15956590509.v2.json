@@ -2,6 +2,11 @@
   "artifact": "15956590509",
   "fingerprint": "76ef6902351ef2de716ceda455079e19f81e9a053b09bea45306e91dadb46328",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1907-YALDA/01-YALDA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1907-YALDA/01-YALDA_Dashboard.jpg",
+      "message_id": 23545
+    }
+  ],
+  "in_flight": null
 }
