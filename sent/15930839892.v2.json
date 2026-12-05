@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1412-SETOOSA/05-03_Regression_Fibonacci.jpg",
       "message_id": 21689
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1412-SETOOSA/06-26_SETOOSA_Cash_Long_Term.jpg",
+      "message_id": 21690
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1412-SETOOSA/06-26_SETOOSA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
