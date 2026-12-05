@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1357-SEKE0211P02/17-SEKE0211P02_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21288
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1358-SEKE0310P04/01-SEKE0310P04_Dashboard.jpg",
+      "message_id": 21289
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1358-SEKE0310P04/01-SEKE0310P04_Dashboard.jpg"
+  "in_flight": null
 }
