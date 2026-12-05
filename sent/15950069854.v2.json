@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1793-VALESANAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 22986
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1793-VALESANAM/06-26_VALESANAM_Cash_Long_Term.jpg",
+      "message_id": 22987
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1793-VALESANAM/06-26_VALESANAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
