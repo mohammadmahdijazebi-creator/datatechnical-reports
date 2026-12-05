@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1215-SandoghMizanDaric/08-28_Image_Atlas.jpg",
       "message_id": 20180
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1215-SandoghMizanDaric/13-SandoghMizanDaric_SAT_05_Neely_Channel.jpg",
+      "message_id": 20181
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1215-SandoghMizanDaric/13-SandoghMizanDaric_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
