@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1355-SEKE0111P05/06-26_SEKE0111P05_Cash_Long_Term.jpg",
       "message_id": 21258
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1355-SEKE0111P05/07-27_Log_Waves.jpg",
+      "message_id": 21259
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1355-SEKE0111P05/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
