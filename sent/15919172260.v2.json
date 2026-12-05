@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1191-SandoghHoshnabdAban/02-00_Structure.jpg",
       "message_id": 20006
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1191-SandoghHoshnabdAban/03-01_Price_Confluence.jpg",
+      "message_id": 20007
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1191-SandoghHoshnabdAban/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
