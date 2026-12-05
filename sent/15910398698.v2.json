@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1041-PETROSABA/01-PETROSABA_Dashboard.jpg",
       "message_id": 18901
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1041-PETROSABA/02-00_Structure.jpg",
+      "message_id": 18902
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1041-PETROSABA/02-00_Structure.jpg"
+  "in_flight": null
 }
