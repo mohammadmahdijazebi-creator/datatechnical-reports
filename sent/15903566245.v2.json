@@ -2,6 +2,11 @@
   "artifact": "15903566245",
   "fingerprint": "4b5c1e61f70704dba17b90e100f12831d2828e0763d0f900ffaf1839bc7f1fa7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/934-NEYSHEKAR/01-NEYSHEKAR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/934-NEYSHEKAR/01-NEYSHEKAR_Dashboard.jpg",
+      "message_id": 18157
+    }
+  ],
+  "in_flight": null
 }
