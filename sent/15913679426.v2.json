@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1103-SADAF/17-SADAF_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19341
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1104-SAF0410P16/01-SAF0410P16_Dashboard.jpg",
+      "message_id": 19342
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1104-SAF0410P16/01-SAF0410P16_Dashboard.jpg"
+  "in_flight": null
 }
