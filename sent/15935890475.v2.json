@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1428-SHASTA/06-26_SHASTA_Cash_Long_Term.jpg",
       "message_id": 21839
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1428-SHASTA/07-27_Log_Waves.jpg",
+      "message_id": 21840
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1428-SHASTA/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
