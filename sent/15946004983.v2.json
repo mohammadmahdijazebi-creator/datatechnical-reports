@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1724-TIAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 22636
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1724-TIAM/06-26_TIAM_Cash_Long_Term.jpg",
+      "message_id": 22637
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1724-TIAM/06-26_TIAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
