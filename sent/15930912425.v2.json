@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1403-SEROOD/15-SEROOD_SAT_07_Equilibrium.jpg",
       "message_id": 21611
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1403-SEROOD/17-SEROOD_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21612
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1403-SEROOD/17-SEROOD_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
