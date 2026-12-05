@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1689-TAPSI/08-28_Image_Atlas.jpg",
       "message_id": 22485
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1689-TAPSI/14-TAPSI_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 22486
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1689-TAPSI/14-TAPSI_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
