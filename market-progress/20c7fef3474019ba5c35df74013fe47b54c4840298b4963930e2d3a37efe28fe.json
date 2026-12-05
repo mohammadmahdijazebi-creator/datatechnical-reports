@@ -1,5 +1,5 @@
 {
-  "next": 1374,
+  "next": 1377,
   "failed": [
     [
       "ABI_D.txt",
@@ -1284,8 +1284,13 @@
     [
       "SekerobeTGN_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpr4k7kn79/tmpfmiphaut/build/SekerobeTGN_20260614_error_20261205_110313_881465.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpr4k7kn79/tmpfmiphaut/build/tmptlnrriik/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SekeRobe_D.txt",
+      "کندل روزانهٔ تکراری: 2012-10-15"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15929128430"
 }
