@@ -2,6 +2,11 @@
   "artifact": "15910069560",
   "fingerprint": "3a7f0605afba07c4e66b0607b061db4ca62e285abe82265575303f16dce171e1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1042-PETROSORIN/01-PETROSORIN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1042-PETROSORIN/01-PETROSORIN_Dashboard.jpg",
+      "message_id": 18913
+    }
+  ],
+  "in_flight": null
 }
