@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1422-SHAPDIS/01-SHAPDIS_Dashboard.jpg",
       "message_id": 21781
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1422-SHAPDIS/02-00_Structure.jpg",
+      "message_id": 21782
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1422-SHAPDIS/02-00_Structure.jpg"
+  "in_flight": null
 }
