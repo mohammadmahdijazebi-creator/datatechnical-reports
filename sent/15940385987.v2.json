@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1608-SHLEAB/02-00_Structure.jpg",
       "message_id": 22061
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1608-SHLEAB/05-03_Regression_Fibonacci.jpg",
+      "message_id": 22062
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1608-SHLEAB/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
