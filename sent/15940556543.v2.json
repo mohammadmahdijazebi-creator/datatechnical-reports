@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1611-SHMAVAD/08-28_Image_Atlas.jpg",
       "message_id": 22086
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1611-SHMAVAD/14-SHMAVAD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 22087
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1611-SHMAVAD/14-SHMAVAD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
