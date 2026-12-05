@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1889-VEAZAR/01-VEAZAR_Dashboard.jpg",
       "message_id": 23447
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1889-VEAZAR/02-00_Structure.jpg",
+      "message_id": 23448
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1889-VEAZAR/02-00_Structure.jpg"
+  "in_flight": null
 }
