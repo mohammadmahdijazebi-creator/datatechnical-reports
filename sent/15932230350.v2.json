@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1415-SEZAGROS/02-00_Structure.jpg",
       "message_id": 21710
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1415-SEZAGROS/03-01_Price_Confluence.jpg",
+      "message_id": 21711
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1415-SEZAGROS/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
