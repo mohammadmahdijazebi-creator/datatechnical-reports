@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1077-REMAS/15-REMAS_SAT_07_Equilibrium.jpg",
       "message_id": 19127
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1077-REMAS/17-REMAS_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19128
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1077-REMAS/17-REMAS_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
