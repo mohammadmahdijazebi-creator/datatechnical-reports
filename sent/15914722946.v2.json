@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1112-SALAM/17-SALAM_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19425
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1113-SALIM/01-SALIM_Dashboard.jpg",
+      "message_id": 19426
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1113-SALIM/01-SALIM_Dashboard.jpg"
+  "in_flight": null
 }
