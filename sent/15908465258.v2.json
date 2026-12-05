@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/992-PARTOSA/17-PARTOSA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 18576
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/993-PARTO/01-PARTO_Dashboard.jpg",
+      "message_id": 18577
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/993-PARTO/01-PARTO_Dashboard.jpg"
+  "in_flight": null
 }
