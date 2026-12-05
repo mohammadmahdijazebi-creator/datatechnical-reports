@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/935-NIAN/02-00_Structure.jpg",
       "message_id": 18170
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/935-NIAN/03-01_Price_Confluence.jpg",
+      "message_id": 18171
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/935-NIAN/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
