@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/989-PARSIAN/01-PARSIAN_Dashboard.jpg",
       "message_id": 18541
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/989-PARSIAN/02-00_Structure.jpg",
+      "message_id": 18542
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/989-PARSIAN/02-00_Structure.jpg"
+  "in_flight": null
 }
