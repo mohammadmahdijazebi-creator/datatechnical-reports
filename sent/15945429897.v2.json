@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1715-TENOVIN/02-00_Structure.jpg",
       "message_id": 22586
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1715-TENOVIN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 22587
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1715-TENOVIN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
