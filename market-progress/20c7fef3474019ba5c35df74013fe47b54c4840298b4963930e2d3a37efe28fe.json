@@ -1,5 +1,5 @@
 {
-  "next": 1875,
+  "next": 1878,
   "failed": [
     [
       "ABI_D.txt",
@@ -1776,8 +1776,13 @@
     [
       "VASOOGH_Share_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpspkglf14/tmpdhbdlun8/build/VASOOGH_20261117_error_20261205_213558_501596.log\nf._make_engine(f, self.engine)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/readers.py\", line 1898, in _make_engine\n    return mapping[engine](f, **self.options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py\", line 93, in __init__\n    self._reader = parsers.TextReader(src, **kwds)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pandas/_libs/parsers.pyx\", line 581, in pandas._libs.parsers.TextReader.__cinit__\npandas.errors.EmptyDataError: No columns to parse from file"
+    ],
+    [
+      "VATABAR_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp96owxhul/tmpt7gm63d8/build/VATABAR_20261128_error_20261205_213918_041050.log\nt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp96owxhul/tmpt7gm63d8/build/tmp79epm2ft/program/build_report.py', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp96owxhul/tmpt7gm63d8/build/tmp79epm2ft/work/VATABAR_20261128/input.txt', '--symbol', 'VATABAR', '--out', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp96owxhul/tmpt7gm63d8/build/tmp79epm2ft/work/VATABAR_20261128/fib']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15954488944"
 }
