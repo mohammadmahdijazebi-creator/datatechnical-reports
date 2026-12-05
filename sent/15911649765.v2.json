@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1076-REMAPNA/05-03_Regression_Fibonacci.jpg",
       "message_id": 19109
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1076-REMAPNA/06-26_REMAPNA_Cash_Long_Term.jpg",
+      "message_id": 19110
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1076-REMAPNA/06-26_REMAPNA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
