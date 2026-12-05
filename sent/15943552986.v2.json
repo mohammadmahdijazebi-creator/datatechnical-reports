@@ -2,6 +2,11 @@
   "artifact": "15943552986",
   "fingerprint": "6f1541cbf431e1b7d99615c5bbd11bbd5ef1cfc8750e381e2d264615e1a77e61",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1675-TADICO/01-TADICO_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1675-TADICO/01-TADICO_Dashboard.jpg",
+      "message_id": 22389
+    }
+  ],
+  "in_flight": null
 }
