@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1027-PEST990804/15-PEST990804_SAT_07_Equilibrium.jpg",
       "message_id": 18779
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1027-PEST990804/17-PEST990804_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18780
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1027-PEST990804/17-PEST990804_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
