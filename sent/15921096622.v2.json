@@ -2,6 +2,11 @@
   "artifact": "15921096622",
   "fingerprint": "933df18eb6b9030ab0a91a8303ff2345848c53a0fcc620a7301bd763586dfe1f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1216-SandoghMobinSarmaye/01-SandoghMobinSarmaye_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1216-SandoghMobinSarmaye/01-SandoghMobinSarmaye_Dashboard.jpg",
+      "message_id": 20185
+    }
+  ],
+  "in_flight": null
 }
