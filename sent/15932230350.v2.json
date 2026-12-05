@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1414-SETRAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 21701
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1414-SETRAN/06-26_SETRAN_Cash_Long_Term.jpg",
+      "message_id": 21702
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1414-SETRAN/06-26_SETRAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
