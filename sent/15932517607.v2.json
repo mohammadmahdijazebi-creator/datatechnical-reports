@@ -2,6 +2,11 @@
   "artifact": "15932517607",
   "fingerprint": "e0cea5c3316b5f087f77fc5fe4d26e8ce8ba12cfa64b23a031e71cbc1e9d2a18",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1423-SHAPNA/01-SHAPNA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1423-SHAPNA/01-SHAPNA_Dashboard.jpg",
+      "message_id": 21793
+    }
+  ],
+  "in_flight": null
 }
