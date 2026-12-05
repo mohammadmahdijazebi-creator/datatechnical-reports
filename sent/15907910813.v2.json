@@ -2,6 +2,11 @@
   "artifact": "15907910813",
   "fingerprint": "ab54a238bf08706244c776caa7263befa01b985569c2038f5820bffc196d0443",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/988-PARSAN/01-PARSAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/988-PARSAN/01-PARSAN_Dashboard.jpg",
+      "message_id": 18529
+    }
+  ],
+  "in_flight": null
 }
