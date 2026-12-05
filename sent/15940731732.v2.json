@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1616-SHPAKSA/01-SHPAKSA_Dashboard.jpg",
       "message_id": 22109
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1616-SHPAKSA/02-00_Structure.jpg",
+      "message_id": 22110
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1616-SHPAKSA/02-00_Structure.jpg"
+  "in_flight": null
 }
