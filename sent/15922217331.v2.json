@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1244-SandoghOmidTosse/01-SandoghOmidTosse_Dashboard.jpg",
       "message_id": 20401
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1244-SandoghOmidTosse/02-00_Structure.jpg",
+      "message_id": 20402
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1244-SandoghOmidTosse/02-00_Structure.jpg"
+  "in_flight": null
 }
