@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1870-VASIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 23351
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1870-VASIN/06-26_VASIN_Cash_Long_Term.jpg",
+      "message_id": 23352
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1870-VASIN/06-26_VASIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
