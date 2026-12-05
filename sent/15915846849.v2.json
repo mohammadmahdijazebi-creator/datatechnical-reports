@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1128-SandoghAminGlobal/01-SandoghAminGlobal_Dashboard.jpg",
       "message_id": 19546
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1128-SandoghAminGlobal/02-00_Structure.jpg",
+      "message_id": 19547
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1128-SandoghAminGlobal/02-00_Structure.jpg"
+  "in_flight": null
 }
