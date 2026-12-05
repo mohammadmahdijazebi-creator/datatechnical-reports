@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1079-RENIK/15-RENIK_SAT_07_Equilibrium.jpg",
       "message_id": 19139
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1079-RENIK/17-RENIK_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19140
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1079-RENIK/17-RENIK_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
