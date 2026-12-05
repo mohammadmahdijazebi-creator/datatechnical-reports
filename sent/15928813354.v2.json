@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1365-SEKE981203/01-SEKE981203_Dashboard.jpg",
       "message_id": 21361
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1365-SEKE981203/02-00_Structure.jpg",
+      "message_id": 21362
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1365-SEKE981203/02-00_Structure.jpg"
+  "in_flight": null
 }
