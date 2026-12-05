@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/998-PEARTA/15-PEARTA_SAT_07_Equilibrium.jpg",
       "message_id": 18599
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/998-PEARTA/17-PEARTA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18600
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/998-PEARTA/17-PEARTA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
