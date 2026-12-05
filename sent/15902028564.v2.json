@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/01-NewZealandDollar_Dashboard.jpg",
       "message_id": 18145
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/02-00_Structure.jpg",
+      "message_id": 18146
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/933-NewZealandDollar/02-00_Structure.jpg"
+  "in_flight": null
 }
