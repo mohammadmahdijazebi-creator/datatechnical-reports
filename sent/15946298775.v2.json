@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1726-TIRA/08-28_Image_Atlas.jpg",
       "message_id": 22653
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1726-TIRA/14-TIRA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 22654
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1726-TIRA/14-TIRA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
