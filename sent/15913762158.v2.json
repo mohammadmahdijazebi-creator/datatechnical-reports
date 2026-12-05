@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1097-RussianRuble/15-RussianRuble_SAT_07_Equilibrium.jpg",
       "message_id": 19283
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1097-RussianRuble/17-RussianRuble_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19284
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1097-RussianRuble/17-RussianRuble_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
