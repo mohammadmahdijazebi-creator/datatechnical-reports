@@ -114,7 +114,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/987-PARIZ/04-02_Combined_Time_Confluence.jpg",
       "message_id": 18520
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/987-PARIZ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 18521
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/987-PARIZ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
