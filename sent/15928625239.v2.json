@@ -2,6 +2,11 @@
   "artifact": "15928625239",
   "fingerprint": "baa2fc6dca05da7f8a606e8d4022dcc79915d3db4ee79aefcb616849ea4749b1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1349-SEJAVAN/01-SEJAVAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1349-SEJAVAN/01-SEJAVAN_Dashboard.jpg",
+      "message_id": 21217
+    }
+  ],
+  "in_flight": null
 }
