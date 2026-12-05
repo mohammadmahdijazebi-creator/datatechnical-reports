@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1073-REANFOR/04-02_Combined_Time_Confluence.jpg",
       "message_id": 19084
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1073-REANFOR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 19085
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1073-REANFOR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
