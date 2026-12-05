@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1888-VEAVA/05-03_Regression_Fibonacci.jpg",
       "message_id": 23442
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1888-VEAVA/06-26_VEAVA_Cash_Long_Term.jpg",
+      "message_id": 23443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1888-VEAVA/06-26_VEAVA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
