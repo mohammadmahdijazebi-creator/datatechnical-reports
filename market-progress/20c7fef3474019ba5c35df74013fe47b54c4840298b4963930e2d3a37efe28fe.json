@@ -1,5 +1,5 @@
 {
-  "next": 936,
+  "next": 939,
   "failed": [
     [
       "ABI_D.txt",
@@ -740,8 +740,17 @@
     [
       "NIKGOSTAR_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpmwx2ag38/tmp3lkjz1s0/build/NIKGOSTAR_20261129_error_20261205_001230_294103.log\nedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpmwx2ag38/tmp3lkjz1s0/build/tmpr6r71ga7/program/build_report.py', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpmwx2ag38/tmp3lkjz1s0/build/tmpr6r71ga7/work/NIKGOSTAR_20261129/input.txt', '--symbol', 'NIKGOSTAR', '--out', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpmwx2ag38/tmp3lkjz1s0/build/tmpr6r71ga7/work/NIKGOSTAR_20261129/fib']' returned non-zero exit status 1."
+    ],
+    [
+      "NILI_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpvs6uckb5/tmp16y0tawx/build/NILI_20261129_error_20261205_001559_065727.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpvs6uckb5/tmp16y0tawx/build/tmp_wbofxqh/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "NIROO_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpvs6uckb5/tmp7r6o4sjo/build/NIROO_20261129_error_20261205_001645_695081.log\nf._make_engine(f, self.engine)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/readers.py\", line 1898, in _make_engine\n    return mapping[engine](f, **self.options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py\", line 93, in __init__\n    self._reader = parsers.TextReader(src, **kwds)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pandas/_libs/parsers.pyx\", line 581, in pandas._libs.parsers.TextReader.__cinit__\npandas.errors.EmptyDataError: No columns to parse from file"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15902214876"
 }
