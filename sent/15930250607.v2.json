@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1382-SENEZAM/02-00_Structure.jpg",
       "message_id": 21446
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1382-SENEZAM/03-01_Price_Confluence.jpg",
+      "message_id": 21447
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1382-SENEZAM/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
