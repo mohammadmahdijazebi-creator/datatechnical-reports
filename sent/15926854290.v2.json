@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1340-SEFASI/17-SEFASI_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21168
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1341-SEGAZ04GH/01-SEGAZ04GH_Dashboard.jpg",
+      "message_id": 21169
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1341-SEGAZ04GH/01-SEGAZ04GH_Dashboard.jpg"
+  "in_flight": null
 }
