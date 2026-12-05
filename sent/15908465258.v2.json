@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/993-PARTO/05-03_Regression_Fibonacci.jpg",
       "message_id": 18581
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/993-PARTO/06-26_PARTO_Cash_Long_Term.jpg",
+      "message_id": 18582
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/993-PARTO/06-26_PARTO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
