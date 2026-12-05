@@ -2,6 +2,11 @@
   "artifact": "15920033973",
   "fingerprint": "8556eb260ef908042176344c3103f9b86603d7ace41b6feca81f0091061df778",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1205-SandoghLajevardDamavand/01-SandoghLajevardDamavand_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1205-SandoghLajevardDamavand/01-SandoghLajevardDamavand_Dashboard.jpg",
+      "message_id": 20113
+    }
+  ],
+  "in_flight": null
 }
