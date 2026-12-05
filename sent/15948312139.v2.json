@@ -2,6 +2,11 @@
   "artifact": "15948312139",
   "fingerprint": "2386e1f1d866ab57f5e7d81514ffcb55faba889c850eb764f3cf3d74810b1805",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1756-VABESADER/01-VABESADER_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1756-VABESADER/01-VABESADER_Dashboard.jpg",
+      "message_id": 22767
+    }
+  ],
+  "in_flight": null
 }
