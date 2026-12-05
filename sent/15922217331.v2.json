@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/01-SandoghPadashPoshtibanPars_Dashboard.jpg",
       "message_id": 20413
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/02-00_Structure.jpg",
+      "message_id": 20414
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/02-00_Structure.jpg"
+  "in_flight": null
 }
