@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1120-SANAM/17-SANAM_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19497
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1121-SANA/01-SANA_Dashboard.jpg",
+      "message_id": 19498
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1121-SANA/01-SANA_Dashboard.jpg"
+  "in_flight": null
 }
