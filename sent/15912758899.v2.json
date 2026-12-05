@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1081-RESANA/15-RESANA_SAT_07_Equilibrium.jpg",
       "message_id": 19163
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1081-RESANA/17-RESANA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19164
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1081-RESANA/17-RESANA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
