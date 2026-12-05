@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1004-PELAST/14-PELAST_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 18670
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1004-PELAST/15-PELAST_SAT_07_Equilibrium.jpg",
+      "message_id": 18671
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1004-PELAST/15-PELAST_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
