@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1121-SANA/17-SANA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19509
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1122-SandoghAban/01-SandoghAban_Dashboard.jpg",
+      "message_id": 19510
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1122-SandoghAban/01-SandoghAban_Dashboard.jpg"
+  "in_flight": null
 }
