@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/969-OPAL/13-OPAL_SAT_05_Neely_Channel.jpg",
       "message_id": 18369
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/969-OPAL/14-OPAL_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 18370
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/969-OPAL/14-OPAL_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
