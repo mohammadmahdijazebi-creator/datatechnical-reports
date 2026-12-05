@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1284-SandoghSofiRazi/15-SandoghSofiRazi_SAT_07_Equilibrium.jpg",
       "message_id": 20723
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1284-SandoghSofiRazi/17-SandoghSofiRazi_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20724
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1284-SandoghSofiRazi/17-SandoghSofiRazi_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
