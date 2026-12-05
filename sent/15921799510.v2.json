@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1241-SandoghOmidIranian/01-SandoghOmidIranian_Dashboard.jpg",
       "message_id": 20365
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1241-SandoghOmidIranian/02-00_Structure.jpg",
+      "message_id": 20366
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1241-SandoghOmidIranian/02-00_Structure.jpg"
+  "in_flight": null
 }
