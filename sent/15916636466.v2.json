@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1136-SandoghArmaghanYekomMelal/15-SandoghArmaghanYekomMelal_SAT_07_Equilibrium.jpg",
       "message_id": 19625
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1136-SandoghArmaghanYekomMelal/17-SandoghArmaghanYekomMelal_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19626
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1136-SandoghArmaghanYekomMelal/17-SandoghArmaghanYekomMelal_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
