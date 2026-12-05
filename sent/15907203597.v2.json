@@ -2,6 +2,11 @@
   "artifact": "15907203597",
   "fingerprint": "0cbf103ec220a0e6579ed0376ab055b0f02ca75ca2aaca238ae0809c045c6a94",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1003-PELASK/01-PELASK_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1003-PELASK/01-PELASK_Dashboard.jpg",
+      "message_id": 18649
+    }
+  ],
+  "in_flight": null
 }
