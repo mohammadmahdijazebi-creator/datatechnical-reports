@@ -118,7 +118,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1116-SAMAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 19466
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1116-SAMAN/06-26_SAMAN_Cash_Long_Term.jpg",
+      "message_id": 19467
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1116-SAMAN/06-26_SAMAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
