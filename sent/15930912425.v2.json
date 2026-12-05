@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1404-SERVATAM/08-28_Image_Atlas.jpg",
       "message_id": 21620
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1404-SERVATAM/13-SERVATAM_SAT_05_Neely_Channel.jpg",
+      "message_id": 21621
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1404-SERVATAM/13-SERVATAM_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
