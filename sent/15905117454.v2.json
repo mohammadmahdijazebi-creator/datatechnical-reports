@@ -2,6 +2,11 @@
   "artifact": "15905117454",
   "fingerprint": "3ec647c2d862c27e825b0c0494c1b2500fbb8fcfaf9234561fc8e99e32646543",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/970-OPECOil/01-OPECOil_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/970-OPECOil/01-OPECOil_Dashboard.jpg",
+      "message_id": 18373
+    }
+  ],
+  "in_flight": null
 }
