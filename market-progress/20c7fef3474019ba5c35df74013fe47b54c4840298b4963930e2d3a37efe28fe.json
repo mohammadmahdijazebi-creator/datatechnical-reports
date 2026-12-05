@@ -1,5 +1,5 @@
 {
-  "next": 948,
+  "next": 951,
   "failed": [
     [
       "ABI_D.txt",
@@ -760,6 +760,18 @@
     [
       "Noghre999gr_D.txt",
       "کندل روزانهٔ تکراری: 2021-05-11"
+    ],
+    [
+      "Noghreh_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-10"
+    ],
+    [
+      "Noghresea_D.txt",
+      "کندل روزانهٔ تکراری: 2026-05-16"
+    ],
+    [
+      "NOGHRFAM_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmphq3n42h_/tmp19_vtfw8/build/NOGHRFAM_20261129_error_20261205_002819_766004.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmphq3n42h_/tmp19_vtfw8/build/tmpkzzdx8b9/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
