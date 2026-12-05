@@ -2,6 +2,11 @@
   "artifact": "15945391575",
   "fingerprint": "f55276ddda6a22ad4baae97a260e24a42b0a528f825a0da2578d4ec6027a2bf3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1703-TEFARS/01-TEFARS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1703-TEFARS/01-TEFARS_Dashboard.jpg",
+      "message_id": 22529
+    }
+  ],
+  "in_flight": null
 }
