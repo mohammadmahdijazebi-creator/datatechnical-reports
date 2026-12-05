@@ -2,6 +2,11 @@
   "artifact": "15942101289",
   "fingerprint": "f97746e00340c48253e8da17be21f998b32d61ac35a9710ba1eefb5c5142df96",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1636-SIGLO/01-SIGLO_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1636-SIGLO/01-SIGLO_Dashboard.jpg",
+      "message_id": 22207
+    }
+  ],
+  "in_flight": null
 }
