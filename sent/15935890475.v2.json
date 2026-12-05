@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1428-SHASTA/05-03_Regression_Fibonacci.jpg",
       "message_id": 21838
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1428-SHASTA/06-26_SHASTA_Cash_Long_Term.jpg",
+      "message_id": 21839
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1428-SHASTA/06-26_SHASTA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
