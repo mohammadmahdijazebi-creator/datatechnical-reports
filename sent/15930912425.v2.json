@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1404-SERVATAM/01-SERVATAM_Dashboard.jpg",
       "message_id": 21613
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1404-SERVATAM/02-00_Structure.jpg",
+      "message_id": 21614
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1404-SERVATAM/02-00_Structure.jpg"
+  "in_flight": null
 }
