@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1448-SHETEHRAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 21943
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1448-SHETEHRAN/06-26_SHETEHRAN_Cash_Long_Term.jpg",
+      "message_id": 21944
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1448-SHETEHRAN/06-26_SHETEHRAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
