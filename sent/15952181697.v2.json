@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1818-VAPETRO/05-03_Regression_Fibonacci.jpg",
       "message_id": 23140
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1818-VAPETRO/06-26_VAPETRO_Cash_Long_Term.jpg",
+      "message_id": 23141
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1818-VAPETRO/06-26_VAPETRO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
