@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1197-SandoghKargozariBankMellat/04-02_Combined_Time_Confluence.jpg",
       "message_id": 20056
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1197-SandoghKargozariBankMellat/05-03_Regression_Fibonacci.jpg",
+      "message_id": 20057
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1197-SandoghKargozariBankMellat/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
