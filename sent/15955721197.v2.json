@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1890-VEBAZAR/01-VEBAZAR_Dashboard.jpg",
       "message_id": 23454
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1890-VEBAZAR/02-00_Structure.jpg",
+      "message_id": 23455
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1890-VEBAZAR/02-00_Structure.jpg"
+  "in_flight": null
 }
