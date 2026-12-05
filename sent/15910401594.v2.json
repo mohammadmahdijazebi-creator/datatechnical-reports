@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1033-PETROAGAH/17-PETROAGAH_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 18840
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1034-PETRODARIUSH/01-PETRODARIUSH_Dashboard.jpg",
+      "message_id": 18841
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1034-PETRODARIUSH/01-PETRODARIUSH_Dashboard.jpg"
+  "in_flight": null
 }
