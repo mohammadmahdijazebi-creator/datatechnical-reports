@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/999-PEASA/07-27_Log_Waves.jpg",
       "message_id": 18607
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/999-PEASA/08-28_Image_Atlas.jpg",
+      "message_id": 18608
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/999-PEASA/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
