@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1420-SHAMLA/15-SHAMLA_SAT_07_Equilibrium.jpg",
       "message_id": 21767
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1420-SHAMLA/17-SHAMLA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21768
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1420-SHAMLA/17-SHAMLA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
