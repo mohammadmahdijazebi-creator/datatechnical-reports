@@ -2,6 +2,11 @@
   "artifact": "15946004983",
   "fingerprint": "c66380a37d6648f148a66e025447ba6c1e611122509af485001bf6e5c620c202",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1723-ThaiBaht/01-ThaiBaht_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1723-ThaiBaht/01-ThaiBaht_Dashboard.jpg",
+      "message_id": 22627
+    }
+  ],
+  "in_flight": null
 }
