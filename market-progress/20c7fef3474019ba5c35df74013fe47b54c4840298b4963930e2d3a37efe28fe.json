@@ -1,5 +1,5 @@
 {
-  "next": 1224,
+  "next": 1227,
   "failed": [
     [
       "ABI_D.txt",
@@ -1100,8 +1100,17 @@
     [
       "SandoghMomtaz_D.txt",
       "کندل روزانهٔ تکراری: 2026-05-02"
+    ],
+    [
+      "SandoghNeginRefah_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpgtt8d9vm/tmp8bbwtsmm/build/SandoghNeginRefah_20261128_error_20261205_071634_603183.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpgtt8d9vm/tmp8bbwtsmm/build/tmptrnc482e/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghNikAndishan.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpgtt8d9vm/tmpj2p_jdjm/build/SandoghNikAndishanHonar_20200216_error_20261205_071635_362191.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpgtt8d9vm/tmpj2p_jdjm/build/tmp_uwcg3ob/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15921142428"
 }
