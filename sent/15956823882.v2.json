@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1930-ZAF0110P21/02-00_Structure.jpg",
       "message_id": 23686
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1930-ZAF0110P21/05-03_Regression_Fibonacci.jpg",
+      "message_id": 23687
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1930-ZAF0110P21/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
