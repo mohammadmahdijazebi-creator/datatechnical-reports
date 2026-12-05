@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1878-VATOBA/06-26_VATOBA_Cash_Long_Term.jpg",
       "message_id": 23380
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1878-VATOBA/07-27_Log_Waves.jpg",
+      "message_id": 23381
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1878-VATOBA/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
