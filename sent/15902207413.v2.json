@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/927-NEKALA/05-03_Regression_Fibonacci.jpg",
       "message_id": 18092
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/927-NEKALA/06-26_NEKALA_Cash_Long_Term.jpg",
+      "message_id": 18102
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/927-NEKALA/06-26_NEKALA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
