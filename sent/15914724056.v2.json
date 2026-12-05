@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1114-Samaan/15-Samaan_SAT_07_Equilibrium.jpg",
       "message_id": 19448
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1114-Samaan/17-Samaan_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19449
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1114-Samaan/17-Samaan_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
