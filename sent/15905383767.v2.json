@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/980-PAKSHOO/15-PAKSHOO_SAT_07_Equilibrium.jpg",
       "message_id": 18455
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/980-PAKSHOO/17-PAKSHOO_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18456
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/980-PAKSHOO/17-PAKSHOO_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
