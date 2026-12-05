@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1104-SAF0410P16/13-SAF0410P16_SAT_05_Neely_Channel.jpg",
       "message_id": 19350
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1104-SAF0410P16/14-SAF0410P16_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 19351
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1104-SAF0410P16/14-SAF0410P16_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
