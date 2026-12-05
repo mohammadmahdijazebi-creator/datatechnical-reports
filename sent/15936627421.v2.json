@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1447-SHETAB/02-00_Structure.jpg",
       "message_id": 21935
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1447-SHETAB/05-03_Regression_Fibonacci.jpg",
+      "message_id": 21936
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1447-SHETAB/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
