@@ -2,6 +2,11 @@
   "artifact": "15941684812",
   "fingerprint": "ed355d2728d6cbc5b405dc2b54794e7157fb3736bd7038984b9678a5783c0f1f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1649-SINAETF/01-SINAETF_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1649-SINAETF/01-SINAETF_Dashboard.jpg",
+      "message_id": 22270
+    }
+  ],
+  "in_flight": null
 }
