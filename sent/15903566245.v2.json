@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/935-NIAN/15-NIAN_SAT_07_Equilibrium.jpg",
       "message_id": 18179
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/935-NIAN/17-NIAN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18180
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/935-NIAN/17-NIAN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
