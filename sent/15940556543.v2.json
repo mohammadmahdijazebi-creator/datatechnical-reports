@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1610-SHLORD/08-28_Image_Atlas.jpg",
       "message_id": 22079
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1610-SHLORD/14-SHLORD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 22080
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1610-SHLORD/14-SHLORD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
