@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1008-PESHAHEN/15-PESHAHEN_SAT_07_Equilibrium.jpg",
       "message_id": 18707
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1008-PESHAHEN/17-PESHAHEN_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18708
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1008-PESHAHEN/17-PESHAHEN_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
