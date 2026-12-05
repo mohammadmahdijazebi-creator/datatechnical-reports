@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1082-RETAKO/17-RETAKO_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19176
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1083-RETAP/01-RETAP_Dashboard.jpg",
+      "message_id": 19177
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1083-RETAP/01-RETAP_Dashboard.jpg"
+  "in_flight": null
 }
