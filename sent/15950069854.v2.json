@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1794-VALESAPA/05-03_Regression_Fibonacci.jpg",
       "message_id": 22993
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1794-VALESAPA/06-26_VALESAPA_Cash_Long_Term.jpg",
+      "message_id": 22994
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1794-VALESAPA/06-26_VALESAPA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
