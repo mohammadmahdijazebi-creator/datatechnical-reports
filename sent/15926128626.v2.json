@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1314-SAROOJ/03-01_Price_Confluence.jpg",
       "message_id": 20943
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1314-SAROOJ/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 20944
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1314-SAROOJ/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
