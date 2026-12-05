@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/985-PARDAKHT/04-02_Combined_Time_Confluence.jpg",
       "message_id": 18496
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/985-PARDAKHT/05-03_Regression_Fibonacci.jpg",
+      "message_id": 18497
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/985-PARDAKHT/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
