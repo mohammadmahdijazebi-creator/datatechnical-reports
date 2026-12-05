@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/15-NewZealandDollar_SAT_07_Equilibrium.jpg",
       "message_id": 18155
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/17-NewZealandDollar_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18156
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/933-NewZealandDollar/17-NewZealandDollar_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
