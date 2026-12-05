@@ -2,6 +2,11 @@
   "artifact": "15942864651",
   "fingerprint": "3241561405df16dfe0d5c1cdfcf58ab82d01c7ec0dee79acec11ca857f8e8b8f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1674-TADBIR/01-TADBIR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1674-TADBIR/01-TADBIR_Dashboard.jpg",
+      "message_id": 22382
+    }
+  ],
+  "in_flight": null
 }
