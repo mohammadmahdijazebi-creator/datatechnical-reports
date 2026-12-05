@@ -2,6 +2,11 @@
   "artifact": "15944007248",
   "fingerprint": "b2fb7517d3a325aefcb88814348711be121caa27b10522ce60ae73909ee6ce09",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1681-TalaMesghal/01-TalaMesghal_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1681-TalaMesghal/01-TalaMesghal_Dashboard.jpg",
+      "message_id": 22424
+    }
+  ],
+  "in_flight": null
 }
