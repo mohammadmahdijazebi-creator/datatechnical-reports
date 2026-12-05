@@ -2,6 +2,11 @@
   "artifact": "15911649765",
   "fingerprint": "e3c84456020704a0c1c2a6820720f63d21e07192c2f492a69059b7d48b14d76e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1075-REKISH/01-REKISH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1075-REKISH/01-REKISH_Dashboard.jpg",
+      "message_id": 19093
+    }
+  ],
+  "in_flight": null
 }
