@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1336-SEDABIR/17-SEDABIR_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21120
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1337-SEESFA/01-SEESFA_Dashboard.jpg",
+      "message_id": 21121
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1337-SEESFA/01-SEESFA_Dashboard.jpg"
+  "in_flight": null
 }
