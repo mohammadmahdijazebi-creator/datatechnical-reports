@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1384-SENOSA/17-SENOSA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21480
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1385-SENOVINFUND/01-SENOVINFUND_Dashboard.jpg",
+      "message_id": 21481
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1385-SENOVINFUND/01-SENOVINFUND_Dashboard.jpg"
+  "in_flight": null
 }
