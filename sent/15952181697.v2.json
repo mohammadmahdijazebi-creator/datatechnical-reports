@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1817-VAPAYA/05-03_Regression_Fibonacci.jpg",
       "message_id": 23133
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1817-VAPAYA/06-26_VAPAYA_Cash_Long_Term.jpg",
+      "message_id": 23134
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1817-VAPAYA/06-26_VAPAYA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
