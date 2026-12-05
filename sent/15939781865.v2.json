@@ -2,6 +2,11 @@
   "artifact": "15939781865",
   "fingerprint": "e8e7407de832a79086dea33660410b7e51b93a7fa7719f5c470a10dcf4fcef22",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1602-SHJAM/01-SHJAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1602-SHJAM/01-SHJAM_Dashboard.jpg",
+      "message_id": 22032
+    }
+  ],
+  "in_flight": null
 }
