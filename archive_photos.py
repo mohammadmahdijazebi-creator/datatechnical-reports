@@ -1,11 +1,9 @@
 """Stable archive photo contract. Numbers are the original Telegram file numbers."""
 from pathlib import Path
 
-KEEP = ((1,'{s}_Dashboard'),(2,'00_Structure'),(3,'01_Price_Confluence'),
-        (4,'02_Combined_Time_Confluence'),(5,'03_Regression_Fibonacci'),
+KEEP = ((1,'{s}_Dashboard'),(2,'00_Structure'),(5,'03_Regression_Fibonacci'),
         (6,'26_{s}_Cash_Long_Term'),(7,'27_Log_Waves'),(8,'28_Image_Atlas'),
-        (13,'{s}_SAT_05_Neely_Channel'),(14,'{s}_SAT_06_Cash_Wave_Targets'),
-        (15,'{s}_SAT_07_Equilibrium'),(17,'{s}_SAT_10_Divergence_Heatmap'))
+        (14,'{s}_SAT_06_Cash_Wave_Targets'))
 
 def names(label):
     return [f'{n:02d}-{stem.format(s=label)}.jpg' for n,stem in KEEP]

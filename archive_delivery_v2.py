@@ -14,12 +14,12 @@ def plan(root):
     for folder in sorted((root/'Ready-to-Send').glob('*/*'), key=lambda p: int(p.name.split('-', 1)[0])):
         label = folder.name.split('-', 1)[1]
         docs = sorted(folder.iterdir())
-        if [p.name for p in docs] != names(label): stop('Expected exactly the 12 approved photos; legacy or incomplete bundle. Nothing sent.')
+        if [p.name for p in docs] != names(label): stop('Expected exactly the 7 approved photos; legacy or incomplete bundle. Nothing sent.')
         for i, p in enumerate(docs, 1):
             if not p.is_file() or not 0 < p.stat().st_size <= 9_500_000: stop('Invalid photo')
             data = p.read_bytes()
             if not data.startswith(b'\xff\xd8') or not data.endswith(b'\xff\xd9'): stop('Invalid JPEG')
-            result.append((p, f'{label} · {i}/12 · {p.name}', p.relative_to(root).as_posix(), hashlib.sha256(data).hexdigest()))
+            result.append((p, f'{label} · {i}/{len(docs)} · {p.name}', p.relative_to(root).as_posix(), hashlib.sha256(data).hexdigest()))
     if not result: stop('Empty bundle')
     return result
 
