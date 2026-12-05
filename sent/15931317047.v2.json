@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1405-SERVATSAZ/04-02_Combined_Time_Confluence.jpg",
       "message_id": 21628
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1405-SERVATSAZ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 21629
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1405-SERVATSAZ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
