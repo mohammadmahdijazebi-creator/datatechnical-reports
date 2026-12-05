@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1034-PETRODARIUSH/17-PETRODARIUSH_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 18852
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1035-PETROFARS/01-PETROFARS_Dashboard.jpg",
+      "message_id": 18853
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1035-PETROFARS/01-PETROFARS_Dashboard.jpg"
+  "in_flight": null
 }
