@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1153-SandoghBankKeshvarzi/15-SandoghBankKeshvarzi_SAT_07_Equilibrium.jpg",
       "message_id": 19778
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1153-SandoghBankKeshvarzi/17-SandoghBankKeshvarzi_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19779
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1153-SandoghBankKeshvarzi/17-SandoghBankKeshvarzi_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
