@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1316-SaudiRiyal/04-02_Combined_Time_Confluence.jpg",
       "message_id": 20968
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1316-SaudiRiyal/05-03_Regression_Fibonacci.jpg",
+      "message_id": 20969
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1316-SaudiRiyal/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
