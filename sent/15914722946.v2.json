@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1113-SALIM/08-28_Image_Atlas.jpg",
       "message_id": 19433
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1113-SALIM/13-SALIM_SAT_05_Neely_Channel.jpg",
+      "message_id": 19434
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1113-SALIM/13-SALIM_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
