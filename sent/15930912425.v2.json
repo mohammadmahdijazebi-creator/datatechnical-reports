@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1403-SEROOD/17-SEROOD_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21612
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1404-SERVATAM/01-SERVATAM_Dashboard.jpg",
+      "message_id": 21613
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1404-SERVATAM/01-SERVATAM_Dashboard.jpg"
+  "in_flight": null
 }
