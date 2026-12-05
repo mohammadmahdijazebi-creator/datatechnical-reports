@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1656-SOHA/01-SOHA_Dashboard.jpg",
       "message_id": 22298
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1656-SOHA/02-00_Structure.jpg",
+      "message_id": 22299
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1656-SOHA/02-00_Structure.jpg"
+  "in_flight": null
 }
