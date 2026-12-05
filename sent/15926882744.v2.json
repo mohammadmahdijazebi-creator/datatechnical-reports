@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1326-SEAZARI/01-SEAZARI_Dashboard.jpg",
       "message_id": 21061
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1326-SEAZARI/02-00_Structure.jpg",
+      "message_id": 21062
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1326-SEAZARI/02-00_Structure.jpg"
+  "in_flight": null
 }
