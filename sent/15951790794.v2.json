@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1812-VANOVIN/01-VANOVIN_Dashboard.jpg",
       "message_id": 23096
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1812-VANOVIN/02-00_Structure.jpg",
+      "message_id": 23097
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1812-VANOVIN/02-00_Structure.jpg"
+  "in_flight": null
 }
