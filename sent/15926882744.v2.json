@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1325-SEALVAND/17-SEALVAND_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21060
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1326-SEAZARI/01-SEAZARI_Dashboard.jpg",
+      "message_id": 21061
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1326-SEAZARI/01-SEAZARI_Dashboard.jpg"
+  "in_flight": null
 }
