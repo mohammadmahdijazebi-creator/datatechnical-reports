@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1103-SADAF/01-SADAF_Dashboard.jpg",
       "message_id": 19330
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1103-SADAF/02-00_Structure.jpg",
+      "message_id": 19331
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1103-SADAF/02-00_Structure.jpg"
+  "in_flight": null
 }
