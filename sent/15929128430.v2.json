@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1377-SEMAYEH/02-00_Structure.jpg",
       "message_id": 21410
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1377-SEMAYEH/03-01_Price_Confluence.jpg",
+      "message_id": 21411
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1377-SEMAYEH/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
