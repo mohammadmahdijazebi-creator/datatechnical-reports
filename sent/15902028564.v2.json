@@ -110,7 +110,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/03-01_Price_Confluence.jpg",
       "message_id": 18147
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/04-02_Combined_Time_Confluence.jpg",
+      "message_id": 18148
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/933-NewZealandDollar/04-02_Combined_Time_Confluence.jpg"
+  "in_flight": null
 }
