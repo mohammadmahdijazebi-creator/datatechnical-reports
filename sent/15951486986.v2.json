@@ -2,6 +2,11 @@
   "artifact": "15951486986",
   "fingerprint": "b01d45c05dc9b86dbf1b5b5a65702ef114ba3d4ab154795a2be909a32046d7ec",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1813-VAOMID/01-VAOMID_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1813-VAOMID/01-VAOMID_Dashboard.jpg",
+      "message_id": 23103
+    }
+  ],
+  "in_flight": null
 }
