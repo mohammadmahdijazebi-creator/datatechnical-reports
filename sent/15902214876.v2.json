@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/938-NIROOTRANSFO/08-28_Image_Atlas.jpg",
       "message_id": 18188
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/938-NIROOTRANSFO/13-NIROOTRANSFO_SAT_05_Neely_Channel.jpg",
+      "message_id": 18189
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/938-NIROOTRANSFO/13-NIROOTRANSFO_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
