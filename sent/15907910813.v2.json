@@ -134,7 +134,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/990-PARS/13-PARS_SAT_05_Neely_Channel.jpg",
       "message_id": 18561
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/990-PARS/14-PARS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 18562
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/990-PARS/14-PARS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
