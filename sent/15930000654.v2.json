@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1378-SEMEGA/15-SEMEGA_SAT_07_Equilibrium.jpg",
       "message_id": 21431
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1378-SEMEGA/17-SEMEGA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21432
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1378-SEMEGA/17-SEMEGA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
