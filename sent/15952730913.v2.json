@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1826-VASADID/14-VASADID_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 23187
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1827-VASAKHOZ/01-VASAKHOZ_Dashboard.jpg",
+      "message_id": 23188
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1827-VASAKHOZ/01-VASAKHOZ_Dashboard.jpg"
+  "in_flight": null
 }
