@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1796-VALETEJAR/01-VALETEJAR_Dashboard.jpg",
       "message_id": 23005
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1796-VALETEJAR/02-00_Structure.jpg",
+      "message_id": 23006
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1796-VALETEJAR/02-00_Structure.jpg"
+  "in_flight": null
 }
