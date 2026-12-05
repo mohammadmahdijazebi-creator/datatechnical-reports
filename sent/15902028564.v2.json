@@ -130,7 +130,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/08-28_Image_Atlas.jpg",
       "message_id": 18152
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/933-NewZealandDollar/13-NewZealandDollar_SAT_05_Neely_Channel.jpg",
+      "message_id": 18153
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/933-NewZealandDollar/13-NewZealandDollar_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
