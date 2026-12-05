@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1401-SEPORDE/06-26_SEPORDE_Cash_Long_Term.jpg",
       "message_id": 21582
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1401-SEPORDE/07-27_Log_Waves.jpg",
+      "message_id": 21583
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1401-SEPORDE/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
