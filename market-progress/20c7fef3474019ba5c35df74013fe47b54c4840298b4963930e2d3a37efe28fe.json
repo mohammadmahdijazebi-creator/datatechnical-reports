@@ -1,5 +1,5 @@
 {
-  "next": 1371,
+  "next": 1374,
   "failed": [
     [
       "ABI_D.txt",
@@ -1272,6 +1272,18 @@
     [
       "SekeGadim_D.txt",
       "کندل روزانهٔ تکراری: 2012-10-15"
+    ],
+    [
+      "SekenimTGN_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpr4k7kn79/tmp_es_5b3e/build/SekenimTGN_20260614_error_20261205_110313_216893.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpr4k7kn79/tmp_es_5b3e/build/tmphyg7fpli/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SekeNim_D.txt",
+      "کندل روزانهٔ تکراری: 2011-10-17"
+    ],
+    [
+      "SekerobeTGN_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpr4k7kn79/tmpfmiphaut/build/SekerobeTGN_20260614_error_20261205_110313_881465.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpr4k7kn79/tmpfmiphaut/build/tmptlnrriik/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
