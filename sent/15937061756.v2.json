@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1454-SHGOL/01-SHGOL_Dashboard.jpg",
       "message_id": 21983
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1454-SHGOL/02-00_Structure.jpg",
+      "message_id": 21984
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1454-SHGOL/02-00_Structure.jpg"
+  "in_flight": null
 }
