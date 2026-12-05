@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1821-VAPSA/01-VAPSA_Dashboard.jpg",
       "message_id": 23160
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1821-VAPSA/02-00_Structure.jpg",
+      "message_id": 23161
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1821-VAPSA/02-00_Structure.jpg"
+  "in_flight": null
 }
