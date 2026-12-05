@@ -2,6 +2,11 @@
   "artifact": "15921120270",
   "fingerprint": "7a82fea05b63264d0f6cfa45396dab8887fdcbd08b66de194db3d6ff1761dcb5",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1212-SandoghMiadIranian/01-SandoghMiadIranian_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1212-SandoghMiadIranian/01-SandoghMiadIranian_Dashboard.jpg",
+      "message_id": 20149
+    }
+  ],
+  "in_flight": null
 }
