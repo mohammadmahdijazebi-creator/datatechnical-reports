@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1761-VADANA/01-VADANA_Dashboard.jpg",
       "message_id": 22795
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1761-VADANA/02-00_Structure.jpg",
+      "message_id": 22796
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1761-VADANA/02-00_Structure.jpg"
+  "in_flight": null
 }
