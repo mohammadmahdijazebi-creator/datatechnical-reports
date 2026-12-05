@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1364-SEKE971201/01-SEKE971201_Dashboard.jpg",
       "message_id": 21349
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1364-SEKE971201/02-00_Structure.jpg",
+      "message_id": 21350
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1364-SEKE971201/02-00_Structure.jpg"
+  "in_flight": null
 }
