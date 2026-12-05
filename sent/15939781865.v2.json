@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1602-SHJAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 22034
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1602-SHJAM/06-26_SHJAM_Cash_Long_Term.jpg",
+      "message_id": 22035
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1602-SHJAM/06-26_SHJAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
