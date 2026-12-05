@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/992-PARTOSA/02-00_Structure.jpg",
       "message_id": 18566
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/992-PARTOSA/03-01_Price_Confluence.jpg",
+      "message_id": 18567
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/992-PARTOSA/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
