@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1821-VAPSA/02-00_Structure.jpg",
       "message_id": 23161
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1821-VAPSA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 23162
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1821-VAPSA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
