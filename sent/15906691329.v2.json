@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/974-OXYGEN/02-00_Structure.jpg",
       "message_id": 18398
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/974-OXYGEN/03-01_Price_Confluence.jpg",
+      "message_id": 18399
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/974-OXYGEN/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
