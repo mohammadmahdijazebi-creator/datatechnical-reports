@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1102-SABZEVA/17-SABZEVA_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19329
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1103-SADAF/01-SADAF_Dashboard.jpg",
+      "message_id": 19330
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1103-SADAF/01-SADAF_Dashboard.jpg"
+  "in_flight": null
 }
