@@ -1,5 +1,5 @@
 {
-  "next": 1014,
+  "next": 1017,
   "failed": [
     [
       "ABI_D.txt",
@@ -828,6 +828,10 @@
     [
       "PEST0108P04_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpzuyxwiv_/tmp9aklh3rd/build/PEST0108P04_20221116_error_20261205_020849_309651.log\nin main\n    out=root/'Outputs'/tag;out.mkdir(exist_ok=True,parents=True);paths,note=generate_bundle({'1day':rows},{'1day'},name,w);src=paths[0].parent;assert len(list(src.iterdir()))==18,note;shutil.copytree(src,out,dirs_exist_ok=True);subprocess.run([sys.executable,str(base/'build_report.py'),str(w/'input.txt'),'--symbol',s,'--out',str(w/'fib')],check=True);shutil.copy(base/'output'/f'{s}_Structure.png',out/'00_Structure.png');\n                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: دو خروجی اصلی ساخته شد؛ مجموعهٔ کامل SAT حداقل ۷۸ کندل روزانه لازم دارد."
+    ],
+    [
+      "PEST0108P10_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmph0enucq_/tmphoqd8ujq/build/PEST0108P10_20221115_error_20261205_021200_889052.log\nin main\n    out=root/'Outputs'/tag;out.mkdir(exist_ok=True,parents=True);paths,note=generate_bundle({'1day':rows},{'1day'},name,w);src=paths[0].parent;assert len(list(src.iterdir()))==18,note;shutil.copytree(src,out,dirs_exist_ok=True);subprocess.run([sys.executable,str(base/'build_report.py'),str(w/'input.txt'),'--symbol',s,'--out',str(w/'fib')],check=True);shutil.copy(base/'output'/f'{s}_Structure.png',out/'00_Structure.png');\n                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: دو خروجی اصلی ساخته شد؛ مجموعهٔ کامل SAT حداقل ۷۸ کندل روزانه لازم دارد."
     ]
   ],
   "total": 2073,
