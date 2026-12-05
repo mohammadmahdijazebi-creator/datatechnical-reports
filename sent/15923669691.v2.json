@@ -2,6 +2,11 @@
   "artifact": "15923669691",
   "fingerprint": "be6ae01b0dfe0ad3444813668c959abd9f13f78f55744412d7f49a8a20555185",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1276-SandoghSepehrSaderat/01-SandoghSepehrSaderat_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1276-SandoghSepehrSaderat/01-SandoghSepehrSaderat_Dashboard.jpg",
+      "message_id": 20653
+    }
+  ],
+  "in_flight": null
 }
