@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1421-SHAMS/02-00_Structure.jpg",
       "message_id": 21770
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1421-SHAMS/03-01_Price_Confluence.jpg",
+      "message_id": 21771
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1421-SHAMS/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
