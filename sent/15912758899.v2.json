@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1082-RETAKO/01-RETAKO_Dashboard.jpg",
       "message_id": 19165
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1082-RETAKO/02-00_Structure.jpg",
+      "message_id": 19166
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1082-RETAKO/02-00_Structure.jpg"
+  "in_flight": null
 }
