@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1761-VADANA/02-00_Structure.jpg",
       "message_id": 22796
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1761-VADANA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 22797
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1761-VADANA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
