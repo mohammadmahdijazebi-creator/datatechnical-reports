@@ -2,6 +2,11 @@
   "artifact": "15947857859",
   "fingerprint": "4f0f3cfb71e1ee14b00b44768fa90e890f7cac9d79c096c9d8193ab729650395",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1753-VABANK/01-VABANK_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1753-VABANK/01-VABANK_Dashboard.jpg",
+      "message_id": 22746
+    }
+  ],
+  "in_flight": null
 }
