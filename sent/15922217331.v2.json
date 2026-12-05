@@ -142,7 +142,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/15-SandoghPadashPoshtibanPars_SAT_07_Equilibrium.jpg",
       "message_id": 20423
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/17-SandoghPadashPoshtibanPars_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 20424
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1245-SandoghPadashPoshtibanPars/17-SandoghPadashPoshtibanPars_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
