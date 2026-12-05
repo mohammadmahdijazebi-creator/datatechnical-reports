@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1248-SandoghPargar/05-03_Regression_Fibonacci.jpg",
       "message_id": 20441
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1248-SandoghPargar/06-26_SandoghPargar_Cash_Long_Term.jpg",
+      "message_id": 20442
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1248-SandoghPargar/06-26_SandoghPargar_Cash_Long_Term.jpg"
+  "in_flight": null
 }
