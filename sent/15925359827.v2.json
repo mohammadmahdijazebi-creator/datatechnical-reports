@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1316-SaudiRiyal/17-SaudiRiyal_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 20976
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1317-SAVEH/01-SAVEH_Dashboard.jpg",
+      "message_id": 20977
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1317-SAVEH/01-SAVEH_Dashboard.jpg"
+  "in_flight": null
 }
