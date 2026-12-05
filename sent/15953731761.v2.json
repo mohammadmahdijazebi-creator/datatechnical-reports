@@ -2,6 +2,11 @@
   "artifact": "15953731761",
   "fingerprint": "6be9eb7dcc96810185261c77fbb75ac3ee0a026e184574a8d82934be8bac8287",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1859-VASENO/01-VASENO_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1859-VASENO/01-VASENO_Dashboard.jpg",
+      "message_id": 23300
+    }
+  ],
+  "in_flight": null
 }
