@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1895-VELOGHMAN/01-VELOGHMAN_Dashboard.jpg",
       "message_id": 23489
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1895-VELOGHMAN/02-00_Structure.jpg",
+      "message_id": 23490
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1895-VELOGHMAN/02-00_Structure.jpg"
+  "in_flight": null
 }
