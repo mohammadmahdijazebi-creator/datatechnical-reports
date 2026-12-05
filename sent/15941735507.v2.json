@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1629-SHTOOKA/02-00_Structure.jpg",
       "message_id": 22180
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1629-SHTOOKA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 22181
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1629-SHTOOKA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
