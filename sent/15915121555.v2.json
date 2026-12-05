@@ -2,6 +2,11 @@
   "artifact": "15915121555",
   "fingerprint": "9451ef45f6738efad8dff429744ae3b187d434862b63c5577867934f76da19fb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1109-SAINA/01-SAINA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1109-SAINA/01-SAINA_Dashboard.jpg",
+      "message_id": 19390
+    }
+  ],
+  "in_flight": null
 }
