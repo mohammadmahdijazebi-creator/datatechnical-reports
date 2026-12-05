@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1115-SAMANBANK/15-SAMANBANK_SAT_07_Equilibrium.jpg",
       "message_id": 19460
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1115-SAMANBANK/17-SAMANBANK_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19461
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1115-SAMANBANK/17-SAMANBANK_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
