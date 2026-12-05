@@ -2,6 +2,11 @@
   "artifact": "15942791786",
   "fingerprint": "1335e5a07af4a14099efbb512f2c36bde409222cc60910e8abde56d426039e88",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1654-SITA/01-SITA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1654-SITA/01-SITA_Dashboard.jpg",
+      "message_id": 22291
+    }
+  ],
+  "in_flight": null
 }
