@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1814-VAPAKHSH/05-03_Regression_Fibonacci.jpg",
       "message_id": 23112
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1814-VAPAKHSH/06-26_VAPAKHSH_Cash_Long_Term.jpg",
+      "message_id": 23113
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1814-VAPAKHSH/06-26_VAPAKHSH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
