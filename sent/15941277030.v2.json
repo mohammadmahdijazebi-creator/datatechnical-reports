@@ -2,6 +2,11 @@
   "artifact": "15941277030",
   "fingerprint": "108787efb5d8646dae4158821555ea9a20cab04ccd827d726ee98da798a61e5a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1621-SHPOLI/01-SHPOLI_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1621-SHPOLI/01-SHPOLI_Dashboard.jpg",
+      "message_id": 22137
+    }
+  ],
+  "in_flight": null
 }
