@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1192-SandoghIranPostbank/05-03_Regression_Fibonacci.jpg",
       "message_id": 20021
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1192-SandoghIranPostbank/06-26_SandoghIranPostbank_Cash_Long_Term.jpg",
+      "message_id": 20022
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1192-SandoghIranPostbank/06-26_SandoghIranPostbank_Cash_Long_Term.jpg"
+  "in_flight": null
 }
