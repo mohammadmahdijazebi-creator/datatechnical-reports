@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1883-VATOSA/01-VATOSA_Dashboard.jpg",
       "message_id": 23412
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1883-VATOSA/02-00_Structure.jpg",
+      "message_id": 23413
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1883-VATOSA/02-00_Structure.jpg"
+  "in_flight": null
 }
