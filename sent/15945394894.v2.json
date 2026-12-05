@@ -2,6 +2,11 @@
   "artifact": "15945394894",
   "fingerprint": "cb154a3d360f0179446d1fbf31d84522cf620abdf3516cc1b5666cad6456defd",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1717-TEPIX/01-TEPIX_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1717-TEPIX/01-TEPIX_Dashboard.jpg",
+      "message_id": 22599
+    }
+  ],
+  "in_flight": null
 }
