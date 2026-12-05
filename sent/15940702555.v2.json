@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1618-SHPARS/07-27_Log_Waves.jpg",
       "message_id": 22120
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1618-SHPARS/08-28_Image_Atlas.jpg",
+      "message_id": 22121
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1618-SHPARS/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
