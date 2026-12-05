@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1403-SEROOD/02-00_Structure.jpg",
       "message_id": 21602
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1403-SEROOD/03-01_Price_Confluence.jpg",
+      "message_id": 21603
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1403-SEROOD/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
