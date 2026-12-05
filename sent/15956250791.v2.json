@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1895-VELOGHMAN/02-00_Structure.jpg",
       "message_id": 23490
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1895-VELOGHMAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 23491
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1895-VELOGHMAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
