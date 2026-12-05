@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1832-VASANA/05-03_Regression_Fibonacci.jpg",
       "message_id": 23218
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1832-VASANA/06-26_VASANA_Cash_Long_Term.jpg",
+      "message_id": 23219
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1832-VASANA/06-26_VASANA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
