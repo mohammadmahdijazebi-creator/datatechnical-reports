@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1057-QatariRial/14-QatariRial_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 19006
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1057-QatariRial/15-QatariRial_SAT_07_Equilibrium.jpg",
+      "message_id": 19007
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1057-QatariRial/15-QatariRial_SAT_07_Equilibrium.jpg"
+  "in_flight": null
 }
