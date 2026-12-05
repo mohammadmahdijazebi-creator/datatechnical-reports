@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1096-RUIN/17-RUIN_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 19272
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1097-RussianRuble/01-RussianRuble_Dashboard.jpg",
+      "message_id": 19273
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1097-RussianRuble/01-RussianRuble_Dashboard.jpg"
+  "in_flight": null
 }
