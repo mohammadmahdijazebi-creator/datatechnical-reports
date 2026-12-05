@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1915-ZAF0008P11/14-ZAF0008P11_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 23593
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1917-ZAF0008P15/01-ZAF0008P15_Dashboard.jpg",
+      "message_id": 23594
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1917-ZAF0008P15/01-ZAF0008P15_Dashboard.jpg"
+  "in_flight": null
 }
