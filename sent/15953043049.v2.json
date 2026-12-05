@@ -2,6 +2,11 @@
   "artifact": "15953043049",
   "fingerprint": "dc05b114f1dc1b4c8ddb09e2ef2cf003953cb5aeb645f74f6a31e039f7de0d4c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1838-VasayelErtebati/01-VasayelErtebati_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1838-VasayelErtebati/01-VasayelErtebati_Dashboard.jpg",
+      "message_id": 23244
+    }
+  ],
+  "in_flight": null
 }
