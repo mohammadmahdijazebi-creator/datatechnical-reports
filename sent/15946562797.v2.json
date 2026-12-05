@@ -2,6 +2,11 @@
   "artifact": "15946562797",
   "fingerprint": "bf33ae1c5ea33d9d19654c3bf7cd89bf58ecf730e0782b476aa0833a73b88e1f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1732-TOSAN/01-TOSAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1732-TOSAN/01-TOSAN_Dashboard.jpg",
+      "message_id": 22662
+    }
+  ],
+  "in_flight": null
 }
