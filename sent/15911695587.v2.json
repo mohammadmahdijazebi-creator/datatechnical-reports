@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1047-PIROOZ/01-PIROOZ_Dashboard.jpg",
       "message_id": 18949
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1047-PIROOZ/02-00_Structure.jpg",
+      "message_id": 18950
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1047-PIROOZ/02-00_Structure.jpg"
+  "in_flight": null
 }
