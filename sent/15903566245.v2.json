@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/934-NEYSHEKAR/15-NEYSHEKAR_SAT_07_Equilibrium.jpg",
       "message_id": 18167
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/934-NEYSHEKAR/17-NEYSHEKAR_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18168
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/934-NEYSHEKAR/17-NEYSHEKAR_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
