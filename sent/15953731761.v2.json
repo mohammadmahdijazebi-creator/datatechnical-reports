@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1859-VASENO/01-VASENO_Dashboard.jpg",
       "message_id": 23300
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1859-VASENO/02-00_Structure.jpg",
+      "message_id": 23301
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1859-VASENO/02-00_Structure.jpg"
+  "in_flight": null
 }
