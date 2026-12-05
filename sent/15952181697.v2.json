@@ -2,6 +2,11 @@
   "artifact": "15952181697",
   "fingerprint": "8fe81276a608c250554d874c2cc7d05b8e3e8f631660e3b477f3c1b34ac55509",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1816-VAPASAR/01-VAPASAR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1816-VAPASAR/01-VAPASAR_Dashboard.jpg",
+      "message_id": 23124
+    }
+  ],
+  "in_flight": null
 }
