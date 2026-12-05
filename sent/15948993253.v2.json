@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1779-VAKEGHADIR/05-03_Regression_Fibonacci.jpg",
       "message_id": 22909
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1779-VAKEGHADIR/06-26_VAKEGHADIR_Cash_Long_Term.jpg",
+      "message_id": 22910
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1779-VAKEGHADIR/06-26_VAKEGHADIR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
