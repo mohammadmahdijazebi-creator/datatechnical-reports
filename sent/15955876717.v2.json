@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1893-VEHAMON/01-VEHAMON_Dashboard.jpg",
       "message_id": 23475
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1893-VEHAMON/02-00_Structure.jpg",
+      "message_id": 23476
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1893-VEHAMON/02-00_Structure.jpg"
+  "in_flight": null
 }
