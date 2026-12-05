@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1797-VALGHADR/01-VALGHADR_Dashboard.jpg",
       "message_id": 23012
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1797-VALGHADR/02-00_Structure.jpg",
+      "message_id": 23013
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1797-VALGHADR/02-00_Structure.jpg"
+  "in_flight": null
 }
