@@ -2,6 +2,11 @@
   "artifact": "15940385987",
   "fingerprint": "41d35548c4ec4896922135ee43fbccf1f9424a37428b22dbd375ade11fc8d9af",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1606-SHKHARK/01-SHKHARK_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1606-SHKHARK/01-SHKHARK_Dashboard.jpg",
+      "message_id": 22046
+    }
+  ],
+  "in_flight": null
 }
