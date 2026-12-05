@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1089-ROSETORANJ/15-ROSETORANJ_SAT_07_Equilibrium.jpg",
       "message_id": 19235
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1089-ROSETORANJ/17-ROSETORANJ_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19236
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1089-ROSETORANJ/17-ROSETORANJ_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
