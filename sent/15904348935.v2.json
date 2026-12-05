@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/963-OJ/02-00_Structure.jpg",
       "message_id": 18302
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/963-OJ/03-01_Price_Confluence.jpg",
+      "message_id": 18303
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/963-OJ/03-01_Price_Confluence.jpg"
+  "in_flight": null
 }
