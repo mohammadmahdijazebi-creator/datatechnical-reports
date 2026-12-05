@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1836-VASARMAD/01-VASARMAD_Dashboard.jpg",
       "message_id": 23237
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1836-VASARMAD/02-00_Structure.jpg",
+      "message_id": 23238
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1836-VASARMAD/02-00_Structure.jpg"
+  "in_flight": null
 }
