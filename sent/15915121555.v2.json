@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1109-SAINA/15-SAINA_SAT_07_Equilibrium.jpg",
       "message_id": 19400
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1109-SAINA/17-SAINA_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 19401
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1109-SAINA/17-SAINA_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
