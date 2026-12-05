@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1235-SandoghNovinPaydar/04-02_Combined_Time_Confluence.jpg",
       "message_id": 20332
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1235-SandoghNovinPaydar/05-03_Regression_Fibonacci.jpg",
+      "message_id": 20333
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1235-SandoghNovinPaydar/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
