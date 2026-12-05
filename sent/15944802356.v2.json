@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1697-TEATMOS/01-TEATMOS_Dashboard.jpg",
       "message_id": 22501
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1697-TEATMOS/02-00_Structure.jpg",
+      "message_id": 22502
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1697-TEATMOS/02-00_Structure.jpg"
+  "in_flight": null
 }
