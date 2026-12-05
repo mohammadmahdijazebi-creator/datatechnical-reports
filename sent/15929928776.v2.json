@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1387-SEOMID/17-SEOMID_SAT_10_Divergence_Heatmap.jpg",
       "message_id": 21504
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1388-SEOMRA/01-SEOMRA_Dashboard.jpg",
+      "message_id": 21505
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1388-SEOMRA/01-SEOMRA_Dashboard.jpg"
+  "in_flight": null
 }
