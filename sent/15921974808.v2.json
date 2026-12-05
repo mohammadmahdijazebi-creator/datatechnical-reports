@@ -2,6 +2,11 @@
   "artifact": "15921974808",
   "fingerprint": "f66e02e83865ffed78723282be5af8b01dfb3643b31650ebcb85b90e1d531fee",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1249-SandoghParsianZarin/01-SandoghParsianZarin_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1249-SandoghParsianZarin/01-SandoghParsianZarin_Dashboard.jpg",
+      "message_id": 20449
+    }
+  ],
+  "in_flight": null
 }
