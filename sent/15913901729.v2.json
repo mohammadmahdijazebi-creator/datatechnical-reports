@@ -2,6 +2,11 @@
   "artifact": "15913901729",
   "fingerprint": "ebefcfa6ee4a477c2ec764ee4fdacc1bf07a20149043cbe287ff0bb5eead4c7c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1091-ROSHDIKIAN/01-ROSHDIKIAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1091-ROSHDIKIAN/01-ROSHDIKIAN_Dashboard.jpg",
+      "message_id": 19237
+    }
+  ],
+  "in_flight": null
 }
