@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1416-SHABRIZ/01-SHABRIZ_Dashboard.jpg",
       "message_id": 21721
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1416-SHABRIZ/02-00_Structure.jpg",
+      "message_id": 21722
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1416-SHABRIZ/02-00_Structure.jpg"
+  "in_flight": null
 }
