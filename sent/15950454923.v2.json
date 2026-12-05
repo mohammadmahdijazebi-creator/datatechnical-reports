@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1807-VANAFT/05-03_Regression_Fibonacci.jpg",
       "message_id": 23070
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1807-VANAFT/06-26_VANAFT_Cash_Long_Term.jpg",
+      "message_id": 23071
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1807-VANAFT/06-26_VANAFT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
