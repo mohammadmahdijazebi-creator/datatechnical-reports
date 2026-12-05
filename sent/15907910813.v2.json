@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/990-PARS/01-PARS_Dashboard.jpg",
       "message_id": 18553
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/990-PARS/02-00_Structure.jpg",
+      "message_id": 18554
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/990-PARS/02-00_Structure.jpg"
+  "in_flight": null
 }
