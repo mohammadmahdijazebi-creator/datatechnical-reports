@@ -2,6 +2,11 @@
   "artifact": "15952730913",
   "fingerprint": "bf135b571549209a09e9af79a0af775dc23269fc56a65d921acd9e2ef3f8062f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/1825-VARENA/01-VARENA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/1825-VARENA/01-VARENA_Dashboard.jpg",
+      "message_id": 23174
+    }
+  ],
+  "in_flight": null
 }
