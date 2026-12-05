@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1030-PETOSEE/05-03_Regression_Fibonacci.jpg",
       "message_id": 18809
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1030-PETOSEE/06-26_PETOSEE_Cash_Long_Term.jpg",
+      "message_id": 18810
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1030-PETOSEE/06-26_PETOSEE_Cash_Long_Term.jpg"
+  "in_flight": null
 }
