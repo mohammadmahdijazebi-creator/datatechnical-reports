@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1647-SIMORGH/01-SIMORGH_Dashboard.jpg",
       "message_id": 22263
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1647-SIMORGH/02-00_Structure.jpg",
+      "message_id": 22264
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1647-SIMORGH/02-00_Structure.jpg"
+  "in_flight": null
 }
