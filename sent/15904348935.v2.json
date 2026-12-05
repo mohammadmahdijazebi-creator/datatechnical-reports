@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/962-OFOGH/08-28_Image_Atlas.jpg",
       "message_id": 18296
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/962-OFOGH/13-OFOGH_SAT_05_Neely_Channel.jpg",
+      "message_id": 18297
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/962-OFOGH/13-OFOGH_SAT_05_Neely_Channel.jpg"
+  "in_flight": null
 }
