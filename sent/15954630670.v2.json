@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1862-VASEPEHR/05-03_Regression_Fibonacci.jpg",
       "message_id": 23323
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1862-VASEPEHR/06-26_VASEPEHR_Cash_Long_Term.jpg",
+      "message_id": 23324
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1862-VASEPEHR/06-26_VASEPEHR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
