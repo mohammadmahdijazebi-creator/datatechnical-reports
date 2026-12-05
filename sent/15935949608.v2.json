@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1451-SHFARA/05-03_Regression_Fibonacci.jpg",
       "message_id": 21964
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1451-SHFARA/06-26_SHFARA_Cash_Long_Term.jpg",
+      "message_id": 21965
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1451-SHFARA/06-26_SHFARA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
