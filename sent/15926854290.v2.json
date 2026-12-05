@@ -118,7 +118,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1341-SEGAZ04GH/05-03_Regression_Fibonacci.jpg",
       "message_id": 21173
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1341-SEGAZ04GH/06-26_SEGAZ04GH_Cash_Long_Term.jpg",
+      "message_id": 21174
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1341-SEGAZ04GH/06-26_SEGAZ04GH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
