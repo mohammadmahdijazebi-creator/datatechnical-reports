@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1347-SEHAM/15-SEHAM_SAT_07_Equilibrium.jpg",
       "message_id": 21215
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1347-SEHAM/17-SEHAM_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 21216
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1347-SEHAM/17-SEHAM_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
