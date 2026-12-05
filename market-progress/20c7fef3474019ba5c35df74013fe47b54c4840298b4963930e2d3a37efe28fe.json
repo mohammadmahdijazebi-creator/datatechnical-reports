@@ -1,5 +1,5 @@
 {
-  "next": 1695,
+  "next": 1698,
   "failed": [
     [
       "ABI_D.txt",
@@ -1600,8 +1600,13 @@
     [
       "tavannormal_D.txt",
       "کندل روزانهٔ تکراری: 2022-11-16"
+    ],
+    [
+      "technogold_D.txt",
+      "کندل روزانهٔ تکراری: 2026-04-14"
     ]
   ],
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "15944802356"
 }
