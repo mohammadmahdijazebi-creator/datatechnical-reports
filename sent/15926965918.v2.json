@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1323-sd/01-sd_Dashboard.jpg",
       "message_id": 21025
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1323-sd/02-00_Structure.jpg",
+      "message_id": 21026
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1323-sd/02-00_Structure.jpg"
+  "in_flight": null
 }
