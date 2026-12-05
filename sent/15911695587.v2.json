@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/1046-PIPAD/15-PIPAD_SAT_07_Equilibrium.jpg",
       "message_id": 18947
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/1046-PIPAD/17-PIPAD_SAT_10_Divergence_Heatmap.jpg",
+      "message_id": 18948
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/1046-PIPAD/17-PIPAD_SAT_10_Divergence_Heatmap.jpg"
+  "in_flight": null
 }
