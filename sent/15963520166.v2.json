@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2046-ZEMAGSA/07-27_Log_Waves.jpg",
       "message_id": 24214
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2046-ZEMAGSA/08-28_Image_Atlas.jpg",
+      "message_id": 24215
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2046-ZEMAGSA/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
