@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2036-ZEBINA/01-ZEBINA_Dashboard.jpg",
       "message_id": 24147
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2036-ZEBINA/02-00_Structure.jpg",
+      "message_id": 24148
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2036-ZEBINA/02-00_Structure.jpg"
+  "in_flight": null
 }
