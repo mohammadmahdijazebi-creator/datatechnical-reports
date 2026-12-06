@@ -2,6 +2,11 @@
   "artifact": "15961818468",
   "fingerprint": "b4c5f18f53037b8ea86c64a6be940d8a33fe617a4d603c2d2bcdd18ce61549d8",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/2029-ZANJAN/01-ZANJAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/2029-ZANJAN/01-ZANJAN_Dashboard.jpg",
+      "message_id": 24098
+    }
+  ],
+  "in_flight": null
 }
