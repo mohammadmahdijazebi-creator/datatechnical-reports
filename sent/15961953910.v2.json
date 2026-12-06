@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2033-ZARIRAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 24128
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2033-ZARIRAN/06-26_ZARIRAN_Cash_Long_Term.jpg",
+      "message_id": 24129
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2033-ZARIRAN/06-26_ZARIRAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
