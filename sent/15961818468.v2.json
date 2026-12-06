@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2030-ZARFAM/01-ZARFAM_Dashboard.jpg",
       "message_id": 24105
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2030-ZARFAM/02-00_Structure.jpg",
+      "message_id": 24106
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2030-ZARFAM/02-00_Structure.jpg"
+  "in_flight": null
 }
