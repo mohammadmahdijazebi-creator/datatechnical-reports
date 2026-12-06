@@ -2,6 +2,11 @@
   "artifact": "15962404393",
   "fingerprint": "6ed19e80eb91f7121a3d6ad5a11845f20f21603ddd912dc34b354b545585ca84",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/2038-ZEFAJR/01-ZEFAJR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/2038-ZEFAJR/01-ZEFAJR_Dashboard.jpg",
+      "message_id": 24161
+    }
+  ],
+  "in_flight": null
 }
