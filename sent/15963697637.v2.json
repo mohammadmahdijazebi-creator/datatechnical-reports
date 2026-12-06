@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2058-ZIR0103P01/02-00_Structure.jpg",
       "message_id": 24281
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2058-ZIR0103P01/05-03_Regression_Fibonacci.jpg",
+      "message_id": 24282
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2058-ZIR0103P01/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
