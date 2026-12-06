@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2030-ZARFAM/08-28_Image_Atlas.jpg",
       "message_id": 24110
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2030-ZARFAM/14-ZARFAM_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 24111
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2030-ZARFAM/14-ZARFAM_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
