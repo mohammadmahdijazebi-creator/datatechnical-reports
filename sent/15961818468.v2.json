@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2031-ZARGAR/08-28_Image_Atlas.jpg",
       "message_id": 24117
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2031-ZARGAR/14-ZARGAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 24118
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2031-ZARGAR/14-ZARGAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
