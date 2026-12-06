@@ -1,5 +1,5 @@
 {
-  "next": 1986,
+  "next": 1989,
   "failed": [
     [
       "ABI_D.txt",
@@ -1836,6 +1836,14 @@
     [
       "ZAF961102_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpel46oymq/tmpie71uvag/build/ZAF961102_20171230_error_20261206_000804_851280.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpel46oymq/tmpie71uvag/build/tmp0dfb8hr0/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "ZAF970203_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmppgklc7er/tmprwejfyol/build/ZAF970203_20180520_error_20261206_001025_073375.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmppgklc7er/tmprwejfyol/build/tmpnsoc9l0s/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "ZAF970204_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmppgklc7er/tmp67rxusyl/build/ZAF970204_20180520_error_20261206_001025_692284.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmppgklc7er/tmp67rxusyl/build/tmp7got_a9b/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
   "total": 2073,
