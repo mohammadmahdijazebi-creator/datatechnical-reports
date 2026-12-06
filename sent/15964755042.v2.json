@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2069-ZOB/05-03_Regression_Fibonacci.jpg",
       "message_id": 24317
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2069-ZOB/06-26_ZOB_Cash_Long_Term.jpg",
+      "message_id": 24318
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2069-ZOB/06-26_ZOB_Cash_Long_Term.jpg"
+  "in_flight": null
 }
