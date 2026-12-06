@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2040-ZEFKA/01-ZEFKA_Dashboard.jpg",
       "message_id": 24175
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2040-ZEFKA/02-00_Structure.jpg",
+      "message_id": 24176
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2040-ZEFKA/02-00_Structure.jpg"
+  "in_flight": null
 }
