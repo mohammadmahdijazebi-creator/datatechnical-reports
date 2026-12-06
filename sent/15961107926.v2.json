@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2010-ZAF9808P08/07-27_Log_Waves.jpg",
       "message_id": 24004
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2010-ZAF9808P08/08-28_Image_Atlas.jpg",
+      "message_id": 24005
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2010-ZAF9808P08/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
