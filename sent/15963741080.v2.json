@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2051-ZESHARIF/14-ZESHARIF_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 24251
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2052-ZESHEGRA/01-ZESHEGRA_Dashboard.jpg",
+      "message_id": 24252
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2052-ZESHEGRA/01-ZESHEGRA_Dashboard.jpg"
+  "in_flight": null
 }
