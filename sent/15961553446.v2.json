@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2028-ZANGAN/02-00_Structure.jpg",
       "message_id": 24092
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2028-ZANGAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 24093
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2028-ZANGAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
