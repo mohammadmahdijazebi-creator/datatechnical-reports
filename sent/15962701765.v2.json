@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2036-ZEBINA/06-26_ZEBINA_Cash_Long_Term.jpg",
       "message_id": 24150
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2036-ZEBINA/07-27_Log_Waves.jpg",
+      "message_id": 24151
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2036-ZEBINA/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
