@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2030-ZARFAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 24107
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2030-ZARFAM/06-26_ZARFAM_Cash_Long_Term.jpg",
+      "message_id": 24108
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2030-ZARFAM/06-26_ZARFAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
