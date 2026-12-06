@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2045-ZEKOSAR/14-ZEKOSAR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 24209
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2046-ZEMAGSA/01-ZEMAGSA_Dashboard.jpg",
+      "message_id": 24210
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2046-ZEMAGSA/01-ZEMAGSA_Dashboard.jpg"
+  "in_flight": null
 }
