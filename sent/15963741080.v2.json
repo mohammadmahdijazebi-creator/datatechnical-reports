@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2051-ZESHARIF/05-03_Regression_Fibonacci.jpg",
       "message_id": 24247
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2051-ZESHARIF/06-26_ZESHARIF_Cash_Long_Term.jpg",
+      "message_id": 24248
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2051-ZESHARIF/06-26_ZESHARIF_Cash_Long_Term.jpg"
+  "in_flight": null
 }
