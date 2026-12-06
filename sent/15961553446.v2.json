@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2027-ZAGROS/01-ZAGROS_Dashboard.jpg",
       "message_id": 24084
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2027-ZAGROS/02-00_Structure.jpg",
+      "message_id": 24085
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2027-ZAGROS/02-00_Structure.jpg"
+  "in_flight": null
 }
