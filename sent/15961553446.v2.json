@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2026-ZAF9908P17/08-28_Image_Atlas.jpg",
       "message_id": 24082
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2026-ZAF9908P17/14-ZAF9908P17_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 24083
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2026-ZAF9908P17/14-ZAF9908P17_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
