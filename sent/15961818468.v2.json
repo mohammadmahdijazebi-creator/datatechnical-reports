@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2031-ZARGAR/01-ZARGAR_Dashboard.jpg",
       "message_id": 24112
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2031-ZARGAR/02-00_Structure.jpg",
+      "message_id": 24113
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2031-ZARGAR/02-00_Structure.jpg"
+  "in_flight": null
 }
