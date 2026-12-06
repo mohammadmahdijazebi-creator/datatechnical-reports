@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2050-ZEPARS/05-03_Regression_Fibonacci.jpg",
       "message_id": 24240
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2050-ZEPARS/06-26_ZEPARS_Cash_Long_Term.jpg",
+      "message_id": 24241
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2050-ZEPARS/06-26_ZEPARS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
