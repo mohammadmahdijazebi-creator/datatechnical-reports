@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2040-ZEFKA/05-03_Regression_Fibonacci.jpg",
       "message_id": 24177
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2040-ZEFKA/06-26_ZEFKA_Cash_Long_Term.jpg",
+      "message_id": 24178
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2040-ZEFKA/06-26_ZEFKA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
