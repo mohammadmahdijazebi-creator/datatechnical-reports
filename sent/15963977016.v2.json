@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2065-ZIR9903P01/14-ZIR9903P01_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 24300
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2066-ZIR9903P02/01-ZIR9903P02_Dashboard.jpg",
+      "message_id": 24301
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2066-ZIR9903P02/01-ZIR9903P02_Dashboard.jpg"
+  "in_flight": null
 }
