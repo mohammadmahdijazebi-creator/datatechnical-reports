@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2047-ZEMAHAN/07-27_Log_Waves.jpg",
       "message_id": 24221
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2047-ZEMAHAN/08-28_Image_Atlas.jpg",
+      "message_id": 24222
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2047-ZEMAHAN/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
