@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2009-ZAF9808P06/01-ZAF9808P06_Dashboard.jpg",
       "message_id": 23993
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2009-ZAF9808P06/02-00_Structure.jpg",
+      "message_id": 23994
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2009-ZAF9808P06/02-00_Structure.jpg"
+  "in_flight": null
 }
