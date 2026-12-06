@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2054-ZIR0003P01/07-27_Log_Waves.jpg",
       "message_id": 24263
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2054-ZIR0003P01/08-28_Image_Atlas.jpg",
+      "message_id": 24264
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2054-ZIR0003P01/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
