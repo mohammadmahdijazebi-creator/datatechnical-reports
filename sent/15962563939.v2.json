@@ -2,6 +2,11 @@
   "artifact": "15962563939",
   "fingerprint": "407e05ecae40f0b56e491a539e9db7fbefcb32cbcaf2d8544fe7c7a3ff731fc7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-11-29/2041-ZEGHIAM/01-ZEGHIAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-11-29/2041-ZEGHIAM/01-ZEGHIAM_Dashboard.jpg",
+      "message_id": 24182
+    }
+  ],
+  "in_flight": null
 }
