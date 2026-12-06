@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2055-ZIR0003P02/01-ZIR0003P02_Dashboard.jpg",
       "message_id": 24266
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2055-ZIR0003P02/02-00_Structure.jpg",
+      "message_id": 24267
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2055-ZIR0003P02/02-00_Structure.jpg"
+  "in_flight": null
 }
