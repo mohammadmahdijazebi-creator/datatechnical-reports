@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2066-ZIR9903P02/07-27_Log_Waves.jpg",
       "message_id": 24305
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2066-ZIR9903P02/08-28_Image_Atlas.jpg",
+      "message_id": 24306
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2066-ZIR9903P02/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
