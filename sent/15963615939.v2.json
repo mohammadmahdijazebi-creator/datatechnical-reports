@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2048-ZEMALARD/01-ZEMALARD_Dashboard.jpg",
       "message_id": 24224
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2048-ZEMALARD/02-00_Structure.jpg",
+      "message_id": 24225
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2048-ZEMALARD/02-00_Structure.jpg"
+  "in_flight": null
 }
