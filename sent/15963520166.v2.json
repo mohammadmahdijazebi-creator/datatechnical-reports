@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2045-ZEKOSAR/08-28_Image_Atlas.jpg",
       "message_id": 24208
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2045-ZEKOSAR/14-ZEKOSAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 24209
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2045-ZEKOSAR/14-ZEKOSAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
