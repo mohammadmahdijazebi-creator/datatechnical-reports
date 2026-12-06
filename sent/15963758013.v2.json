@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2060-ZIR0103P04/08-28_Image_Atlas.jpg",
       "message_id": 24292
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2060-ZIR0103P04/14-ZIR0103P04_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 24293
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2060-ZIR0103P04/14-ZIR0103P04_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
