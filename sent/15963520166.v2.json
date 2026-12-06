@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-11-29/2046-ZEMAGSA/01-ZEMAGSA_Dashboard.jpg",
       "message_id": 24210
+    },
+    {
+      "file": "Ready-to-Send/2026-11-29/2046-ZEMAGSA/02-00_Structure.jpg",
+      "message_id": 24211
     }
   ],
-  "in_flight": "Ready-to-Send/2026-11-29/2046-ZEMAGSA/02-00_Structure.jpg"
+  "in_flight": null
 }
