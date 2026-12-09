@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/070-ASAS/02-00_Structure.jpg",
       "message_id": 25713
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/070-ASAS/05-03_Regression_Fibonacci.jpg",
+      "message_id": 25714
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/070-ASAS/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
