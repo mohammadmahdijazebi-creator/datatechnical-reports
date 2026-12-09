@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/141-BEKAHNOJ/05-03_Regression_Fibonacci.jpg",
       "message_id": 26050
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/141-BEKAHNOJ/06-26_BEKAHNOJ_Cash_Long_Term.jpg",
+      "message_id": 26051
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/141-BEKAHNOJ/06-26_BEKAHNOJ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
