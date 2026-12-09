@@ -2,6 +2,11 @@
   "artifact": "16332456569",
   "fingerprint": "b403fb7540b09d96515149ca4208fe7808f9049469070361227e4974446c2a3f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/325-DERAZI/01-DERAZI_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/325-DERAZI/01-DERAZI_Dashboard.jpg",
+      "message_id": 27056
+    }
+  ],
+  "in_flight": null
 }
