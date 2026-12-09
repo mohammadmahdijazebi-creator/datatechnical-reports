@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/042-ANAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 25581
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/042-ANAR/06-26_ANAR_Cash_Long_Term.jpg",
+      "message_id": 25582
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/042-ANAR/06-26_ANAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
