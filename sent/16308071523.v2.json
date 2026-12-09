@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/187-CEFANO/05-03_Regression_Fibonacci.jpg",
       "message_id": 26295
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/187-CEFANO/06-26_CEFANO_Cash_Long_Term.jpg",
+      "message_id": 26296
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/187-CEFANO/06-26_CEFANO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
