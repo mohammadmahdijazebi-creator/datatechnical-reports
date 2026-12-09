@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/028-AKONTOR/08-28_Image_Atlas.jpg",
       "message_id": 25507
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/028-AKONTOR/14-AKONTOR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25508
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/028-AKONTOR/14-AKONTOR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
