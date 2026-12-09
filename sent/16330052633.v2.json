@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/314-DEKAPSOL/08-28_Image_Atlas.jpg",
       "message_id": 26991
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/314-DEKAPSOL/14-DEKAPSOL_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 26992
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/314-DEKAPSOL/14-DEKAPSOL_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
