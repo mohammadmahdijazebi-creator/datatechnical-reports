@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/441-FEOFOGH/01-FEOFOGH_Dashboard.jpg",
       "message_id": 27603
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/441-FEOFOGH/02-00_Structure.jpg",
+      "message_id": 27604
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/441-FEOFOGH/02-00_Structure.jpg"
+  "in_flight": null
 }
