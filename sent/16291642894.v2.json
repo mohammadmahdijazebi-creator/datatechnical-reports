@@ -2,6 +2,11 @@
   "artifact": "16291642894",
   "fingerprint": "43410e7f1fab95874992b7c8cedb488af56a1ec8bf18d7c53be7a1c518116df7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/064-ARZESHMASKAN/01-ARZESHMASKAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/064-ARZESHMASKAN/01-ARZESHMASKAN_Dashboard.jpg",
+      "message_id": 25691
+    }
+  ],
+  "in_flight": null
 }
