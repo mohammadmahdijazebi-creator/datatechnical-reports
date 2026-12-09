@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/373-ESTARZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 27248
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/373-ESTARZ/06-26_ESTARZ_Cash_Long_Term.jpg",
+      "message_id": 27249
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/373-ESTARZ/06-26_ESTARZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
