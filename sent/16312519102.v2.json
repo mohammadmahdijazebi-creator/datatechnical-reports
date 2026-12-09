@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/230-CHLOR/06-26_CHLOR_Cash_Long_Term.jpg",
       "message_id": 26576
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/230-CHLOR/07-27_Log_Waves.jpg",
+      "message_id": 26577
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/230-CHLOR/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
