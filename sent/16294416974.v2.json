@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/091-AVAPARS/05-03_Regression_Fibonacci.jpg",
       "message_id": 25798
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/091-AVAPARS/06-26_AVAPARS_Cash_Long_Term.jpg",
+      "message_id": 25799
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/091-AVAPARS/06-26_AVAPARS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
