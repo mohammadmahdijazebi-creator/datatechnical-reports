@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/065-ARZESH/01-ARZESH_Dashboard.jpg",
       "message_id": 25698
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/065-ARZESH/02-00_Structure.jpg",
+      "message_id": 25699
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/065-ARZESH/02-00_Structure.jpg"
+  "in_flight": null
 }
