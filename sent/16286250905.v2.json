@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/035-ALMAS/05-03_Regression_Fibonacci.jpg",
       "message_id": 25539
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/035-ALMAS/06-26_ALMAS_Cash_Long_Term.jpg",
+      "message_id": 25540
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/035-ALMAS/06-26_ALMAS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
