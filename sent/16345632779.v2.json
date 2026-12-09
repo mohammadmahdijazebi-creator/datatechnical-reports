@@ -2,6 +2,11 @@
   "artifact": "16345632779",
   "fingerprint": "60c109facfd04e7b570fdfdfc4641bab99b0063c3c1183fefeb7c47549cde3df",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/448-FEROD/01-FEROD_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/448-FEROD/01-FEROD_Dashboard.jpg",
+      "message_id": 27638
+    }
+  ],
+  "in_flight": null
 }
