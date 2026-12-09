@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/321-DEPARS/05-03_Regression_Fibonacci.jpg",
       "message_id": 27030
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/321-DEPARS/06-26_DEPARS_Cash_Long_Term.jpg",
+      "message_id": 27031
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/321-DEPARS/06-26_DEPARS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
