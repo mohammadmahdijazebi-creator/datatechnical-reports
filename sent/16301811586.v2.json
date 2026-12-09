@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/147-BEMOTO/08-28_Image_Atlas.jpg",
       "message_id": 26088
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/147-BEMOTO/14-BEMOTO_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 26089
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/147-BEMOTO/14-BEMOTO_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
