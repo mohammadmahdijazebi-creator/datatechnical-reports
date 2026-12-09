@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/381-EtelaatVaErtebatat/01-EtelaatVaErtebatat_Dashboard.jpg",
       "message_id": 27281
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/381-EtelaatVaErtebatat/02-00_Structure.jpg",
+      "message_id": 27282
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/381-EtelaatVaErtebatat/02-00_Structure.jpg"
+  "in_flight": null
 }
