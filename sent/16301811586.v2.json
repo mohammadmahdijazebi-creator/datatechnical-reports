@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/146-BEMILA/05-03_Regression_Fibonacci.jpg",
       "message_id": 26078
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/146-BEMILA/06-26_BEMILA_Cash_Long_Term.jpg",
+      "message_id": 26079
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/146-BEMILA/06-26_BEMILA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
