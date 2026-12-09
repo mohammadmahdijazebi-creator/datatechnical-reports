@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/147-BEMOTO/02-00_Structure.jpg",
       "message_id": 26084
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/147-BEMOTO/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26085
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/147-BEMOTO/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
