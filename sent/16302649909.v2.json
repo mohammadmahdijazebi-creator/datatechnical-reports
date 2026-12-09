@@ -2,6 +2,11 @@
   "artifact": "16302649909",
   "fingerprint": "535e237d937e53d5f811956cfc64f76789064fcfa4b3ff31828100033cda2f4e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/173-BIOTIC/01-BIOTIC_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/173-BIOTIC/01-BIOTIC_Dashboard.jpg",
+      "message_id": 26209
+    }
+  ],
+  "in_flight": null
 }
