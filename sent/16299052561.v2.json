@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/135-BEHIR/01-BEHIR_Dashboard.jpg",
       "message_id": 26006
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/135-BEHIR/02-00_Structure.jpg",
+      "message_id": 26007
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/135-BEHIR/02-00_Structure.jpg"
+  "in_flight": null
 }
