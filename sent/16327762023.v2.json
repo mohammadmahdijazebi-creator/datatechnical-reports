@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/306-DEDAM/01-DEDAM_Dashboard.jpg",
       "message_id": 26930
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/306-DEDAM/02-00_Structure.jpg",
+      "message_id": 26931
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/306-DEDAM/02-00_Structure.jpg"
+  "in_flight": null
 }
