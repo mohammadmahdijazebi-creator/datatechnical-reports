@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/301-DEABID/01-DEABID_Dashboard.jpg",
       "message_id": 26895
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/301-DEABID/02-00_Structure.jpg",
+      "message_id": 26896
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/301-DEABID/02-00_Structure.jpg"
+  "in_flight": null
 }
