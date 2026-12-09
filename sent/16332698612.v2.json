@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/329-DESHIMI/02-00_Structure.jpg",
       "message_id": 27086
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/329-DESHIMI/05-03_Regression_Fibonacci.jpg",
+      "message_id": 27087
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/329-DESHIMI/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
