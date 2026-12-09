@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/275-CoalMining/01-CoalMining_Dashboard.jpg",
       "message_id": 26783
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/275-CoalMining/02-00_Structure.jpg",
+      "message_id": 26784
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/275-CoalMining/02-00_Structure.jpg"
+  "in_flight": null
 }
