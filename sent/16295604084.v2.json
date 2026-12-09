@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/117-BAREKAT/01-BAREKAT_Dashboard.jpg",
       "message_id": 25929
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/117-BAREKAT/02-00_Structure.jpg",
+      "message_id": 25930
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/117-BAREKAT/02-00_Structure.jpg"
+  "in_flight": null
 }
