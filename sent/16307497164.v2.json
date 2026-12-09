@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/195-CEJAM/02-00_Structure.jpg",
       "message_id": 26350
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/195-CEJAM/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26351
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/195-CEJAM/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
