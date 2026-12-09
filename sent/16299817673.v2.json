@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/139-BEKABL/05-03_Regression_Fibonacci.jpg",
       "message_id": 26036
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/139-BEKABL/06-26_BEKABL_Cash_Long_Term.jpg",
+      "message_id": 26037
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/139-BEKABL/06-26_BEKABL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
