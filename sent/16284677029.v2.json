@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/020-AGAS/01-AGAS_Dashboard.jpg",
       "message_id": 25460
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/020-AGAS/02-00_Structure.jpg",
+      "message_id": 25461
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/020-AGAS/02-00_Structure.jpg"
+  "in_flight": null
 }
