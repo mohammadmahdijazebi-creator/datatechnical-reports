@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/143-BEKHAVAR/02-00_Structure.jpg",
       "message_id": 26063
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/143-BEKHAVAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26064
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/143-BEKHAVAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
