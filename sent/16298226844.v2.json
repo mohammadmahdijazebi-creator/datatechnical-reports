@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/129-BEALBOR/05-03_Regression_Fibonacci.jpg",
       "message_id": 25973
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/129-BEALBOR/06-26_BEALBOR_Cash_Long_Term.jpg",
+      "message_id": 25974
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/129-BEALBOR/06-26_BEALBOR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
