@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/060-ARSH/01-ARSH_Dashboard.jpg",
       "message_id": 25663
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/060-ARSH/02-00_Structure.jpg",
+      "message_id": 25664
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/060-ARSH/02-00_Structure.jpg"
+  "in_flight": null
 }
