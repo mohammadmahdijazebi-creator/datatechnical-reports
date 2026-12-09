@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/079-ATASH/08-28_Image_Atlas.jpg",
       "message_id": 25752
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/079-ATASH/14-ATASH_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25753
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/079-ATASH/14-ATASH_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
