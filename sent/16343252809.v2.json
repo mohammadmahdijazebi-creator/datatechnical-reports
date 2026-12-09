@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/420-FEBAHONAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 27472
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/420-FEBAHONAR/06-26_FEBAHONAR_Cash_Long_Term.jpg",
+      "message_id": 27473
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/420-FEBAHONAR/06-26_FEBAHONAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
