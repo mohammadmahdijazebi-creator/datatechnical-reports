@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/187-CEFANO/14-CEFANO_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 26299
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/188-CEFARS/01-CEFARS_Dashboard.jpg",
+      "message_id": 26300
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/188-CEFARS/01-CEFARS_Dashboard.jpg"
+  "in_flight": null
 }
