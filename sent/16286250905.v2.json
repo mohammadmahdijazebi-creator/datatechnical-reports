@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/035-ALMAS/01-ALMAS_Dashboard.jpg",
       "message_id": 25537
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/035-ALMAS/02-00_Structure.jpg",
+      "message_id": 25538
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/035-ALMAS/02-00_Structure.jpg"
+  "in_flight": null
 }
