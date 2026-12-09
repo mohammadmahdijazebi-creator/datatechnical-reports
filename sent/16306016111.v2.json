@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/177-BUALI/01-BUALI_Dashboard.jpg",
       "message_id": 26223
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/177-BUALI/02-00_Structure.jpg",
+      "message_id": 26224
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/177-BUALI/02-00_Structure.jpg"
+  "in_flight": null
 }
