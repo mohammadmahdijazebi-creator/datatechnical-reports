@@ -2,6 +2,11 @@
   "artifact": "16335936031",
   "fingerprint": "4d9e88d10ae1607adbc6526c070e74b51ab6b9feb248f87dbc5183a3dd92ac7d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/358-EHYA/01-EHYA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/358-EHYA/01-EHYA_Dashboard.jpg",
+      "message_id": 27204
+    }
+  ],
+  "in_flight": null
 }
