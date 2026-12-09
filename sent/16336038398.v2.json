@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/362-EMERALD/05-03_Regression_Fibonacci.jpg",
       "message_id": 27220
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/362-EMERALD/06-26_EMERALD_Cash_Long_Term.jpg",
+      "message_id": 27221
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/362-EMERALD/06-26_EMERALD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
