@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/468-FJAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 27745
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/468-FJAM/06-26_FJAM_Cash_Long_Term.jpg",
+      "message_id": 27746
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/468-FJAM/06-26_FJAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
