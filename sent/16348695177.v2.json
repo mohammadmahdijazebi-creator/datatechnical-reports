@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/461-FETOLOU/01-FETOLOU_Dashboard.jpg",
       "message_id": 27708
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/461-FETOLOU/02-00_Structure.jpg",
+      "message_id": 27709
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/461-FETOLOU/02-00_Structure.jpg"
+  "in_flight": null
 }
