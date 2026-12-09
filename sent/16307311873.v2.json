@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/190-CEGHARB/05-03_Regression_Fibonacci.jpg",
       "message_id": 26316
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/190-CEGHARB/06-26_CEGHARB_Cash_Long_Term.jpg",
+      "message_id": 26317
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/190-CEGHARB/06-26_CEGHARB_Cash_Long_Term.jpg"
+  "in_flight": null
 }
