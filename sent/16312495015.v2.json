@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/215-CETRAN/01-CETRAN_Dashboard.jpg",
       "message_id": 26482
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/215-CETRAN/02-00_Structure.jpg",
+      "message_id": 26483
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/215-CETRAN/02-00_Structure.jpg"
+  "in_flight": null
 }
