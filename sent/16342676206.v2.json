@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/416-FEAFZA/02-00_Structure.jpg",
       "message_id": 27457
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/416-FEAFZA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 27458
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/416-FEAFZA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
