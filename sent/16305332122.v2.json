@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/182-CEBAGHER/05-03_Regression_Fibonacci.jpg",
       "message_id": 26260
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/182-CEBAGHER/06-26_CEBAGHER_Cash_Long_Term.jpg",
+      "message_id": 26261
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/182-CEBAGHER/06-26_CEBAGHER_Cash_Long_Term.jpg"
+  "in_flight": null
 }
