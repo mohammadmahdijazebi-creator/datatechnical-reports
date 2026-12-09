@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/115-Bank/08-28_Image_Atlas.jpg",
       "message_id": 25920
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/115-Bank/14-Bank_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25921
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/115-Bank/14-Bank_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
