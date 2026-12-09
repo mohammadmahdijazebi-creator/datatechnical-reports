@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/399-FANAVA/05-03_Regression_Fibonacci.jpg",
       "message_id": 27346
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/399-FANAVA/06-26_FANAVA_Cash_Long_Term.jpg",
+      "message_id": 27347
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/399-FANAVA/06-26_FANAVA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
