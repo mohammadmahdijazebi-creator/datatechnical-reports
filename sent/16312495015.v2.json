@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/215-CETRAN/14-CETRAN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 26488
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/216-CHAFFSET/01-CHAFFSET_Dashboard.jpg",
+      "message_id": 26489
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/216-CHAFFSET/01-CHAFFSET_Dashboard.jpg"
+  "in_flight": null
 }
