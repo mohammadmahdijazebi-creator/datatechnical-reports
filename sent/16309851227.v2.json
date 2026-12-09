@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/203-CEKORD/08-28_Image_Atlas.jpg",
       "message_id": 26403
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/203-CEKORD/14-CEKORD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 26404
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/203-CEKORD/14-CEKORD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
