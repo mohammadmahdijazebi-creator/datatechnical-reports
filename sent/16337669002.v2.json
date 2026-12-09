@@ -2,6 +2,11 @@
   "artifact": "16337669002",
   "fingerprint": "8fb139cc59eef268bba0a0a48a26bc637c508e196f25fbb2193e36f2d6a05d6f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/395-FALAT/01-FALAT_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/395-FALAT/01-FALAT_Dashboard.jpg",
+      "message_id": 27316
+    }
+  ],
+  "in_flight": null
 }
