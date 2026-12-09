@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/192-CEHEGMAT/01-CEHEGMAT_Dashboard.jpg",
       "message_id": 26328
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/192-CEHEGMAT/02-00_Structure.jpg",
+      "message_id": 26329
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/192-CEHEGMAT/02-00_Structure.jpg"
+  "in_flight": null
 }
