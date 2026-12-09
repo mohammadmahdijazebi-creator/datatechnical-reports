@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/001-2X/01-2X_Dashboard.jpg",
       "message_id": 25383
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/001-2X/02-00_Structure.jpg",
+      "message_id": 25384
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/001-2X/02-00_Structure.jpg"
+  "in_flight": null
 }
