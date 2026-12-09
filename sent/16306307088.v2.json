@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/179-CD1SIB0001/05-03_Regression_Fibonacci.jpg",
       "message_id": 26239
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/179-CD1SIB0001/06-26_CD1SIB0001_Cash_Long_Term.jpg",
+      "message_id": 26240
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/179-CD1SIB0001/06-26_CD1SIB0001_Cash_Long_Term.jpg"
+  "in_flight": null
 }
