@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/162-BESHAHAB/08-28_Image_Atlas.jpg",
       "message_id": 26165
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/162-BESHAHAB/14-BESHAHAB_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 26166
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/162-BESHAHAB/14-BESHAHAB_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
