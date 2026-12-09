@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/456-FESADID/02-00_Structure.jpg",
       "message_id": 27688
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/456-FESADID/05-03_Regression_Fibonacci.jpg",
+      "message_id": 27689
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/456-FESADID/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
