@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/096-Ayar/02-00_Structure.jpg",
       "message_id": 25818
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/096-Ayar/05-03_Regression_Fibonacci.jpg",
+      "message_id": 25819
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/096-Ayar/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
