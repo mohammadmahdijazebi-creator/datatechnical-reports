@@ -2,6 +2,11 @@
   "artifact": "16332698612",
   "fingerprint": "1c797fd93960815378edc40a1e952e98039f10e7f16ae04d5535eb4c50899cc7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/328-DESANKO/01-DESANKO_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/328-DESANKO/01-DESANKO_Dashboard.jpg",
+      "message_id": 27078
+    }
+  ],
+  "in_flight": null
 }
