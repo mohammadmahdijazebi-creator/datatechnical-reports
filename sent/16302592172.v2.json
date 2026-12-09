@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/159-BERN0203P02/05-03_Regression_Fibonacci.jpg",
       "message_id": 26141
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/159-BERN0203P02/06-26_BERN0203P02_Cash_Long_Term.jpg",
+      "message_id": 26142
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/159-BERN0203P02/06-26_BERN0203P02_Cash_Long_Term.jpg"
+  "in_flight": null
 }
