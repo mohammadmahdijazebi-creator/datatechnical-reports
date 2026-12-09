@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/353-DORNA/08-28_Image_Atlas.jpg",
       "message_id": 27181
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/353-DORNA/14-DORNA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 27182
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/353-DORNA/14-DORNA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
