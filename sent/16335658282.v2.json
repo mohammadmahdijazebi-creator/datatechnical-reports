@@ -2,6 +2,11 @@
   "artifact": "16335658282",
   "fingerprint": "8783d3562903534fe116856b33d8cc562981082e53c7cab55cccb891c5c2bc07",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/367-EntesharVaChap/01-EntesharVaChap_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/367-EntesharVaChap/01-EntesharVaChap_Dashboard.jpg",
+      "message_id": 27239
+    }
+  ],
+  "in_flight": null
 }
