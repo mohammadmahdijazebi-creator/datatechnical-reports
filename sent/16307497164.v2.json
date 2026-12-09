@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/194-CEILAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 26344
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/194-CEILAM/06-26_CEILAM_Cash_Long_Term.jpg",
+      "message_id": 26345
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/194-CEILAM/06-26_CEILAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
