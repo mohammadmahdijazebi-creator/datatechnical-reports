@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/140-BEKAB/08-28_Image_Atlas.jpg",
       "message_id": 26046
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/140-BEKAB/14-BEKAB_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 26047
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/140-BEKAB/14-BEKAB_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
