@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/355-DORSA/05-03_Regression_Fibonacci.jpg",
       "message_id": 27192
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/355-DORSA/06-26_DORSA_Cash_Long_Term.jpg",
+      "message_id": 27193
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/355-DORSA/06-26_DORSA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
