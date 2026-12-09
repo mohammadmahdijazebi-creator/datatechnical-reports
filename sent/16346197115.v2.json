@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/444-FEOLAY/02-00_Structure.jpg",
       "message_id": 27625
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/444-FEOLAY/05-03_Regression_Fibonacci.jpg",
+      "message_id": 27626
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/444-FEOLAY/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
