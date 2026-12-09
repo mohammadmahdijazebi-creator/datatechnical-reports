@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/099-AzerbaijaniManat/01-AzerbaijaniManat_Dashboard.jpg",
       "message_id": 25838
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/099-AzerbaijaniManat/02-00_Structure.jpg",
+      "message_id": 25839
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/099-AzerbaijaniManat/02-00_Structure.jpg"
+  "in_flight": null
 }
