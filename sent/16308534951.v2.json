@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/198-CEKHAF/01-CEKHAF_Dashboard.jpg",
       "message_id": 26370
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/198-CEKHAF/02-00_Structure.jpg",
+      "message_id": 26371
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/198-CEKHAF/02-00_Structure.jpg"
+  "in_flight": null
 }
