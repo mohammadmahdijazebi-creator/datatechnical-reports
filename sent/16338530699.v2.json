@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/374-ESTEGHLAL/05-03_Regression_Fibonacci.jpg",
       "message_id": 27255
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/374-ESTEGHLAL/06-26_ESTEGHLAL_Cash_Long_Term.jpg",
+      "message_id": 27256
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/374-ESTEGHLAL/06-26_ESTEGHLAL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
