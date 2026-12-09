@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/435-FEMORAD/05-03_Regression_Fibonacci.jpg",
       "message_id": 27577
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/435-FEMORAD/06-26_FEMORAD_Cash_Long_Term.jpg",
+      "message_id": 27578
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/435-FEMORAD/06-26_FEMORAD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
