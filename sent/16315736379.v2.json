@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/236-CITIP2N03/05-03_Regression_Fibonacci.jpg",
       "message_id": 26603
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/236-CITIP2N03/06-26_CITIP2N03_Cash_Long_Term.jpg",
+      "message_id": 26604
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/236-CITIP2N03/06-26_CITIP2N03_Cash_Long_Term.jpg"
+  "in_flight": null
 }
