@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/190-CEGHARB/14-CEGHARB_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 26320
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/191-CEGHAYEN/01-CEGHAYEN_Dashboard.jpg",
+      "message_id": 26321
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/191-CEGHAYEN/01-CEGHAYEN_Dashboard.jpg"
+  "in_flight": null
 }
