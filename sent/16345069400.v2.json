@@ -2,6 +2,11 @@
   "artifact": "16345069400",
   "fingerprint": "cec1be0ef6d0c7db682e2349aee66ff3931df72cf337be4eec87dc951d4326be",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/439-FENAVARD/01-FENAVARD_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/439-FENAVARD/01-FENAVARD_Dashboard.jpg",
+      "message_id": 27596
+    }
+  ],
+  "in_flight": null
 }
