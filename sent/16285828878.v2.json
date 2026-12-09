@@ -2,6 +2,11 @@
   "artifact": "16285828878",
   "fingerprint": "d4d0ba7b65449b8ec32bb46654fc90c4dffa4817fd2a38c189926d1caeb4c2b1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/037-ALTON/01-ALTON_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/037-ALTON/01-ALTON_Dashboard.jpg",
+      "message_id": 25551
+    }
+  ],
+  "in_flight": null
 }
