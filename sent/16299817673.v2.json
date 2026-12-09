@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/140-BEKAB/01-BEKAB_Dashboard.jpg",
       "message_id": 26041
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/140-BEKAB/02-00_Structure.jpg",
+      "message_id": 26042
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/140-BEKAB/02-00_Structure.jpg"
+  "in_flight": null
 }
