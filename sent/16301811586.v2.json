@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/145-BEMAPNA/05-03_Regression_Fibonacci.jpg",
       "message_id": 26071
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/145-BEMAPNA/06-26_BEMAPNA_Cash_Long_Term.jpg",
+      "message_id": 26072
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/145-BEMAPNA/06-26_BEMAPNA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
