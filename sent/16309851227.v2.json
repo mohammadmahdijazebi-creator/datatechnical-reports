@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/203-CEKORD/06-26_CEKORD_Cash_Long_Term.jpg",
       "message_id": 26401
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/203-CEKORD/07-27_Log_Waves.jpg",
+      "message_id": 26402
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/203-CEKORD/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
