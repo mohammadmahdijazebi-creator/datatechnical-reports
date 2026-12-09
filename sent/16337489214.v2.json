@@ -2,6 +2,11 @@
   "artifact": "16337489214",
   "fingerprint": "6424fdfa4c611916615f81535b0bbae62bd7eb18a45439377e91e2763286ba97",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/377-ETEBARSAHAM/01-ETEBARSAHAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/377-ETEBARSAHAM/01-ETEBARSAHAM_Dashboard.jpg",
+      "message_id": 27260
+    }
+  ],
+  "in_flight": null
 }
