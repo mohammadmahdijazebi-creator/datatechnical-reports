@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/439-FENAVARD/08-28_Image_Atlas.jpg",
       "message_id": 27601
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/439-FENAVARD/14-FENAVARD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 27602
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/439-FENAVARD/14-FENAVARD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
