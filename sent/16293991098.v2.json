@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/082-ATIMES/05-03_Regression_Fibonacci.jpg",
       "message_id": 25756
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/082-ATIMES/06-26_ATIMES_Cash_Long_Term.jpg",
+      "message_id": 25757
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/082-ATIMES/06-26_ATIMES_Cash_Long_Term.jpg"
+  "in_flight": null
 }
