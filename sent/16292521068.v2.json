@@ -2,6 +2,11 @@
   "artifact": "16292521068",
   "fingerprint": "f85dc983ebc1b5ba92b0879ed1b2dc2b44c7ec70e43df282f7270e683b0b3b8e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/076-ASP/01-ASP_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/076-ASP/01-ASP_Dashboard.jpg",
+      "message_id": 25733
+    }
+  ],
+  "in_flight": null
 }
