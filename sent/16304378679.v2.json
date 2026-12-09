@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/169-BEZENDEGI/14-BEZENDEGI_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 26201
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/171-BIDAR/01-BIDAR_Dashboard.jpg",
+      "message_id": 26202
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/171-BIDAR/01-BIDAR_Dashboard.jpg"
+  "in_flight": null
 }
