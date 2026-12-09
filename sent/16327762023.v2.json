@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/305-DEBALK/01-DEBALK_Dashboard.jpg",
       "message_id": 26923
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/305-DEBALK/02-00_Structure.jpg",
+      "message_id": 26924
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/305-DEBALK/02-00_Structure.jpg"
+  "in_flight": null
 }
