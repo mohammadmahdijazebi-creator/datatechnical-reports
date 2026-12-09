@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/033-ALIS/06-26_ALIS_Cash_Long_Term.jpg",
       "message_id": 25526
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/033-ALIS/07-27_Log_Waves.jpg",
+      "message_id": 25527
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/033-ALIS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
