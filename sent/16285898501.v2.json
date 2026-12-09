@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/046-APARDAZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 25595
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/046-APARDAZ/06-26_APARDAZ_Cash_Long_Term.jpg",
+      "message_id": 25596
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/046-APARDAZ/06-26_APARDAZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
