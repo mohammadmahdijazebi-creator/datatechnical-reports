@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/164-BETAK/05-03_Regression_Fibonacci.jpg",
       "message_id": 26176
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/164-BETAK/06-26_BETAK_Cash_Long_Term.jpg",
+      "message_id": 26177
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/164-BETAK/06-26_BETAK_Cash_Long_Term.jpg"
+  "in_flight": null
 }
