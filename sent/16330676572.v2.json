@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/320-DEOSVEH/05-03_Regression_Fibonacci.jpg",
       "message_id": 27023
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/320-DEOSVEH/06-26_DEOSVEH_Cash_Long_Term.jpg",
+      "message_id": 27024
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/320-DEOSVEH/06-26_DEOSVEH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
