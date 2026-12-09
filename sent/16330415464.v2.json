@@ -2,6 +2,11 @@
   "artifact": "16330415464",
   "fingerprint": "b795fdd6fe5ebdd484d585a982ca4b586bd59ffc24bf10f85fb8524bfda3d171",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/310-DEGHAZI/01-DEGHAZI_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/310-DEGHAZI/01-DEGHAZI_Dashboard.jpg",
+      "message_id": 26958
+    }
+  ],
+  "in_flight": null
 }
