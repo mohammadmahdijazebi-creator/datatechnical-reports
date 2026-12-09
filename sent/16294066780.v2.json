@@ -2,6 +2,11 @@
   "artifact": "16294066780",
   "fingerprint": "6a1267e2981145771adb6bda0f2cb192c29c0eedef45c02e8b87df4ebcf01cd9",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/085-AU-ETFs-INDEX/01-AU-ETFs-INDEX_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/085-AU-ETFs-INDEX/01-AU-ETFs-INDEX_Dashboard.jpg",
+      "message_id": 25768
+    }
+  ],
+  "in_flight": null
 }
