@@ -2,6 +2,11 @@
   "artifact": "16292281602",
   "fingerprint": "530a50a99247c397e64dc738046e83d2c4b801a4196a2a81bb80ad726c27af3f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/073-ASIATEK/01-ASIATEK_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/073-ASIATEK/01-ASIATEK_Dashboard.jpg",
+      "message_id": 25719
+    }
+  ],
+  "in_flight": null
 }
