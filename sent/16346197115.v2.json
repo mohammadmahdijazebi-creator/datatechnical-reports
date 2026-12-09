@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/443-FEOLAJH/01-FEOLAJH_Dashboard.jpg",
       "message_id": 27617
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/443-FEOLAJH/02-00_Structure.jpg",
+      "message_id": 27618
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/443-FEOLAJH/02-00_Structure.jpg"
+  "in_flight": null
 }
