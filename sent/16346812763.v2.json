@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/455-FESABZEVAR/08-28_Image_Atlas.jpg",
       "message_id": 27685
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/455-FESABZEVAR/14-FESABZEVAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 27686
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/455-FESABZEVAR/14-FESABZEVAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
