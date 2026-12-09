@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/033-ALIS/01-ALIS_Dashboard.jpg",
       "message_id": 25523
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/033-ALIS/02-00_Structure.jpg",
+      "message_id": 25524
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/033-ALIS/02-00_Structure.jpg"
+  "in_flight": null
 }
