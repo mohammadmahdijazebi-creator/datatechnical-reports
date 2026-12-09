@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/432-FELOLEH/05-03_Regression_Fibonacci.jpg",
       "message_id": 27556
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/432-FELOLEH/06-26_FELOLEH_Cash_Long_Term.jpg",
+      "message_id": 27557
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/432-FELOLEH/06-26_FELOLEH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
