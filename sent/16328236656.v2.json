@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/302-DEABOR/06-26_DEABOR_Cash_Long_Term.jpg",
       "message_id": 26905
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/302-DEABOR/07-27_Log_Waves.jpg",
+      "message_id": 26906
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/302-DEABOR/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
