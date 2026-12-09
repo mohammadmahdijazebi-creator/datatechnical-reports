@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/330-DESHIRI/01-DESHIRI_Dashboard.jpg",
       "message_id": 27092
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/330-DESHIRI/02-00_Structure.jpg",
+      "message_id": 27093
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/330-DESHIRI/02-00_Structure.jpg"
+  "in_flight": null
 }
