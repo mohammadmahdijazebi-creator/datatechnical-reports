@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/171-BIDAR/02-00_Structure.jpg",
       "message_id": 26203
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/171-BIDAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26204
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/171-BIDAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
