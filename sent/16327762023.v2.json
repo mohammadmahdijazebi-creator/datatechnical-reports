@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/305-DEBALK/06-26_DEBALK_Cash_Long_Term.jpg",
       "message_id": 26926
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/305-DEBALK/07-27_Log_Waves.jpg",
+      "message_id": 26927
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/305-DEBALK/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
