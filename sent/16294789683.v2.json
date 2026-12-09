@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/108-BANKA/08-28_Image_Atlas.jpg",
       "message_id": 25885
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/108-BANKA/14-BANKA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25886
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/108-BANKA/14-BANKA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
