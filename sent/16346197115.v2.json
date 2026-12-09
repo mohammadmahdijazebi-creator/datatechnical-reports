@@ -2,6 +2,11 @@
   "artifact": "16346197115",
   "fingerprint": "1a3b683da8e4a33155b69c01e76288a817cdbd598316a37e075caad733727603",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/442-FEOLAD/01-FEOLAD_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/442-FEOLAD/01-FEOLAD_Dashboard.jpg",
+      "message_id": 27610
+    }
+  ],
+  "in_flight": null
 }
