@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/354-DORPAD/01-DORPAD_Dashboard.jpg",
       "message_id": 27183
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/354-DORPAD/02-00_Structure.jpg",
+      "message_id": 27184
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/354-DORPAD/02-00_Structure.jpg"
+  "in_flight": null
 }
