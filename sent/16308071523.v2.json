@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/188-CEFARS/08-28_Image_Atlas.jpg",
       "message_id": 26305
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/188-CEFARS/14-CEFARS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 26306
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/188-CEFARS/14-CEFARS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
