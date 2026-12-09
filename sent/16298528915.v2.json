@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/136-BEHPAK/05-03_Regression_Fibonacci.jpg",
       "message_id": 26015
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/136-BEHPAK/06-26_BEHPAK_Cash_Long_Term.jpg",
+      "message_id": 26016
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/136-BEHPAK/06-26_BEHPAK_Cash_Long_Term.jpg"
+  "in_flight": null
 }
