@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/204-CELAR/02-00_Structure.jpg",
       "message_id": 26406
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/204-CELAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26407
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/204-CELAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
