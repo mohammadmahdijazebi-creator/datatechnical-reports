@@ -2,6 +2,11 @@
   "artifact": "16283875103",
   "fingerprint": "02243ef47e28fba18c1c2ce261649897dca4eb113ee0cc7d3bf5f0e0753430a4",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/007-ABIN/01-ABIN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/007-ABIN/01-ABIN_Dashboard.jpg",
+      "message_id": 25425
+    }
+  ],
+  "in_flight": null
 }
