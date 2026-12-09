@@ -2,6 +2,11 @@
   "artifact": "16346812763",
   "fingerprint": "93c67cff18d6ec5f8e711c8cbba756596a35145a145c2e2f2bcf68bbd20ef490",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/454-FESABA/01-FESABA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/454-FESABA/01-FESABA_Dashboard.jpg",
+      "message_id": 27673
+    }
+  ],
+  "in_flight": null
 }
