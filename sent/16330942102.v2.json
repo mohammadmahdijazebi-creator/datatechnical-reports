@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/323-DERAKHSHAN/02-00_Structure.jpg",
       "message_id": 27043
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/323-DERAKHSHAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 27044
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/323-DERAKHSHAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
