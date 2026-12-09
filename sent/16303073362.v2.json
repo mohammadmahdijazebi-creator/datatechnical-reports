@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/167-BETIS/08-28_Image_Atlas.jpg",
       "message_id": 26186
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/167-BETIS/14-BETIS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 26187
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/167-BETIS/14-BETIS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
