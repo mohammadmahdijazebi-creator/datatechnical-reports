@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/142-BEKAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 26057
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/142-BEKAM/06-26_BEKAM_Cash_Long_Term.jpg",
+      "message_id": 26058
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/142-BEKAM/06-26_BEKAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
