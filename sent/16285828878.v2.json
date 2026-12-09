@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/037-ALTON/05-03_Regression_Fibonacci.jpg",
       "message_id": 25553
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/037-ALTON/06-26_ALTON_Cash_Long_Term.jpg",
+      "message_id": 25554
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/037-ALTON/06-26_ALTON_Cash_Long_Term.jpg"
+  "in_flight": null
 }
