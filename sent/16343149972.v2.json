@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/434-FEMELI/05-03_Regression_Fibonacci.jpg",
       "message_id": 27570
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/434-FEMELI/06-26_FEMELI_Cash_Long_Term.jpg",
+      "message_id": 27571
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/434-FEMELI/06-26_FEMELI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
