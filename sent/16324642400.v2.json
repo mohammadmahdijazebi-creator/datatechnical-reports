@@ -2,6 +2,11 @@
   "artifact": "16324642400",
   "fingerprint": "ce80cbbca873bad322326787055c8e57d4465f60c421ff84340b1e12fbe921c3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/278-DAFINEH/01-DAFINEH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/278-DAFINEH/01-DAFINEH_Dashboard.jpg",
+      "message_id": 26790
+    }
+  ],
+  "in_flight": null
 }
