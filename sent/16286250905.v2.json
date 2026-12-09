@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/036-ALOMINA/08-28_Image_Atlas.jpg",
       "message_id": 25549
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/036-ALOMINA/14-ALOMINA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25550
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/036-ALOMINA/14-ALOMINA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
