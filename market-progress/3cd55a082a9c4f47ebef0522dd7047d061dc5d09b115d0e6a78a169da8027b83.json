@@ -295,9 +295,17 @@
     [
       "DollarAfshar_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpbhwwr8c1/tmpcu1kvmr2/build/DollarAfshar_20190717_error_20261209_205954_000171.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpbhwwr8c1/tmpcu1kvmr2/build/tmpap_4ybdr/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "DollarSabze_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp6l2h_v4x/tmp9spt2nw5/build/DollarSabze_20200613_error_20261209_210127_032603.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp6l2h_v4x/tmp9spt2nw5/build/tmpw7ihopkp/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "Dollar_D.txt",
+      "کندل روزانهٔ تکراری: 2012-11-14"
     ]
   ],
-  "next": 348,
+  "next": 351,
   "total": 2073,
   "complete": false
 }
