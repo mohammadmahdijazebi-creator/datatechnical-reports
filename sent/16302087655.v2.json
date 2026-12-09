@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/149-BENIROO/02-00_Structure.jpg",
       "message_id": 26098
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/149-BENIROO/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26099
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/149-BENIROO/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
