@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/108-BANKA/01-BANKA_Dashboard.jpg",
       "message_id": 25880
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/108-BANKA/02-00_Structure.jpg",
+      "message_id": 25881
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/108-BANKA/02-00_Structure.jpg"
+  "in_flight": null
 }
