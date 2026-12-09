@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/005-AAP/05-03_Regression_Fibonacci.jpg",
       "message_id": 25413
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/005-AAP/06-26_AAP_Cash_Long_Term.jpg",
+      "message_id": 25414
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/005-AAP/06-26_AAP_Cash_Long_Term.jpg"
+  "in_flight": null
 }
