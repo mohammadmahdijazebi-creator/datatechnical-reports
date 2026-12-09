@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/191-CEGHAYEN/01-CEGHAYEN_Dashboard.jpg",
       "message_id": 26321
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/191-CEGHAYEN/02-00_Structure.jpg",
+      "message_id": 26322
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/191-CEGHAYEN/02-00_Structure.jpg"
+  "in_flight": null
 }
