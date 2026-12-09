@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/431-FELEZFARABI/02-00_Structure.jpg",
       "message_id": 27548
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/431-FELEZFARABI/05-03_Regression_Fibonacci.jpg",
+      "message_id": 27549
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/431-FELEZFARABI/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
