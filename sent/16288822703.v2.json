@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/058-ARMAN/02-00_Structure.jpg",
       "message_id": 25650
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/058-ARMAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 25651
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/058-ARMAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
