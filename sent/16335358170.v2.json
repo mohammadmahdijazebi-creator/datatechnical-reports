@@ -2,6 +2,11 @@
   "artifact": "16335358170",
   "fingerprint": "6ceb8730734c6e59b5ff6b61e836754cd4e901d488303f788b57a17edc764f18",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/365-ENERGY/01-ENERGY_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/365-ENERGY/01-ENERGY_Dashboard.jpg",
+      "message_id": 27225
+    }
+  ],
+  "in_flight": null
 }
