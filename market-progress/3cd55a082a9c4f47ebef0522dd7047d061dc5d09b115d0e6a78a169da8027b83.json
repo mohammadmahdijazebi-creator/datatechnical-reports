@@ -335,9 +335,21 @@
     [
       "EqualIslamicTreasu_D.txt",
       "کندل روزانهٔ تکراری: 2023-04-17"
+    ],
+    [
+      "EqualNonGovernment_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-17"
+    ],
+    [
+      "EqualShortTermBond_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-17"
+    ],
+    [
+      "EqualTotalSokukIFB_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-17"
     ]
   ],
-  "next": 369,
+  "next": 372,
   "total": 2073,
   "complete": false
 }
