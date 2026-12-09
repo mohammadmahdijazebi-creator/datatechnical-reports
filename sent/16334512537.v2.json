@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/357-EBTEKAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 27199
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/357-EBTEKAR/06-26_EBTEKAR_Cash_Long_Term.jpg",
+      "message_id": 27200
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/357-EBTEKAR/06-26_EBTEKAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
