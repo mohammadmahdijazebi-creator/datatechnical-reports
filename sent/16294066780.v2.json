@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/087-AUTODARIUSH/01-AUTODARIUSH_Dashboard.jpg",
       "message_id": 25782
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/087-AUTODARIUSH/02-00_Structure.jpg",
+      "message_id": 25783
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/087-AUTODARIUSH/02-00_Structure.jpg"
+  "in_flight": null
 }
