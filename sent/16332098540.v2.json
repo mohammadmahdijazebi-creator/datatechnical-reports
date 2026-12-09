@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/333-DESOBHA/08-28_Image_Atlas.jpg",
       "message_id": 27118
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/333-DESOBHA/14-DESOBHA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 27119
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/333-DESOBHA/14-DESOBHA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
