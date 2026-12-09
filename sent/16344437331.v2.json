@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/438-FENAVAL/01-FENAVAL_Dashboard.jpg",
       "message_id": 27589
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/438-FENAVAL/02-00_Structure.jpg",
+      "message_id": 27590
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/438-FENAVAL/02-00_Structure.jpg"
+  "in_flight": null
 }
