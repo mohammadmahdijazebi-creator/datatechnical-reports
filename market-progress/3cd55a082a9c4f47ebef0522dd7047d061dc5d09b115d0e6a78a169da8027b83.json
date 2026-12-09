@@ -175,9 +175,14 @@
     [
       "bidarnormal_D.txt",
       "کندل روزانهٔ تکراری: 2024-06-30"
+    ],
+    [
+      "Bimeh_D.txt",
+      "کندل روزانهٔ تکراری: 2016-01-16"
     ]
   ],
-  "next": 171,
+  "next": 174,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16302649909"
 }
