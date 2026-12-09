@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/032-ALIAJ/02-00_Structure.jpg",
       "message_id": 25517
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/032-ALIAJ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 25518
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/032-ALIAJ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
