@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/214-CESOOFI/14-CESOOFI_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 26481
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/215-CETRAN/01-CETRAN_Dashboard.jpg",
+      "message_id": 26482
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/215-CETRAN/01-CETRAN_Dashboard.jpg"
+  "in_flight": null
 }
