@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/185-CEDASHT/14-CEDASHT_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 26285
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/186-CEDOUR/01-CEDOUR_Dashboard.jpg",
+      "message_id": 26286
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/186-CEDOUR/01-CEDOUR_Dashboard.jpg"
+  "in_flight": null
 }
