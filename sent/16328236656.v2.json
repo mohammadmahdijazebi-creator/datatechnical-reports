@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/302-DEABOR/02-00_Structure.jpg",
       "message_id": 26903
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/302-DEABOR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26904
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/302-DEABOR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
