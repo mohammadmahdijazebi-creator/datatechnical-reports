@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/041-AMITIS/05-03_Regression_Fibonacci.jpg",
       "message_id": 25574
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/041-AMITIS/06-26_AMITIS_Cash_Long_Term.jpg",
+      "message_id": 25575
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/041-AMITIS/06-26_AMITIS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
