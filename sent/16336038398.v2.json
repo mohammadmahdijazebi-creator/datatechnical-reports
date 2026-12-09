@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/362-EMERALD/07-27_Log_Waves.jpg",
       "message_id": 27222
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/362-EMERALD/08-28_Image_Atlas.jpg",
+      "message_id": 27223
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/362-EMERALD/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
