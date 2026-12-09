@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/062-ARYA/05-03_Regression_Fibonacci.jpg",
       "message_id": 25679
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/062-ARYA/06-26_ARYA_Cash_Long_Term.jpg",
+      "message_id": 25680
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/062-ARYA/06-26_ARYA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
