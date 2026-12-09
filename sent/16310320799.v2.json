@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/199-CEKHASH/05-03_Regression_Fibonacci.jpg",
       "message_id": 26379
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/199-CEKHASH/06-26_CEKHASH_Cash_Long_Term.jpg",
+      "message_id": 26380
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/199-CEKHASH/06-26_CEKHASH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
