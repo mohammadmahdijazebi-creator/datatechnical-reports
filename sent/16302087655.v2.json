@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/148-BEMOVALED/05-03_Regression_Fibonacci.jpg",
       "message_id": 26092
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/148-BEMOVALED/06-26_BEMOVALED_Cash_Long_Term.jpg",
+      "message_id": 26093
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/148-BEMOVALED/06-26_BEMOVALED_Cash_Long_Term.jpg"
+  "in_flight": null
 }
