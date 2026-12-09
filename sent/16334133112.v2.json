@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/342-DIAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 27171
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/342-DIAR/06-26_DIAR_Cash_Long_Term.jpg",
+      "message_id": 27172
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/342-DIAR/06-26_DIAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
