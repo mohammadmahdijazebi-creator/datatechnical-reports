@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/091-AVAPARS/08-28_Image_Atlas.jpg",
       "message_id": 25801
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/091-AVAPARS/14-AVAPARS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25802
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/091-AVAPARS/14-AVAPARS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
