@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/060-ARSH/05-03_Regression_Fibonacci.jpg",
       "message_id": 25665
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/060-ARSH/06-26_ARSH_Cash_Long_Term.jpg",
+      "message_id": 25666
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/060-ARSH/06-26_ARSH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
