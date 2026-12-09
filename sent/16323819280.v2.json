@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/288-DARIUSH/07-27_Log_Waves.jpg",
       "message_id": 26836
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/288-DARIUSH/08-28_Image_Atlas.jpg",
+      "message_id": 26837
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/288-DARIUSH/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
