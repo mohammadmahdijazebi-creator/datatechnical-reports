@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/185-CEDASHT/06-26_CEDASHT_Cash_Long_Term.jpg",
       "message_id": 26282
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/185-CEDASHT/07-27_Log_Waves.jpg",
+      "message_id": 26283
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/185-CEDASHT/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
