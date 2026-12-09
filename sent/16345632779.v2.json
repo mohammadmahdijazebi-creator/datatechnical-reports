@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/448-FEROD/08-28_Image_Atlas.jpg",
       "message_id": 27643
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/448-FEROD/14-FEROD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 27644
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/448-FEROD/14-FEROD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
