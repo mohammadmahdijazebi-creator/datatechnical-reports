@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/001-2X/14-2X_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 25389
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/002-30SherkateBozorg/01-30SherkateBozorg_Dashboard.jpg",
+      "message_id": 25390
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/002-30SherkateBozorg/01-30SherkateBozorg_Dashboard.jpg"
+  "in_flight": null
 }
