@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/041-AMITIS/01-AMITIS_Dashboard.jpg",
       "message_id": 25572
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/041-AMITIS/02-00_Structure.jpg",
+      "message_id": 25573
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/041-AMITIS/02-00_Structure.jpg"
+  "in_flight": null
 }
