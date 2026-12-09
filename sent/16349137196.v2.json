@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/468-FJAM/07-27_Log_Waves.jpg",
       "message_id": 27747
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/468-FJAM/08-28_Image_Atlas.jpg",
+      "message_id": 27748
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/468-FJAM/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
