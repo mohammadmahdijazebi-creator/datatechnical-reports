@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/061-ARVAND/05-03_Regression_Fibonacci.jpg",
       "message_id": 25672
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/061-ARVAND/06-26_ARVAND_Cash_Long_Term.jpg",
+      "message_id": 25673
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/061-ARVAND/06-26_ARVAND_Cash_Long_Term.jpg"
+  "in_flight": null
 }
