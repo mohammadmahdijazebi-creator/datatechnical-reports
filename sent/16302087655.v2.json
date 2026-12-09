@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/148-BEMOVALED/01-BEMOVALED_Dashboard.jpg",
       "message_id": 26090
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/148-BEMOVALED/02-00_Structure.jpg",
+      "message_id": 26091
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/148-BEMOVALED/02-00_Structure.jpg"
+  "in_flight": null
 }
