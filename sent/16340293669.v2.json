@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/407-FARAZ/01-FARAZ_Dashboard.jpg",
       "message_id": 27400
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/407-FARAZ/02-00_Structure.jpg",
+      "message_id": 27401
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/407-FARAZ/02-00_Structure.jpg"
+  "in_flight": null
 }
