@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/195-CEJAM/08-28_Image_Atlas.jpg",
       "message_id": 26354
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/195-CEJAM/14-CEJAM_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 26355
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/195-CEJAM/14-CEJAM_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
