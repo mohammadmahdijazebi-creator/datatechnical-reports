@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/040-AMIN/02-00_Structure.jpg",
       "message_id": 25566
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/040-AMIN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 25567
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/040-AMIN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
