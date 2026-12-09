@@ -2,6 +2,11 @@
   "artifact": "16314585201",
   "fingerprint": "674b35af5fbe95f6ca76e24a11902b96983c9e53d35654fcfb8485f3b34de26e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/220-CHATR/01-CHATR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/220-CHATR/01-CHATR_Dashboard.jpg",
+      "message_id": 26517
+    }
+  ],
+  "in_flight": null
 }
