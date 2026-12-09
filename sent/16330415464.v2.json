@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/311-DEHAVI/06-26_DEHAVI_Cash_Long_Term.jpg",
       "message_id": 26968
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/311-DEHAVI/07-27_Log_Waves.jpg",
+      "message_id": 26969
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/311-DEHAVI/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
