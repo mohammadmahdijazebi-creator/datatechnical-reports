@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/209-CEPAHA/05-03_Regression_Fibonacci.jpg",
       "message_id": 26442
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/209-CEPAHA/06-26_CEPAHA_Cash_Long_Term.jpg",
+      "message_id": 26443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/209-CEPAHA/06-26_CEPAHA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
