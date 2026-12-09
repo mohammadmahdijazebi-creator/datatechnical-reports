@@ -2,6 +2,11 @@
   "artifact": "16298528915",
   "fingerprint": "3b89df5c5db83019d89b6b3c8aaadba21f091820de07e451a8ddd1a46134df10",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/136-BEHPAK/01-BEHPAK_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/136-BEHPAK/01-BEHPAK_Dashboard.jpg",
+      "message_id": 26013
+    }
+  ],
+  "in_flight": null
 }
