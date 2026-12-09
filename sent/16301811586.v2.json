@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/145-BEMAPNA/07-27_Log_Waves.jpg",
       "message_id": 26073
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/145-BEMAPNA/08-28_Image_Atlas.jpg",
+      "message_id": 26074
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/145-BEMAPNA/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
