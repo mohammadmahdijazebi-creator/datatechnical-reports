@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/200-CEKHAZAR/02-00_Structure.jpg",
       "message_id": 26385
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/200-CEKHAZAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26386
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/200-CEKHAZAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
