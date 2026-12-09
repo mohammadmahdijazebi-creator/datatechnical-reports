@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/425-FEJAHAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 27507
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/425-FEJAHAN/06-26_FEJAHAN_Cash_Long_Term.jpg",
+      "message_id": 27508
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/425-FEJAHAN/06-26_FEJAHAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
