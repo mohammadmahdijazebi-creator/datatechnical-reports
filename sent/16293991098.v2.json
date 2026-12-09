@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/082-ATIMES/08-28_Image_Atlas.jpg",
       "message_id": 25759
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/082-ATIMES/14-ATIMES_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25760
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/082-ATIMES/14-ATIMES_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
