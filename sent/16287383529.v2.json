@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/051-ARFA/05-03_Regression_Fibonacci.jpg",
       "message_id": 25623
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/051-ARFA/06-26_ARFA_Cash_Long_Term.jpg",
+      "message_id": 25624
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/051-ARFA/06-26_ARFA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
