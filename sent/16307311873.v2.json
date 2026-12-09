@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/191-CEGHAYEN/07-27_Log_Waves.jpg",
       "message_id": 26325
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/191-CEGHAYEN/08-28_Image_Atlas.jpg",
+      "message_id": 26326
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/191-CEGHAYEN/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
