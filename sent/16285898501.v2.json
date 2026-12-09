@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/048-ARAM/02-00_Structure.jpg",
       "message_id": 25601
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/048-ARAM/05-03_Regression_Fibonacci.jpg",
+      "message_id": 25602
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/048-ARAM/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
