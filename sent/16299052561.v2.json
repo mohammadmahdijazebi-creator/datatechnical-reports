@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/134-BEHINRO/14-BEHINRO_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 26005
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/135-BEHIR/01-BEHIR_Dashboard.jpg",
+      "message_id": 26006
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/135-BEHIR/01-BEHIR_Dashboard.jpg"
+  "in_flight": null
 }
