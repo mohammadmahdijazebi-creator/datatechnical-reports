@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/312-DEHDASHT/01-DEHDASHT_Dashboard.jpg",
       "message_id": 26972
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/312-DEHDASHT/02-00_Structure.jpg",
+      "message_id": 26973
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/312-DEHDASHT/02-00_Structure.jpg"
+  "in_flight": null
 }
