@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/186-CEDOUR/01-CEDOUR_Dashboard.jpg",
       "message_id": 26286
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/186-CEDOUR/02-00_Structure.jpg",
+      "message_id": 26287
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/186-CEDOUR/02-00_Structure.jpg"
+  "in_flight": null
 }
