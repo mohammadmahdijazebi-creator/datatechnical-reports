@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/060-ARSH/06-26_ARSH_Cash_Long_Term.jpg",
       "message_id": 25666
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/060-ARSH/07-27_Log_Waves.jpg",
+      "message_id": 25667
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/060-ARSH/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
