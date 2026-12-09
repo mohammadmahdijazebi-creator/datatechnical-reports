@@ -2,6 +2,11 @@
   "artifact": "16348157349",
   "fingerprint": "d873b2efff81fd13158e2ac5c6caf3d6be29562fb2ab61b952ba1b0089a08677",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/472-FOKA/01-FOKA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/472-FOKA/01-FOKA_Dashboard.jpg",
+      "message_id": 27757
+    }
+  ],
+  "in_flight": null
 }
