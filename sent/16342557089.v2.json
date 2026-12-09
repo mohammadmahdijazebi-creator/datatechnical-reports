@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/410-FARMANI/08-28_Image_Atlas.jpg",
       "message_id": 27419
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/410-FARMANI/14-FARMANI_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 27420
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/410-FARMANI/14-FARMANI_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
