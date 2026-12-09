@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/146-BEMILA/07-27_Log_Waves.jpg",
       "message_id": 26080
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/146-BEMILA/08-28_Image_Atlas.jpg",
+      "message_id": 26081
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/146-BEMILA/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
