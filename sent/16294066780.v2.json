@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/086-AustralianDollar/01-AustralianDollar_Dashboard.jpg",
       "message_id": 25775
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/086-AustralianDollar/02-00_Structure.jpg",
+      "message_id": 25776
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/086-AustralianDollar/02-00_Structure.jpg"
+  "in_flight": null
 }
