@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/324-DERAZAK/01-DERAZAK_Dashboard.jpg",
       "message_id": 27049
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/324-DERAZAK/02-00_Structure.jpg",
+      "message_id": 27050
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/324-DERAZAK/02-00_Structure.jpg"
+  "in_flight": null
 }
