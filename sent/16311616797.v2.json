@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/211-CESFAHA/14-CESFAHA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 26460
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/212-CESHARGH/01-CESHARGH_Dashboard.jpg",
+      "message_id": 26461
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/212-CESHARGH/01-CESHARGH_Dashboard.jpg"
+  "in_flight": null
 }
