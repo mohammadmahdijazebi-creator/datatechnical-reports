@@ -2,6 +2,11 @@
   "artifact": "16289219028",
   "fingerprint": "de97492127c1f167a1f922dce14defe4056a4137fef4075e72aa05190e681f1f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/068-ASAM/01-ASAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/068-ASAM/01-ASAM_Dashboard.jpg",
+      "message_id": 25705
+    }
+  ],
+  "in_flight": null
 }
