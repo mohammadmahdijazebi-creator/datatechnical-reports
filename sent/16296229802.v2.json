@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/110-BANKER/06-26_BANKER_Cash_Long_Term.jpg",
       "message_id": 25897
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/110-BANKER/07-27_Log_Waves.jpg",
+      "message_id": 25898
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/110-BANKER/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
