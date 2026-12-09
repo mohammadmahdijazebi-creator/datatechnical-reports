@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/338-DEYRAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 27143
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/338-DEYRAN/06-26_DEYRAN_Cash_Long_Term.jpg",
+      "message_id": 27144
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/338-DEYRAN/06-26_DEYRAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
