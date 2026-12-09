@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/215-CETRAN/06-26_CETRAN_Cash_Long_Term.jpg",
       "message_id": 26485
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/215-CETRAN/07-27_Log_Waves.jpg",
+      "message_id": 26486
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/215-CETRAN/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
