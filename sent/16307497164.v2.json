@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/195-CEJAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 26351
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/195-CEJAM/06-26_CEJAM_Cash_Long_Term.jpg",
+      "message_id": 26352
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/195-CEJAM/06-26_CEJAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
