@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/135-BEHIR/06-26_BEHIR_Cash_Long_Term.jpg",
       "message_id": 26009
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/135-BEHIR/07-27_Log_Waves.jpg",
+      "message_id": 26010
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/135-BEHIR/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
