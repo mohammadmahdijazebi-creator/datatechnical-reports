@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/472-FOKA/08-28_Image_Atlas.jpg",
       "message_id": 27762
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/472-FOKA/14-FOKA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 27763
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/472-FOKA/14-FOKA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
