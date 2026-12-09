@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/423-Fehamoon/01-Fehamoon_Dashboard.jpg",
       "message_id": 27491
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/423-Fehamoon/02-00_Structure.jpg",
+      "message_id": 27492
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/423-Fehamoon/02-00_Structure.jpg"
+  "in_flight": null
 }
