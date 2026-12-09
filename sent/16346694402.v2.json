@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/464-FEZAR/01-FEZAR_Dashboard.jpg",
       "message_id": 27722
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/464-FEZAR/02-00_Structure.jpg",
+      "message_id": 27723
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/464-FEZAR/02-00_Structure.jpg"
+  "in_flight": null
 }
