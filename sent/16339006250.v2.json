@@ -2,6 +2,11 @@
   "artifact": "16339006250",
   "fingerprint": "6b2103a9fae218d4613fd96d34601ae259320ed80ffe59e8035ce118e3d3bc87",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/382-ETELA/01-ETELA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/382-ETELA/01-ETELA_Dashboard.jpg",
+      "message_id": 27288
+    }
+  ],
+  "in_flight": null
 }
