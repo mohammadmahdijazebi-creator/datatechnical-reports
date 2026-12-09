@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/187-CEFANO/08-28_Image_Atlas.jpg",
       "message_id": 26298
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/187-CEFANO/14-CEFANO_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 26299
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/187-CEFANO/14-CEFANO_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
