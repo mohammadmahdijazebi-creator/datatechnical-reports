@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/279-DAMAVAND/05-03_Regression_Fibonacci.jpg",
       "message_id": 26799
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/279-DAMAVAND/06-26_DAMAVAND_Cash_Long_Term.jpg",
+      "message_id": 26800
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/279-DAMAVAND/06-26_DAMAVAND_Cash_Long_Term.jpg"
+  "in_flight": null
 }
