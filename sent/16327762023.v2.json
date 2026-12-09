@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/305-DEBALK/14-DEBALK_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 26929
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/306-DEDAM/01-DEDAM_Dashboard.jpg",
+      "message_id": 26930
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/306-DEDAM/01-DEDAM_Dashboard.jpg"
+  "in_flight": null
 }
