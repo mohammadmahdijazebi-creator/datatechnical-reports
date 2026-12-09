@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/031-ALBORZ/08-28_Image_Atlas.jpg",
       "message_id": 25514
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/031-ALBORZ/14-ALBORZ_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25515
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/031-ALBORZ/14-ALBORZ_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
