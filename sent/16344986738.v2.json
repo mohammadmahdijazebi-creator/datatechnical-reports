@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/432-FELOLEH/01-FELOLEH_Dashboard.jpg",
       "message_id": 27554
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/432-FELOLEH/02-00_Structure.jpg",
+      "message_id": 27555
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/432-FELOLEH/02-00_Structure.jpg"
+  "in_flight": null
 }
