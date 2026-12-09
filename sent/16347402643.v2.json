@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/452-FEROS/14-FEROS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 27665
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/453-FEROY/01-FEROY_Dashboard.jpg",
+      "message_id": 27666
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/453-FEROY/01-FEROY_Dashboard.jpg"
+  "in_flight": null
 }
