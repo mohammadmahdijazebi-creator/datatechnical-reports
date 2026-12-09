@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/194-CEILAM/01-CEILAM_Dashboard.jpg",
       "message_id": 26342
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/194-CEILAM/02-00_Structure.jpg",
+      "message_id": 26343
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/194-CEILAM/02-00_Structure.jpg"
+  "in_flight": null
 }
