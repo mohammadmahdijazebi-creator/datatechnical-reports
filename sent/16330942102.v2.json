@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/323-DERAKHSHAN/01-DERAKHSHAN_Dashboard.jpg",
       "message_id": 27042
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/323-DERAKHSHAN/02-00_Structure.jpg",
+      "message_id": 27043
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/323-DERAKHSHAN/02-00_Structure.jpg"
+  "in_flight": null
 }
