@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/301-DEABID/05-03_Regression_Fibonacci.jpg",
       "message_id": 26897
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/301-DEABID/06-26_DEABID_Cash_Long_Term.jpg",
+      "message_id": 26898
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/301-DEABID/06-26_DEABID_Cash_Long_Term.jpg"
+  "in_flight": null
 }
