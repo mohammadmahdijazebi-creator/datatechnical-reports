@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/223-CHEKAPA/02-00_Structure.jpg",
       "message_id": 26532
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/223-CHEKAPA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26533
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/223-CHEKAPA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
