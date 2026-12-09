@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/183-CEBAHAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 26267
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/183-CEBAHAN/06-26_CEBAHAN_Cash_Long_Term.jpg",
+      "message_id": 26268
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/183-CEBAHAN/06-26_CEBAHAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
