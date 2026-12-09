@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/150-BEPARDIS/06-26_BEPARDIS_Cash_Long_Term.jpg",
       "message_id": 26107
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/150-BEPARDIS/07-27_Log_Waves.jpg",
+      "message_id": 26108
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/150-BEPARDIS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
