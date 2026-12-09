@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/357-EBTEKAR/02-00_Structure.jpg",
       "message_id": 27198
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/357-EBTEKAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 27199
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/357-EBTEKAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
