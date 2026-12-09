@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/316-DEKOSAR/01-DEKOSAR_Dashboard.jpg",
       "message_id": 27000
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/316-DEKOSAR/02-00_Structure.jpg",
+      "message_id": 27001
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/316-DEKOSAR/02-00_Structure.jpg"
+  "in_flight": null
 }
