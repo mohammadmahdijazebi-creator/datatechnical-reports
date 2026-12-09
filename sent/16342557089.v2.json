@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/410-FARMANI/05-03_Regression_Fibonacci.jpg",
       "message_id": 27416
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/410-FARMANI/06-26_FARMANI_Cash_Long_Term.jpg",
+      "message_id": 27417
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/410-FARMANI/06-26_FARMANI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
