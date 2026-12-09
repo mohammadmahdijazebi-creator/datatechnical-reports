@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/185-CEDASHT/01-CEDASHT_Dashboard.jpg",
       "message_id": 26279
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/185-CEDASHT/02-00_Structure.jpg",
+      "message_id": 26280
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/185-CEDASHT/02-00_Structure.jpg"
+  "in_flight": null
 }
