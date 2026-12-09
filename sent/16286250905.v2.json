@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/036-ALOMINA/01-ALOMINA_Dashboard.jpg",
       "message_id": 25544
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/036-ALOMINA/02-00_Structure.jpg",
+      "message_id": 25545
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/036-ALOMINA/02-00_Structure.jpg"
+  "in_flight": null
 }
