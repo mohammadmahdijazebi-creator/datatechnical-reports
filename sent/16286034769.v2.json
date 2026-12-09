@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/040-AMIN/08-28_Image_Atlas.jpg",
       "message_id": 25570
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/040-AMIN/14-AMIN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25571
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/040-AMIN/14-AMIN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
