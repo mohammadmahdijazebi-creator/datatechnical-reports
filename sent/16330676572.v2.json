@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/320-DEOSVEH/01-DEOSVEH_Dashboard.jpg",
       "message_id": 27021
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/320-DEOSVEH/02-00_Structure.jpg",
+      "message_id": 27022
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/320-DEOSVEH/02-00_Structure.jpg"
+  "in_flight": null
 }
