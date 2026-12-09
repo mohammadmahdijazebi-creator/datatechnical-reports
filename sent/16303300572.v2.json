@@ -2,6 +2,11 @@
   "artifact": "16303300572",
   "fingerprint": "fca2d84dd41cf4db979d0a868b1df369afcb62e847b51230cddaec18ca6e2bab",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/151-BEPAS/01-BEPAS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/151-BEPAS/01-BEPAS_Dashboard.jpg",
+      "message_id": 26111
+    }
+  ],
+  "in_flight": null
 }
