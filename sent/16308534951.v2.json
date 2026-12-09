@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/197-CEKERMA/02-00_Structure.jpg",
       "message_id": 26364
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/197-CEKERMA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 26365
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/197-CEKERMA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
