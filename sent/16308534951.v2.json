@@ -2,6 +2,11 @@
   "artifact": "16308534951",
   "fingerprint": "7eca21ea328ac57f0059802ed2df0f59fc215468b0bfc2303023d73ed852ff33",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/196-CEKAROON/01-CEKAROON_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/196-CEKAROON/01-CEKAROON_Dashboard.jpg",
+      "message_id": 26356
+    }
+  ],
+  "in_flight": null
 }
