@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/213-CESHOMAL/05-03_Regression_Fibonacci.jpg",
       "message_id": 26470
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/213-CESHOMAL/06-26_CESHOMAL_Cash_Long_Term.jpg",
+      "message_id": 26471
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/213-CESHOMAL/06-26_CESHOMAL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
