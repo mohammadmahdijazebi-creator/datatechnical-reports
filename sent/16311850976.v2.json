@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/210-CEROOD/01-CEROOD_Dashboard.jpg",
       "message_id": 26447
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/210-CEROOD/02-00_Structure.jpg",
+      "message_id": 26448
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/210-CEROOD/02-00_Structure.jpg"
+  "in_flight": null
 }
