@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/134-BEHINRO/05-03_Regression_Fibonacci.jpg",
       "message_id": 26001
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/134-BEHINRO/06-26_BEHINRO_Cash_Long_Term.jpg",
+      "message_id": 26002
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/134-BEHINRO/06-26_BEHINRO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
