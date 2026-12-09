@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/109-BANKDAR/08-28_Image_Atlas.jpg",
       "message_id": 25892
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/109-BANKDAR/14-BANKDAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 25893
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/109-BANKDAR/14-BANKDAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
