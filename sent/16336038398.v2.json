@@ -2,6 +2,11 @@
   "artifact": "16336038398",
   "fingerprint": "c91b9cbc3a45132a70d63a19bde9a65816b976eaad6857b682662d036450d90e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/362-EMERALD/01-EMERALD_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/362-EMERALD/01-EMERALD_Dashboard.jpg",
+      "message_id": 27218
+    }
+  ],
+  "in_flight": null
 }
