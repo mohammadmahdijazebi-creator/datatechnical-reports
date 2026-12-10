@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/562-GHIR/05-03_Regression_Fibonacci.jpg",
       "message_id": 28284
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/562-GHIR/06-26_GHIR_Cash_Long_Term.jpg",
+      "message_id": 28285
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/562-GHIR/06-26_GHIR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
