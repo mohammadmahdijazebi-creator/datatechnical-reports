@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/525-GHEMARG/05-03_Regression_Fibonacci.jpg",
       "message_id": 28046
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/525-GHEMARG/06-26_GHEMARG_Cash_Long_Term.jpg",
+      "message_id": 28047
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/525-GHEMARG/06-26_GHEMARG_Cash_Long_Term.jpg"
+  "in_flight": null
 }
