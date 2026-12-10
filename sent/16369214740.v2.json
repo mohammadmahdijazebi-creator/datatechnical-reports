@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/728-KEMIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 29005
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/728-KEMIN/06-26_KEMIN_Cash_Long_Term.jpg",
+      "message_id": 29006
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/728-KEMIN/06-26_KEMIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
