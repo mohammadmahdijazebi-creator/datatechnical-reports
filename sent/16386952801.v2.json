@@ -2,6 +2,11 @@
   "artifact": "16386952801",
   "fingerprint": "38f2d9db5fb6bcb5a88fa1e00838334f38c58102d0e902f0fa0eda93d4dc12ca",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/883-MIDKO/01-MIDKO_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/883-MIDKO/01-MIDKO_Dashboard.jpg",
+      "message_id": 29850
+    }
+  ],
+  "in_flight": null
 }
