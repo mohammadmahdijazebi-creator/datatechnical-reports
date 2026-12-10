@@ -535,9 +535,14 @@
     [
       "IslamicTreasuryBon_D.txt",
       "کندل روزانهٔ تکراری: 2023-04-17"
+    ],
+    [
+      "jaheshnormal_D.txt",
+      "کندل روزانهٔ تکراری: 2023-07-12"
     ]
   ],
-  "next": 630,
+  "next": 633,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16364279836"
 }
