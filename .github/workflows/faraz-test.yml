@@ -80,23 +80,26 @@ jobs:
                   expect(chip).to_have_count(1,timeout=6000)
                   print('SYMBOL_CHIP=AHROM')
                   stage = 'FIND_TIME_LABEL'
-                  # Start near the verified symbol row; do not search chart controls.
-                  names = re.compile(r'^(?:انتخاب\s*)?(?:تایم[\s‌-]*فریم|بازه[\s‌]*زمانی|دوره[\s‌]*زمانی|تناوب|Time\s*frame)(?:[\s‌]*(?:ها(?:ی)?|s))?\s*[:：]?$',re.I)
-                  scope = row
-                  for depth in range(6):
-                      scope = scope.locator('xpath=..')
-                      if scope.evaluate("e=>['BODY','HTML'].includes(e.tagName)"): break
-                      tl = scope.get_by_text(names).filter(visible=True)
-                      if tl.count(): break
+                  # Match the screenshot's timeframe heading, never its date-range heading.
+                  sep=r'[\s\u200b-\u200f\ufeffـ-]*'
+                  word=sep.join(['ت','ا','[یيى]','م','ف','ر','[یيى]','م'])
+                  names=re.compile('^'+sep+word+sep+'[:：]?'+sep+'$')
+                  scope=label.locator('xpath=ancestor::*[.//*[normalize-space(text())="سفارشی"]][1]')
+                  scope.wait_for()
+                  if scope.evaluate("e=>['BODY','HTML'].includes(e.tagName)"): raise ValueError()
+                  tl=scope.get_by_text(names).filter(visible=True)
+                  hint=scope.get_by_placeholder(re.compile(word)).filter(visible=True)
+                  print('TIME_LABELS='+str(tl.count())+' TIME_HINTS='+str(hint.count()),flush=True)
+                  stage='FIND_TIME_CONTROL'
+                  if tl.count()==1:
+                      tr=tl.locator('xpath=ancestor::*[.//input or .//select or .//*[@role="combobox"]][1]')
+                      control=tr.locator('input:not([type=hidden]),select')
+                      if not control.count(): control=tr.get_by_role('combobox')
+                  elif hint.count()==1:
+                      control=hint
+                      tr=control.locator('xpath=../..')
                   else: raise ValueError()
-                  if scope.evaluate("e=>['BODY','HTML'].includes(e.tagName)") or tl.count()!=1: raise ValueError()
-                  stage = 'FIND_TIME_CONTROL'
-                  tr = tl
-                  for _ in range(4):
-                      tr = tr.locator('xpath=..')
-                      if tr.get_by_text('نمادها',exact=True).count(): raise ValueError()
-                      control = tr.locator('input:visible,select:visible,[role=combobox]:visible').filter(visible=True)
-                      if control.count(): break
+                  if tr.get_by_text('نمادها',exact=True).count(): raise ValueError()
                   print('TIME_ROW_CONTROLS='+str(control.count()),flush=True)
                   if control.count()!=1: raise ValueError()
                   native = control.evaluate("e=>e.tagName==='SELECT'")
@@ -106,7 +109,7 @@ jobs:
                   def selected(n):
                       rx=patt(n)
                       if native: return any(rx.fullmatch(t) for t in control.locator('option:checked').all_text_contents())
-                      return bool(control.locator('xpath=preceding-sibling::span').filter(has_text=rx).filter(visible=True).count())
+                      return bool(control.locator('xpath=preceding-sibling::span').get_by_text(rx).filter(visible=True).count() or control.locator('xpath=preceding-sibling::span').filter(has_text=rx).filter(visible=True).count())
                   for n in (5,15):
                       if selected(n): continue
                       stage='OPEN_'+str(n)+'M'
