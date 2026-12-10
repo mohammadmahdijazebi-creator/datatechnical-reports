@@ -1,0 +1,13 @@
+name: Faraz test
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check runner
+        run: echo "Faraz test OK"
