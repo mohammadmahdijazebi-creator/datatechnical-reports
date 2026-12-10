@@ -2,6 +2,11 @@
   "artifact": "16383120864",
   "fingerprint": "5168acda56dfad2f764b3f3eafd87e7be7966c782b033d10e68ddcb9bc49fc40",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/844-MADIRA/01-MADIRA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/844-MADIRA/01-MADIRA_Dashboard.jpg",
+      "message_id": 29668
+    }
+  ],
+  "in_flight": null
 }
