@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/987-PARIZ/02-00_Structure.jpg",
       "message_id": 30285
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/987-PARIZ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 30286
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/987-PARIZ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
