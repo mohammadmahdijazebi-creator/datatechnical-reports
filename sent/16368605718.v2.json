@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/701-KEARA/02-00_Structure.jpg",
       "message_id": 28843
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/701-KEARA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28844
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/701-KEARA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
