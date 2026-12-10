@@ -2,6 +2,11 @@
   "artifact": "16384067575",
   "fingerprint": "172b16a563f1b7724ce2365816adb59a778937514f309cc09a82218889a74489",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/853-MAMASANI/01-MAMASANI_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/853-MAMASANI/01-MAMASANI_Dashboard.jpg",
+      "message_id": 29717
+    }
+  ],
+  "in_flight": null
 }
