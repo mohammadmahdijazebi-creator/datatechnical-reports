@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/986-PARDIS/06-26_PARDIS_Cash_Long_Term.jpg",
       "message_id": 30280
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/986-PARDIS/07-27_Log_Waves.jpg",
+      "message_id": 30281
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/986-PARDIS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
