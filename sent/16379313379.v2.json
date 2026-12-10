@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/824-KuwaitiDinar/05-03_Regression_Fibonacci.jpg",
       "message_id": 29558
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/824-KuwaitiDinar/06-26_KuwaitiDinar_Cash_Long_Term.jpg",
+      "message_id": 29559
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/824-KuwaitiDinar/06-26_KuwaitiDinar_Cash_Long_Term.jpg"
+  "in_flight": null
 }
