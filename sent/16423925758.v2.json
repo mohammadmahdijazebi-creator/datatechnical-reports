@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1169-SandoghExirSoda/02-00_Structure.jpg",
       "message_id": 31099
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1169-SandoghExirSoda/05-03_Regression_Fibonacci.jpg",
+      "message_id": 31100
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1169-SandoghExirSoda/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
