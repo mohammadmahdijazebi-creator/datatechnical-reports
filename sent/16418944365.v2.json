@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1150-SandoghBahmanGostar/29-29_Channel_EFG.jpg",
       "message_id": 31008
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1151-SandoghBankEghtesadNovin/01-SandoghBankEghtesadNovin_Dashboard.jpg",
+      "message_id": 31009
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1151-SandoghBankEghtesadNovin/01-SandoghBankEghtesadNovin_Dashboard.jpg"
+  "in_flight": null
 }
