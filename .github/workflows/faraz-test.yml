@@ -32,19 +32,19 @@ jobs:
                   target = 'https://faraz.io/dashboard?s=IRT1AHRM0001&i=5&a=draft&adj=2'
                   page.goto(target, wait_until='domcontentloaded')
                   page.set_default_timeout(12000)
-                  def submit(selector, value):
+                  def submit(selector, value, expected_path):
                       field = page.locator(selector).filter(visible=True).first
                       field.wait_for()
                       u = urlsplit(page.url)
-                      if (u.scheme, u.netloc, u.path.rstrip('/')) != ('https','faraz.io','/account/entry'):
+                      if (u.scheme, u.netloc, u.path.rstrip('/')) != ('https','faraz.io',expected_path):
                           raise ValueError()
                       if not value: raise ValueError()
                       field.fill(value)
                       field.press('Enter')
                   stage = 'PHONE_FORM'
-                  submit('input[type=tel],input[autocomplete=tel],input[inputmode=numeric],input[name*=mobile i],input[name*=phone i],input[autocomplete=username],input[type=text]',os.environ['F_USER'])
+                  submit('input[type=tel],input[autocomplete=tel],input[inputmode=numeric],input[name*=mobile i],input[name*=phone i],input[autocomplete=username],input[type=text]',os.environ['F_USER'],'/account/entry')
                   stage = 'PASSWORD_FORM'
-                  submit('input[type=password]',os.environ['F_PASS'])
+                  submit('input[type=password]',os.environ['F_PASS'],'/account/login')
                   stage = 'DASHBOARD_NOT_CONFIRMED'
                   page.wait_for_url(lambda url: urlsplit(url)[:3] == ('https','faraz.io','/dashboard'),timeout=20000)
                   print('DASHBOARD_REACHED')
