@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1097-RussianRuble/08-28_Image_Atlas.jpg",
       "message_id": 30730
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1097-RussianRuble/14-RussianRuble_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 30731
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1097-RussianRuble/14-RussianRuble_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
