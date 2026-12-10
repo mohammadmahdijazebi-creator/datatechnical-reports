@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1154-SandoghBankSaderat/14-SandoghBankSaderat_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 31039
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1154-SandoghBankSaderat/29-29_Channel_EFG.jpg",
+      "message_id": 31040
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1154-SandoghBankSaderat/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
