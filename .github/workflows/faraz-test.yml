@@ -1,4 +1,4 @@
-name: Faraz export once
+name: Faraz inspect downloaded candles
 on:
   workflow_dispatch:
     inputs:
@@ -265,7 +265,34 @@ jobs:
                   with page.expect_download(timeout=20000) as event: click1(dl)
                   download=event.value; from pathlib import Path
                   if download.failure() or Path(download.path()).stat().st_size<=0: raise ValueError()
-                  print('DOWNLOAD_NONEMPTY=YES',flush=True); download.delete(); print('TEMP_FILE_DELETED=YES')
+                  print('DOWNLOAD_NONEMPTY=YES',flush=True)
+                  def inspect_archive(path):
+                      import csv, io, zipfile
+                      from datetime import datetime
+                      from decimal import Decimal
+                      with zipfile.ZipFile(path) as archive:
+                          print('FORMAT=ZIP',flush=True)
+                          for minutes in (5,15):
+                              base=f'IRT1AHRM0001/general-platforms/{minutes}minute/IRT1AHRM0001-{minutes}minute.csv'
+                              matches=[i for i in archive.infolist() if i.filename==base]
+                              if len(matches)!=1 or matches[0].file_size>64*1024*1024: raise ValueError()
+                              count=0; latest=None
+                              with archive.open(matches[0]) as src, io.TextIOWrapper(src,encoding='utf-8-sig',newline='') as text:
+                                  for row in csv.reader(text):
+                                      if not row: continue
+                                      if len(row)!=7: raise ValueError()
+                                      dt=datetime.strptime(row[0]+' '+row[1],'%Y.%m.%d %H:%M')
+                                      o,h,l,c,v=map(Decimal,row[2:])
+                                      if not all(x.is_finite() for x in (o,h,l,c,v)) or not l<=min(o,c)<=max(o,c)<=h or v<0: raise ValueError()
+                                      latest=max(latest,dt) if latest else dt; count+=1
+                              if not count: raise ValueError()
+                              print(f'TF={minutes}M ROWS={count} LAST_FILE_TIME={latest:%Y-%m-%d %H:%M}',flush=True)
+                          print('HEADER=NONE SCHEMA=date,time,open,high,low,close,volume')
+                          print('INSPECT_OK=YES',flush=True)
+                  stage='INSPECT_ARCHIVE'
+                  try: inspect_archive(download.path())
+                  finally:
+                      download.delete(); print('TEMP_FILE_DELETED=YES',flush=True)
                   browser.close()
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
