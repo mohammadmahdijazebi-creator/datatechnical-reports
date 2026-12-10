@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/784-KHMEHR/07-27_Log_Waves.jpg",
       "message_id": 29315
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/784-KHMEHR/08-28_Image_Atlas.jpg",
+      "message_id": 29316
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/784-KHMEHR/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
