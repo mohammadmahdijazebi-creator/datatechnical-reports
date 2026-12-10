@@ -2,6 +2,11 @@
   "artifact": "16435700134",
   "fingerprint": "202ff0d77fb305c74ee293503824e62ac1541bc70b8ca9051ba2f04de656f9d5",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1256-SandoghPishtaz/01-SandoghPishtaz_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1256-SandoghPishtaz/01-SandoghPishtaz_Dashboard.jpg",
+      "message_id": 31532
+    }
+  ],
+  "in_flight": null
 }
