@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/806-KHTOUR/05-03_Regression_Fibonacci.jpg",
       "message_id": 29446
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/806-KHTOUR/06-26_KHTOUR_Cash_Long_Term.jpg",
+      "message_id": 29447
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/806-KHTOUR/06-26_KHTOUR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
