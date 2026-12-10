@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/785-KHMEHVAR/01-KHMEHVAR_Dashboard.jpg",
       "message_id": 29318
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/785-KHMEHVAR/02-00_Structure.jpg",
+      "message_id": 29319
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/785-KHMEHVAR/02-00_Structure.jpg"
+  "in_flight": null
 }
