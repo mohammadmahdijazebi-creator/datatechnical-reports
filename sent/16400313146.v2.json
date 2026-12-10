@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/987-PARIZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 30286
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/987-PARIZ/06-26_PARIZ_Cash_Long_Term.jpg",
+      "message_id": 30287
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/987-PARIZ/06-26_PARIZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
