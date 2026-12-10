@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1153-SandoghBankKeshvarzi/29-29_Channel_EFG.jpg",
       "message_id": 31032
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1154-SandoghBankSaderat/01-SandoghBankSaderat_Dashboard.jpg",
+      "message_id": 31033
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1154-SandoghBankSaderat/01-SandoghBankSaderat_Dashboard.jpg"
+  "in_flight": null
 }
