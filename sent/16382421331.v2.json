@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/837-LEPARS/06-26_LEPARS_Cash_Long_Term.jpg",
       "message_id": 29622
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/837-LEPARS/07-27_Log_Waves.jpg",
+      "message_id": 29623
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/837-LEPARS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
