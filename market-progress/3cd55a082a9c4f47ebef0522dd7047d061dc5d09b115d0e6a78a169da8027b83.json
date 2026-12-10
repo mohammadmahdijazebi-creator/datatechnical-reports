@@ -695,9 +695,14 @@
     [
       "MaskanTehran_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpdxjnuh1r/tmpa68so6gn/build/MaskanTehran_20240821_error_20261210_085409_903112.log\npdxjnuh1r/tmpa68so6gn/build/tmp9mwd7r9v/program/main.py\", line 30, in <listcomp>\n    jobs=[prepare(f) for f in sorted((root/'inputs').glob('*.txt'))];(work/'jobs.json').write_text(json.dumps({s:[name,str(w/'input.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmpdxjnuh1r/tmpa68so6gn/build/tmp9mwd7r9v/program/main.py\", line 14, in prepare\n    if missing.all():raise ValueError('No usable volume observations')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: No usable volume observations"
+    ],
+    [
+      "Melligold_D.txt",
+      "کندل روزانهٔ تکراری: 2026-04-14"
     ]
   ],
-  "next": 870,
+  "next": 873,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16386121639"
 }
