@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/705-KECERA/01-KECERA_Dashboard.jpg",
       "message_id": 28863
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/705-KECERA/02-00_Structure.jpg",
+      "message_id": 28864
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/705-KECERA/02-00_Structure.jpg"
+  "in_flight": null
 }
