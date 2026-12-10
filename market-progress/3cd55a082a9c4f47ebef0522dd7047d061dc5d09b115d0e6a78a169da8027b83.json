@@ -1075,9 +1075,14 @@
     [
       "SandoghKardan_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp0pmm4t9e/tmpv1e8ncrn/build/SandoghKardan_20261208_error_20261210_161637_872616.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp0pmm4t9e/tmpv1e8ncrn/build/tmpeas793qb/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghKhobregan_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpurjfqhi9/tmpn_iizxh8/build/SandoghKhobregan_20140427_error_20261210_162142_685591.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpurjfqhi9/tmpn_iizxh8/build/tmpvsf2itc7/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1197,
+  "next": 1200,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16427381278"
 }
