@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/601-HEJRAT/08-28_Image_Atlas.jpg",
       "message_id": 28469
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/601-HEJRAT/14-HEJRAT_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28470
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/601-HEJRAT/14-HEJRAT_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
