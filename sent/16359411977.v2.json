@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/566-GHSHEKAR/02-00_Structure.jpg",
       "message_id": 28304
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/566-GHSHEKAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28305
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/566-GHSHEKAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
