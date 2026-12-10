@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/705-KECERA/08-28_Image_Atlas.jpg",
       "message_id": 28868
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/705-KECERA/14-KECERA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28869
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/705-KECERA/14-KECERA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
