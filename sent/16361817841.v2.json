@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/609-HEREYL/05-03_Regression_Fibonacci.jpg",
       "message_id": 28522
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/609-HEREYL/06-26_HEREYL_Cash_Long_Term.jpg",
+      "message_id": 28523
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/609-HEREYL/06-26_HEREYL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
