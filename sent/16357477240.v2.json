@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/552-GHEVITA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28228
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/552-GHEVITA/06-26_GHEVITA_Cash_Long_Term.jpg",
+      "message_id": 28229
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/552-GHEVITA/06-26_GHEVITA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
