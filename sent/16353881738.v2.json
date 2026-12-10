@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/518-GHEGOL/05-03_Regression_Fibonacci.jpg",
       "message_id": 27997
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/518-GHEGOL/06-26_GHEGOL_Cash_Long_Term.jpg",
+      "message_id": 27998
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/518-GHEGOL/06-26_GHEGOL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
