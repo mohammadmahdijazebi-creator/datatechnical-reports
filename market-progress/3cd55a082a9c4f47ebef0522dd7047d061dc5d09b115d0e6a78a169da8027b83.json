@@ -1079,9 +1079,14 @@
     [
       "SandoghKhobregan_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpurjfqhi9/tmpn_iizxh8/build/SandoghKhobregan_20140427_error_20261210_162142_685591.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpurjfqhi9/tmpn_iizxh8/build/tmpvsf2itc7/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghKosarYekom_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp124c5syr/tmp09uta43k/build/SandoghKosarYekom_20261208_error_20261210_162507_992204.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp124c5syr/tmp09uta43k/build/tmp2u61_kx9/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1200,
+  "next": 1203,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16427131295"
 }
