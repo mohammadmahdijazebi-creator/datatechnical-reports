@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/633-JAHROM/05-03_Regression_Fibonacci.jpg",
       "message_id": 28641
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/633-JAHROM/06-26_JAHROM_Cash_Long_Term.jpg",
+      "message_id": 28642
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/633-JAHROM/06-26_JAHROM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
