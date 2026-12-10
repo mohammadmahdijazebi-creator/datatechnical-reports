@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/675-KALA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28725
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/675-KALA/06-26_KALA_Cash_Long_Term.jpg",
+      "message_id": 28726
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/675-KALA/06-26_KALA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
