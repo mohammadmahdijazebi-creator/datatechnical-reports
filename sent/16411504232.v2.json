@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1113-SALIM/06-26_SALIM_Cash_Long_Term.jpg",
       "message_id": 30812
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1113-SALIM/07-27_Log_Waves.jpg",
+      "message_id": 30813
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1113-SALIM/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
