@@ -2,6 +2,11 @@
   "artifact": "16411676206",
   "fingerprint": "b00d0a02e1dedcffdac1eb526c6a4978b057230d8651112ac259eedb6c059e66",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1099-SABA/01-SABA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1099-SABA/01-SABA_Dashboard.jpg",
+      "message_id": 30739
+    }
+  ],
+  "in_flight": null
 }
