@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/803-KHRING/01-KHRING_Dashboard.jpg",
       "message_id": 29423
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/803-KHRING/02-00_Structure.jpg",
+      "message_id": 29424
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/803-KHRING/02-00_Structure.jpg"
+  "in_flight": null
 }
