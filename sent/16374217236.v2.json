@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/771-KHELENT/08-28_Image_Atlas.jpg",
       "message_id": 29232
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/771-KHELENT/14-KHELENT_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29233
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/771-KHELENT/14-KHELENT_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
