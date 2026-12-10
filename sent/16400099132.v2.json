@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/989-PARSIAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 30300
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/989-PARSIAN/06-26_PARSIAN_Cash_Long_Term.jpg",
+      "message_id": 30301
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/989-PARSIAN/06-26_PARSIAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
