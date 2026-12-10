@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/745-KESERAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 29089
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/745-KESERAM/06-26_KESERAM_Cash_Long_Term.jpg",
+      "message_id": 29090
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/745-KESERAM/06-26_KESERAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
