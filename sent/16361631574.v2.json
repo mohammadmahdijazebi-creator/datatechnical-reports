@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/600-HEGOHAR/08-28_Image_Atlas.jpg",
       "message_id": 28462
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/600-HEGOHAR/14-HEGOHAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28463
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/600-HEGOHAR/14-HEGOHAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
