@@ -455,9 +455,14 @@
     [
       "Geramisilver_D.txt",
       "کندل روزانهٔ تکراری: 2026-05-23"
+    ],
+    [
+      "GharardadAtiZafera_D.txt",
+      "کندل روزانهٔ تکراری: 2020-03-01"
     ]
   ],
-  "next": 498,
+  "next": 501,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16352790989"
 }
