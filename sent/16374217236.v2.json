@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/771-KHELENT/05-03_Regression_Fibonacci.jpg",
       "message_id": 29229
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/771-KHELENT/06-26_KHELENT_Cash_Long_Term.jpg",
+      "message_id": 29230
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/771-KHELENT/06-26_KHELENT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
