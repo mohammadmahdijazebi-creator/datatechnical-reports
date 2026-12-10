@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/839-LESARMA/07-27_Log_Waves.jpg",
       "message_id": 29637
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/839-LESARMA/08-28_Image_Atlas.jpg",
+      "message_id": 29638
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/839-LESARMA/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
