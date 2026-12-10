@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1089-ROSETORANJ/02-00_Structure.jpg",
       "message_id": 30698
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1089-ROSETORANJ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 30699
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1089-ROSETORANJ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
