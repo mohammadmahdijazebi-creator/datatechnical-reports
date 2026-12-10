@@ -9,12 +9,16 @@ def stop(msg):
     raise RuntimeError(msg)
 
 
-def plan(root):
+def plan(root, *, resume=False):
     result = []
     for folder in sorted((root/'Ready-to-Send').glob('*/*'), key=lambda p: int(p.name.split('-', 1)[0])):
         label = folder.name.split('-', 1)[1]
         docs = sorted(folder.iterdir())
-        if [p.name for p in docs] != names(label): stop('Expected exactly the 7 approved photos; legacy or incomplete bundle. Nothing sent.')
+        expected = names(label)
+        actual = [p.name for p in docs]
+        # Old pending artifacts may finish only under their original journal fingerprint.
+        if actual != expected and not (resume and actual == expected[:-1]):
+            stop('Expected the eight approved photos. Nothing sent.')
         for i, p in enumerate(docs, 1):
             if not p.is_file() or not 0 < p.stat().st_size <= 9_500_000: stop('Invalid photo')
             data = p.read_bytes()
@@ -79,7 +83,7 @@ def main():
     journal = receipt.with_suffix('.v2.json'); started = b'started; do not retry automatically\n'
     if receipt.exists() and receipt.read_bytes() == b'complete\n': return
     if receipt.exists() != journal.exists() or (receipt.exists() and receipt.read_bytes() != started): stop('Legacy or inconsistent receipt; inspect manually')
-    docs = plan(root); fp = hashlib.sha256(json.dumps([(k,h) for _,_,k,h in docs], ensure_ascii=False).encode()).hexdigest()
+    docs = plan(root, resume=journal.exists()); fp = hashlib.sha256(json.dumps([(k,h) for _,_,k,h in docs], ensure_ascii=False).encode()).hexdigest()
     session = requests.Session(); token = os.environ['REPORT_BOT_TOKEN']; chat = os.environ['REPORT_CHANNEL_ID']
     cid = api(session,token,'getChat',{'chat_id':chat})['id']
     fresh = not journal.exists()

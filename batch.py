@@ -12,6 +12,7 @@ import channel_run  # configures the shared program import path
 from archive_photos import package
 from studio_service import single
 from full26 import build
+from channel_efg import FILE as CHANNEL_IMAGE, render as render_channel
 
 
 def run():
@@ -46,6 +47,7 @@ def run():
                     if len(data['1day']) < 52:
                         short.append(name); continue
                     (_, image), _ = build(data, label, Path(work)/'build', print)
+                    render_channel(data['1day'], label, image.parent / CHANNEL_IMAGE)
                 except (MemoryError, OSError) as exc:
                     if isinstance(exc, MemoryError) or exc.errno in (28, 12, 30): raise
                     traceback.print_exc(); failed.append([name, str(exc)[-1500:]]); continue

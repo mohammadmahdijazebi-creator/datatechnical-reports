@@ -6,7 +6,7 @@ DISPLAY_NAMES = {'TEPIX': 'شاخص کل', 'FEMELI': 'فملی', 'SHASTA': 'شس
 
 KEEP = ((1,'{s}_Dashboard'),(2,'00_Structure'),(5,'03_Regression_Fibonacci'),
         (6,'26_{s}_Cash_Long_Term'),(7,'27_Log_Waves'),(8,'28_Image_Atlas'),
-        (14,'{s}_SAT_06_Cash_Wave_Targets'))
+        (14,'{s}_SAT_06_Cash_Wave_Targets'),(29,'29_Channel_EFG'))
 
 def names(label):
     return [f'{n:02d}-{stem.format(s=label)}.jpg' for n,stem in KEEP]
