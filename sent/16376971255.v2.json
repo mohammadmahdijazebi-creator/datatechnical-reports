@@ -2,6 +2,11 @@
   "artifact": "16376971255",
   "fingerprint": "9e004b14547551a63cd056ccf4e2f77f3b66ef18fe6ba30978b23a9d92ef767c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/796-KHORASAN/01-KHORASAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/796-KHORASAN/01-KHORASAN_Dashboard.jpg",
+      "message_id": 29381
+    }
+  ],
+  "in_flight": null
 }
