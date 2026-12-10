@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/999-PEASA/01-PEASA_Dashboard.jpg",
       "message_id": 30333
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/999-PEASA/02-00_Structure.jpg",
+      "message_id": 30334
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/999-PEASA/02-00_Structure.jpg"
+  "in_flight": null
 }
