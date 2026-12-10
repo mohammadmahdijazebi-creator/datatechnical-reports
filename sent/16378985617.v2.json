@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/810-KIANA/01-KIANA_Dashboard.jpg",
       "message_id": 29472
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/810-KIANA/02-00_Structure.jpg",
+      "message_id": 29473
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/810-KIANA/02-00_Structure.jpg"
+  "in_flight": null
 }
