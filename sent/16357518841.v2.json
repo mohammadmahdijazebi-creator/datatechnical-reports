@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/560-GHGOLPA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28270
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/560-GHGOLPA/06-26_GHGOLPA_Cash_Long_Term.jpg",
+      "message_id": 28271
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/560-GHGOLPA/06-26_GHGOLPA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
