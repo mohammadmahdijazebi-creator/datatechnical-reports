@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1004-PELAST/05-03_Regression_Fibonacci.jpg",
       "message_id": 30370
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1004-PELAST/06-26_PELAST_Cash_Long_Term.jpg",
+      "message_id": 30371
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1004-PELAST/06-26_PELAST_Cash_Long_Term.jpg"
+  "in_flight": null
 }
