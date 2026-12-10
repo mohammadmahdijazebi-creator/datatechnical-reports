@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/546-GHESHERIN/01-GHESHERIN_Dashboard.jpg",
       "message_id": 28184
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/546-GHESHERIN/02-00_Structure.jpg",
+      "message_id": 28185
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/546-GHESHERIN/02-00_Structure.jpg"
+  "in_flight": null
 }
