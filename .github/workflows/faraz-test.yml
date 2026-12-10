@@ -1,4 +1,4 @@
-name: Faraz login test
+name: Faraz export settings check
 on:
   workflow_dispatch:
 permissions: {}
@@ -47,7 +47,26 @@ jobs:
                   submit('input[type=password]',os.environ['F_PASS'],'/account/login')
                   stage = 'DASHBOARD_NOT_CONFIRMED'
                   page.wait_for_url(lambda url: urlsplit(url)[:3] == ('https','faraz.io','/dashboard'),timeout=20000)
-                  print('DASHBOARD_REACHED')
+                  stage = 'EXPORT_FORM'
+                  page.goto(target+'&dialog=export-chart',wait_until='domcontentloaded')
+                  title = page.get_by_text('دانلود دیتای چارت',exact=True).filter(visible=True).first
+                  title.wait_for()
+                  # Limit inspection to the form, not the chart or previous requests.
+                  form = title.locator('xpath=ancestor::*[.//*[contains(@placeholder,"تایم")]][1]')
+                  if not form.count():
+                      form = title.locator('xpath=ancestor::*[.//*[normalize-space(text())="سفارشی"]][1]')
+                  form.wait_for()
+                  import re
+                  norm = lambda s: ' '.join(s.translate(str.maketrans('۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩يك','01234567890123456789یک')).replace('\u200c',' ').split())
+                  text = norm(form.inner_text())
+                  def flag(label, yes): print(label+'='+('YES' if yes else 'NOT_SEEN'))
+                  flag('AHROM_VISIBLE','اهرم' in text)
+                  for m in (5,15): flag(str(m)+'M_VISIBLE',re.search(r'(?<!\d)'+str(m)+r'\s*دقیقه',text))
+                  # Only print date-shaped values, never page text, cookies, or links.
+                  dates = re.findall(r'(?<!\d)14\d{2}/\d{1,2}/\d{1,2}(?!\d)',text)
+                  print('VISIBLE_DATES='+(','.join(dict.fromkeys(dates)) or 'NOT_SEEN'))
+                  flag('GENERAL_OPTION_VISIBLE','خروجی عمومی' in text)
+                  print('CHECK_ONLY_NO_EXPORT')
                   browser.close()
           except Exception:
               sys.exit('Test stopped: '+stage)
