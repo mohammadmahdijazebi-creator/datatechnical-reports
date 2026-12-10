@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/764-KHDIZEL/01-KHDIZEL_Dashboard.jpg",
       "message_id": 29185
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/764-KHDIZEL/02-00_Structure.jpg",
+      "message_id": 29186
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/764-KHDIZEL/02-00_Structure.jpg"
+  "in_flight": null
 }
