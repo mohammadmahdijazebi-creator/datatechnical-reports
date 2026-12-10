@@ -2,6 +2,11 @@
   "artifact": "16386638136",
   "fingerprint": "6255702b69935b5a733157d50a45d29c7c9ed63e7d21a02fd11cee1f1b620d0a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/887-MILGERD/01-MILGERD_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/887-MILGERD/01-MILGERD_Dashboard.jpg",
+      "message_id": 29864
+    }
+  ],
+  "in_flight": null
 }
