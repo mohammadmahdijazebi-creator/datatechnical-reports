@@ -2,6 +2,11 @@
   "artifact": "16406969110",
   "fingerprint": "20717f2fa9691044a5f13ac47af661e81507da0fc1159c6e2c92b9d7186395ed",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1066-RANEYZ/01-RANEYZ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1066-RANEYZ/01-RANEYZ_Dashboard.jpg",
+      "message_id": 30592
+    }
+  ],
+  "in_flight": null
 }
