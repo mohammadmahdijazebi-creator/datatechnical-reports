@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/522-GHEKOROSH/01-GHEKOROSH_Dashboard.jpg",
       "message_id": 28023
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/522-GHEKOROSH/02-00_Structure.jpg",
+      "message_id": 28024
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/522-GHEKOROSH/02-00_Structure.jpg"
+  "in_flight": null
 }
