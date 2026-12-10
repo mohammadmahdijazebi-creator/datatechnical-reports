@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/717-KEHAMEDA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28942
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/717-KEHAMEDA/06-26_KEHAMEDA_Cash_Long_Term.jpg",
+      "message_id": 28943
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/717-KEHAMEDA/06-26_KEHAMEDA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
