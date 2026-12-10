@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/509-GHECHAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 27941
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/509-GHECHAR/06-26_GHECHAR_Cash_Long_Term.jpg",
+      "message_id": 27942
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/509-GHECHAR/06-26_GHECHAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
