@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/764-KHDIZEL/05-03_Regression_Fibonacci.jpg",
       "message_id": 29187
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/764-KHDIZEL/06-26_KHDIZEL_Cash_Long_Term.jpg",
+      "message_id": 29188
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/764-KHDIZEL/06-26_KHDIZEL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
