@@ -1063,9 +1063,14 @@
     [
       "SANDOGHHAMYARASHNA.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp5mw0lsj2/tmpip4q5pdo/build/SANDOGHHAMYARASHNAIRANIAN_20261208_error_20261210_160421_988088.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp5mw0lsj2/tmpip4q5pdo/build/tmpegd_e8kd/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghHekmatashna.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp8ajykf7a/tmpt82bk7ne/build/SandoghHekmatashnayeIrania_20261205_error_20261210_160638_828649.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp8ajykf7a/tmpt82bk7ne/build/tmp124kkqpt/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1188,
+  "next": 1191,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16424829880"
 }
