@@ -1,4 +1,4 @@
-name: Faraz symbol row test
+name: Faraz timeframe row test
 on:
   workflow_dispatch:
 permissions: {}
@@ -14,7 +14,7 @@ jobs:
       - run: |
           python -m pip install 'playwright==1.56.0'
           python -m playwright install --with-deps chromium
-      - name: Verify Ahrom in symbol row
+      - name: Verify Ahrom and both timeframes
         env:
           F_USER: ${{ secrets.FARAZ_USERNAME }}
           F_PASS: ${{ secrets.FARAZ_PASSWORD }}
@@ -79,7 +79,62 @@ jobs:
                       stage = 'VERIFY_NEW_CHIP'
                   expect(chip).to_have_count(1,timeout=6000)
                   print('SYMBOL_CHIP=AHROM')
-                  print('TIME_INPUTS='+str(page.locator('input[placeholder*="تایم"]:visible').count()))
+                  stage = 'FIND_TIME_LABEL'
+                  # Start near the verified symbol row; do not search chart controls.
+                  names = re.compile(r'^(?:انتخاب\s*)?(?:تایم[\s‌-]*فریم|بازه[\s‌]*زمانی|دوره[\s‌]*زمانی|تناوب|Time\s*frame)(?:[\s‌]*(?:ها(?:ی)?|s))?\s*[:：]?$',re.I)
+                  scope = row
+                  for depth in range(6):
+                      scope = scope.locator('xpath=..')
+                      if scope.evaluate("e=>['BODY','HTML'].includes(e.tagName)"): break
+                      tl = scope.get_by_text(names).filter(visible=True)
+                      if tl.count(): break
+                  else: raise ValueError()
+                  if scope.evaluate("e=>['BODY','HTML'].includes(e.tagName)") or tl.count()!=1: raise ValueError()
+                  stage = 'FIND_TIME_CONTROL'
+                  tr = tl
+                  for _ in range(4):
+                      tr = tr.locator('xpath=..')
+                      if tr.get_by_text('نمادها',exact=True).count(): raise ValueError()
+                      control = tr.locator('input:visible,select:visible,[role=combobox]:visible').filter(visible=True)
+                      if control.count(): break
+                  print('TIME_ROW_CONTROLS='+str(control.count()),flush=True)
+                  if control.count()!=1: raise ValueError()
+                  native = control.evaluate("e=>e.tagName==='SELECT'")
+                  def patt(n):
+                      digits = '[5۵٥]' if n==5 else '[1۱١][5۵٥]'
+                      return re.compile(r'^\s*'+digits+r'[\s‌]*(?:دقیقه(?:[\s‌]*ای)?|min(?:ute)?s?|m)\s*$',re.I)
+                  def selected(n):
+                      rx=patt(n)
+                      if native: return any(rx.fullmatch(t) for t in control.locator('option:checked').all_text_contents())
+                      return bool(control.locator('xpath=preceding-sibling::span').filter(has_text=rx).filter(visible=True).count())
+                  for n in (5,15):
+                      if selected(n): continue
+                      stage='OPEN_'+str(n)+'M'
+                      if native:
+                          if not control.evaluate('e=>e.multiple'): raise ValueError()
+                          opts=control.locator('option').filter(has_text=patt(n))
+                          if opts.count()!=1: raise ValueError()
+                          keep=control.evaluate('e=>Array.from(e.selectedOptions,o=>o.value)')
+                          control.select_option(value=keep+[opts.evaluate('e=>e.value')])
+                      else:
+                          control.click()
+                          stage='MATCH_'+str(n)+'M'
+                          role=page.get_by_role('option',name=patt(n)).filter(visible=True)
+                          # Use plain text only inside a visible listbox or this row.
+                          text=tr.get_by_text(patt(n)).or_(page.get_by_role('listbox').get_by_text(patt(n))).filter(visible=True)
+                          role.or_(text).first.wait_for(timeout=7000)
+                          opt=role if role.count() else text
+                          if opt.count()!=1: raise ValueError()
+                          opt.click()
+                          if control.evaluate("e=>e.getAttribute('aria-expanded')==='true'"): control.press('Escape')
+                      stage='VERIFY_'+str(n)+'M'
+                      for _ in range(20):
+                          if selected(n): break
+                          page.wait_for_timeout(150)
+                      else: raise ValueError()
+                  stage='VERIFY_BOTH'
+                  if not all(selected(n) for n in (5,15)): raise ValueError()
+                  print('TIME_CHIPS=5M,15M')
                   print('CHECK_ONLY_NO_EXPORT')
                   browser.close()
           except Exception:
