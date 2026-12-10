@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/845-MAFAKHER/05-03_Regression_Fibonacci.jpg",
       "message_id": 29677
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/845-MAFAKHER/06-26_MAFAKHER_Cash_Long_Term.jpg",
+      "message_id": 29678
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/845-MAFAKHER/06-26_MAFAKHER_Cash_Long_Term.jpg"
+  "in_flight": null
 }
