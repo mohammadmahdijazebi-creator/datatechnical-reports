@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/914-NANERAZAVI/06-26_NANERAZAVI_Cash_Long_Term.jpg",
       "message_id": 30000
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/914-NANERAZAVI/07-27_Log_Waves.jpg",
+      "message_id": 30001
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/914-NANERAZAVI/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
