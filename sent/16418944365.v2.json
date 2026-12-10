@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1152-SandoghBankeMeli/01-SandoghBankeMeli_Dashboard.jpg",
       "message_id": 31017
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1152-SandoghBankeMeli/02-00_Structure.jpg",
+      "message_id": 31018
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1152-SandoghBankeMeli/02-00_Structure.jpg"
+  "in_flight": null
 }
