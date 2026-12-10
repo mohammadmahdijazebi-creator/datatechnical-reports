@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/807-KHTRAK/01-KHTRAK_Dashboard.jpg",
       "message_id": 29451
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/807-KHTRAK/02-00_Structure.jpg",
+      "message_id": 29452
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/807-KHTRAK/02-00_Structure.jpg"
+  "in_flight": null
 }
