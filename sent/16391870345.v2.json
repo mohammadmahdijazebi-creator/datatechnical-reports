@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/912-NAMAK/01-NAMAK_Dashboard.jpg",
       "message_id": 29983
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/912-NAMAK/02-00_Structure.jpg",
+      "message_id": 29984
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/912-NAMAK/02-00_Structure.jpg"
+  "in_flight": null
 }
