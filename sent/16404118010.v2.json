@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1035-PETROFARS/05-03_Regression_Fibonacci.jpg",
       "message_id": 30482
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1035-PETROFARS/06-26_PETROFARS_Cash_Long_Term.jpg",
+      "message_id": 30483
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1035-PETROFARS/06-26_PETROFARS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
