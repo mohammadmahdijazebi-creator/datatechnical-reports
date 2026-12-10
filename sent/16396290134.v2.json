@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/944-NOGHRABI/01-NOGHRABI_Dashboard.jpg",
       "message_id": 30102
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/944-NOGHRABI/02-00_Structure.jpg",
+      "message_id": 30103
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/944-NOGHRABI/02-00_Structure.jpg"
+  "in_flight": null
 }
