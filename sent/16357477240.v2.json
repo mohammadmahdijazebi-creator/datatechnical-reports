@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/551-GHETORBAT/01-GHETORBAT_Dashboard.jpg",
       "message_id": 28219
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/551-GHETORBAT/02-00_Structure.jpg",
+      "message_id": 28220
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/551-GHETORBAT/02-00_Structure.jpg"
+  "in_flight": null
 }
