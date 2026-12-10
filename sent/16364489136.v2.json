@@ -2,6 +2,11 @@
   "artifact": "16364489136",
   "fingerprint": "92f3d958ab5cd14e3485b519d8939ebafcebcd62b79fb4bc34d0fe2e2159738e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/640-JAVANEHKOUCHAK/01-JAVANEHKOUCHAK_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/640-JAVANEHKOUCHAK/01-JAVANEHKOUCHAK_Dashboard.jpg",
+      "message_id": 28688
+    }
+  ],
+  "in_flight": null
 }
