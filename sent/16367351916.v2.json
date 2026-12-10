@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/695-KAYAZD/01-KAYAZD_Dashboard.jpg",
       "message_id": 28800
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/695-KAYAZD/02-00_Structure.jpg",
+      "message_id": 28801
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/695-KAYAZD/02-00_Structure.jpg"
+  "in_flight": null
 }
