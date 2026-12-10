@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/792-khodrosazi/01-khodrosazi_Dashboard.jpg",
       "message_id": 29360
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/792-khodrosazi/02-00_Structure.jpg",
+      "message_id": 29361
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/792-khodrosazi/02-00_Structure.jpg"
+  "in_flight": null
 }
