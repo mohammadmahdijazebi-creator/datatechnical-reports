@@ -825,7 +825,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpctbf0lju/tmpy_ja0wp4/build/PARAND_20260510_error_20261210_112100_379456.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpctbf0lju/tmpy_ja0wp4/build/tmp6cag0396/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 987,
+  "next": 990,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16400099132"
 }
