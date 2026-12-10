@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/489-GEKISH/01-GEKISH_Dashboard.jpg",
       "message_id": 27820
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/489-GEKISH/02-00_Structure.jpg",
+      "message_id": 27821
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/489-GEKISH/02-00_Structure.jpg"
+  "in_flight": null
 }
