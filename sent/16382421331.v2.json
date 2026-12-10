@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/836-LEKHAZAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 29614
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/836-LEKHAZAR/06-26_LEKHAZAR_Cash_Long_Term.jpg",
+      "message_id": 29615
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/836-LEKHAZAR/06-26_LEKHAZAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
