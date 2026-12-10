@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/872-MELAT/01-MELAT_Dashboard.jpg",
       "message_id": 29794
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/872-MELAT/02-00_Structure.jpg",
+      "message_id": 29795
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/872-MELAT/02-00_Structure.jpg"
+  "in_flight": null
 }
