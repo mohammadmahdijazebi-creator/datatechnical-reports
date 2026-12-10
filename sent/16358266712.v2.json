@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/554-GheymatHamVazn/02-00_Structure.jpg",
       "message_id": 28241
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/554-GheymatHamVazn/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28242
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/554-GheymatHamVazn/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
