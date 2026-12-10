@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/590-HAMVAZN/02-00_Structure.jpg",
       "message_id": 28402
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/590-HAMVAZN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28403
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/590-HAMVAZN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
