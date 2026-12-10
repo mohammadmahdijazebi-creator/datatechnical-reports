@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/598-HEFARS/05-03_Regression_Fibonacci.jpg",
       "message_id": 28445
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/598-HEFARS/06-26_HEFARS_Cash_Long_Term.jpg",
+      "message_id": 28446
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/598-HEFARS/06-26_HEFARS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
