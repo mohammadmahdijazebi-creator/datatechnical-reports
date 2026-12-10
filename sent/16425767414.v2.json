@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1192-SandoghIranPostbank/29-29_Channel_EFG.jpg",
       "message_id": 31201
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1194-SandoghIsatisPouyaYazd/01-SandoghIsatisPouyaYazd_Dashboard.jpg",
+      "message_id": 31202
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1194-SandoghIsatisPouyaYazd/01-SandoghIsatisPouyaYazd_Dashboard.jpg"
+  "in_flight": null
 }
