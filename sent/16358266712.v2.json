@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/555-GheymatVazniArzeshi/01-GheymatVazniArzeshi_Dashboard.jpg",
       "message_id": 28247
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/555-GheymatVazniArzeshi/02-00_Structure.jpg",
+      "message_id": 28248
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/555-GheymatVazniArzeshi/02-00_Structure.jpg"
+  "in_flight": null
 }
