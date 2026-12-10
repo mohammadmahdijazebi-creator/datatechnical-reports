@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/765-KHEBAZRES/05-03_Regression_Fibonacci.jpg",
       "message_id": 29194
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/765-KHEBAZRES/06-26_KHEBAZRES_Cash_Long_Term.jpg",
+      "message_id": 29195
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/765-KHEBAZRES/06-26_KHEBAZRES_Cash_Long_Term.jpg"
+  "in_flight": null
 }
