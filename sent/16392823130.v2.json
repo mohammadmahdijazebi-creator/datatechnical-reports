@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/933-NewZealandDollar/01-NewZealandDollar_Dashboard.jpg",
       "message_id": 30067
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/933-NewZealandDollar/02-00_Structure.jpg",
+      "message_id": 30068
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/933-NewZealandDollar/02-00_Structure.jpg"
+  "in_flight": null
 }
