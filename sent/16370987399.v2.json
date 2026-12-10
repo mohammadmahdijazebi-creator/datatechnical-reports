@@ -2,6 +2,11 @@
   "artifact": "16370987399",
   "fingerprint": "08dd337f65241cc2fae146c153da15efee1e8f6126721faa297d5d99b80e3c26",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/733-KEPARS/01-KEPARS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/733-KEPARS/01-KEPARS_Dashboard.jpg",
+      "message_id": 29017
+    }
+  ],
+  "in_flight": null
 }
