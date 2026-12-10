@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/822-KOOLAN/07-27_Log_Waves.jpg",
       "message_id": 29546
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/822-KOOLAN/08-28_Image_Atlas.jpg",
+      "message_id": 29547
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/822-KOOLAN/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
