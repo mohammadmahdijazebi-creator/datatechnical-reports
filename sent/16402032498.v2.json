@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1005-PELOLEH/01-PELOLEH_Dashboard.jpg",
       "message_id": 30375
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1005-PELOLEH/02-00_Structure.jpg",
+      "message_id": 30376
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1005-PELOLEH/02-00_Structure.jpg"
+  "in_flight": null
 }
