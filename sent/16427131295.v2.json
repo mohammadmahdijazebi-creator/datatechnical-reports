@@ -2,6 +2,11 @@
   "artifact": "16427131295",
   "fingerprint": "dc16b017e29d306305f4161695ab214ccb88c931c7a856ad69b478ae347c39c7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1202-SandoghKosar/01-SandoghKosar_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1202-SandoghKosar/01-SandoghKosar_Dashboard.jpg",
+      "message_id": 31242
+    }
+  ],
+  "in_flight": null
 }
