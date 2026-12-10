@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/753-KETRAM/01-KETRAM_Dashboard.jpg",
       "message_id": 29122
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/753-KETRAM/02-00_Structure.jpg",
+      "message_id": 29123
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/753-KETRAM/02-00_Structure.jpg"
+  "in_flight": null
 }
