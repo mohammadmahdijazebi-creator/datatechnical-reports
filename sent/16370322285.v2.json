@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/723-KELID/01-KELID_Dashboard.jpg",
       "message_id": 28968
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/723-KELID/02-00_Structure.jpg",
+      "message_id": 28969
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/723-KELID/02-00_Structure.jpg"
+  "in_flight": null
 }
