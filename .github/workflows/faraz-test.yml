@@ -1,4 +1,4 @@
-name: Faraz timeframe row test
+name: Faraz timeframe map
 on:
   workflow_dispatch:
 permissions: {}
@@ -14,7 +14,7 @@ jobs:
       - run: |
           python -m pip install 'playwright==1.56.0'
           python -m playwright install --with-deps chromium
-      - name: Verify Ahrom and both timeframes
+      - name: Inspect timeframe row (no export)
         env:
           F_USER: ${{ secrets.FARAZ_USERNAME }}
           F_PASS: ${{ secrets.FARAZ_PASSWORD }}
@@ -90,55 +90,35 @@ jobs:
                   tl=scope.get_by_text(names).filter(visible=True)
                   hint=scope.get_by_placeholder(re.compile(word)).filter(visible=True)
                   print('TIME_LABELS='+str(tl.count())+' TIME_HINTS='+str(hint.count()),flush=True)
-                  stage='FIND_TIME_CONTROL'
-                  if tl.count()==1:
-                      tr=tl.locator('xpath=ancestor::*[.//input or .//select or .//*[@role="combobox"]][1]')
-                      control=tr.locator('input:not([type=hidden]),select')
-                      if not control.count(): control=tr.get_by_role('combobox')
-                  elif hint.count()==1:
-                      control=hint
-                      tr=control.locator('xpath=../..')
-                  else: raise ValueError()
-                  if tr.get_by_text('نمادها',exact=True).count(): raise ValueError()
-                  print('TIME_ROW_CONTROLS='+str(control.count()),flush=True)
-                  if control.count()!=1: raise ValueError()
-                  native = control.evaluate("e=>e.tagName==='SELECT'")
-                  def patt(n):
-                      digits = '[5۵٥]' if n==5 else '[1۱١][5۵٥]'
-                      return re.compile(r'^\s*'+digits+r'[\s‌]*(?:دقیقه(?:[\s‌]*ای)?|min(?:ute)?s?|m)\s*$',re.I)
-                  def selected(n):
-                      rx=patt(n)
-                      if native: return any(rx.fullmatch(t) for t in control.locator('option:checked').all_text_contents())
-                      return bool(control.locator('xpath=preceding-sibling::span').get_by_text(rx).filter(visible=True).count() or control.locator('xpath=preceding-sibling::span').filter(has_text=rx).filter(visible=True).count())
-                  for n in (5,15):
-                      if selected(n): continue
-                      stage='OPEN_'+str(n)+'M'
-                      if native:
-                          if not control.evaluate('e=>e.multiple'): raise ValueError()
-                          opts=control.locator('option').filter(has_text=patt(n))
-                          if opts.count()!=1: raise ValueError()
-                          keep=control.evaluate('e=>Array.from(e.selectedOptions,o=>o.value)')
-                          control.select_option(value=keep+[opts.evaluate('e=>e.value')])
-                      else:
-                          control.click()
-                          stage='MATCH_'+str(n)+'M'
-                          role=page.get_by_role('option',name=patt(n)).filter(visible=True)
-                          # Use plain text only inside a visible listbox or this row.
-                          text=tr.get_by_text(patt(n)).or_(page.get_by_role('listbox').get_by_text(patt(n))).filter(visible=True)
-                          role.or_(text).first.wait_for(timeout=7000)
-                          opt=role if role.count() else text
-                          if opt.count()!=1: raise ValueError()
-                          opt.click()
-                          if control.evaluate("e=>e.getAttribute('aria-expanded')==='true'"): control.press('Escape')
-                      stage='VERIFY_'+str(n)+'M'
-                      for _ in range(20):
-                          if selected(n): break
-                          page.wait_for_timeout(150)
-                      else: raise ValueError()
-                  stage='VERIFY_BOTH'
-                  if not all(selected(n) for n in (5,15)): raise ValueError()
-                  print('TIME_CHIPS=5M,15M')
-                  print('CHECK_ONLY_NO_EXPORT')
+                  stage='MAP_TIME_ROW'
+                  if tl.count()!=1: raise ValueError()
+                  rows=tl.evaluate(r'''(label) => {
+                    const out=[], seen=new Set();
+                    const norm=s=>(s||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/ي/g,'ی').replace(/[\s\u200b-\u200f]+/g,'');
+                    const visible=e=>e.getClientRects().length && getComputedStyle(e).visibility!=='hidden';
+                    let root=label;
+                    for(let i=1;i<=8 && root.parentElement;i++){
+                      root=root.parentElement;
+                      if(root===document.body || norm(root.innerText).includes('نمادها'))break;
+                      let nodes=[];
+                      function walk(e,path){if(!visible(e)||nodes.length>=100)return;
+                        const tag=e.tagName.toUpperCase();let k=['SPAN','DIV','LABEL','BUTTON','INPUT','SELECT','SVG','P','UL','LI'].includes(tag)?tag:'OTHER';
+                        if(e===label)k+='[LABEL]';
+                        if(getComputedStyle(e).cursor==='pointer')k+='[PTR]';
+                        if(e.hasAttribute('tabindex'))k+='[TAB]';
+                        if(e.getAttribute('role')==='combobox')k+='[COMBO]';
+                        const t=norm(e.textContent);
+                        if(!e.children.length && /^(5|15)دقیقه(ای)?$/.test(t)){const m=t.startsWith('15')?'15M':'5M';k+='['+m+']';seen.add(m);}
+                        if(!e.children.length && /افزودن.*فریم/.test(t))k+='[ADD_TIME]';
+                        nodes.push(path+':'+k);
+                        if(tag!=='SVG')Array.from(e.children).forEach((c,j)=>walk(c,path+'.'+j));
+                      }
+                      walk(root,'R');out.push('TIME_LEVEL='+i+' '+nodes.join(' '));
+                    }
+                    out.push('TIME_TEXT_5M='+Number(seen.has('5M'))+' TIME_TEXT_15M='+Number(seen.has('15M')));return out;
+                  }''')
+                  for line in rows: print(line,flush=True)
+                  print('MAP_DONE_NO_EXPORT')
                   browser.close()
           except Exception:
               sys.exit('Test stopped: '+stage)
