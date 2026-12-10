@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1146-SandoghAsemanZagros/02-00_Structure.jpg",
       "message_id": 30986
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1146-SandoghAsemanZagros/05-03_Regression_Fibonacci.jpg",
+      "message_id": 30987
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1146-SandoghAsemanZagros/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
