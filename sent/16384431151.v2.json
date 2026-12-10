@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/852-Mali/05-03_Regression_Fibonacci.jpg",
       "message_id": 29712
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/852-Mali/06-26_Mali_Cash_Long_Term.jpg",
+      "message_id": 29713
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/852-Mali/06-26_Mali_Cash_Long_Term.jpg"
+  "in_flight": null
 }
