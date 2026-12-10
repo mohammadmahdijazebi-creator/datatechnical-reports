@@ -633,7 +633,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpxdd85ac4/tmpy6p2azar/build/KHEGOLPA_20261209_error_20261210_063923_957756.log\nin main\n    out=root/'Outputs'/tag;out.mkdir(exist_ok=True,parents=True);paths,note=generate_bundle({'1day':rows},{'1day'},name,w);src=paths[0].parent;assert len(list(src.iterdir()))==18,note;shutil.copytree(src,out,dirs_exist_ok=True);subprocess.run([sys.executable,str(base/'build_report.py'),str(w/'input.txt'),'--symbol',s,'--out',str(w/'fib')],check=True);shutil.copy(base/'output'/f'{s}_Structure.png',out/'00_Structure.png');\n                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: دو خروجی اصلی ساخته شد؛ مجموعهٔ کامل SAT حداقل ۷۸ کندل روزانه لازم دارد."
     ]
   ],
-  "next": 771,
+  "next": 774,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16373978981"
 }
