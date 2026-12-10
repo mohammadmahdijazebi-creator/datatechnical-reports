@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/876-MESGON/05-03_Regression_Fibonacci.jpg",
       "message_id": 29817
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/876-MESGON/06-26_MESGON_Cash_Long_Term.jpg",
+      "message_id": 29818
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/876-MESGON/06-26_MESGON_Cash_Long_Term.jpg"
+  "in_flight": null
 }
