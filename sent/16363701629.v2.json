@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/622-HYBRID/08-28_Image_Atlas.jpg",
       "message_id": 28609
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/622-HYBRID/14-HYBRID_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28610
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/622-HYBRID/14-HYBRID_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
