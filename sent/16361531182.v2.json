@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/589-HAMTA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28396
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/589-HAMTA/06-26_HAMTA_Cash_Long_Term.jpg",
+      "message_id": 28397
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/589-HAMTA/06-26_HAMTA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
