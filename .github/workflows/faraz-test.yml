@@ -1,4 +1,4 @@
-name: Faraz timeframe button test
+name: Faraz custom range check
 on:
   workflow_dispatch:
 permissions: {}
@@ -14,7 +14,7 @@ jobs:
       - run: |
           python -m pip install 'playwright==1.56.0'
           python -m playwright install --with-deps chromium
-      - name: Verify timeframe selections (no export)
+      - name: Inspect custom dates (no export)
         env:
           F_USER: ${{ secrets.FARAZ_USERNAME }}
           F_PASS: ${{ secrets.FARAZ_PASSWORD }}
@@ -122,6 +122,47 @@ jobs:
                   expect(chip).to_have_count(1)
                   for n in (5,15): verify(n)
                   print('TIME_CHIPS=5M,15M')
+                  stage='CALCULATE_TEHRAN_RANGE'
+                  start,end=page.evaluate('''() => {
+                    const fmt=new Intl.DateTimeFormat('en-US-u-ca-persian-nu-latn',{timeZone:'Asia/Tehran',year:'numeric',month:'numeric',day:'numeric'});
+                    if(fmt.resolvedOptions().calendar!=='persian')throw Error();
+                    const parts=t=>Object.fromEntries(fmt.formatToParts(t).map(x=>[x.type,Number(x.value)]));
+                    const iso=p=>[p.year,String(p.month).padStart(2,'0'),String(p.day).padStart(2,'0')].join('/');
+                    const now=Date.now(), e=parts(now);let best=null;
+                    for(let k=1456;k<=1466;k++){const p=parts(now-k*86400000);if(p.year===e.year-4 && p.month===e.month && p.day<=e.day && (!best || p.day>best.day))best=p;}
+                    if(!best)throw Error();return [iso(best),iso(e)];
+                  }''')
+                  print('TARGET_FROM='+start+' TARGET_TO='+end,flush=True)
+                  stage='CUSTOM_RANGE'
+                  custom=scope.get_by_text('سفارشی',exact=True).filter(visible=True)
+                  expect(custom).to_have_count(1)
+                  custom.click()
+                  stage='READ_CUSTOM_RANGE'
+                  # Identify the date section by its heading and custom tab. Stop
+                  # before reaching the form's symbol or timeframe section.
+                  section=custom
+                  for _ in range(8):
+                      parent=section.locator('xpath=..')
+                      if parent.get_by_text(names).count() or parent.get_by_text('نمادها',exact=True).count() or parent.evaluate("e=>['BODY','HTML'].includes(e.tagName)"): break
+                      section=parent
+                  digits=str.maketrans('۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩','01234567890123456789')
+                  datepat=r'(?<!\d)(1[34]\d{2})\s*[/.-]\s*(\d{1,2})\s*[/.-]\s*(\d{1,2})(?!\d)'
+                  def dates(s):return ['%04d/%02d/%02d'%tuple(map(int,m)) for m in re.findall(datepat,s.translate(digits))]
+                  fields=section.locator('input:visible:not([type=password])')
+                  for _ in range(15):
+                      txt=section.inner_text().translate(digits)
+                      vals=fields.evaluate_all('xs=>xs.map(x=>x.value)')
+                      seen=list(dict.fromkeys(dates(txt)+dates(' '.join(vals))))
+                      if len(seen)>=2: break
+                      page.wait_for_timeout(200)
+                  print('DATE_INPUTS='+str(fields.count())+' DATE_BUTTONS='+str(section.get_by_role('button').count()))
+                  print('VISIBLE_DATES='+(','.join(seen) or 'NOT_SEEN'))
+                  # Only assert a match if the UI explicitly identifies both endpoints.
+                  rng=re.search(r'از\s*'+datepat+r'\s*تا\s*'+datepat,txt.replace('\u200f','').replace('\u200e',''))
+                  status='UNCONFIRMED'
+                  if rng:
+                      actual=dates(rng.group()); status='YES' if actual==[start,end] else 'NO'
+                  print('RANGE_MATCH='+status)
                   print('CHECK_ONLY_NO_EXPORT')
                   browser.close()
           except Exception:
