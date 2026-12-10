@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/800-KHPARS/01-KHPARS_Dashboard.jpg",
       "message_id": 29402
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/800-KHPARS/02-00_Structure.jpg",
+      "message_id": 29403
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/800-KHPARS/02-00_Structure.jpg"
+  "in_flight": null
 }
