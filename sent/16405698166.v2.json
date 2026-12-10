@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1040-PETROPADASH/02-00_Structure.jpg",
       "message_id": 30502
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1040-PETROPADASH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 30503
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1040-PETROPADASH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
