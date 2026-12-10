@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/492-GeorgianLari/01-GeorgianLari_Dashboard.jpg",
       "message_id": 27841
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/492-GeorgianLari/02-00_Structure.jpg",
+      "message_id": 27842
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/492-GeorgianLari/02-00_Structure.jpg"
+  "in_flight": null
 }
