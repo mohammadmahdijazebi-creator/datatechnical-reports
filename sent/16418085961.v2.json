@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1131-SandoghAndishmandan/02-00_Structure.jpg",
       "message_id": 30897
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1131-SandoghAndishmandan/05-03_Regression_Fibonacci.jpg",
+      "message_id": 30898
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1131-SandoghAndishmandan/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
