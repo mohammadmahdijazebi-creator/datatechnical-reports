@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/693-KAVEH/05-03_Regression_Fibonacci.jpg",
       "message_id": 28788
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/693-KAVEH/06-26_KAVEH_Cash_Long_Term.jpg",
+      "message_id": 28789
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/693-KAVEH/06-26_KAVEH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
