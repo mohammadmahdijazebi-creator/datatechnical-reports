@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/779-KHKAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 29285
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/779-KHKAR/06-26_KHKAR_Cash_Long_Term.jpg",
+      "message_id": 29286
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/779-KHKAR/06-26_KHKAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
