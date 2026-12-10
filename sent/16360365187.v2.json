@@ -2,6 +2,11 @@
   "artifact": "16360365187",
   "fingerprint": "4809350bd5a848bb681d545e8ea3261c9738792e01ca7ef38210afe6801ded09",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/568-GOHAR/01-GOHAR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/568-GOHAR/01-GOHAR_Dashboard.jpg",
+      "message_id": 28317
+    }
+  ],
+  "in_flight": null
 }
