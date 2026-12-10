@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1121-SANA/01-SANA_Dashboard.jpg",
       "message_id": 30851
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1121-SANA/02-00_Structure.jpg",
+      "message_id": 30852
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1121-SANA/02-00_Structure.jpg"
+  "in_flight": null
 }
