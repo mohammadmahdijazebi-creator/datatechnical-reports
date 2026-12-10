@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/890-MOBIN/06-26_MOBIN_Cash_Long_Term.jpg",
       "message_id": 29881
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/890-MOBIN/07-27_Log_Waves.jpg",
+      "message_id": 29882
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/890-MOBIN/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
