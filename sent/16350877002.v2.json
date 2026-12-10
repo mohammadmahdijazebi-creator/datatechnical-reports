@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/498-GHANIZAN/01-GHANIZAN_Dashboard.jpg",
       "message_id": 27876
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/498-GHANIZAN/02-00_Structure.jpg",
+      "message_id": 27877
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/498-GHANIZAN/02-00_Structure.jpg"
+  "in_flight": null
 }
