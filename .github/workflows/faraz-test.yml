@@ -1,4 +1,4 @@
-name: Faraz draft form test
+name: Faraz symbol check
 on:
   workflow_dispatch:
 permissions: {}
@@ -14,7 +14,7 @@ jobs:
       - run: |
           python -m pip install 'playwright==1.56.0'
           python -m playwright install --with-deps chromium
-      - name: Prepare draft (no export)
+      - name: Check symbol picker
         env:
           F_USER: ${{ secrets.FARAZ_USERNAME }}
           F_PASS: ${{ secrets.FARAZ_PASSWORD }}
@@ -65,30 +65,43 @@ jobs:
                       if label=='اهرم': return 'اهرم' in visible_text()
                       return re.search(r'(?<!\d)'+label+r'\s*دقیقه',visible_text())
                   def pick(label, placeholder, pattern):
+                      global stage
                       if chip(label): return
+                      stage = 'FIND_'+placeholder
                       box = form.locator('input[placeholder*="'+placeholder+'"]:visible')
-                      if box.count()!=1: raise ValueError()
-                      box.click()
-                      if label=='اهرم': box.fill(label)
-                      # Options may be rendered in a floating list outside the dialog.
-                      opt = page.get_by_role('option',name=pattern).filter(visible=True)
-                      if not opt.count(): opt = page.get_by_text(pattern).filter(visible=True)
-                      opt.click(timeout=6500)  # ambiguous matches stop rather than guessing
-                      box.press('Escape') if box.is_visible() else None
-                      if not chip(label): raise ValueError()
+                      print('DIRECT_INPUTS='+str(box.count()))
+                      if box.count()==0:
+                          trigger = form.get_by_text(re.compile(r'(جستجو|جست‌وجو|جست و جو|افزودن).*'+placeholder)).filter(visible=True)
+                          print('PICKER_LABELS='+str(trigger.count()))
+                          stage = 'OPEN_PICKER_'+placeholder
+                          trigger.click(timeout=5000)
+                      else:
+                          box.click()
+                      if label=='اهرم':
+                          stage = 'TYPE_SYMBOL'
+                          if box.count()!=1 or not box.is_editable():
+                              box = page.locator('input:focus:not([readonly]):not([type=password])')
+                          if box.count()!=1:
+                              box = page.locator('input:is([placeholder*="جست"],[placeholder*="نماد"]):visible:not([readonly])')
+                          print('SEARCH_INPUTS='+str(box.count()))
+                          box.fill(label,timeout=5000)
+                      stage = 'MATCH_'+placeholder
+                      opt = page.get_by_role('option',name=pattern).or_(page.get_by_text(pattern,exact=True)).filter(visible=True)
+                      opt.first.wait_for(timeout=9000)
+                      # Prefer a unique option over nested text in the same row.
+                      role = page.get_by_role('option',name=pattern).filter(visible=True)
+                      if role.count()==1: opt=role
+                      print('MATCHES='+str(opt.count()))
+                      stage = 'SELECT_'+placeholder
+                      opt.click(timeout=6000)
+                      stage = 'VERIFY_'+placeholder
+                      # A search value alone is not evidence of a selected chip.
+                      if not re.search(pattern.pattern.strip('^$') if label!='اهرم' else r'اهرم',norm(form.inner_text())): raise ValueError()
                   for label, hint, pattern, tag in [('اهرم','نماد',r'^\s*اهرم\s*$','SYMBOL'),('5','تایم',r'^\s*[۵5٥]\s*دقیقه\s*$','5M'),('15','تایم',r'^\s*(?:۱۵|15|١٥)\s*دقیقه\s*$','15M')]:
                       stage = 'DRAFT_'+tag
                       pick(label,hint,re.compile(pattern))
                       print(tag+'_VISIBLE=YES')
-                  stage = 'CUSTOM_RANGE'
-                  form.get_by_text('سفارشی',exact=True).filter(visible=True).click()
-                  stage = 'READ_RANGE'
-                  text = visible_text()
-                  def flag(label, yes): print(label+'='+('YES' if yes else 'NOT_SEEN'))
-                  # Only print date-shaped values, never page text, cookies, or links.
-                  dates = re.findall(r'(?<!\d)14\d{2}/\d{1,2}/\d{1,2}(?!\d)',text)
-                  print('VISIBLE_DATES='+(','.join(dict.fromkeys(dates)) or 'NOT_SEEN'))
-                  flag('GENERAL_OPTION_VISIBLE','خروجی عمومی' in text)
+                      if tag=='SYMBOL': break
                   print('CHECK_ONLY_NO_EXPORT')
                   browser.close()
           except Exception:
