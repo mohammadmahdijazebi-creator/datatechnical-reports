@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/519-GHEGORJI/05-03_Regression_Fibonacci.jpg",
       "message_id": 28004
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/519-GHEGORJI/06-26_GHEGORJI_Cash_Long_Term.jpg",
+      "message_id": 28005
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/519-GHEGORJI/06-26_GHEGORJI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
