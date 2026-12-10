@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/813-KIMIATAK/05-03_Regression_Fibonacci.jpg",
       "message_id": 29488
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/813-KIMIATAK/06-26_KIMIATAK_Cash_Long_Term.jpg",
+      "message_id": 29489
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/813-KIMIATAK/06-26_KIMIATAK_Cash_Long_Term.jpg"
+  "in_flight": null
 }
