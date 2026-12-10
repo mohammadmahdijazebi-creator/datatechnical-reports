@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/804-KHSAPA/05-03_Regression_Fibonacci.jpg",
       "message_id": 29432
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/804-KHSAPA/06-26_KHSAPA_Cash_Long_Term.jpg",
+      "message_id": 29433
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/804-KHSAPA/06-26_KHSAPA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
