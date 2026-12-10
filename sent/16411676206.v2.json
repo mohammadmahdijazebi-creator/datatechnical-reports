@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1099-SABA/01-SABA_Dashboard.jpg",
       "message_id": 30739
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1099-SABA/02-00_Structure.jpg",
+      "message_id": 30740
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1099-SABA/02-00_Structure.jpg"
+  "in_flight": null
 }
