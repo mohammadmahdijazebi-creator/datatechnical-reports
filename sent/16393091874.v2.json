@@ -2,6 +2,11 @@
   "artifact": "16393091874",
   "fingerprint": "afe0da6531184fa6787c0311f19451fd625e8b2d937656b823ee71ff45b8c43d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/925-NEGINFARS/01-NEGINFARS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/925-NEGINFARS/01-NEGINFARS_Dashboard.jpg",
+      "message_id": 30032
+    }
+  ],
+  "in_flight": null
 }
