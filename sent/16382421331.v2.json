@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/837-LEPARS/01-LEPARS_Dashboard.jpg",
       "message_id": 29619
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/837-LEPARS/02-00_Structure.jpg",
+      "message_id": 29620
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/837-LEPARS/02-00_Structure.jpg"
+  "in_flight": null
 }
