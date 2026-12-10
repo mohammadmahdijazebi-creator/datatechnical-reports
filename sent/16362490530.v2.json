@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/601-HEJRAT/05-03_Regression_Fibonacci.jpg",
       "message_id": 28466
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/601-HEJRAT/06-26_HEJRAT_Cash_Long_Term.jpg",
+      "message_id": 28467
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/601-HEJRAT/06-26_HEJRAT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
