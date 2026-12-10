@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/539-GHESABET/02-00_Structure.jpg",
       "message_id": 28136
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/539-GHESABET/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28137
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/539-GHESABET/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
