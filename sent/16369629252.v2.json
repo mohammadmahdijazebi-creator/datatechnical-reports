@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/737-KERAZI/08-28_Image_Atlas.jpg",
       "message_id": 29050
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/737-KERAZI/14-KERAZI_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29051
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/737-KERAZI/14-KERAZI_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
