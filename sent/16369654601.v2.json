@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/741-KESADAF/01-KESADAF_Dashboard.jpg",
       "message_id": 29066
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/741-KESADAF/02-00_Structure.jpg",
+      "message_id": 29067
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/741-KESADAF/02-00_Structure.jpg"
+  "in_flight": null
 }
