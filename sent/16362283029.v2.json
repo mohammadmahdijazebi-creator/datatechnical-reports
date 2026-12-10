@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/614-HIVA/14-HIVA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 28561
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/615-HIWEB/01-HIWEB_Dashboard.jpg",
+      "message_id": 28562
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/615-HIWEB/01-HIWEB_Dashboard.jpg"
+  "in_flight": null
 }
