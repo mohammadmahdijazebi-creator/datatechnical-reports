@@ -2,6 +2,11 @@
   "artifact": "16367351916",
   "fingerprint": "e3b59630c395842d9026838b6fa8d6b2b1613eecdcad14788a5b825246a8019f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/694-KAVIR/01-KAVIR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/694-KAVIR/01-KAVIR_Dashboard.jpg",
+      "message_id": 28793
+    }
+  ],
+  "in_flight": null
 }
