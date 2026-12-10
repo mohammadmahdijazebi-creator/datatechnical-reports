@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/840-LIYAN/01-LIYAN_Dashboard.jpg",
       "message_id": 29640
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/840-LIYAN/02-00_Structure.jpg",
+      "message_id": 29641
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/840-LIYAN/02-00_Structure.jpg"
+  "in_flight": null
 }
