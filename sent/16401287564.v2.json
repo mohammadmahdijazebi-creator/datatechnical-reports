@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1000-PEDERAKHSH/01-PEDERAKHSH_Dashboard.jpg",
       "message_id": 30340
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1000-PEDERAKHSH/02-00_Structure.jpg",
+      "message_id": 30341
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1000-PEDERAKHSH/02-00_Structure.jpg"
+  "in_flight": null
 }
