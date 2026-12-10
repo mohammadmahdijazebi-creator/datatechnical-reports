@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/783-KHLIBELE/01-KHLIBELE_Dashboard.jpg",
       "message_id": 29304
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/783-KHLIBELE/02-00_Structure.jpg",
+      "message_id": 29305
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/783-KHLIBELE/02-00_Structure.jpg"
+  "in_flight": null
 }
