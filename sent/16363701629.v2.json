@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/623-IndianRupee/01-IndianRupee_Dashboard.jpg",
       "message_id": 28611
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/623-IndianRupee/02-00_Structure.jpg",
+      "message_id": 28612
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/623-IndianRupee/02-00_Structure.jpg"
+  "in_flight": null
 }
