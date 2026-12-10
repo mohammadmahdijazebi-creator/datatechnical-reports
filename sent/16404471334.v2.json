@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1028-PEST990808/14-PEST990808_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 30444
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1029-PETIRE/01-PETIRE_Dashboard.jpg",
+      "message_id": 30445
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1029-PETIRE/01-PETIRE_Dashboard.jpg"
+  "in_flight": null
 }
