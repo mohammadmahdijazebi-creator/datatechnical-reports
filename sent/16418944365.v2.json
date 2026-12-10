@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1151-SandoghBankEghtesadNovin/01-SandoghBankEghtesadNovin_Dashboard.jpg",
       "message_id": 31009
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1151-SandoghBankEghtesadNovin/02-00_Structure.jpg",
+      "message_id": 31010
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1151-SandoghBankEghtesadNovin/02-00_Structure.jpg"
+  "in_flight": null
 }
