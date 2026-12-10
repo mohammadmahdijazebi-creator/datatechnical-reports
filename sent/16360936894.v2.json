@@ -2,6 +2,11 @@
   "artifact": "16360936894",
   "fingerprint": "0bb389bc4d83ea6aebe62de88c1b4d618cce24f8bfada41795bc4dc825e90f8d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/586-HAMRAH/01-HAMRAH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/586-HAMRAH/01-HAMRAH_Dashboard.jpg",
+      "message_id": 28380
+    }
+  ],
+  "in_flight": null
 }
