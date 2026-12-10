@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/509-GHECHAR/02-00_Structure.jpg",
       "message_id": 27940
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/509-GHECHAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 27941
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/509-GHECHAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
