@@ -1,4 +1,4 @@
-name: Faraz export settings check
+name: Faraz draft form test
 on:
   workflow_dispatch:
 permissions: {}
@@ -14,7 +14,7 @@ jobs:
       - run: |
           python -m pip install 'playwright==1.56.0'
           python -m playwright install --with-deps chromium
-      - name: Test login once (no downloads or Telegram)
+      - name: Prepare draft (no export)
         env:
           F_USER: ${{ secrets.FARAZ_USERNAME }}
           F_PASS: ${{ secrets.FARAZ_PASSWORD }}
@@ -58,10 +58,33 @@ jobs:
                   form.wait_for()
                   import re
                   norm = lambda s: ' '.join(s.translate(str.maketrans('۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩يك','01234567890123456789یک')).replace('\u200c',' ').split())
-                  text = norm(form.inner_text())
+                  def visible_text():
+                      values = form.locator('input:visible:not([type=password])').evaluate_all('(xs)=>xs.map(x=>x.value).join(" ")')
+                      return norm(form.inner_text()+' '+values)
+                  def chip(label):
+                      if label=='اهرم': return 'اهرم' in visible_text()
+                      return re.search(r'(?<!\d)'+label+r'\s*دقیقه',visible_text())
+                  def pick(label, placeholder, pattern):
+                      if chip(label): return
+                      box = form.locator('input[placeholder*="'+placeholder+'"]:visible')
+                      if box.count()!=1: raise ValueError()
+                      box.click()
+                      if label=='اهرم': box.fill(label)
+                      # Options may be rendered in a floating list outside the dialog.
+                      opt = page.get_by_role('option',name=pattern).filter(visible=True)
+                      if not opt.count(): opt = page.get_by_text(pattern).filter(visible=True)
+                      opt.click(timeout=6500)  # ambiguous matches stop rather than guessing
+                      box.press('Escape') if box.is_visible() else None
+                      if not chip(label): raise ValueError()
+                  for label, hint, pattern, tag in [('اهرم','نماد',r'^\s*اهرم\s*$','SYMBOL'),('5','تایم',r'^\s*[۵5٥]\s*دقیقه\s*$','5M'),('15','تایم',r'^\s*(?:۱۵|15|١٥)\s*دقیقه\s*$','15M')]:
+                      stage = 'DRAFT_'+tag
+                      pick(label,hint,re.compile(pattern))
+                      print(tag+'_VISIBLE=YES')
+                  stage = 'CUSTOM_RANGE'
+                  form.get_by_text('سفارشی',exact=True).filter(visible=True).click()
+                  stage = 'READ_RANGE'
+                  text = visible_text()
                   def flag(label, yes): print(label+'='+('YES' if yes else 'NOT_SEEN'))
-                  flag('AHROM_VISIBLE','اهرم' in text)
-                  for m in (5,15): flag(str(m)+'M_VISIBLE',re.search(r'(?<!\d)'+str(m)+r'\s*دقیقه',text))
                   # Only print date-shaped values, never page text, cookies, or links.
                   dates = re.findall(r'(?<!\d)14\d{2}/\d{1,2}/\d{1,2}(?!\d)',text)
                   print('VISIBLE_DATES='+(','.join(dict.fromkeys(dates)) or 'NOT_SEEN'))
