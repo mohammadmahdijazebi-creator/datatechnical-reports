@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/623-IndianRupee/02-00_Structure.jpg",
       "message_id": 28612
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/623-IndianRupee/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28613
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/623-IndianRupee/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
