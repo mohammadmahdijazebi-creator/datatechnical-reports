@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/892-MODIR/01-MODIR_Dashboard.jpg",
       "message_id": 29892
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/892-MODIR/02-00_Structure.jpg",
+      "message_id": 29893
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/892-MODIR/02-00_Structure.jpg"
+  "in_flight": null
 }
