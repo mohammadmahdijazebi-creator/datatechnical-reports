@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/717-KEHAMEDA/01-KEHAMEDA_Dashboard.jpg",
       "message_id": 28940
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/717-KEHAMEDA/02-00_Structure.jpg",
+      "message_id": 28941
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/717-KEHAMEDA/02-00_Structure.jpg"
+  "in_flight": null
 }
