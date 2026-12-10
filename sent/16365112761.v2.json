@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/638-JapaneseYen/06-26_JapaneseYen_Cash_Long_Term.jpg",
       "message_id": 28677
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/638-JapaneseYen/07-27_Log_Waves.jpg",
+      "message_id": 28678
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/638-JapaneseYen/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
