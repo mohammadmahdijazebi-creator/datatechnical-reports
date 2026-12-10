@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/696-KAZERO/01-KAZERO_Dashboard.jpg",
       "message_id": 28807
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/696-KAZERO/02-00_Structure.jpg",
+      "message_id": 28808
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/696-KAZERO/02-00_Structure.jpg"
+  "in_flight": null
 }
