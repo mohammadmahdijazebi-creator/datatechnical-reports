@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1053-POOLAD/05-03_Regression_Fibonacci.jpg",
       "message_id": 30559
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1053-POOLAD/06-26_POOLAD_Cash_Long_Term.jpg",
+      "message_id": 30560
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1053-POOLAD/06-26_POOLAD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
