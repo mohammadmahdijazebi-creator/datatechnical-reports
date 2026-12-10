@@ -443,9 +443,14 @@
     [
       "GarardadAtiPeste_D.txt",
       "کندل روزانهٔ تکراری: 2020-02-25"
+    ],
+    [
+      "GarardadAtiSeke_D.txt",
+      "کندل روزانهٔ تکراری: 2016-01-16"
     ]
   ],
-  "next": 480,
+  "next": 483,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16348294211"
 }
