@@ -218,14 +218,29 @@ jobs:
                           page.wait_for_timeout(150)
                       print(side+'_FIELD='+','.join(actual),flush=True)
                       if actual!=wanted: raise ValueError()
-                  print('RANGE_MATCH=YES')
-                  stage='PLATFORM'
-                  if solar.count(): custom.click(); expect(solar).to_have_count(0)
-                  public=visible(page,'خروجی عمومی'); click1(public)
-                  # Compare the two sibling platform choices; a check icon belongs only to the selected option.
-                  checked=public.evaluate('''e=>{for(let p=e;p&&p.parentElement;p=p.parentElement){const sib=[...p.parentElement.children].find(x=>x!==p&&/AdvancedGet/i.test(x.textContent));if(sib)return (p.matches('[aria-checked=true],[aria-pressed=true]')||!!p.querySelector('svg'))&&!sib.querySelector('svg');}return false;}''')
-                  if not checked: raise ValueError()
-                  expect(chip).to_have_count(1); verify(5); verify(15)
+                  print('RANGE_MATCH=YES',flush=True)
+                  stage='FIND_PUBLIC_OPTION'
+                  public=visible(page,re.compile(r'^[\s✓✔\u200c-\u200f]*خروج[یي][\s\u200c-\u200f]+عموم[یي][\s✓✔\u200c-\u200f]*$'))
+                  print(f'PUBLIC_MATCHES={public.count()} CALENDAR_VISIBLE={solar.count()}',flush=True)
+                  expect(public).to_have_count(1,timeout=4000)
+                  def public_state():
+                      return public.evaluate('''e=>{for(let p=e;p&&p.parentElement;p=p.parentElement){const others=[...p.parentElement.children].filter(x=>x!==p&&/AdvancedGet/i.test(x.textContent));if(others.length!==1)continue;const q=others[0];if(/پلتفرم|ایجاد خروجی/.test(p.textContent+q.textContent))return 'UNKNOWN';const flag=x=>x.matches('[aria-checked=true],[aria-pressed=true],[aria-selected=true],:checked')||!!x.querySelector('[aria-checked=true],[aria-pressed=true],[aria-selected=true],:checked');const mark=x=>!!x.querySelector('svg')||/[✓✔]/.test(x.textContent);if(flag(p)!==flag(q))return flag(p)?'PUBLIC':'OTHER';if(mark(p)!==mark(q))return mark(p)?'PUBLIC':'OTHER';return 'UNKNOWN';}return 'UNKNOWN';}''')
+                  stage='READ_PUBLIC_STATE'; state=public_state(); print('PUBLIC_BEFORE='+state,flush=True)
+                  if state!='PUBLIC':
+                      stage='CLICK_PUBLIC_OPTION'
+                      if solar.count(): tl.click(timeout=4000)
+                      public.click(timeout=4000)
+                      for _ in range(15):
+                          state=public_state()
+                          if state=='PUBLIC': break
+                          page.wait_for_timeout(150)
+                  print('PUBLIC_AFTER='+state,flush=True)
+                  stage='VERIFY_PUBLIC_STATE'
+                  if state!='PUBLIC': raise ValueError()
+                  stage='VERIFY_FINAL_SYMBOL'; expect(chip).to_have_count(1)
+                  stage='VERIFY_FINAL_5M'; verify(5)
+                  stage='VERIFY_FINAL_15M'; verify(15)
+                  stage='VERIFY_FINAL_DATES'
                   if dates(fields.input_value())!=[start,end]: raise ValueError()
                   print('PLATFORM=PUBLIC',flush=True)
                   stage='FIND_SUBMIT'; btn=public.locator('xpath=following::button').and_(page.get_by_role('button',name='ایجاد خروجی',exact=True)).filter(visible=True)
