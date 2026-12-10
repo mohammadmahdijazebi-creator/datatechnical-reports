@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/816-KISOUN/05-03_Regression_Fibonacci.jpg",
       "message_id": 29502
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/816-KISOUN/06-26_KISOUN_Cash_Long_Term.jpg",
+      "message_id": 29503
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/816-KISOUN/06-26_KISOUN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
