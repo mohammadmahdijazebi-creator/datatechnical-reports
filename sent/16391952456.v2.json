@@ -2,6 +2,11 @@
   "artifact": "16391952456",
   "fingerprint": "49deca53b253e37db41a3508282c926a6291e3304fa3b8adf0c084bef9cf7027",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/916-NARANJAHROM/01-NARANJAHROM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/916-NARANJAHROM/01-NARANJAHROM_Dashboard.jpg",
+      "message_id": 30004
+    }
+  ],
+  "in_flight": null
 }
