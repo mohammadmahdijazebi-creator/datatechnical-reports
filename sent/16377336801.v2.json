@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/806-KHTOUR/08-28_Image_Atlas.jpg",
       "message_id": 29449
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/806-KHTOUR/14-KHTOUR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29450
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/806-KHTOUR/14-KHTOUR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
