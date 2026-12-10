@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1006-PERSPOLIS/05-03_Regression_Fibonacci.jpg",
       "message_id": 30384
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1006-PERSPOLIS/06-26_PERSPOLIS_Cash_Long_Term.jpg",
+      "message_id": 30385
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1006-PERSPOLIS/06-26_PERSPOLIS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
