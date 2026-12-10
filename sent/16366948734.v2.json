@@ -2,6 +2,11 @@
   "artifact": "16366948734",
   "fingerprint": "14e226ff3e3ce4dfb278d05dc299cbbb03c862dfb9123901547fed4dafc678dd",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/697-KBC/01-KBC_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/697-KBC/01-KBC_Dashboard.jpg",
+      "message_id": 28814
+    }
+  ],
+  "in_flight": null
 }
