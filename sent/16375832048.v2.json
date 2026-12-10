@@ -2,6 +2,11 @@
   "artifact": "16375832048",
   "fingerprint": "9e690b1e90d73674469751aebfc73a1057ad047d43491c8bc6734ee5cda7aa93",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/790-KHODKAFA/01-KHODKAFA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/790-KHODKAFA/01-KHODKAFA_Dashboard.jpg",
+      "message_id": 29346
+    }
+  ],
+  "in_flight": null
 }
