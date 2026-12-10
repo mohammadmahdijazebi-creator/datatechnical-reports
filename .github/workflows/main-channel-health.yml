@@ -42,10 +42,10 @@ jobs:
                   for status in ['queued','requested','waiting','pending','in_progress']:
                       if get(path+'/runs?status='+status+'&per_page=100')['workflow_runs']: return False
                   return True
-              if not idle(): summary(w+': busy; no dispatch.'); return
+              if kind!='album' and not idle(): summary(w+': busy; no dispatch.'); return
               runs=get(path+'/runs?branch=main&per_page=1')['workflow_runs']
               latest=runs[0] if runs else None
-              if latest and latest['status']!='completed': summary(w+': run active.'); return
+              if kind!='album' and latest and latest['status']!='completed': summary(w+': run active.'); return
               age=(now-dt.datetime.fromisoformat(latest['created_at'].replace('Z','+00:00'))).total_seconds()/60 if latest else float('inf')
               if kind=='calendar':
                   prefix='tags/charsoo-calendar/'+local.date().isoformat()
@@ -65,20 +65,13 @@ jobs:
                   # Even a normal success may mean unchanged quotes, not a delivery.
                   receipt=state['receipt'].get('album','unknown')
                   summary('Last recorded album receipt: '+str(receipt))
-                  failed=latest is not None and latest['conclusion'] in ('failure','timed_out','cancelled')
-                  if failed:
-                      # Recover only a failed scheduled run, once. A recovery dispatch
-                      # cannot trigger another immediate recovery. Never retry a job
-                      # while Telegram delivery is uncertain.
-                      if latest['event']!='schedule' and age<55:
-                          raise ValueError('failed manual/recovery run; wait for regular schedule; no immediate retry')
-                      if age<10: summary(w+': recent failure; waiting for journal to settle.'); return
-                  elif age<55: summary(w+': recent run; keeping regular schedule.'); return
-                  # Prefer the native 7,37 schedule near its expected start. Outside
-                  # this small buffer the existing health cron can cover a missed run.
-                  if min((m-now.minute)%60 for m in (7,37))<=5:
-                      summary(w+': regular schedule due shortly; no dispatch.'); return
-                  fields={'resolution':'normal'}
+                  # Monitor only: the external hourly scheduler owns dispatch.
+                  if latest is None: raise ValueError('no album run found on main; check hourly scheduler')
+                  if age>75: raise ValueError(f'last album run created {age:.0f} minutes ago; check hourly scheduler')
+                  if latest.get('conclusion') in ('failure','timed_out','cancelled'):
+                      raise ValueError('latest album run '+latest['conclusion']+'; inspect its log; no dispatch')
+                  summary(w+f': latest run {age:.0f} minutes ago; monitor only.')
+                  return
               else:
                   if age<90: summary(w+': hourly watchdog recently ran.'); return
                   fields={}
