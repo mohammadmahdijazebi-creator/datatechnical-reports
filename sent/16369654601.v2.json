@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/741-KESADAF/08-28_Image_Atlas.jpg",
       "message_id": 29071
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/741-KESADAF/14-KESADAF_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29072
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/741-KESADAF/14-KESADAF_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
