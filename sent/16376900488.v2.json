@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/794-KHOMRA/05-03_Regression_Fibonacci.jpg",
       "message_id": 29376
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/794-KHOMRA/06-26_KHOMRA_Cash_Long_Term.jpg",
+      "message_id": 29377
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/794-KHOMRA/06-26_KHOMRA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
