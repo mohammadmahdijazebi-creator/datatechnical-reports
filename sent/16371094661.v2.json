@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/756-KHAHAN/01-KHAHAN_Dashboard.jpg",
       "message_id": 29143
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/756-KHAHAN/02-00_Structure.jpg",
+      "message_id": 29144
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/756-KHAHAN/02-00_Structure.jpg"
+  "in_flight": null
 }
