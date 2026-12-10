@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1111-SAKHT/14-SAKHT_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 30801
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1112-SALAM/01-SALAM_Dashboard.jpg",
+      "message_id": 30802
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1112-SALAM/01-SALAM_Dashboard.jpg"
+  "in_flight": null
 }
