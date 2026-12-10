@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/552-GHEVITA/08-28_Image_Atlas.jpg",
       "message_id": 28231
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/552-GHEVITA/14-GHEVITA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28232
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/552-GHEVITA/14-GHEVITA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
