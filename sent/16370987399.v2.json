@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/735-KEPERSEPOLIS/01-KEPERSEPOLIS_Dashboard.jpg",
       "message_id": 29031
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/735-KEPERSEPOLIS/02-00_Structure.jpg",
+      "message_id": 29032
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/735-KEPERSEPOLIS/02-00_Structure.jpg"
+  "in_flight": null
 }
