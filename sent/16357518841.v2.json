@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/559-GHEZAR/02-00_Structure.jpg",
       "message_id": 28262
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/559-GHEZAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28263
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/559-GHEZAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
