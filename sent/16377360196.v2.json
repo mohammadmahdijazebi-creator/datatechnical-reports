@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/800-KHPARS/14-KHPARS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 29408
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/801-KHPOYESH/01-KHPOYESH_Dashboard.jpg",
+      "message_id": 29409
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/801-KHPOYESH/01-KHPOYESH_Dashboard.jpg"
+  "in_flight": null
 }
