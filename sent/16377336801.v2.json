@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/806-KHTOUR/07-27_Log_Waves.jpg",
       "message_id": 29448
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/806-KHTOUR/08-28_Image_Atlas.jpg",
+      "message_id": 29449
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/806-KHTOUR/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
