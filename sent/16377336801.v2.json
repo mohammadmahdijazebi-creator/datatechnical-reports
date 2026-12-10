@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/806-KHTOUR/01-KHTOUR_Dashboard.jpg",
       "message_id": 29444
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/806-KHTOUR/02-00_Structure.jpg",
+      "message_id": 29445
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/806-KHTOUR/02-00_Structure.jpg"
+  "in_flight": null
 }
