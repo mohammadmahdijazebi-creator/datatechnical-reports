@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/708-KEDAMA/01-KEDAMA_Dashboard.jpg",
       "message_id": 28877
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/708-KEDAMA/02-00_Structure.jpg",
+      "message_id": 28878
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/708-KEDAMA/02-00_Structure.jpg"
+  "in_flight": null
 }
