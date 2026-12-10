@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1154-SandoghBankSaderat/01-SandoghBankSaderat_Dashboard.jpg",
       "message_id": 31033
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1154-SandoghBankSaderat/02-00_Structure.jpg",
+      "message_id": 31034
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1154-SandoghBankSaderat/02-00_Structure.jpg"
+  "in_flight": null
 }
