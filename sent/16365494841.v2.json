@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/671-JOVIN/08-28_Image_Atlas.jpg",
       "message_id": 28707
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/671-JOVIN/14-JOVIN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28708
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/671-JOVIN/14-JOVIN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
