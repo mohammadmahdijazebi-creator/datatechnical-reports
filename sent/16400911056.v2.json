@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/982-PANAH/07-27_Log_Waves.jpg",
       "message_id": 30260
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/982-PANAH/08-28_Image_Atlas.jpg",
+      "message_id": 30261
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/982-PANAH/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
