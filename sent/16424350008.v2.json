@@ -2,6 +2,11 @@
   "artifact": "16424350008",
   "fingerprint": "5efe8e12d9a02b0b101865790796122826fc4968b3088ab152918a39ff8fe535",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1174-SandoghGanjinehMehr/01-SandoghGanjinehMehr_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1174-SandoghGanjinehMehr/01-SandoghGanjinehMehr_Dashboard.jpg",
+      "message_id": 31122
+    }
+  ],
+  "in_flight": null
 }
