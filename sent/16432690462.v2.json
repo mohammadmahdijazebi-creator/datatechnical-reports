@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1242-SandoghOmidLotusParsian/01-SandoghOmidLotusParsian_Dashboard.jpg",
       "message_id": 31443
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1242-SandoghOmidLotusParsian/02-00_Structure.jpg",
+      "message_id": 31444
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1242-SandoghOmidLotusParsian/02-00_Structure.jpg"
+  "in_flight": null
 }
