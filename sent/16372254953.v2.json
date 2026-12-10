@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/765-KHEBAZRES/01-KHEBAZRES_Dashboard.jpg",
       "message_id": 29192
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/765-KHEBAZRES/02-00_Structure.jpg",
+      "message_id": 29193
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/765-KHEBAZRES/02-00_Structure.jpg"
+  "in_flight": null
 }
