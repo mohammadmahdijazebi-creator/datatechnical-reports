@@ -2,6 +2,11 @@
   "artifact": "16401533839",
   "fingerprint": "670cefe6a8346795c9ee564f6af9a4a62430bcd875aad1f3f1d7e056eafad2fd",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1006-PERSPOLIS/01-PERSPOLIS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1006-PERSPOLIS/01-PERSPOLIS_Dashboard.jpg",
+      "message_id": 30382
+    }
+  ],
+  "in_flight": null
 }
