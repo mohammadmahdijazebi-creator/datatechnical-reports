@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/521-GHEJAM/01-GHEJAM_Dashboard.jpg",
       "message_id": 28016
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/521-GHEJAM/02-00_Structure.jpg",
+      "message_id": 28017
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/521-GHEJAM/02-00_Structure.jpg"
+  "in_flight": null
 }
