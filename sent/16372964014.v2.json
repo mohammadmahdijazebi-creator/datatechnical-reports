@@ -2,6 +2,11 @@
   "artifact": "16372964014",
   "fingerprint": "7c2127b6d737dc1625c94c652b473f44d9b3ba4cd8e69eb7ea391af67ab6c4b1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/757-KHALIJ/01-KHALIJ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/757-KHALIJ/01-KHALIJ_Dashboard.jpg",
+      "message_id": 29150
+    }
+  ],
+  "in_flight": null
 }
