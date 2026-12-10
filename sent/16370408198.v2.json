@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/726-KEMARJAN/08-28_Image_Atlas.jpg",
       "message_id": 28994
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/726-KEMARJAN/14-KEMARJAN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28995
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/726-KEMARJAN/14-KEMARJAN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
