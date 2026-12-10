@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/615-HIWEB/07-27_Log_Waves.jpg",
       "message_id": 28566
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/615-HIWEB/08-28_Image_Atlas.jpg",
+      "message_id": 28567
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/615-HIWEB/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
