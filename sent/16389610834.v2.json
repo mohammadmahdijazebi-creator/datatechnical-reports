@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/892-MODIR/05-03_Regression_Fibonacci.jpg",
       "message_id": 29894
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/892-MODIR/06-26_MODIR_Cash_Long_Term.jpg",
+      "message_id": 29895
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/892-MODIR/06-26_MODIR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
