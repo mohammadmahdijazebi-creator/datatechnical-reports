@@ -2,6 +2,11 @@
   "artifact": "16402300727",
   "fingerprint": "84290b95485d08d721f73ace898328a32bc36d68169b4c171bde0920d7064b04",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/998-PEARTA/01-PEARTA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/998-PEARTA/01-PEARTA_Dashboard.jpg",
+      "message_id": 30326
+    }
+  ],
+  "in_flight": null
 }
