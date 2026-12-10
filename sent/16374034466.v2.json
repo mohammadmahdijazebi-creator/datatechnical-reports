@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/783-KHLIBELE/08-28_Image_Atlas.jpg",
       "message_id": 29309
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/783-KHLIBELE/14-KHLIBELE_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29310
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/783-KHLIBELE/14-KHLIBELE_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
