@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/591-HANICO/08-28_Image_Atlas.jpg",
       "message_id": 28413
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/591-HANICO/14-HANICO_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28414
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/591-HANICO/14-HANICO_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
