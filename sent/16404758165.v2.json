@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1038-PETROMA/02-00_Structure.jpg",
       "message_id": 30495
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1038-PETROMA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 30496
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1038-PETROMA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
