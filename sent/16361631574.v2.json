@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/599-HEGARDESH/02-00_Structure.jpg",
       "message_id": 28451
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/599-HEGARDESH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28452
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/599-HEGARDESH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
