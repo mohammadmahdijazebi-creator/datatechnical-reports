@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/967-OMID/01-OMID_Dashboard.jpg",
       "message_id": 30186
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/967-OMID/02-00_Structure.jpg",
+      "message_id": 30187
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/967-OMID/02-00_Structure.jpg"
+  "in_flight": null
 }
