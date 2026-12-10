@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/518-GHEGOL/01-GHEGOL_Dashboard.jpg",
       "message_id": 27995
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/518-GHEGOL/02-00_Structure.jpg",
+      "message_id": 27996
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/518-GHEGOL/02-00_Structure.jpg"
+  "in_flight": null
 }
