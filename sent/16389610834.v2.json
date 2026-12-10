@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/894-MOIEN/07-27_Log_Waves.jpg",
       "message_id": 29910
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/894-MOIEN/08-28_Image_Atlas.jpg",
+      "message_id": 29911
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/894-MOIEN/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
