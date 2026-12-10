@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/708-KEDAMA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28879
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/708-KEDAMA/06-26_KEDAMA_Cash_Long_Term.jpg",
+      "message_id": 28880
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/708-KEDAMA/06-26_KEDAMA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
