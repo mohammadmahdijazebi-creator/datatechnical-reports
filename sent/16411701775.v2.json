@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1103-SADAF/14-SADAF_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 30759
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1104-SAF0410P16/01-SAF0410P16_Dashboard.jpg",
+      "message_id": 30760
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1104-SAF0410P16/01-SAF0410P16_Dashboard.jpg"
+  "in_flight": null
 }
