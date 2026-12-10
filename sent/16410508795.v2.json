@@ -2,6 +2,11 @@
   "artifact": "16410508795",
   "fingerprint": "a2b90937ef8aa18b9da7318918dc9496d8c411a3e9b2fb0c4c1022b02a8d6731",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1096-RUIN/01-RUIN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1096-RUIN/01-RUIN_Dashboard.jpg",
+      "message_id": 30718
+    }
+  ],
+  "in_flight": null
 }
