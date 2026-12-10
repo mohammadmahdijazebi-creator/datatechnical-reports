@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/570-GOLDIRA/02-00_Structure.jpg",
       "message_id": 28332
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/570-GOLDIRA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28333
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/570-GOLDIRA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
