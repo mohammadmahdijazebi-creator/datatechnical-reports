@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/600-HEGOHAR/06-26_HEGOHAR_Cash_Long_Term.jpg",
       "message_id": 28460
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/600-HEGOHAR/07-27_Log_Waves.jpg",
+      "message_id": 28461
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/600-HEGOHAR/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
