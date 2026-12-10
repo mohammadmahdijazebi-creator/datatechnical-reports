@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1103-SADAF/02-00_Structure.jpg",
       "message_id": 30754
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1103-SADAF/05-03_Regression_Fibonacci.jpg",
+      "message_id": 30755
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1103-SADAF/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
