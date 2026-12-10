@@ -2,6 +2,11 @@
   "artifact": "16406572913",
   "fingerprint": "f88531e1ba5a7790f2915296e66ba02e23039028cbd53676dd8792de3f672b02",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1062-RAFZA/01-RAFZA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1062-RAFZA/01-RAFZA_Dashboard.jpg",
+      "message_id": 30578
+    }
+  ],
+  "in_flight": null
 }
