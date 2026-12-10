@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/963-OJ/01-OJ_Dashboard.jpg",
       "message_id": 30158
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/963-OJ/02-00_Structure.jpg",
+      "message_id": 30159
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/963-OJ/02-00_Structure.jpg"
+  "in_flight": null
 }
