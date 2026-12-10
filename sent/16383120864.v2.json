@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/845-MAFAKHER/02-00_Structure.jpg",
       "message_id": 29676
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/845-MAFAKHER/05-03_Regression_Fibonacci.jpg",
+      "message_id": 29677
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/845-MAFAKHER/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
