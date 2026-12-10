@@ -2,6 +2,11 @@
   "artifact": "16398022971",
   "fingerprint": "39c95454d85577a1ea5c04b21b0da280aacec65c65aaeed46f249a752c5dcbe0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/958-NorwegianKrone/01-NorwegianKrone_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/958-NorwegianKrone/01-NorwegianKrone_Dashboard.jpg",
+      "message_id": 30130
+    }
+  ],
+  "in_flight": null
 }
