@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/672-KAHROBA/02-00_Structure.jpg",
       "message_id": 28710
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/672-KAHROBA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28711
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/672-KAHROBA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
