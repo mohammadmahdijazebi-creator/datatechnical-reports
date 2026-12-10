@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/958-NorwegianKrone/14-NorwegianKrone_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 30136
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/959-NOVIN/01-NOVIN_Dashboard.jpg",
+      "message_id": 30137
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/959-NOVIN/01-NOVIN_Dashboard.jpg"
+  "in_flight": null
 }
