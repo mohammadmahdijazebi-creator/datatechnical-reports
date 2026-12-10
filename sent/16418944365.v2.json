@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1152-SandoghBankeMeli/05-03_Regression_Fibonacci.jpg",
       "message_id": 31019
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1152-SandoghBankeMeli/06-26_SandoghBankeMeli_Cash_Long_Term.jpg",
+      "message_id": 31020
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1152-SandoghBankeMeli/06-26_SandoghBankeMeli_Cash_Long_Term.jpg"
+  "in_flight": null
 }
