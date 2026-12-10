@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/872-MELAT/07-27_Log_Waves.jpg",
       "message_id": 29798
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/872-MELAT/08-28_Image_Atlas.jpg",
+      "message_id": 29799
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/872-MELAT/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
