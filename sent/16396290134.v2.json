@@ -2,6 +2,11 @@
   "artifact": "16396290134",
   "fingerprint": "e2155eec241d527a63972778341fff845c451eff21714de9d109b0236911aca3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/944-NOGHRABI/01-NOGHRABI_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/944-NOGHRABI/01-NOGHRABI_Dashboard.jpg",
+      "message_id": 30102
+    }
+  ],
+  "in_flight": null
 }
