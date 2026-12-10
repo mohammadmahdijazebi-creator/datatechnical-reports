@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/531-GHENISHA/01-GHENISHA_Dashboard.jpg",
       "message_id": 28086
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/531-GHENISHA/02-00_Structure.jpg",
+      "message_id": 28087
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/531-GHENISHA/02-00_Structure.jpg"
+  "in_flight": null
 }
