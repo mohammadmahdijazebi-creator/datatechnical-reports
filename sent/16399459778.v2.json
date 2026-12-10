@@ -2,6 +2,11 @@
   "artifact": "16399459778",
   "fingerprint": "0f0d9e2962ef71b3f83bfaf98a23481b3437a5d10d59c2bc42ea410f936a8f8f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/979-PakistaniRupee/01-PakistaniRupee_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/979-PakistaniRupee/01-PakistaniRupee_Dashboard.jpg",
+      "message_id": 30235
+    }
+  ],
+  "in_flight": null
 }
