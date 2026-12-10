@@ -2,6 +2,11 @@
   "artifact": "16369629252",
   "fingerprint": "fb48c3517045cc32cff154f7963f112cb8d78e83474b996528b74456a3423803",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/736-KEPSHIR/01-KEPSHIR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/736-KEPSHIR/01-KEPSHIR_Dashboard.jpg",
+      "message_id": 29038
+    }
+  ],
+  "in_flight": null
 }
