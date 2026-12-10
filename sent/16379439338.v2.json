@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/831-LEABSA/01-LEABSA_Dashboard.jpg",
       "message_id": 29577
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/831-LEABSA/02-00_Structure.jpg",
+      "message_id": 29578
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/831-LEABSA/02-00_Structure.jpg"
+  "in_flight": null
 }
