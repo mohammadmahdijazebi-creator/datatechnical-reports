@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1241-SandoghOmidIranian/29-29_Channel_EFG.jpg",
       "message_id": 31442
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1242-SandoghOmidLotusParsian/01-SandoghOmidLotusParsian_Dashboard.jpg",
+      "message_id": 31443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1242-SandoghOmidLotusParsian/01-SandoghOmidLotusParsian_Dashboard.jpg"
+  "in_flight": null
 }
