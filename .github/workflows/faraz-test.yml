@@ -1,10 +1,18 @@
-name: Faraz pick dates (no export)
+name: Faraz export once
 on:
   workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type EXPORT to create one real request'
+        required: true
+        type: string
+concurrency:
+  group: faraz-export-once
+  cancel-in-progress: false
 permissions: {}
 jobs:
   login:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && inputs.confirm == 'EXPORT' && github.run_attempt == '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -14,7 +22,7 @@ jobs:
       - run: |
           python -m pip install 'playwright==1.56.0'
           python -m playwright install --with-deps chromium
-      - name: Inspect custom dates (no export)
+      - name: Create one export and verify temporary download
         env:
           F_USER: ${{ secrets.FARAZ_USERNAME }}
           F_PASS: ${{ secrets.FARAZ_PASSWORD }}
@@ -211,7 +219,38 @@ jobs:
                       print(side+'_FIELD='+','.join(actual),flush=True)
                       if actual!=wanted: raise ValueError()
                   print('RANGE_MATCH=YES')
-                  print('CHECK_ONLY_NO_EXPORT')
+                  stage='PLATFORM'
+                  if solar.count(): custom.click(); expect(solar).to_have_count(0)
+                  public=visible(page,'خروجی عمومی'); click1(public)
+                  # Compare the two sibling platform choices; a check icon belongs only to the selected option.
+                  checked=public.evaluate('''e=>{for(let p=e;p&&p.parentElement;p=p.parentElement){const sib=[...p.parentElement.children].find(x=>x!==p&&/AdvancedGet/i.test(x.textContent));if(sib)return (p.matches('[aria-checked=true],[aria-pressed=true]')||!!p.querySelector('svg'))&&!sib.querySelector('svg');}return false;}''')
+                  if not checked: raise ValueError()
+                  expect(chip).to_have_count(1); verify(5); verify(15)
+                  if dates(fields.input_value())!=[start,end]: raise ValueError()
+                  print('PLATFORM=PUBLIC',flush=True)
+                  stage='FIND_SUBMIT'; btn=public.locator('xpath=following::button').and_(page.get_by_role('button',name='ایجاد خروجی',exact=True)).filter(visible=True)
+                  expect(btn).to_have_count(1)
+                  stage='SUBMIT_ONCE'; print('SUBMIT_ATTEMPT=1',flush=True); btn.click()
+                  stage='CONFIRM_RECEIPT'; visible(page,re.compile(r'^درخواست با موفقیت ثبت شد[.!؟]?\s*$')).first.wait_for(timeout=8000)
+                  print('REQUEST_ACCEPTED=YES',flush=True)
+                  stage='IDENTIFY_NEW_QUEUED_CARD'
+                  queued=visible(page,'در صف'); expect(queued).to_have_count(1,timeout=5000)
+                  card=queued
+                  for _ in range(10):
+                      t=card.inner_text().translate(digits)
+                      if re.search(re.escape(start)+r'\s*تا\s*'+re.escape(end),t) and 'خروجی عمومی' in t and sym.search(t) and all(re.search(r'(?<!\d)'+str(n)+r'\s*دقیقه',t) for n in (5,15)): break
+                      card=card.locator('xpath=..')
+                  else: raise ValueError()
+                  if visible(card,'آماده').count() or visible(card,'خروجی های من').count() or visible(card,'در صف').count()!=1: raise ValueError()
+                  card.evaluate("e=>e.setAttribute('data-fz-once','queued')")
+                  tracked=page.locator('[data-fz-once=queued]'); stage='WAIT_SAME_CARD_READY'
+                  expect(visible(tracked,'آماده')).to_have_count(1,timeout=90000)
+                  if start not in tracked.inner_text().translate(digits) or end not in tracked.inner_text().translate(digits): raise ValueError()
+                  dl=visible(tracked,'دانلود فایل'); stage='DOWNLOAD_SAME_CARD'
+                  with page.expect_download(timeout=20000) as event: click1(dl)
+                  download=event.value; from pathlib import Path
+                  if download.failure() or Path(download.path()).stat().st_size<=0: raise ValueError()
+                  print('DOWNLOAD_NONEMPTY=YES',flush=True); download.delete(); print('TEMP_FILE_DELETED=YES')
                   browser.close()
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
