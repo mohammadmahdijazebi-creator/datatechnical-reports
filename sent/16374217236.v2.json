@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/771-KHELENT/01-KHELENT_Dashboard.jpg",
       "message_id": 29227
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/771-KHELENT/02-00_Structure.jpg",
+      "message_id": 29228
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/771-KHELENT/02-00_Structure.jpg"
+  "in_flight": null
 }
