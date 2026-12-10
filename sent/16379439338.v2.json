@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/830-LATIF/01-LATIF_Dashboard.jpg",
       "message_id": 29570
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/830-LATIF/02-00_Structure.jpg",
+      "message_id": 29571
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/830-LATIF/02-00_Structure.jpg"
+  "in_flight": null
 }
