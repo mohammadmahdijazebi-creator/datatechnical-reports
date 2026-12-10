@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/603-HEKHAZAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 28480
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/603-HEKHAZAR/06-26_HEKHAZAR_Cash_Long_Term.jpg",
+      "message_id": 28481
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/603-HEKHAZAR/06-26_HEKHAZAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
