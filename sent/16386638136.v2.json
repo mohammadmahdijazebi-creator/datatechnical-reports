@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/887-MILGERD/08-28_Image_Atlas.jpg",
       "message_id": 29869
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/887-MILGERD/14-MILGERD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29870
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/887-MILGERD/14-MILGERD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
