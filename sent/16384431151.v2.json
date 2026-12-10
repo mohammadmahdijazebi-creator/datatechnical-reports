@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/851-MALEKATIE/01-MALEKATIE_Dashboard.jpg",
       "message_id": 29703
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/851-MALEKATIE/02-00_Structure.jpg",
+      "message_id": 29704
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/851-MALEKATIE/02-00_Structure.jpg"
+  "in_flight": null
 }
