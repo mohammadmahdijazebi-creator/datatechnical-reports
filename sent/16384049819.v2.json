@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/870-MEHRMOM/01-MEHRMOM_Dashboard.jpg",
       "message_id": 29780
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/870-MEHRMOM/02-00_Structure.jpg",
+      "message_id": 29781
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/870-MEHRMOM/02-00_Structure.jpg"
+  "in_flight": null
 }
