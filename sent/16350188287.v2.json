@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/488-GEDNA/05-03_Regression_Fibonacci.jpg",
       "message_id": 27815
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/488-GEDNA/06-26_GEDNA_Cash_Long_Term.jpg",
+      "message_id": 27816
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/488-GEDNA/06-26_GEDNA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
