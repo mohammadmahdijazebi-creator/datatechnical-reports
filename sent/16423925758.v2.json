@@ -2,6 +2,11 @@
   "artifact": "16423925758",
   "fingerprint": "c7dcd3ab2b43248748c452196deb7f0390fdb1fb3f83a85171d2635619ee6f1a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1169-SandoghExirSoda/01-SandoghExirSoda_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1169-SandoghExirSoda/01-SandoghExirSoda_Dashboard.jpg",
+      "message_id": 31098
+    }
+  ],
+  "in_flight": null
 }
