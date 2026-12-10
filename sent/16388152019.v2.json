@@ -2,6 +2,11 @@
   "artifact": "16388152019",
   "fingerprint": "56ade48b47fcb89c66f9af9414b99597be61aecb917072c959356b20bef8960a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/889-MIRAS/01-MIRAS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/889-MIRAS/01-MIRAS_Dashboard.jpg",
+      "message_id": 29871
+    }
+  ],
+  "in_flight": null
 }
