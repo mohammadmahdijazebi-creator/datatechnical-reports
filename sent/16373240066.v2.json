@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/752-KETOSE/01-KETOSE_Dashboard.jpg",
       "message_id": 29115
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/752-KETOSE/02-00_Structure.jpg",
+      "message_id": 29116
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/752-KETOSE/02-00_Structure.jpg"
+  "in_flight": null
 }
