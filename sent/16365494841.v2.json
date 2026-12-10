@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/672-KAHROBA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28711
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/672-KAHROBA/06-26_KAHROBA_Cash_Long_Term.jpg",
+      "message_id": 28712
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/672-KAHROBA/06-26_KAHROBA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
