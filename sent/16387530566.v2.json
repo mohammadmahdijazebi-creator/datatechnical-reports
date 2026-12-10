@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/875-MESGHAL/14-MESGHAL_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 29814
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/876-MESGON/01-MESGON_Dashboard.jpg",
+      "message_id": 29815
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/876-MESGON/01-MESGON_Dashboard.jpg"
+  "in_flight": null
 }
