@@ -2,6 +2,11 @@
   "artifact": "16378700500",
   "fingerprint": "c00645bcbea610072e8e9655af92089ca929949223806eb6ea3ac29dede03364",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/812-KIA/01-KIA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/812-KIA/01-KIA_Dashboard.jpg",
+      "message_id": 29479
+    }
+  ],
+  "in_flight": null
 }
