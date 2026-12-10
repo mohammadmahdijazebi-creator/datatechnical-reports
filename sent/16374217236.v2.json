@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/771-KHELENT/06-26_KHELENT_Cash_Long_Term.jpg",
       "message_id": 29230
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/771-KHELENT/07-27_Log_Waves.jpg",
+      "message_id": 29231
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/771-KHELENT/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
