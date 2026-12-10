@@ -2,6 +2,11 @@
   "artifact": "16365543594",
   "fingerprint": "d8cfc9e8059d8453c7ddf87c2ccead8206bba5da0ce271ff237a331c8a149a80",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/674-KAKH/01-KAKH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/674-KAKH/01-KAKH_Dashboard.jpg",
+      "message_id": 28716
+    }
+  ],
+  "in_flight": null
 }
