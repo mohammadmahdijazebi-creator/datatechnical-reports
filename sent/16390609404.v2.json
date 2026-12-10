@@ -2,6 +2,11 @@
   "artifact": "16390609404",
   "fingerprint": "da607ac3a7121bc5c125cf8ec1d99da9ffe6e6aa5b1a347add6b04fab3ea3e12",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/913-NAMA/01-NAMA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/913-NAMA/01-NAMA_Dashboard.jpg",
+      "message_id": 29990
+    }
+  ],
+  "in_flight": null
 }
