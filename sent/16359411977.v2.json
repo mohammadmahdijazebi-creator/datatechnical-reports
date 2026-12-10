@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/567-GOHARAN/01-GOHARAN_Dashboard.jpg",
       "message_id": 28310
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/567-GOHARAN/02-00_Structure.jpg",
+      "message_id": 28311
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/567-GOHARAN/02-00_Structure.jpg"
+  "in_flight": null
 }
