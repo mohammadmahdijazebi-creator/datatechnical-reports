@@ -2,6 +2,11 @@
   "artifact": "16360441204",
   "fingerprint": "bce5d67efe56ecc921fe9c3750b49db79ff7a4e93d7ed4d7b0ae7af503274d5f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/574-GONDOLESANGAHAN/01-GONDOLESANGAHAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/574-GONDOLESANGAHAN/01-GONDOLESANGAHAN_Dashboard.jpg",
+      "message_id": 28345
+    }
+  ],
+  "in_flight": null
 }
