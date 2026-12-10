@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1026-PEST990802/08-28_Image_Atlas.jpg",
       "message_id": 30429
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1026-PEST990802/14-PEST990802_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 30430
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1026-PEST990802/14-PEST990802_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
