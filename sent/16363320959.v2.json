@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/611-HESINA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28536
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/611-HESINA/06-26_HESINA_Cash_Long_Term.jpg",
+      "message_id": 28537
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/611-HESINA/06-26_HESINA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
