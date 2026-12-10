@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1250-SandoghPars/08-28_Image_Atlas.jpg",
       "message_id": 31513
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1250-SandoghPars/14-SandoghPars_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 31514
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1250-SandoghPars/14-SandoghPars_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
