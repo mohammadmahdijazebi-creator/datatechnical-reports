@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/614-HIVA/06-26_HIVA_Cash_Long_Term.jpg",
       "message_id": 28558
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/614-HIVA/07-27_Log_Waves.jpg",
+      "message_id": 28559
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/614-HIVA/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
