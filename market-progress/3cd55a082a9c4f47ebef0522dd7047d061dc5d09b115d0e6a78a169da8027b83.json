@@ -707,9 +707,14 @@
     [
       "METHANOLEUROPEAN_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp8spqzcje/tmp_r6ihrzb/build/METHANOLEUROPEAN_20260601_error_20261210_091643_296802.log\n11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp8spqzcje/tmp_r6ihrzb/build/tmpf_1hukjw/program/build_report.py', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp8spqzcje/tmp_r6ihrzb/build/tmpf_1hukjw/work/METHANOLEUROPEAN_20260601/input.txt', '--symbol', 'METHANOLEUROPEAN', '--out', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp8spqzcje/tmp_r6ihrzb/build/tmpf_1hukjw/work/METHANOLEUROPEAN_20260601/fib']' returned non-zero exit status 1."
+    ],
+    [
+      "MIliGold_D.txt",
+      "کندل روزانهٔ تکراری: 2025-11-25"
     ]
   ],
-  "next": 885,
+  "next": 888,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16386638136"
 }
