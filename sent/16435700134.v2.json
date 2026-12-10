@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1256-SandoghPishtaz/29-29_Channel_EFG.jpg",
       "message_id": 31539
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1257-SandoghPouya/01-SandoghPouya_Dashboard.jpg",
+      "message_id": 31540
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1257-SandoghPouya/01-SandoghPouya_Dashboard.jpg"
+  "in_flight": null
 }
