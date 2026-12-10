@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1152-SandoghBankeMeli/02-00_Structure.jpg",
       "message_id": 31018
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1152-SandoghBankeMeli/05-03_Regression_Fibonacci.jpg",
+      "message_id": 31019
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1152-SandoghBankeMeli/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
