@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/503-GHASEM/05-03_Regression_Fibonacci.jpg",
       "message_id": 27906
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/503-GHASEM/06-26_GHASEM_Cash_Long_Term.jpg",
+      "message_id": 27907
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/503-GHASEM/06-26_GHASEM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
