@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/725-KEMANGANEZ/01-KEMANGANEZ_Dashboard.jpg",
       "message_id": 28982
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/725-KEMANGANEZ/02-00_Structure.jpg",
+      "message_id": 28983
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/725-KEMANGANEZ/02-00_Structure.jpg"
+  "in_flight": null
 }
