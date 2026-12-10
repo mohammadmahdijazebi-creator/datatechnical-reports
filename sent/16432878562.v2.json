@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1248-SandoghPargar/01-SandoghPargar_Dashboard.jpg",
       "message_id": 31492
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1248-SandoghPargar/02-00_Structure.jpg",
+      "message_id": 31493
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1248-SandoghPargar/02-00_Structure.jpg"
+  "in_flight": null
 }
