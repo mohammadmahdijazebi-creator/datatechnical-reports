@@ -2,6 +2,11 @@
   "artifact": "16380351329",
   "fingerprint": "3493f8aad2243a130e95dd9319e3956caaf5252d46072fdb60dfeea97b0b869d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/817-KMINA/01-KMINA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/817-KMINA/01-KMINA_Dashboard.jpg",
+      "message_id": 29507
+    }
+  ],
+  "in_flight": null
 }
