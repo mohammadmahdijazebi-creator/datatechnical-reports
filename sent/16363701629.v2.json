@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/624-Industry/01-Industry_Dashboard.jpg",
       "message_id": 28618
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/624-Industry/02-00_Structure.jpg",
+      "message_id": 28619
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/624-Industry/02-00_Structure.jpg"
+  "in_flight": null
 }
