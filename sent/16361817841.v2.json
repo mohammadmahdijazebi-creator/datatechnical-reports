@@ -2,6 +2,11 @@
   "artifact": "16361817841",
   "fingerprint": "3586c6da84cdc81e934b46489001ddb815b65e16a64a41eb008bd2eef6ecd6f1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/607-HEPETRO/01-HEPETRO_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/607-HEPETRO/01-HEPETRO_Dashboard.jpg",
+      "message_id": 28506
+    }
+  ],
+  "in_flight": null
 }
