@@ -857,7 +857,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpgmukzcr4/tmp00ia3zl0/build/PEST961201_20180224_error_20261210_120436_574942.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpgmukzcr4/tmp00ia3zl0/build/tmpr_o0k68q/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1026,
+  "next": 1029,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16404471334"
 }
