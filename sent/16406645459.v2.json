@@ -2,6 +2,11 @@
   "artifact": "16406645459",
   "fingerprint": "5f36f041481d8d6a079253dac1719bec255bbade479e053cc592f9320215a000",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1045-PEYMAN/01-PEYMAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1045-PEYMAN/01-PEYMAN_Dashboard.jpg",
+      "message_id": 30522
+    }
+  ],
+  "in_flight": null
 }
