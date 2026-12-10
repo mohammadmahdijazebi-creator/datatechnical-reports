@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/773-KHESADRA/02-00_Structure.jpg",
       "message_id": 29242
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/773-KHESADRA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 29243
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/773-KHESADRA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
