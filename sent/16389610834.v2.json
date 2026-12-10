@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/893-MOHTASHAM/01-MOHTASHAM_Dashboard.jpg",
       "message_id": 29899
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/893-MOHTASHAM/02-00_Structure.jpg",
+      "message_id": 29900
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/893-MOHTASHAM/02-00_Structure.jpg"
+  "in_flight": null
 }
