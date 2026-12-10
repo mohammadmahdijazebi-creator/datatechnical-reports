@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/851-MALEKATIE/05-03_Regression_Fibonacci.jpg",
       "message_id": 29705
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/851-MALEKATIE/06-26_MALEKATIE_Cash_Long_Term.jpg",
+      "message_id": 29706
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/851-MALEKATIE/06-26_MALEKATIE_Cash_Long_Term.jpg"
+  "in_flight": null
 }
