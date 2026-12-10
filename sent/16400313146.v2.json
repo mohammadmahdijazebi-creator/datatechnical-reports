@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/986-PARDIS/14-PARDIS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 30283
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/987-PARIZ/01-PARIZ_Dashboard.jpg",
+      "message_id": 30284
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/987-PARIZ/01-PARIZ_Dashboard.jpg"
+  "in_flight": null
 }
