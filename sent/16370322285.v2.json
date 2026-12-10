@@ -2,6 +2,11 @@
   "artifact": "16370322285",
   "fingerprint": "5fa842f8d0046c27bc15058822f43f185bb7a413ec44adc092fb42dea679782a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/721-KEITA/01-KEITA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/721-KEITA/01-KEITA_Dashboard.jpg",
+      "message_id": 28954
+    }
+  ],
+  "in_flight": null
 }
