@@ -2,6 +2,11 @@
   "artifact": "16399105221",
   "fingerprint": "b24417e8d39599eaecffa589836361ab4be805d2e630c15241f5bf615f0bec8a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/964-OKTAN/01-OKTAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/964-OKTAN/01-OKTAN_Dashboard.jpg",
+      "message_id": 30165
+    }
+  ],
+  "in_flight": null
 }
