@@ -1,4 +1,4 @@
-name: Faraz form map
+name: Faraz symbol row test
 on:
   workflow_dispatch:
 permissions: {}
@@ -14,7 +14,7 @@ jobs:
       - run: |
           python -m pip install 'playwright==1.56.0'
           python -m playwright install --with-deps chromium
-      - name: Map export controls (read only)
+      - name: Verify Ahrom in symbol row
         env:
           F_USER: ${{ secrets.FARAZ_USERNAME }}
           F_PASS: ${{ secrets.FARAZ_PASSWORD }}
@@ -47,45 +47,40 @@ jobs:
                   submit('input[type=password]',os.environ['F_PASS'],'/account/login')
                   stage = 'DASHBOARD_NOT_CONFIRMED'
                   page.wait_for_url(lambda url: urlsplit(url)[:3] == ('https','faraz.io','/dashboard'),timeout=20000)
-                  stage = 'MAP_EXPORT_FORM'
+                  stage = 'EXPORT_FORM'
                   page.goto(target+'&dialog=export-chart',wait_until='domcontentloaded')
-                  page.get_by_text('دانلود دیتای چارت',exact=True).first.wait_for()
-                  import time
-                  # Return only fixed labels, whitelisted element kinds and child indexes.
-                  probe = r'''() => {
-                    const norm=s=>(s||'').replace(/[\s\u200c\u200f\u200e]+/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک');
-                    const visible=e=>e.getClientRects().length && getComputedStyle(e).visibility!=='hidden';
-                    const els=[...document.querySelectorAll('body *')].filter(visible);
-                    const exact=(e,t)=>norm(e.textContent)===norm(t)&&![...e.children].some(c=>norm(c.textContent)===norm(t));
-                    const labels=els.filter(e=>exact(e,'نمادها'));
-                    const title=els.find(e=>exact(e,'دانلود دیتای چارت'));
-                    const hits=els.filter(e=>/نماد/.test(e.getAttribute('placeholder')||''));
-                    const kind=e=>['DIV','BUTTON','INPUT','SPAN','LABEL','SELECT','SVG','SECTION','P','FORM'].includes(e.tagName.toUpperCase())?e.tagName.toUpperCase():'OTHER';
-                    let out=[`TITLE=${+!!title} SYMBOL_LABELS=${labels.length} SYMBOL_PLACEHOLDERS=${hits.length}`];
-                    for(const label of labels.slice(0,2)){
-                      let root=label;
-                      for(let level=1;level<=5&&root.parentElement;level++){
-                        root=root.parentElement;
-                        if(root===document.body || root.contains(title))break;
-                        const kinds=[];
-                        function walk(e,p,d){ if(d>5||kinds.length>=42)return; [...e.children].forEach((c,i)=>{if(!visible(c)||kinds.length>=42)return;let path=p+'.'+i; let k=kind(c);kinds.push(path+':'+k+(c===label?'[LABEL]':'')+(getComputedStyle(c).cursor==='pointer'?'[PTR]':'')+(c.isContentEditable?'[EDIT]':''));if(k!=='SVG')walk(c,path,d+1);}); }
-                        walk(root,'R',0);out.push('LEVEL='+level+' '+kinds.join(' '));
-                        if(kinds.some(k=>/INPUT|BUTTON|\[PTR\]|\[EDIT\]/.test(k)))break;
-                      }
-                    }return out;
-                  }'''
-                  end=time.monotonic()+10
-                  while True:
-                      rows=[]
-                      for n,f in enumerate(page.frames):
-                          if urlsplit(f.url).netloc!='faraz.io': continue
-                          try: rows.append((n,f.evaluate(probe)))
-                          except Exception: continue
-                      if any(len(r)>1 for _,r in rows) or time.monotonic()>=end: break
-                      page.wait_for_timeout(500)
-                  for n,r in rows:
-                      print('FRAME='+str(n),*r,sep='\n')
-                  print('MAP_DONE_NO_EXPORT')
+                  page.get_by_text('دانلود دیتای چارت',exact=True).filter(visible=True).first.wait_for()
+                  stage = 'SYMBOL_ROW'
+                  label = page.get_by_text('نمادها',exact=True).filter(visible=True)
+                  row = label.locator('xpath=../..')
+                  box = row.locator('input:visible')
+                  box.wait_for()
+                  # The map shows the selected chip is a sibling BEFORE the input;
+                  # dropdown suggestions and the typed search value do not count.
+                  import re
+                  from playwright.sync_api import expect
+                  sym = re.compile(r'(?<!\w)اهرم(?!\w)')
+                  chip = box.locator('xpath=preceding-sibling::span').filter(has_text=sym).filter(visible=True)
+                  stage = 'VERIFY_EXISTING_CHIP'
+                  if chip.count()==0:
+                      stage = 'SEARCH_SYMBOL'
+                      box.click()
+                      box.fill('اهرم')
+                      stage = 'MATCH_SYMBOL'
+                      exact = re.compile(r'^\s*اهرم\s*$')
+                      role = page.get_by_role('option',name=exact).filter(visible=True)
+                      text = page.get_by_text(exact).filter(visible=True)
+                      role.or_(text).first.wait_for(timeout=9000)
+                      print('OPTION_MATCHES='+str(role.count())+' EXACT_LABELS='+str(text.count()),flush=True)
+                      stage = 'SELECT_UNIQUE_SYMBOL'
+                      option = role if role.count() else text
+                      if option.count()!=1: raise ValueError()
+                      option.click()
+                      stage = 'VERIFY_NEW_CHIP'
+                  expect(chip).to_have_count(1,timeout=6000)
+                  print('SYMBOL_CHIP=AHROM')
+                  print('TIME_INPUTS='+str(page.locator('input[placeholder*="تایم"]:visible').count()))
+                  print('CHECK_ONLY_NO_EXPORT')
                   browser.close()
           except Exception:
               sys.exit('Test stopped: '+stage)
