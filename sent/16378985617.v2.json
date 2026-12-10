@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/810-KIANA/08-28_Image_Atlas.jpg",
       "message_id": 29477
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/810-KIANA/14-KIANA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29478
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/810-KIANA/14-KIANA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
