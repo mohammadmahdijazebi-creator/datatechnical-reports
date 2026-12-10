@@ -1039,9 +1039,14 @@
     [
       "SandoghGanjineZari.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpqsk4yvpp/tmpn2d4fqv3/build/SandoghGanjineZarinShahr_20260112_error_20261210_154753_606749.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpqsk4yvpp/tmpn2d4fqv3/build/tmpbi6xh434/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGardeshgari.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpnitm8fpo/tmpslxdq1ub/build/SandoghGardeshgariBank_20261208_error_20261210_155157_749933.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpnitm8fpo/tmpslxdq1ub/build/tmp52l1lkad/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1176,
+  "next": 1179,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16424033038"
 }
