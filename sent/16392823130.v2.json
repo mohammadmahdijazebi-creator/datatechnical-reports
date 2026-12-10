@@ -2,6 +2,11 @@
   "artifact": "16392823130",
   "fingerprint": "1a16631091888a042431a5c1a322d925833eeb3240a4a1f2dac0b70d7947db87",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/931-NETOUS/01-NETOUS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/931-NETOUS/01-NETOUS_Dashboard.jpg",
+      "message_id": 30053
+    }
+  ],
+  "in_flight": null
 }
