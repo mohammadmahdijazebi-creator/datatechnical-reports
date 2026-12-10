@@ -1,4 +1,4 @@
-name: Faraz custom range check
+name: Faraz calendar control check
 on:
   workflow_dispatch:
 permissions: {}
@@ -164,6 +164,38 @@ jobs:
                   if rng:
                       actual=dates(rng.group()); status='YES' if actual==[start,end] else 'NO'
                   print('RANGE_MATCH='+status)
+                  stage='DATE_FIELD'
+                  expect(fields).to_have_count(1)
+                  field=fields
+                  val=field.input_value(); fd=dates(val)
+                  print('FIELD_DATES='+(','.join(fd) or 'NONE')+' READONLY='+str(field.evaluate('e=>e.readOnly')),flush=True)
+                  if len(fd)!=2: raise ValueError()
+                  stage='OPEN_DATE_FIELD'
+                  # Snapshot visible elements so chart toolbar controls aren't mistaken for calendar controls.
+                  page.evaluate('''() => {window.__fzVis=new WeakSet([...document.querySelectorAll('*')].filter(e=>e.getClientRects().length && getComputedStyle(e).visibility!=='hidden'));}''')
+                  field.click(timeout=6000)
+                  stage='INSPECT_CALENDAR'
+                  probe=r'''() => {
+                    const v=e=>e.getClientRects().length && getComputedStyle(e).visibility!=='hidden';
+                    const norm=s=>(s||'').trim().replace(/[۰-۹]/g,c=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(c)).replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/ي/g,'ی');
+                    const months='فروردین اردیبهشت خرداد تیر مرداد شهریور مهر آبان آذر دی بهمن اسفند'.split(' ');
+                    const es=[...document.querySelectorAll('body *')].filter(e=>v(e)&&!window.__fzVis.has(e));
+                    const out=new Set(); let days=0, buttons=0, selects=0;
+                    for(const e of es){const tag=e.tagName.toUpperCase(), kind=['BUTTON','DIV','SPAN','INPUT','SELECT','LI','TD','TH','LABEL'].includes(tag)?tag:'OTHER';
+                      const text=norm(e.textContent), cue=norm([e.getAttribute('aria-label'),e.getAttribute('title')].join(' '));
+                      if(tag==='BUTTON'||e.getAttribute('role')==='button')buttons++;
+                      if(tag==='SELECT')selects++;
+                      if(!e.children.length && /^(?:[1-9]|[12][0-9]|3[01])$/.test(text)){days++;if(text==='20')out.add('DAY20:'+kind);}
+                      if(text.length<24){const m=months.find(m=>text===m||text.startsWith(m+' ')||text.endsWith(' '+m));const y=text.match(/(?:^|\s)(14\d{2}|13\d{2})(?:\s|$)/);if(m)out.add('MONTH:'+m+':'+kind);if(y)out.add('YEAR:'+y[1]+':'+kind);}
+                      if(/قبلی|previous|قبل/i.test(cue))out.add('PREVIOUS:'+kind);if(/بعدی|next|بعد/i.test(cue))out.add('NEXT:'+kind);
+                    }return [days,buttons,selects,[...out].slice(0,36).join(',')||'NONE'];
+                  }'''
+                  for _ in range(20):
+                      days,buttons,selects,markers=page.evaluate(probe)
+                      if days>=7: break
+                      page.wait_for_timeout(200)
+                  print(f'CAL_DAYS={days} CAL_BUTTONS={buttons} CAL_SELECTS={selects}')
+                  print('CAL_MARKERS='+markers)
                   print('CHECK_ONLY_NO_EXPORT')
                   browser.close()
           except Exception as err:
