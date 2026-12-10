@@ -2,6 +2,11 @@
   "artifact": "16352790989",
   "fingerprint": "d5995f096b1cc753c169939e8acbbeb07bce96ca6fd915f4b86e09b7675a3c82",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/499-GharadadAtiNoghre/01-GharadadAtiNoghre_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/499-GharadadAtiNoghre/01-GharadadAtiNoghre_Dashboard.jpg",
+      "message_id": 27883
+    }
+  ],
+  "in_flight": null
 }
