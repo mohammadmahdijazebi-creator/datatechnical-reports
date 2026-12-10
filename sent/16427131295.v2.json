@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1203-SandoghKoshaAlgoritm/01-SandoghKoshaAlgoritm_Dashboard.jpg",
       "message_id": 31250
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1203-SandoghKoshaAlgoritm/02-00_Structure.jpg",
+      "message_id": 31251
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1203-SandoghKoshaAlgoritm/02-00_Structure.jpg"
+  "in_flight": null
 }
