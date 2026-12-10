@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1250-SandoghPars/06-26_SandoghPars_Cash_Long_Term.jpg",
       "message_id": 31511
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1250-SandoghPars/07-27_Log_Waves.jpg",
+      "message_id": 31512
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1250-SandoghPars/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
