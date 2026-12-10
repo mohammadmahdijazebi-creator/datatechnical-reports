@@ -2,6 +2,11 @@
   "artifact": "16411701775",
   "fingerprint": "ecbd84da867d1b5a73628fff7ee7c9eb5c5cb560ebd218bf3e199a190e915119",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1102-SABZEVA/01-SABZEVA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1102-SABZEVA/01-SABZEVA_Dashboard.jpg",
+      "message_id": 30746
+    }
+  ],
+  "in_flight": null
 }
