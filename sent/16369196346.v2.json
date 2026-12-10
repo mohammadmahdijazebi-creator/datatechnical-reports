@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/703-KEBADE/02-00_Structure.jpg",
       "message_id": 28850
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/703-KEBADE/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28851
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/703-KEBADE/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
