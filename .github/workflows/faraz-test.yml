@@ -83,7 +83,8 @@ jobs:
                   sep=r'[\s\u200b-\u200f\ufeffـ-]*'
                   word=sep.join(['ت','ا','[یيى]','م','ف','ر','[یيى]','م'])
                   scope=label.locator('xpath=ancestor::*[.//*[normalize-space(text())="سفارشی"]][1]')
-                  tl=scope.get_by_text(re.compile('^'+sep+word+sep+'[:：]?'+sep+'$')).filter(visible=True)
+                  time_heading=re.compile('^'+sep+word+sep+'[:：]?'+sep+'$')
+                  tl=scope.get_by_text(time_heading).filter(visible=True)
                   tr=tl.locator('xpath=../..')
                   add=tr.get_by_role('button',name=re.compile(r'افزودن.*ف[ر]?[یيى]م'))
                   # Confirm the control group from the map, not a chart-toolbar control.
@@ -143,7 +144,7 @@ jobs:
                   section=custom
                   for _ in range(8):
                       parent=section.locator('xpath=..')
-                      if parent.get_by_text(names).count() or parent.get_by_text('نمادها',exact=True).count() or parent.evaluate("e=>['BODY','HTML'].includes(e.tagName)"): break
+                      if parent.get_by_text(time_heading).count() or parent.get_by_text('نمادها',exact=True).count() or parent.evaluate("e=>['BODY','HTML'].includes(e.tagName)"): break
                       section=parent
                   digits=str.maketrans('۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩','01234567890123456789')
                   datepat=r'(?<!\d)(1[34]\d{2})\s*[/.-]\s*(\d{1,2})\s*[/.-]\s*(\d{1,2})(?!\d)'
@@ -165,6 +166,6 @@ jobs:
                   print('RANGE_MATCH='+status)
                   print('CHECK_ONLY_NO_EXPORT')
                   browser.close()
-          except Exception:
-              sys.exit('Test stopped: '+stage)
+          except Exception as err:
+              sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
           PY
