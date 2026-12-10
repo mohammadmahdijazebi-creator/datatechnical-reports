@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/588-HAMTARAZ/01-HAMTARAZ_Dashboard.jpg",
       "message_id": 28387
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/588-HAMTARAZ/02-00_Structure.jpg",
+      "message_id": 28388
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/588-HAMTARAZ/02-00_Structure.jpg"
+  "in_flight": null
 }
