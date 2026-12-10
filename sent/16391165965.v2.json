@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/900-NAAB/08-28_Image_Atlas.jpg",
       "message_id": 29932
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/900-NAAB/14-NAAB_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29933
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/900-NAAB/14-NAAB_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
