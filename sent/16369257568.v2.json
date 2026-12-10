@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/716-KEHAFEZ/07-27_Log_Waves.jpg",
       "message_id": 28937
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/716-KEHAFEZ/08-28_Image_Atlas.jpg",
+      "message_id": 28938
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/716-KEHAFEZ/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
