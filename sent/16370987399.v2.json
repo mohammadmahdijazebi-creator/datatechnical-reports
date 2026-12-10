@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/734-KEPARVAR/01-KEPARVAR_Dashboard.jpg",
       "message_id": 29024
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/734-KEPARVAR/02-00_Structure.jpg",
+      "message_id": 29025
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/734-KEPARVAR/02-00_Structure.jpg"
+  "in_flight": null
 }
