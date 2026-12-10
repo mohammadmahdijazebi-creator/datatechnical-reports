@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1215-SandoghMizanDaric/01-SandoghMizanDaric_Dashboard.jpg",
       "message_id": 31307
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1215-SandoghMizanDaric/02-00_Structure.jpg",
+      "message_id": 31308
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1215-SandoghMizanDaric/02-00_Structure.jpg"
+  "in_flight": null
 }
