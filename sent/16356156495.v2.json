@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/534-GHEPAK/08-28_Image_Atlas.jpg",
       "message_id": 28105
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/534-GHEPAK/14-GHEPAK_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28106
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/534-GHEPAK/14-GHEPAK_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
