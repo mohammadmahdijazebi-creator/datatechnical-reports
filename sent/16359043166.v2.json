@@ -2,6 +2,11 @@
   "artifact": "16359043166",
   "fingerprint": "02fb92d1201e643ace658df51d24903402c92c50756930f12263f8e56e19238b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/571-GOLDIS/01-GOLDIS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/571-GOLDIS/01-GOLDIS_Dashboard.jpg",
+      "message_id": 28338
+    }
+  ],
+  "in_flight": null
 }
