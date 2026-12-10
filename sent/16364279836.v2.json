@@ -2,6 +2,11 @@
   "artifact": "16364279836",
   "fingerprint": "a0e9f22b858b64e8f0d800917e4919098b045a00c616c195cec7727b9d2732f2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/632-JAHESH/01-JAHESH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/632-JAHESH/01-JAHESH_Dashboard.jpg",
+      "message_id": 28632
+    }
+  ],
+  "in_flight": null
 }
