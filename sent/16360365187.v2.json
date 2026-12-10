@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/569-GOLDA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28326
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/569-GOLDA/06-26_GOLDA_Cash_Long_Term.jpg",
+      "message_id": 28327
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/569-GOLDA/06-26_GOLDA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
