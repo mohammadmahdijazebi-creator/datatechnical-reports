@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/537-GHEPIRA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28123
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/537-GHEPIRA/06-26_GHEPIRA_Cash_Long_Term.jpg",
+      "message_id": 28124
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/537-GHEPIRA/06-26_GHEPIRA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
