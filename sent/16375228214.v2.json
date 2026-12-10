@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/785-KHMEHVAR/08-28_Image_Atlas.jpg",
       "message_id": 29323
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/785-KHMEHVAR/14-KHMEHVAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29324
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/785-KHMEHVAR/14-KHMEHVAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
