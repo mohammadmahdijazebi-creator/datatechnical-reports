@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/889-MIRAS/05-03_Regression_Fibonacci.jpg",
       "message_id": 29873
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/889-MIRAS/06-26_MIRAS_Cash_Long_Term.jpg",
+      "message_id": 29874
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/889-MIRAS/06-26_MIRAS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
