@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/925-NEGINFARS/01-NEGINFARS_Dashboard.jpg",
       "message_id": 30032
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/925-NEGINFARS/02-00_Structure.jpg",
+      "message_id": 30033
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/925-NEGINFARS/02-00_Structure.jpg"
+  "in_flight": null
 }
