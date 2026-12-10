@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/869-MEHRGOLD/05-03_Regression_Fibonacci.jpg",
       "message_id": 29775
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/869-MEHRGOLD/06-26_MEHRGOLD_Cash_Long_Term.jpg",
+      "message_id": 29776
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/869-MEHRGOLD/06-26_MEHRGOLD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
