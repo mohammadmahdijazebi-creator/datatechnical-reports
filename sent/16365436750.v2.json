@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/635-JAMSABZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 28655
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/635-JAMSABZ/06-26_JAMSABZ_Cash_Long_Term.jpg",
+      "message_id": 28656
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/635-JAMSABZ/06-26_JAMSABZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
