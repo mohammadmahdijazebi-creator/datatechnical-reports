@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/802-KHRIKHT/07-27_Log_Waves.jpg",
       "message_id": 29420
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/802-KHRIKHT/08-28_Image_Atlas.jpg",
+      "message_id": 29421
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/802-KHRIKHT/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
