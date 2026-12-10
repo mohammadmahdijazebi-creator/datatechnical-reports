@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/491-GENEGIN/01-GENEGIN_Dashboard.jpg",
       "message_id": 27834
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/491-GENEGIN/02-00_Structure.jpg",
+      "message_id": 27835
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/491-GENEGIN/02-00_Structure.jpg"
+  "in_flight": null
 }
