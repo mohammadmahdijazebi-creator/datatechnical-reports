@@ -1027,9 +1027,14 @@
     [
       "SandoghFarazAndish.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp5obx7oh_/tmpvnzpvmt7/build/SandoghFarazAndishNovin_20250405_error_20261210_154051_101168.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp5obx7oh_/tmpvnzpvmt7/build/tmpnto8gu3d/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGanjineAlma.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp8vjlpa_9/tmpergzaf2i/build/SandoghGanjineAlmas_20260612_error_20261210_154353_011728.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp8vjlpa_9/tmpergzaf2i/build/tmprst5tmnf/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1170,
+  "next": 1173,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16422717848"
 }
