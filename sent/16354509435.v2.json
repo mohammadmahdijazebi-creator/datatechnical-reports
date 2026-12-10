@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/530-GHENAGHSH/01-GHENAGHSH_Dashboard.jpg",
       "message_id": 28079
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/530-GHENAGHSH/02-00_Structure.jpg",
+      "message_id": 28080
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/530-GHENAGHSH/02-00_Structure.jpg"
+  "in_flight": null
 }
