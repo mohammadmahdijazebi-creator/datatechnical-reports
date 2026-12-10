@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/812-KIA/08-28_Image_Atlas.jpg",
       "message_id": 29484
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/812-KIA/14-KIA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29485
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/812-KIA/14-KIA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
