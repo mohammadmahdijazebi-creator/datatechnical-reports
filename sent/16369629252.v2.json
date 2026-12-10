@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/738-KERMAN/01-KERMAN_Dashboard.jpg",
       "message_id": 29052
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/738-KERMAN/02-00_Structure.jpg",
+      "message_id": 29053
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/738-KERMAN/02-00_Structure.jpg"
+  "in_flight": null
 }
