@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/597-HEBANDAR/01-HEBANDAR_Dashboard.jpg",
       "message_id": 28436
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/597-HEBANDAR/02-00_Structure.jpg",
+      "message_id": 28437
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/597-HEBANDAR/02-00_Structure.jpg"
+  "in_flight": null
 }
