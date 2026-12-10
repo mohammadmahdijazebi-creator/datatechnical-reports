@@ -2,6 +2,11 @@
   "artifact": "16369145802",
   "fingerprint": "f2c97361385a545ddc169c6aa6c95a409d0bf63be205546d494cc860eecdf993",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/706-KECHAD/01-KECHAD_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/706-KECHAD/01-KECHAD_Dashboard.jpg",
+      "message_id": 28870
+    }
+  ],
+  "in_flight": null
 }
