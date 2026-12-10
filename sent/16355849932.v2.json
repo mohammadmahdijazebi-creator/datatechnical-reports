@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/548-GHESHIR/05-03_Regression_Fibonacci.jpg",
       "message_id": 28200
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/548-GHESHIR/06-26_GHESHIR_Cash_Long_Term.jpg",
+      "message_id": 28201
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/548-GHESHIR/06-26_GHESHIR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
