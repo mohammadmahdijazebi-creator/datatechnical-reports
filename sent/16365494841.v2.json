@@ -2,6 +2,11 @@
   "artifact": "16365494841",
   "fingerprint": "09c6afed38374def10540bb0a4e03c03c09b8969e3fdd5cb5339657c7d1797d4",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/671-JOVIN/01-JOVIN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/671-JOVIN/01-JOVIN_Dashboard.jpg",
+      "message_id": 28702
+    }
+  ],
+  "in_flight": null
 }
