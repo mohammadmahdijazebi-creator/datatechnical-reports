@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1097-RussianRuble/05-03_Regression_Fibonacci.jpg",
       "message_id": 30727
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1097-RussianRuble/06-26_RussianRuble_Cash_Long_Term.jpg",
+      "message_id": 30728
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1097-RussianRuble/06-26_RussianRuble_Cash_Long_Term.jpg"
+  "in_flight": null
 }
