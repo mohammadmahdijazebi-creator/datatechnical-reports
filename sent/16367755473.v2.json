@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/684-KARDAN/01-KARDAN_Dashboard.jpg",
       "message_id": 28751
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/684-KARDAN/02-00_Structure.jpg",
+      "message_id": 28752
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/684-KARDAN/02-00_Structure.jpg"
+  "in_flight": null
 }
