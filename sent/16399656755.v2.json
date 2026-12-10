@@ -2,6 +2,11 @@
   "artifact": "16399656755",
   "fingerprint": "c3626dc2f8f9fcdd015ffac381c2d3c00b42989d70a1a4c90c6e2a1e91a4782d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/977-PADA/01-PADA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/977-PADA/01-PADA_Dashboard.jpg",
+      "message_id": 30221
+    }
+  ],
+  "in_flight": null
 }
