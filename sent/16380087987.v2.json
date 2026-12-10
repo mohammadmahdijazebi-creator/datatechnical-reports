@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/822-KOOLAN/08-28_Image_Atlas.jpg",
       "message_id": 29547
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/822-KOOLAN/14-KOOLAN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29548
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/822-KOOLAN/14-KOOLAN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
