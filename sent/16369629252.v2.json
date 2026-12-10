@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/737-KERAZI/05-03_Regression_Fibonacci.jpg",
       "message_id": 29047
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/737-KERAZI/06-26_KERAZI_Cash_Long_Term.jpg",
+      "message_id": 29048
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/737-KERAZI/06-26_KERAZI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
