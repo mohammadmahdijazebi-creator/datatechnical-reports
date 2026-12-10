@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/768-KHEFOLA/05-03_Regression_Fibonacci.jpg",
       "message_id": 29215
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/768-KHEFOLA/06-26_KHEFOLA_Cash_Long_Term.jpg",
+      "message_id": 29216
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/768-KHEFOLA/06-26_KHEFOLA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
