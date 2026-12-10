@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/916-NARANJAHROM/07-27_Log_Waves.jpg",
       "message_id": 30008
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/916-NARANJAHROM/08-28_Image_Atlas.jpg",
+      "message_id": 30009
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/916-NARANJAHROM/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
