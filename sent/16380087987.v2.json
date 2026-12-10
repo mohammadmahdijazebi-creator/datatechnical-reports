@@ -2,6 +2,11 @@
   "artifact": "16380087987",
   "fingerprint": "876c42954d71643a2c9f1bac61e46e6e4647dfab5cfe6e8df472c21b7456456e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/820-KolHamVazn/01-KolHamVazn_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/820-KolHamVazn/01-KolHamVazn_Dashboard.jpg",
+      "message_id": 29528
+    }
+  ],
+  "in_flight": null
 }
