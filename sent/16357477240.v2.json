@@ -2,6 +2,11 @@
   "artifact": "16357477240",
   "fingerprint": "3d273e1be08a740fc490dce21656329ed0155fb235fa570eddc75394d5ebadab",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/550-GHESINOO/01-GHESINOO_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/550-GHESINOO/01-GHESINOO_Dashboard.jpg",
+      "message_id": 28212
+    }
+  ],
+  "in_flight": null
 }
