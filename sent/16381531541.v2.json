@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/839-LESARMA/08-28_Image_Atlas.jpg",
       "message_id": 29638
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/839-LESARMA/14-LESARMA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 29639
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/839-LESARMA/14-LESARMA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
