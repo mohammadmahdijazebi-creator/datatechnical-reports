@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/723-KELID/06-26_KELID_Cash_Long_Term.jpg",
       "message_id": 28971
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/723-KELID/07-27_Log_Waves.jpg",
+      "message_id": 28972
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/723-KELID/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
