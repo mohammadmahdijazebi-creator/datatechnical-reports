@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/589-HAMTA/07-27_Log_Waves.jpg",
       "message_id": 28398
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/589-HAMTA/08-28_Image_Atlas.jpg",
+      "message_id": 28399
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/589-HAMTA/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
