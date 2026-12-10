@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/920-NASIM/01-NASIM_Dashboard.jpg",
       "message_id": 30018
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/920-NASIM/02-00_Structure.jpg",
+      "message_id": 30019
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/920-NASIM/02-00_Structure.jpg"
+  "in_flight": null
 }
