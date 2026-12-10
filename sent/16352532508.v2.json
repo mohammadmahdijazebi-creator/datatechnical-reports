@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/513-GHEDASHT/05-03_Regression_Fibonacci.jpg",
       "message_id": 27969
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/513-GHEDASHT/06-26_GHEDASHT_Cash_Long_Term.jpg",
+      "message_id": 27970
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/513-GHEDASHT/06-26_GHEDASHT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
