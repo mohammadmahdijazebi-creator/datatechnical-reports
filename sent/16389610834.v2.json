@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/894-MOIEN/01-MOIEN_Dashboard.jpg",
       "message_id": 29906
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/894-MOIEN/02-00_Structure.jpg",
+      "message_id": 29907
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/894-MOIEN/02-00_Structure.jpg"
+  "in_flight": null
 }
