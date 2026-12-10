@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/891-MODIRIAT/05-03_Regression_Fibonacci.jpg",
       "message_id": 29887
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/891-MODIRIAT/06-26_MODIRIAT_Cash_Long_Term.jpg",
+      "message_id": 29888
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/891-MODIRIAT/06-26_MODIRIAT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
