@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/815-KIMIA/05-03_Regression_Fibonacci.jpg",
       "message_id": 29495
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/815-KIMIA/06-26_KIMIA_Cash_Long_Term.jpg",
+      "message_id": 29496
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/815-KIMIA/06-26_KIMIA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
