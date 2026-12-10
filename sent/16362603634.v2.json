@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/620-HUMAAN/08-28_Image_Atlas.jpg",
       "message_id": 28595
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/620-HUMAAN/14-HUMAAN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28596
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/620-HUMAAN/14-HUMAAN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
