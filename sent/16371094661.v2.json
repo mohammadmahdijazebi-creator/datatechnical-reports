@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/754-KEVARZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 29131
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/754-KEVARZ/06-26_KEVARZ_Cash_Long_Term.jpg",
+      "message_id": 29132
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/754-KEVARZ/06-26_KEVARZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
