@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/762-KHBAHMAN/01-KHBAHMAN_Dashboard.jpg",
       "message_id": 29171
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/762-KHBAHMAN/02-00_Structure.jpg",
+      "message_id": 29172
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/762-KHBAHMAN/02-00_Structure.jpg"
+  "in_flight": null
 }
