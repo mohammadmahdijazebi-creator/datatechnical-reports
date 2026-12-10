@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/621-HUSHYAR/01-HUSHYAR_Dashboard.jpg",
       "message_id": 28597
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/621-HUSHYAR/02-00_Structure.jpg",
+      "message_id": 28598
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/621-HUSHYAR/02-00_Structure.jpg"
+  "in_flight": null
 }
