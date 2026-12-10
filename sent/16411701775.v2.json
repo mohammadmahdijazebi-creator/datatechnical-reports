@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1104-SAF0410P16/01-SAF0410P16_Dashboard.jpg",
       "message_id": 30760
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1104-SAF0410P16/02-00_Structure.jpg",
+      "message_id": 30761
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1104-SAF0410P16/02-00_Structure.jpg"
+  "in_flight": null
 }
