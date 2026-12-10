@@ -2,6 +2,11 @@
   "artifact": "16405476499",
   "fingerprint": "c19a7b391e05fd32b8f4a229399fe34b498108962675f855baf74f3089c70e18",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1030-PETOSEE/01-PETOSEE_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1030-PETOSEE/01-PETOSEE_Dashboard.jpg",
+      "message_id": 30452
+    }
+  ],
+  "in_flight": null
 }
