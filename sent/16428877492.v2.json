@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1218-SandoghMoienBehgozin/02-00_Structure.jpg",
       "message_id": 31324
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1218-SandoghMoienBehgozin/05-03_Regression_Fibonacci.jpg",
+      "message_id": 31325
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1218-SandoghMoienBehgozin/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
