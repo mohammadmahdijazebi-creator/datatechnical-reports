@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/699-KEABGEN/05-03_Regression_Fibonacci.jpg",
       "message_id": 28830
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/699-KEABGEN/06-26_KEABGEN_Cash_Long_Term.jpg",
+      "message_id": 28831
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/699-KEABGEN/06-26_KEABGEN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
