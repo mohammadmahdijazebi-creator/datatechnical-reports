@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1155-SandoghBazargardaniKian/01-SandoghBazargardaniKian_Dashboard.jpg",
       "message_id": 31041
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1155-SandoghBazargardaniKian/02-00_Structure.jpg",
+      "message_id": 31042
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1155-SandoghBazargardaniKian/02-00_Structure.jpg"
+  "in_flight": null
 }
