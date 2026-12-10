@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/958-NorwegianKrone/02-00_Structure.jpg",
       "message_id": 30131
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/958-NorwegianKrone/05-03_Regression_Fibonacci.jpg",
+      "message_id": 30132
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/958-NorwegianKrone/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
