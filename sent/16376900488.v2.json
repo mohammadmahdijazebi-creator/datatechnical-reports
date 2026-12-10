@@ -2,6 +2,11 @@
   "artifact": "16376900488",
   "fingerprint": "fac4a6c6716b5a61d73f199fa98dc07f31c16e6935f4fa65bf5fcf699263f3bb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/793-KHODRO/01-KHODRO_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/793-KHODRO/01-KHODRO_Dashboard.jpg",
+      "message_id": 29367
+    }
+  ],
+  "in_flight": null
 }
