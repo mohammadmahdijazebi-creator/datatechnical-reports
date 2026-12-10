@@ -487,9 +487,14 @@
     [
       "Gold_D.txt",
       "کندل روزانهٔ تکراری: 2025-08-19"
+    ],
+    [
+      "GovernmentBondsIFB_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-17"
     ]
   ],
-  "next": 573,
+  "next": 576,
   "total": 2073,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16360441204"
 }
