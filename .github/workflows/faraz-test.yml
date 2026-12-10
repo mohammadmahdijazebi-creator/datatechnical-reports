@@ -1,4 +1,4 @@
-name: Faraz calendar control check
+name: Faraz pick dates (no export)
 on:
   workflow_dispatch:
 permissions: {}
@@ -163,39 +163,48 @@ jobs:
                   status='UNCONFIRMED'
                   if rng:
                       actual=dates(rng.group()); status='YES' if actual==[start,end] else 'NO'
-                  print('RANGE_MATCH='+status)
-                  stage='DATE_FIELD'
+                  stage='FIND_CALENDAR'
                   expect(fields).to_have_count(1)
-                  field=fields
-                  val=field.input_value(); fd=dates(val)
-                  print('FIELD_DATES='+(','.join(fd) or 'NONE')+' READONLY='+str(field.evaluate('e=>e.readOnly')),flush=True)
-                  if len(fd)!=2: raise ValueError()
-                  stage='OPEN_DATE_FIELD'
-                  # Snapshot visible elements so chart toolbar controls aren't mistaken for calendar controls.
-                  page.evaluate('''() => {window.__fzVis=new WeakSet([...document.querySelectorAll('*')].filter(e=>e.getClientRects().length && getComputedStyle(e).visibility!=='hidden'));}''')
-                  field.click(timeout=6000)
-                  stage='INSPECT_CALENDAR'
-                  probe=r'''() => {
-                    const v=e=>e.getClientRects().length && getComputedStyle(e).visibility!=='hidden';
-                    const norm=s=>(s||'').trim().replace(/[۰-۹]/g,c=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(c)).replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/ي/g,'ی');
-                    const months='فروردین اردیبهشت خرداد تیر مرداد شهریور مهر آبان آذر دی بهمن اسفند'.split(' ');
-                    const es=[...document.querySelectorAll('body *')].filter(e=>v(e)&&!window.__fzVis.has(e));
-                    const out=new Set(); let days=0, buttons=0, selects=0;
-                    for(const e of es){const tag=e.tagName.toUpperCase(), kind=['BUTTON','DIV','SPAN','INPUT','SELECT','LI','TD','TH','LABEL'].includes(tag)?tag:'OTHER';
-                      const text=norm(e.textContent), cue=norm([e.getAttribute('aria-label'),e.getAttribute('title')].join(' '));
-                      if(tag==='BUTTON'||e.getAttribute('role')==='button')buttons++;
-                      if(tag==='SELECT')selects++;
-                      if(!e.children.length && /^(?:[1-9]|[12][0-9]|3[01])$/.test(text)){days++;if(text==='20')out.add('DAY20:'+kind);}
-                      if(text.length<24){const m=months.find(m=>text===m||text.startsWith(m+' ')||text.endsWith(' '+m));const y=text.match(/(?:^|\s)(14\d{2}|13\d{2})(?:\s|$)/);if(m)out.add('MONTH:'+m+':'+kind);if(y)out.add('YEAR:'+y[1]+':'+kind);}
-                      if(/قبلی|previous|قبل/i.test(cue))out.add('PREVIOUS:'+kind);if(/بعدی|next|بعد/i.test(cue))out.add('NEXT:'+kind);
-                    }return [days,buttons,selects,[...out].slice(0,36).join(',')||'NONE'];
-                  }'''
-                  for _ in range(20):
-                      days,buttons,selects,markers=page.evaluate(probe)
-                      if days>=7: break
-                      page.wait_for_timeout(200)
-                  print(f'CAL_DAYS={days} CAL_BUTTONS={buttons} CAL_SELECTS={selects}')
-                  print('CAL_MARKERS='+markers)
+                  def visible(root,pat): return root.get_by_text(pat,exact=isinstance(pat,str)).filter(visible=True)
+                  solar=visible(page,'شمسی')
+                  if not solar.count(): fields.click()
+                  expect(solar).to_have_count(1)
+                  months='فروردین اردیبهشت خرداد تیر مرداد شهریور مهر آبان آذر دی بهمن اسفند'.split()
+                  mon='(?:'+'|'.join(months)+')'; num=r'[0-9۰-۹٠-٩]'; yr=num+'{4}'
+                  header=re.compile(r'^\s*(?:'+mon+r'\s*[,،]?\s*'+yr+'|'+yr+r'\s*[,،]?\s*'+mon+r')\s*$')
+                  box=solar
+                  for _ in range(10):
+                      if visible(box,'میلادی').count() and visible(box,header).count()==1: break
+                      box=box.locator('xpath=..')
+                  else: raise ValueError()
+                  if box.get_by_text('ایجاد خروجی',exact=True).count(): raise ValueError()
+                  def digits_rx(n): return re.compile('^'+''.join('['+c+'۰۱۲۳۴۵۶۷۸۹'[int(c)]+'٠١٢٣٤٥٦٧٨٩'[int(c)]+']' for c in str(n))+'$')
+                  def click1(loc):
+                      expect(loc).to_have_count(1,timeout=3000); loc.click(timeout=3500)
+                  for side,date in [('FROM',start),('TO',end)]:
+                      y,m,d=map(int,date.split('/')); month=months[m-1]
+                      stage=side+'_READ_HEADER'; h=visible(box,header); expect(h).to_have_count(1)
+                      def title(): return h.inner_text(timeout=2000).translate(digits)
+                      if str(y) not in title():
+                          stage=side+'_OPEN_YEARS'; old=re.search(r'\d{4}',title()).group(); sub=visible(h,digits_rx(old)); click1(sub if sub.count() else h)
+                          stage=side+'_SELECT_YEAR'; click1(visible(box,digits_rx(y)))
+                      stage=side+'_SELECT_MONTH'
+                      if not h.count() or month not in title():
+                          opt=visible(box,month)
+                          if not opt.count() and h.count():
+                              cur=next(k for k in months if k in title()); sub=visible(h,cur); click1(sub if sub.count() else h)
+                          click1(visible(box,month))
+                      stage=side+'_VERIFY_MONTH'; current=title()
+                      if str(y) not in current or month not in current: raise ValueError()
+                      stage=side+'_PICK_DAY'; click1(visible(box,digits_rx(d)))
+                      stage=side+'_VERIFY_FIELD'; wanted=[start] if side=='FROM' else [start,end]
+                      for _ in range(15):
+                          actual=dates(fields.input_value())
+                          if actual==wanted: break
+                          page.wait_for_timeout(150)
+                      print(side+'_FIELD='+','.join(actual),flush=True)
+                      if actual!=wanted: raise ValueError()
+                  print('RANGE_MATCH=YES')
                   print('CHECK_ONLY_NO_EXPORT')
                   browser.close()
           except Exception as err:
