@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1033-PETROAGAH/08-28_Image_Atlas.jpg",
       "message_id": 30471
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1033-PETROAGAH/14-PETROAGAH_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 30472
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1033-PETROAGAH/14-PETROAGAH_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
