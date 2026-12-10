@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/537-GHEPIRA/01-GHEPIRA_Dashboard.jpg",
       "message_id": 28121
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/537-GHEPIRA/02-00_Structure.jpg",
+      "message_id": 28122
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/537-GHEPIRA/02-00_Structure.jpg"
+  "in_flight": null
 }
