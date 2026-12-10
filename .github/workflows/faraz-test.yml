@@ -1,4 +1,4 @@
-name: Faraz symbol check
+name: Faraz form map
 on:
   workflow_dispatch:
 permissions: {}
@@ -14,7 +14,7 @@ jobs:
       - run: |
           python -m pip install 'playwright==1.56.0'
           python -m playwright install --with-deps chromium
-      - name: Check symbol picker
+      - name: Map export controls (read only)
         env:
           F_USER: ${{ secrets.FARAZ_USERNAME }}
           F_PASS: ${{ secrets.FARAZ_PASSWORD }}
@@ -47,62 +47,45 @@ jobs:
                   submit('input[type=password]',os.environ['F_PASS'],'/account/login')
                   stage = 'DASHBOARD_NOT_CONFIRMED'
                   page.wait_for_url(lambda url: urlsplit(url)[:3] == ('https','faraz.io','/dashboard'),timeout=20000)
-                  stage = 'EXPORT_FORM'
+                  stage = 'MAP_EXPORT_FORM'
                   page.goto(target+'&dialog=export-chart',wait_until='domcontentloaded')
-                  title = page.get_by_text('دانلود دیتای چارت',exact=True).filter(visible=True).first
-                  title.wait_for()
-                  # Limit inspection to the form, not the chart or previous requests.
-                  form = title.locator('xpath=ancestor::*[.//*[contains(@placeholder,"تایم")]][1]')
-                  if not form.count():
-                      form = title.locator('xpath=ancestor::*[.//*[normalize-space(text())="سفارشی"]][1]')
-                  form.wait_for()
-                  import re
-                  norm = lambda s: ' '.join(s.translate(str.maketrans('۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩يك','01234567890123456789یک')).replace('\u200c',' ').split())
-                  def visible_text():
-                      values = form.locator('input:visible:not([type=password])').evaluate_all('(xs)=>xs.map(x=>x.value).join(" ")')
-                      return norm(form.inner_text()+' '+values)
-                  def chip(label):
-                      if label=='اهرم': return 'اهرم' in visible_text()
-                      return re.search(r'(?<!\d)'+label+r'\s*دقیقه',visible_text())
-                  def pick(label, placeholder, pattern):
-                      global stage
-                      if chip(label): return
-                      stage = 'FIND_'+placeholder
-                      box = form.locator('input[placeholder*="'+placeholder+'"]:visible')
-                      print('DIRECT_INPUTS='+str(box.count()))
-                      if box.count()==0:
-                          trigger = form.get_by_text(re.compile(r'(جستجو|جست‌وجو|جست و جو|افزودن).*'+placeholder)).filter(visible=True)
-                          print('PICKER_LABELS='+str(trigger.count()))
-                          stage = 'OPEN_PICKER_'+placeholder
-                          trigger.click(timeout=5000)
-                      else:
-                          box.click()
-                      if label=='اهرم':
-                          stage = 'TYPE_SYMBOL'
-                          if box.count()!=1 or not box.is_editable():
-                              box = page.locator('input:focus:not([readonly]):not([type=password])')
-                          if box.count()!=1:
-                              box = page.locator('input:is([placeholder*="جست"],[placeholder*="نماد"]):visible:not([readonly])')
-                          print('SEARCH_INPUTS='+str(box.count()))
-                          box.fill(label,timeout=5000)
-                      stage = 'MATCH_'+placeholder
-                      opt = page.get_by_role('option',name=pattern).or_(page.get_by_text(pattern,exact=True)).filter(visible=True)
-                      opt.first.wait_for(timeout=9000)
-                      # Prefer a unique option over nested text in the same row.
-                      role = page.get_by_role('option',name=pattern).filter(visible=True)
-                      if role.count()==1: opt=role
-                      print('MATCHES='+str(opt.count()))
-                      stage = 'SELECT_'+placeholder
-                      opt.click(timeout=6000)
-                      stage = 'VERIFY_'+placeholder
-                      # A search value alone is not evidence of a selected chip.
-                      if not re.search(pattern.pattern.strip('^$') if label!='اهرم' else r'اهرم',norm(form.inner_text())): raise ValueError()
-                  for label, hint, pattern, tag in [('اهرم','نماد',r'^\s*اهرم\s*$','SYMBOL'),('5','تایم',r'^\s*[۵5٥]\s*دقیقه\s*$','5M'),('15','تایم',r'^\s*(?:۱۵|15|١٥)\s*دقیقه\s*$','15M')]:
-                      stage = 'DRAFT_'+tag
-                      pick(label,hint,re.compile(pattern))
-                      print(tag+'_VISIBLE=YES')
-                      if tag=='SYMBOL': break
-                  print('CHECK_ONLY_NO_EXPORT')
+                  page.get_by_text('دانلود دیتای چارت',exact=True).first.wait_for()
+                  import time
+                  # Return only fixed labels, whitelisted element kinds and child indexes.
+                  probe = r'''() => {
+                    const norm=s=>(s||'').replace(/[\s\u200c\u200f\u200e]+/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک');
+                    const visible=e=>e.getClientRects().length && getComputedStyle(e).visibility!=='hidden';
+                    const els=[...document.querySelectorAll('body *')].filter(visible);
+                    const exact=(e,t)=>norm(e.textContent)===norm(t)&&![...e.children].some(c=>norm(c.textContent)===norm(t));
+                    const labels=els.filter(e=>exact(e,'نمادها'));
+                    const title=els.find(e=>exact(e,'دانلود دیتای چارت'));
+                    const hits=els.filter(e=>/نماد/.test(e.getAttribute('placeholder')||''));
+                    const kind=e=>['DIV','BUTTON','INPUT','SPAN','LABEL','SELECT','SVG','SECTION','P','FORM'].includes(e.tagName.toUpperCase())?e.tagName.toUpperCase():'OTHER';
+                    let out=[`TITLE=${+!!title} SYMBOL_LABELS=${labels.length} SYMBOL_PLACEHOLDERS=${hits.length}`];
+                    for(const label of labels.slice(0,2)){
+                      let root=label;
+                      for(let level=1;level<=5&&root.parentElement;level++){
+                        root=root.parentElement;
+                        if(root===document.body || root.contains(title))break;
+                        const kinds=[];
+                        function walk(e,p,d){ if(d>5||kinds.length>=42)return; [...e.children].forEach((c,i)=>{if(!visible(c)||kinds.length>=42)return;let path=p+'.'+i; let k=kind(c);kinds.push(path+':'+k+(c===label?'[LABEL]':'')+(getComputedStyle(c).cursor==='pointer'?'[PTR]':'')+(c.isContentEditable?'[EDIT]':''));if(k!=='SVG')walk(c,path,d+1);}); }
+                        walk(root,'R',0);out.push('LEVEL='+level+' '+kinds.join(' '));
+                        if(kinds.some(k=>/INPUT|BUTTON|\[PTR\]|\[EDIT\]/.test(k)))break;
+                      }
+                    }return out;
+                  }'''
+                  end=time.monotonic()+10
+                  while True:
+                      rows=[]
+                      for n,f in enumerate(page.frames):
+                          if urlsplit(f.url).netloc!='faraz.io': continue
+                          try: rows.append((n,f.evaluate(probe)))
+                          except Exception: continue
+                      if any(len(r)>1 for _,r in rows) or time.monotonic()>=end: break
+                      page.wait_for_timeout(500)
+                  for n,r in rows:
+                      print('FRAME='+str(n),*r,sep='\n')
+                  print('MAP_DONE_NO_EXPORT')
                   browser.close()
           except Exception:
               sys.exit('Test stopped: '+stage)
