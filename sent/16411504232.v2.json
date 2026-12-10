@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1112-SALAM/01-SALAM_Dashboard.jpg",
       "message_id": 30802
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1112-SALAM/02-00_Structure.jpg",
+      "message_id": 30803
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1112-SALAM/02-00_Structure.jpg"
+  "in_flight": null
 }
