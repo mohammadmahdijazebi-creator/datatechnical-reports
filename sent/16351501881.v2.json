@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/502-GHARN/05-03_Regression_Fibonacci.jpg",
       "message_id": 27899
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/502-GHARN/06-26_GHARN_Cash_Long_Term.jpg",
+      "message_id": 27900
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/502-GHARN/06-26_GHARN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
