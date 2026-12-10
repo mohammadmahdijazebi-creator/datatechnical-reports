@@ -2,6 +2,11 @@
   "artifact": "16429699430",
   "fingerprint": "f59c75df79375903e3ab59a0277abbf3532f8235fa67a20cd0cffe9427c7bccc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1222-SandoghNahayatAndishEghtesadBidar/01-SandoghNahayatAndishEghtesadBidar_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1222-SandoghNahayatAndishEghtesadBidar/01-SandoghNahayatAndishEghtesadBidar_Dashboard.jpg",
+      "message_id": 31339
+    }
+  ],
+  "in_flight": null
 }
