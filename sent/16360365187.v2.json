@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/570-GOLDIRA/05-03_Regression_Fibonacci.jpg",
       "message_id": 28333
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/570-GOLDIRA/06-26_GOLDIRA_Cash_Long_Term.jpg",
+      "message_id": 28334
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/570-GOLDIRA/06-26_GOLDIRA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
