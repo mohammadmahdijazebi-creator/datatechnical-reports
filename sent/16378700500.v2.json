@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/812-KIA/05-03_Regression_Fibonacci.jpg",
       "message_id": 29481
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/812-KIA/06-26_KIA_Cash_Long_Term.jpg",
+      "message_id": 29482
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/812-KIA/06-26_KIA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
