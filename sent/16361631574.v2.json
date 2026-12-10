@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/599-HEGARDESH/05-03_Regression_Fibonacci.jpg",
       "message_id": 28452
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/599-HEGARDESH/06-26_HEGARDESH_Cash_Long_Term.jpg",
+      "message_id": 28453
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/599-HEGARDESH/06-26_HEGARDESH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
