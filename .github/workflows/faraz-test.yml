@@ -27,7 +27,7 @@ jobs:
           try:
               with sync_playwright() as p:
                   browser = p.chromium.launch()
-                  ctx = browser.new_context(service_workers='block')
+                  ctx = browser.new_context(service_workers='block', timezone_id='Asia/Tehran')
                   page = ctx.new_page()
                   target = 'https://faraz.io/dashboard?s=IRT1AHRM0001&i=5&a=draft&adj=2'
                   page.goto(target, wait_until='domcontentloaded')
@@ -133,6 +133,7 @@ jobs:
                     for(let k=1456;k<=1466;k++){const p=parts(now-k*86400000);if(p.year===e.year-4 && p.month===e.month && p.day<=e.day && (!best || p.day>best.day))best=p;}
                     if(!best)throw Error();return [iso(best),iso(e)];
                   }''')
+                  print('BROWSER_TZ='+page.evaluate('() => Intl.DateTimeFormat().resolvedOptions().timeZone'),flush=True)
                   print('TARGET_FROM='+start+' TARGET_TO='+end,flush=True)
                   stage='CUSTOM_RANGE'
                   custom=scope.get_by_text('سفارشی',exact=True).filter(visible=True)
@@ -196,7 +197,12 @@ jobs:
                           click1(visible(box,month))
                       stage=side+'_VERIFY_MONTH'; current=title()
                       if str(y) not in current or month not in current: raise ValueError()
-                      stage=side+'_PICK_DAY'; click1(visible(box,digits_rx(d)))
+                      stage=side+'_PICK_DAY'; day=visible(box,digits_rx(d)); expect(day).to_have_count(1)
+                      blocked=day.evaluate('''e=>{for(let n=e;n;n=n.parentElement){if(n.matches(':disabled,[disabled],[aria-disabled="true"],[inert]') || /(?:^|[-_ ])disabled(?:$|[-_ ])/.test(n.getAttribute('class')||'') || getComputedStyle(n).pointerEvents==='none')return true;}return false;}''')
+                      print(side+'_DAY_DISABLED_HINT='+('YES' if blocked else 'NO'),flush=True)
+                      if blocked:
+                          stage=side+'_DAY_UNAVAILABLE'; raise ValueError()
+                      click1(day)
                       stage=side+'_VERIFY_FIELD'; wanted=[start] if side=='FROM' else [start,end]
                       for _ in range(15):
                           actual=dates(fields.input_value())
