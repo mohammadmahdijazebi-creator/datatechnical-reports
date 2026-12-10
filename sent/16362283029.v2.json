@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/615-HIWEB/05-03_Regression_Fibonacci.jpg",
       "message_id": 28564
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/615-HIWEB/06-26_HIWEB_Cash_Long_Term.jpg",
+      "message_id": 28565
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/615-HIWEB/06-26_HIWEB_Cash_Long_Term.jpg"
+  "in_flight": null
 }
