@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/706-KECHAD/08-28_Image_Atlas.jpg",
       "message_id": 28875
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/706-KECHAD/14-KECHAD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 28876
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/706-KECHAD/14-KECHAD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
