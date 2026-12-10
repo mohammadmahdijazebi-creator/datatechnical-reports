@@ -2,6 +2,11 @@
   "artifact": "16392646273",
   "fingerprint": "ae1147f52a293afbcb0b0e5bb50853af76f58152bc3bbe12e863e4e02d5835e7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/920-NASIM/01-NASIM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/920-NASIM/01-NASIM_Dashboard.jpg",
+      "message_id": 30018
+    }
+  ],
+  "in_flight": null
 }
