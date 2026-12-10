@@ -2,6 +2,11 @@
   "artifact": "16405698166",
   "fingerprint": "849be2e648af5c5035ec2e20fe234ca29d005353ebbb9ab4340234b0ae0777a7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1040-PETROPADASH/01-PETROPADASH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1040-PETROPADASH/01-PETROPADASH_Dashboard.jpg",
+      "message_id": 30501
+    }
+  ],
+  "in_flight": null
 }
