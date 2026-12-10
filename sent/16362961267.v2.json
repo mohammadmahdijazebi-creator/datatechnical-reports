@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/605-HEPARSA/14-HEPARSA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 28498
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/606-HEPARTO/01-HEPARTO_Dashboard.jpg",
+      "message_id": 28499
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/606-HEPARTO/01-HEPARTO_Dashboard.jpg"
+  "in_flight": null
 }
