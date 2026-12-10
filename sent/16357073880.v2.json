@@ -2,6 +2,11 @@
   "artifact": "16357073880",
   "fingerprint": "15ef8c8a662f0448005119a68a6ea557c2fe9311b823c3c44cb761e16ad9d823",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/544-GHESHAN/01-GHESHAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/544-GHESHAN/01-GHESHAN_Dashboard.jpg",
+      "message_id": 28170
+    }
+  ],
+  "in_flight": null
 }
