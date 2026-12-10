@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/989-PARSIAN/08-28_Image_Atlas.jpg",
       "message_id": 30303
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/989-PARSIAN/14-PARSIAN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 30304
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/989-PARSIAN/14-PARSIAN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
