@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/914-NANERAZAVI/01-NANERAZAVI_Dashboard.jpg",
       "message_id": 29997
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/914-NANERAZAVI/02-00_Structure.jpg",
+      "message_id": 29998
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/914-NANERAZAVI/02-00_Structure.jpg"
+  "in_flight": null
 }
