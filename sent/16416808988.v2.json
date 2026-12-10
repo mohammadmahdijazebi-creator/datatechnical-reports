@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1135-SandoghArg/14-SandoghArg_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 30927
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1135-SandoghArg/29-29_Channel_EFG.jpg",
+      "message_id": 30928
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1135-SandoghArg/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
