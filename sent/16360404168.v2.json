@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/593-HASIR/02-00_Structure.jpg",
       "message_id": 28423
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/593-HASIR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 28424
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/593-HASIR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
