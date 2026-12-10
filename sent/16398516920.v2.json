@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/974-OXYGEN/01-OXYGEN_Dashboard.jpg",
       "message_id": 30214
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/974-OXYGEN/02-00_Structure.jpg",
+      "message_id": 30215
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/974-OXYGEN/02-00_Structure.jpg"
+  "in_flight": null
 }
