@@ -1,0 +1,363 @@
+name: Gold24 - Tehran market charts to Telegram
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'EXPORT = normal; TEST = send a labeled test album even on holidays'
+        required: true
+        type: string
+concurrency:
+  group: faraz-gold24-manual
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  login:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == '1' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'TEST')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check Telegram settings
+        env:
+          BOT: ${{ secrets.REPORT_BOT_TOKEN }}
+          CHAT: ${{ secrets.REPORT_CHANNEL_ID }}
+        run: test -n "$BOT" && test -n "$CHAT"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install 'playwright==1.56.0' 'pandas>=2.2,<3' matplotlib pillow arabic-reshaper python-bidi jdatetime requests
+          python -m playwright install --with-deps chromium
+      - name: Create one export and verify temporary download
+        env:
+          F_USER: ${{ secrets.FARAZ_USERNAME }}
+          F_PASS: ${{ secrets.FARAZ_PASSWORD }}
+        run: |
+          python - <<'PY'
+          import os, sys
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright
+          stage = 'OPEN_DASHBOARD'
+          try:
+              with sync_playwright() as p:
+                  browser = p.chromium.launch()
+                  ctx = browser.new_context(service_workers='block', timezone_id='Asia/Tehran')
+                  page = ctx.new_page()
+                  target = 'https://faraz.io/dashboard?s=tala24Estjt&i=5&a=draft&adj=2'
+                  page.goto(target, wait_until='domcontentloaded')
+                  page.set_default_timeout(12000)
+                  def submit(selector, value, expected_path):
+                      field = page.locator(selector).filter(visible=True).first
+                      field.wait_for()
+                      u = urlsplit(page.url)
+                      if (u.scheme, u.netloc, u.path.rstrip('/')) != ('https','faraz.io',expected_path):
+                          raise ValueError()
+                      if not value: raise ValueError()
+                      field.fill(value)
+                      field.press('Enter')
+                  stage = 'PHONE_FORM'
+                  submit('input[type=tel],input[autocomplete=tel],input[inputmode=numeric],input[name*=mobile i],input[name*=phone i],input[autocomplete=username],input[type=text]',os.environ['F_USER'],'/account/entry')
+                  stage = 'PASSWORD_FORM'
+                  submit('input[type=password]',os.environ['F_PASS'],'/account/login')
+                  stage = 'DASHBOARD_NOT_CONFIRMED'
+                  page.wait_for_url(lambda url: urlsplit(url)[:3] == ('https','faraz.io','/dashboard'),timeout=20000)
+                  stage = 'EXPORT_FORM'
+                  page.goto(target+'&dialog=export-chart',wait_until='domcontentloaded')
+                  page.get_by_text('دانلود دیتای چارت',exact=True).filter(visible=True).first.wait_for()
+                  stage = 'SYMBOL_ROW'
+                  label = page.get_by_text('نمادها',exact=True).filter(visible=True)
+                  row = label.locator('xpath=../..')
+                  box = row.locator('input:visible')
+                  box.wait_for()
+                  # The map shows the selected chip is a sibling BEFORE the input;
+                  # dropdown suggestions and the typed search value do not count.
+                  import re
+                  from playwright.sync_api import expect
+                  sym = re.compile(r'(?<!\w)طلا[یي]\s*[2۲٢][4۴٤]\s*ع[یي]ار(?!\w)')
+                  chip = box.locator('xpath=preceding-sibling::span').filter(has_text=sym).filter(visible=True)
+                  stage = 'VERIFY_EXISTING_CHIP'
+                  if chip.count()==0:
+                      stage = 'SEARCH_SYMBOL'
+                      box.click()
+                      box.fill('طلای ۲۴ عیار')
+                      stage = 'MATCH_SYMBOL'
+                      exact = re.compile('^\\s*'+sym.pattern+'\\s*$')
+                      role = page.get_by_role('option',name=exact).filter(visible=True)
+                      text = page.get_by_text(exact).filter(visible=True)
+                      role.or_(text).first.wait_for(timeout=9000)
+                      print('OPTION_MATCHES='+str(role.count())+' EXACT_LABELS='+str(text.count()),flush=True)
+                      stage = 'SELECT_UNIQUE_SYMBOL'
+                      option = role if role.count() else text
+                      if option.count()!=1: raise ValueError()
+                      option.click()
+                      stage = 'VERIFY_NEW_CHIP'
+                  expect(chip).to_have_count(1,timeout=6000)
+                  print('SYMBOL_CHIP=GOLD24')
+                  stage='TIME_ROW'
+                  sep=r'[\s\u200b-\u200f\ufeffـ-]*'
+                  word=sep.join(['ت','ا','[یيى]','م','ف','ر','[یيى]','م'])
+                  scope=label.locator('xpath=ancestor::*[.//*[normalize-space(text())="سفارشی"]][1]')
+                  time_heading=re.compile('^'+sep+word+sep+'[:：]?'+sep+'$')
+                  tl=scope.get_by_text(time_heading).filter(visible=True)
+                  tr=tl.locator('xpath=../..')
+                  add=tr.get_by_role('button',name=re.compile(r'افزودن.*ف[ر]?[یيى]م'))
+                  # Confirm the control group from the map, not a chart-toolbar control.
+                  if tl.count()!=1 or tr.get_by_text('نمادها',exact=True).count(): raise ValueError()
+                  def rx(n):
+                      d='[5۵٥]' if n==5 else '[1۱١][5۵٥]'
+                      return re.compile('^'+sep+d+sep+r'(?:دق[یيى]قه(?:[\s‌]*ا[یيى])?|min(?:utes?)?|m)'+sep+'$',re.I)
+                  # A selected badge must contain its minute label and its small
+                  # remove control; plain text in an open list is not enough.
+                  def displayed(n):
+                      return tr.locator('span,div,button').filter(has_text=rx(n)).filter(has=page.locator('button,svg')).filter(visible=True)
+                  def verify(n): expect(displayed(n).first).to_be_visible(timeout=5000)
+                  for n in (5,15):
+                      if displayed(n).count(): continue
+                      stage='OPEN_'+str(n)+'M'
+                      print('ADD_BUTTONS='+str(add.count()),flush=True)
+                      expect(add).to_have_count(1)
+                      # Exclude exact labels already visible elsewhere before opening.
+                      texts=page.get_by_text(rx(n)).filter(visible=True)
+                      texts.evaluate_all("xs=>xs.forEach(x=>x.setAttribute('data-fz-previsible','yes'))")
+                      add.click()
+                      stage='OPTIONS_'+str(n)+'M'
+                      new=texts.and_(page.locator(':not([data-fz-previsible])'))
+                      role=page.get_by_role('option',name=rx(n)).filter(visible=True).and_(page.locator(':not([data-fz-previsible])'))
+                      try: new.or_(role).first.wait_for(timeout=6000)
+                      finally: print('TEXT_MATCHES='+str(new.count())+' ROLE_MATCHES='+str(role.count()),flush=True)
+                      opt=role if role.count() else new
+                      if opt.count()!=1: raise ValueError()
+                      opt.click()
+                      # Click the verified heading to dismiss an open floating list.
+                      tl.click()
+                      stage='VERIFY_'+str(n)+'M'
+                      verify(n)
+                      page.locator('[data-fz-previsible]').evaluate_all("xs=>xs.forEach(x=>x.removeAttribute('data-fz-previsible'))")
+                  stage='VERIFY_BOTH'
+                  expect(chip).to_have_count(1)
+                  for n in (5,15): verify(n)
+                  print('TIME_CHIPS=5M,15M')
+                  stage='CALCULATE_TEHRAN_RANGE'
+                  start,end=page.evaluate('''() => {
+                    const fmt=new Intl.DateTimeFormat('en-US-u-ca-persian-nu-latn',{timeZone:'Asia/Tehran',year:'numeric',month:'numeric',day:'numeric'});
+                    if(fmt.resolvedOptions().calendar!=='persian')throw Error();
+                    const parts=t=>Object.fromEntries(fmt.formatToParts(t).map(x=>[x.type,Number(x.value)]));
+                    const iso=p=>[p.year,String(p.month).padStart(2,'0'),String(p.day).padStart(2,'0')].join('/');
+                    const now=Date.now(), e=parts(now);let best=null;
+                    for(let k=1456;k<=1466;k++){const p=parts(now-k*86400000);if(p.year===e.year-4 && p.month===e.month && p.day<=e.day && (!best || p.day>best.day))best=p;}
+                    if(!best)throw Error();return [iso(best),iso(e)];
+                  }''')
+                  print('BROWSER_TZ='+page.evaluate('() => Intl.DateTimeFormat().resolvedOptions().timeZone'),flush=True)
+                  print('TARGET_FROM='+start+' TARGET_TO='+end,flush=True)
+                  stage='CUSTOM_RANGE'
+                  custom=scope.get_by_text('سفارشی',exact=True).filter(visible=True)
+                  expect(custom).to_have_count(1)
+                  custom.click()
+                  stage='READ_CUSTOM_RANGE'
+                  # Identify the date section by its heading and custom tab. Stop
+                  # before reaching the form's symbol or timeframe section.
+                  section=custom
+                  for _ in range(8):
+                      parent=section.locator('xpath=..')
+                      if parent.get_by_text(time_heading).count() or parent.get_by_text('نمادها',exact=True).count() or parent.evaluate("e=>['BODY','HTML'].includes(e.tagName)"): break
+                      section=parent
+                  digits=str.maketrans('۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩','01234567890123456789')
+                  datepat=r'(?<!\d)(1[34]\d{2})\s*[/.-]\s*(\d{1,2})\s*[/.-]\s*(\d{1,2})(?!\d)'
+                  def dates(s):return ['%04d/%02d/%02d'%tuple(map(int,m)) for m in re.findall(datepat,s.translate(digits))]
+                  fields=section.locator('input:visible:not([type=password])')
+                  for _ in range(15):
+                      txt=section.inner_text().translate(digits)
+                      vals=fields.evaluate_all('xs=>xs.map(x=>x.value)')
+                      seen=list(dict.fromkeys(dates(txt)+dates(' '.join(vals))))
+                      if len(seen)>=2: break
+                      page.wait_for_timeout(200)
+                  print('DATE_INPUTS='+str(fields.count())+' DATE_BUTTONS='+str(section.get_by_role('button').count()))
+                  print('VISIBLE_DATES='+(','.join(seen) or 'NOT_SEEN'))
+                  # Only assert a match if the UI explicitly identifies both endpoints.
+                  rng=re.search(r'از\s*'+datepat+r'\s*تا\s*'+datepat,txt.replace('\u200f','').replace('\u200e',''))
+                  status='UNCONFIRMED'
+                  if rng:
+                      actual=dates(rng.group()); status='YES' if actual==[start,end] else 'NO'
+                  stage='FIND_CALENDAR'
+                  expect(fields).to_have_count(1)
+                  def visible(root,pat): return root.get_by_text(pat,exact=isinstance(pat,str)).filter(visible=True)
+                  solar=visible(page,'شمسی')
+                  if not solar.count(): fields.click()
+                  expect(solar).to_have_count(1)
+                  months='فروردین اردیبهشت خرداد تیر مرداد شهریور مهر آبان آذر دی بهمن اسفند'.split()
+                  mon='(?:'+'|'.join(months)+')'; num=r'[0-9۰-۹٠-٩]'; yr=num+'{4}'
+                  header=re.compile(r'^\s*(?:'+mon+r'\s*[,،]?\s*'+yr+'|'+yr+r'\s*[,،]?\s*'+mon+r')\s*$')
+                  box=solar
+                  for _ in range(10):
+                      if visible(box,'میلادی').count() and visible(box,header).count()==1: break
+                      box=box.locator('xpath=..')
+                  else: raise ValueError()
+                  if box.get_by_text('ایجاد خروجی',exact=True).count(): raise ValueError()
+                  def digits_rx(n): return re.compile('^'+''.join('['+c+'۰۱۲۳۴۵۶۷۸۹'[int(c)]+'٠١٢٣٤٥٦٧٨٩'[int(c)]+']' for c in str(n))+'$')
+                  def click1(loc):
+                      expect(loc).to_have_count(1,timeout=3000); loc.click(timeout=3500)
+                  for side,date in [('FROM',start),('TO',end)]:
+                      y,m,d=map(int,date.split('/')); month=months[m-1]
+                      stage=side+'_READ_HEADER'; h=visible(box,header); expect(h).to_have_count(1)
+                      def title(): return h.inner_text(timeout=2000).translate(digits)
+                      if str(y) not in title():
+                          stage=side+'_OPEN_YEARS'; old=re.search(r'\d{4}',title()).group(); sub=visible(h,digits_rx(old)); click1(sub if sub.count() else h)
+                          stage=side+'_SELECT_YEAR'; click1(visible(box,digits_rx(y)))
+                      stage=side+'_SELECT_MONTH'
+                      if not h.count() or month not in title():
+                          opt=visible(box,month)
+                          if not opt.count() and h.count():
+                              cur=next(k for k in months if k in title()); sub=visible(h,cur); click1(sub if sub.count() else h)
+                          click1(visible(box,month))
+                      stage=side+'_VERIFY_MONTH'; current=title()
+                      if str(y) not in current or month not in current: raise ValueError()
+                      stage=side+'_PICK_DAY'; day=visible(box,digits_rx(d)); expect(day).to_have_count(1)
+                      blocked=day.evaluate('''e=>{for(let n=e;n;n=n.parentElement){if(n.matches(':disabled,[disabled],[aria-disabled="true"],[inert]') || /(?:^|[-_ ])disabled(?:$|[-_ ])/.test(n.getAttribute('class')||'') || getComputedStyle(n).pointerEvents==='none')return true;}return false;}''')
+                      print(side+'_DAY_DISABLED_HINT='+('YES' if blocked else 'NO'),flush=True)
+                      if blocked:
+                          stage=side+'_DAY_UNAVAILABLE'; raise ValueError()
+                      click1(day)
+                      stage=side+'_VERIFY_FIELD'; wanted=[start] if side=='FROM' else [start,end]
+                      for _ in range(15):
+                          actual=dates(fields.input_value())
+                          if actual==wanted: break
+                          page.wait_for_timeout(150)
+                      print(side+'_FIELD='+','.join(actual),flush=True)
+                      if actual!=wanted: raise ValueError()
+                  print('RANGE_MATCH=YES',flush=True)
+                  stage='FIND_PUBLIC_OPTION'
+                  public=visible(page,re.compile(r'^[\s✓✔\u200c-\u200f]*خروج[یي][\s\u200c-\u200f]+عموم[یي][\s✓✔\u200c-\u200f]*$'))
+                  print(f'PUBLIC_MATCHES={public.count()} CALENDAR_VISIBLE={solar.count()}',flush=True)
+                  expect(public).to_have_count(1,timeout=4000)
+                  def public_state():
+                      return public.evaluate('''e=>{for(let p=e;p&&p.parentElement;p=p.parentElement){const others=[...p.parentElement.children].filter(x=>x!==p&&/AdvancedGet/i.test(x.textContent));if(others.length!==1)continue;const q=others[0];if(/پلتفرم|ایجاد خروجی/.test(p.textContent+q.textContent))return 'UNKNOWN';const flag=x=>x.matches('[aria-checked=true],[aria-pressed=true],[aria-selected=true],:checked')||!!x.querySelector('[aria-checked=true],[aria-pressed=true],[aria-selected=true],:checked');const mark=x=>!!x.querySelector('svg')||/[✓✔]/.test(x.textContent);if(flag(p)!==flag(q))return flag(p)?'PUBLIC':'OTHER';if(mark(p)!==mark(q))return mark(p)?'PUBLIC':'OTHER';return 'UNKNOWN';}return 'UNKNOWN';}''')
+                  stage='READ_PUBLIC_STATE'; state=public_state(); print('PUBLIC_BEFORE='+state,flush=True)
+                  if state!='PUBLIC':
+                      stage='CLICK_PUBLIC_OPTION'
+                      if solar.count(): tl.click(timeout=4000)
+                      public.click(timeout=4000)
+                      for _ in range(15):
+                          state=public_state()
+                          if state=='PUBLIC': break
+                          page.wait_for_timeout(150)
+                  print('PUBLIC_AFTER='+state,flush=True)
+                  stage='VERIFY_PUBLIC_STATE'
+                  if state!='PUBLIC': raise ValueError()
+                  stage='VERIFY_FINAL_SYMBOL'; expect(chip).to_have_count(1)
+                  stage='VERIFY_FINAL_5M'; verify(5)
+                  stage='VERIFY_FINAL_15M'; verify(15)
+                  stage='VERIFY_FINAL_DATES'
+                  if dates(fields.input_value())!=[start,end]: raise ValueError()
+                  print('PLATFORM=PUBLIC',flush=True)
+                  stage='FIND_SUBMIT'; btn=public.locator('xpath=following::button').and_(page.get_by_role('button',name='ایجاد خروجی',exact=True)).filter(visible=True)
+                  expect(btn).to_have_count(1)
+                  stage='SUBMIT_ONCE'; print('SUBMIT_ATTEMPT=1',flush=True); btn.click()
+                  stage='CONFIRM_RECEIPT'; visible(page,re.compile(r'^درخواست با موفقیت ثبت شد[.!؟]?\s*$')).first.wait_for(timeout=8000)
+                  print('REQUEST_ACCEPTED=YES',flush=True)
+                  stage='IDENTIFY_NEW_QUEUED_CARD'
+                  queued=visible(page,'در صف'); expect(queued).to_have_count(1,timeout=5000)
+                  card=queued
+                  for _ in range(10):
+                      t=card.inner_text().translate(digits)
+                      if re.search(re.escape(start)+r'\s*تا\s*'+re.escape(end),t) and 'خروجی عمومی' in t and sym.search(t) and all(re.search(r'(?<!\d)'+str(n)+r'\s*دقیقه',t) for n in (5,15)): break
+                      card=card.locator('xpath=..')
+                  else: raise ValueError()
+                  if visible(card,'آماده').count() or visible(card,'خروجی های من').count() or visible(card,'در صف').count()!=1: raise ValueError()
+                  card.evaluate("e=>e.setAttribute('data-fz-once','queued')")
+                  tracked=page.locator('[data-fz-once=queued]'); stage='WAIT_SAME_CARD_READY'
+                  expect(visible(tracked,'آماده')).to_have_count(1,timeout=90000)
+                  if start not in tracked.inner_text().translate(digits) or end not in tracked.inner_text().translate(digits): raise ValueError()
+                  dl=visible(tracked,'دانلود فایل'); stage='DOWNLOAD_SAME_CARD'
+                  with page.expect_download(timeout=20000) as event: click1(dl)
+                  download=event.value; from pathlib import Path
+                  if download.failure() or Path(download.path()).stat().st_size<=0: raise ValueError()
+                  print('DOWNLOAD_NONEMPTY=YES',flush=True)
+                  def inspect_archive(path):
+                      import csv, io, zipfile
+                      from datetime import datetime
+                      from decimal import Decimal
+                      with zipfile.ZipFile(path) as archive:
+                          print('FORMAT=ZIP',flush=True)
+                          for minutes in (5,15):
+                              base=f'tala24Estjt/general-platforms/{minutes}minute/tala24Estjt-{minutes}minute.csv'
+                              matches=[i for i in archive.infolist() if i.filename==base]
+                              if len(matches)!=1 or matches[0].file_size>64*1024*1024: raise ValueError()
+                              count=0; latest=None
+                              with archive.open(matches[0]) as src, io.TextIOWrapper(src,encoding='utf-8-sig',newline='') as text:
+                                  for row in csv.reader(text):
+                                      if not row: continue
+                                      if len(row)!=7: raise ValueError()
+                                      dt=datetime.strptime(row[0]+' '+row[1],'%Y.%m.%d %H:%M')
+                                      o,h,l,c,v=map(Decimal,row[2:])
+                                      if not all(x.is_finite() for x in (o,h,l,c,v)) or not l<=min(o,c)<=max(o,c)<=h or v<0: raise ValueError()
+                                      latest=max(latest,dt) if latest else dt; count+=1
+                              if not count: raise ValueError()
+                              print(f'TF={minutes}M ROWS={count} LAST_FILE_TIME={latest:%Y-%m-%d %H:%M}',flush=True)
+                          print('HEADER=NONE SCHEMA=date,time,open,high,low,close,volume')
+                          print('INSPECT_OK=YES',flush=True)
+                  stage='INSPECT_ARCHIVE'
+                  try:
+                      inspect_archive(download.path())
+                      folder=Path(os.environ['RUNNER_TEMP'])/'gold24-album'; folder.mkdir()
+                      download.save_as(folder/'data.zip')
+                  finally:
+                      download.delete(); print('TEMP_FILE_DELETED=YES',flush=True)
+                  browser.close()
+          except Exception as err:
+              sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
+          PY
+      - name: Render both charts and send one album
+        env:
+          MODE: ${{ inputs.confirm }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
+        run: |
+          cd "$RUNNER_TEMP/gold24-album"
+          python -m zipfile -e "$GITHUB_WORKSPACE/ahrom-render-tools.zip" .
+          python - . <<'PY'
+          import sys, os, json
+          from pathlib import Path
+          from zipfile import ZipFile
+          import pandas as pd
+          import requests
+          from charts import quality
+          from wave_chart import wave
+
+
+          def render(root):
+              code = 'tala24Estjt'
+              data, stamps = {}, {}
+              now = pd.Timestamp.now(tz='Asia/Tehran').tz_localize(None)
+              with ZipFile(root/'data.zip') as z:
+                  for m in (15,5):
+                      with z.open(f'{code}/general-platforms/{m}minute/{code}-{m}minute.csv') as src:
+                          d=pd.read_csv(src,header=None)
+                      idx=pd.to_datetime(d[0]+' '+d[1],format='%Y.%m.%d %H:%M'); d=d.set_axis(idx).sort_index()
+                      d=d.loc[d.index+pd.Timedelta(minutes=m)<=now]
+                      if len(d)<180 or not d.index.is_unique: raise ValueError('Insufficient or duplicate candles')
+                      stamps[m]=d.index[-1].strftime('%Y-%m-%d %H:%M'); data[m]=d.reset_index(drop=True)
+              quality('طلای ۲۴ عیار',data,root/'quality.png',stamps[5]); wave('طلای ۲۴ عیار',data[15],root/'wave.png',stamps[15]); return stamps
+
+
+          def send(root,stamps):
+              media=[dict(type='photo',media='attach://quality',caption='طلای ۲۴ عیار | ایچیموکو و کوالیتی‌لاین | ۵ دقیقه: '+stamps[5]),dict(type='photo',media='attach://wave',caption='طلای ۲۴ عیار | موج‌شماری احتمالی | ۱۵ دقیقه: '+stamps[15])]
+              if os.environ.get('MODE') == 'TEST':
+                  for photo in media: photo['caption']='آزمایشی | آخرین دادهٔ موجود | '+photo['caption']
+              try:
+                  with (root/'quality.png').open('rb') as q,(root/'wave.png').open('rb') as w:
+                      r=requests.post('https://api.telegram.org/bot'+os.environ['TELEGRAM_BOT_TOKEN']+'/sendMediaGroup',data={'chat_id':os.environ['TELEGRAM_CHAT_ID'],'media':json.dumps(media)},files={'quality':('quality.png',q,'image/png'),'wave':('wave.png',w,'image/png')},timeout=(10,60))
+                      if r.status_code!=200: raise SystemExit(f'Telegram HTTP {r.status_code}; check destination and bot permissions.')
+                      j=r.json(); assert j['ok'] and len(j['result'])==2
+              except Exception:
+                  raise SystemExit('Delivery not confirmed; check Telegram before another run.') from None
+              print('TELEGRAM_ALBUM_OK=YES')
+
+          if __name__=='__main__':
+              root=Path(sys.argv[1]); send(root,render(root))
+          PY
+      - name: Remove temporary files
+        if: always()
+        run: rm -rf -- "$RUNNER_TEMP/gold24-album"
