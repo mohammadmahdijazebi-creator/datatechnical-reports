@@ -29,7 +29,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install 'playwright==1.56.0' 'pandas>=2.2,<3' matplotlib pillow arabic-reshaper python-bidi jdatetime requests
+          python -m pip install 'playwright==1.56.0' 'pandas>=2.2,<3' matplotlib pillow arabic-reshaper python-bidi jdatetime requests xlsxwriter
           python -m playwright install --with-deps chromium
       - name: Create one export and verify temporary download
         env:
@@ -321,43 +321,19 @@ jobs:
           import sys, os, json
           from pathlib import Path
           from zipfile import ZipFile
-          import pandas as pd
-          import requests
-          from charts import quality
-          from wave_chart import wave
-
-
-          def render(root):
-              code = 'tala24Estjt'
-              data, stamps = {}, {}
-              now = pd.Timestamp.now(tz='Asia/Tehran').tz_localize(None)
-              with ZipFile(root/'data.zip') as z:
-                  for m in (15,5):
-                      with z.open(f'{code}/general-platforms/{m}minute/{code}-{m}minute.csv') as src:
-                          d=pd.read_csv(src,header=None)
-                      idx=pd.to_datetime(d[0]+' '+d[1],format='%Y.%m.%d %H:%M'); d=d.set_axis(idx).sort_index()
-                      d=d.loc[d.index+pd.Timedelta(minutes=m)<=now]
-                      if len(d)<180 or not d.index.is_unique: raise ValueError('Insufficient or duplicate candles')
-                      stamps[m]=d.index[-1].strftime('%Y-%m-%d %H:%M'); data[m]=d.reset_index(drop=True)
-              quality('طلای ۲۴ عیار',data,root/'quality.png',stamps[5]); wave('طلای ۲۴ عیار',data[15],root/'wave.png',stamps[15]); return stamps
-
-
-          def send(root,stamps):
-              media=[dict(type='photo',media='attach://quality',caption='طلای ۲۴ عیار | ایچیموکو و کوالیتی‌لاین | ۵ دقیقه: '+stamps[5]),dict(type='photo',media='attach://wave',caption='طلای ۲۴ عیار | موج‌شماری احتمالی | ۱۵ دقیقه: '+stamps[15])]
-              if os.environ.get('MODE') == 'TEST':
-                  for photo in media: photo['caption']='آزمایشی | آخرین دادهٔ موجود | '+photo['caption']
-              try:
-                  with (root/'quality.png').open('rb') as q,(root/'wave.png').open('rb') as w:
-                      r=requests.post('https://api.telegram.org/bot'+os.environ['TELEGRAM_BOT_TOKEN']+'/sendMediaGroup',data={'chat_id':os.environ['TELEGRAM_CHAT_ID'],'media':json.dumps(media)},files={'quality':('quality.png',q,'image/png'),'wave':('wave.png',w,'image/png')},timeout=(10,60))
-                      if r.status_code!=200: raise SystemExit(f'Telegram HTTP {r.status_code}; check destination and bot permissions.')
-                      j=r.json(); assert j['ok'] and len(j['result'])==2
-              except Exception:
-                  raise SystemExit('Delivery not confirmed; check Telegram before another run.') from None
-              print('TELEGRAM_ALBUM_OK=YES')
-
-          if __name__=='__main__':
-              root=Path(sys.argv[1]); send(root,render(root))
+          from ahrom_album_once import render,send
+          import shutil,os
+          root=Path.cwd();symbol='طلای ۲۴ عیار'
+          stamps=render(root,'tala24Estjt',symbol)
+          shutil.copyfile(root/'report.xlsx',Path(os.environ['GITHUB_WORKSPACE'])/'gold24-report.xlsx')
+          send(root,stamps,symbol)
           PY
+      - name: Save Excel report
+        if: ${{ !cancelled() && hashFiles('gold24-report.xlsx') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: gold24-report-${{ github.run_id }}-${{ github.run_attempt }}
+          path: gold24-report.xlsx
       - name: Remove temporary files
         if: always()
         run: rm -rf -- "$RUNNER_TEMP/gold24-album"
