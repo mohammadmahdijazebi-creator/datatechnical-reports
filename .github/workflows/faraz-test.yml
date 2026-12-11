@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '30,45 5 * * 0-3,6'
     - cron: '*/15 6-8 * * 0-3,6'
-    - cron: '0 9 * * 0-3,6'
+    - cron: '0,15 9 * * 0-3,6'
   workflow_dispatch:
     inputs:
       confirm:
@@ -17,11 +17,39 @@ concurrency:
 permissions:
   contents: read
 jobs:
-  login:
+  calendar:
     if: >-
       github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
       ((github.event_name == 'workflow_dispatch' && inputs.confirm == 'EXPORT') ||
        (github.event_name == 'schedule' && vars.AHROM_SCHEDULE_ENABLED == 'true'))
+    runs-on: ubuntu-24.04
+    outputs:
+      open: ${{ steps.check.outputs.open }}
+    steps:
+      - name: Check Tehran trading date (1405)
+        id: check
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          import os
+          # Source: https://www.bahesab.ir/time/1405/ (annual holiday list)
+          holidays = set('''2026-03-21 2026-03-22 2026-03-23 2026-03-24 2026-04-01 2026-04-02 2026-04-14
+          2026-05-27 2026-06-04 2026-06-05 2026-06-24 2026-06-25 2026-08-04 2026-08-12 2026-08-13
+          2026-08-21 2026-08-30 2026-11-13 2026-12-23 2027-01-06 2027-01-24 2027-02-11
+          2027-02-28 2027-03-10 2027-03-11 2027-03-20'''.split())
+          today = datetime.now(ZoneInfo('Asia/Tehran')).date()
+          key = today.isoformat()
+          if not '2026-03-21' <= key <= '2027-03-20':
+              raise SystemExit('Calendar outside validated year: update before sending.')
+          closed = key in holidays or today.weekday() in (3, 4)
+          print(key, 'MARKET_CLOSED' if closed else 'MARKET_OPEN')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              print('open=' + ('false' if closed else 'true'), file=f)
+          PY
+  login:
+    needs: calendar
+    if: needs.calendar.outputs.open == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
