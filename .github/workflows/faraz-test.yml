@@ -1,4 +1,4 @@
-name: Faraz inspect downloaded candles
+name: Ahrom - one export to Telegram
 on:
   workflow_dispatch:
     inputs:
@@ -9,18 +9,27 @@ on:
 concurrency:
   group: faraz-export-once
   cancel-in-progress: false
-permissions: {}
+permissions:
+  contents: read
 jobs:
   login:
     if: github.ref == 'refs/heads/main' && inputs.confirm == 'EXPORT' && github.run_attempt == '1'
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check Telegram settings
+        env:
+          BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: test -n "$BOT" && test -n "$CHAT"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install 'playwright==1.56.0'
+          python -m pip install 'playwright==1.56.0' 'pandas>=2.2,<3' matplotlib pillow arabic-reshaper python-bidi jdatetime requests
           python -m playwright install --with-deps chromium
       - name: Create one export and verify temporary download
         env:
@@ -290,10 +299,24 @@ jobs:
                           print('HEADER=NONE SCHEMA=date,time,open,high,low,close,volume')
                           print('INSPECT_OK=YES',flush=True)
                   stage='INSPECT_ARCHIVE'
-                  try: inspect_archive(download.path())
+                  try:
+                      inspect_archive(download.path())
+                      folder=Path(os.environ['RUNNER_TEMP'])/'ahrom-album'; folder.mkdir()
+                      download.save_as(folder/'data.zip')
                   finally:
                       download.delete(); print('TEMP_FILE_DELETED=YES',flush=True)
                   browser.close()
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
           PY
+      - name: Render both charts and send one album
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          cd "$RUNNER_TEMP/ahrom-album"
+          python -m zipfile -e "$GITHUB_WORKSPACE/ahrom-render-tools.zip" .
+          python ahrom_album_once.py .
+      - name: Remove temporary files
+        if: always()
+        run: rm -rf -- "$RUNNER_TEMP/ahrom-album"
