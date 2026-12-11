@@ -22,8 +22,8 @@ jobs:
           persist-credentials: false
       - name: Check Telegram settings
         env:
-          BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BOT: ${{ secrets.REPORT_BOT_TOKEN }}
+          CHAT: ${{ secrets.REPORT_CHANNEL_ID }}
         run: test -n "$BOT" && test -n "$CHAT"
       - uses: actions/setup-python@v5
         with:
@@ -311,8 +311,8 @@ jobs:
           PY
       - name: Render both charts and send one album
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
         run: |
           cd "$RUNNER_TEMP/ahrom-album"
           python -m zipfile -e "$GITHUB_WORKSPACE/ahrom-render-tools.zip" .
