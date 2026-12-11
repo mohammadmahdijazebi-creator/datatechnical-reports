@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'Type EXPORT to create one real request'
+        description: 'EXPORT = normal; TEST = send a labeled test album even on holidays'
         required: true
         type: string
 concurrency:
@@ -15,7 +15,7 @@ jobs:
   calendar:
     if: >-
       github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
-      github.event_name == 'workflow_dispatch' && inputs.confirm == 'EXPORT'
+      github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'TEST')
     runs-on: ubuntu-24.04
     outputs:
       open: ${{ steps.check.outputs.open }}
@@ -43,7 +43,7 @@ jobs:
           PY
   login:
     needs: calendar
-    if: needs.calendar.outputs.open == 'true'
+    if: needs.calendar.result == 'success' && (needs.calendar.outputs.open == 'true' || inputs.confirm == 'TEST')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -341,6 +341,7 @@ jobs:
           PY
       - name: Render both charts and send one album
         env:
+          MODE: ${{ inputs.confirm }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
         run: |
@@ -373,6 +374,8 @@ jobs:
 
           def send(root,stamps):
               media=[dict(type='photo',media='attach://quality',caption='خودرو | ایچیموکو و کوالیتی‌لاین | ۵ دقیقه: '+stamps[5]),dict(type='photo',media='attach://wave',caption='خودرو | موج‌شماری احتمالی | ۱۵ دقیقه: '+stamps[15])]
+              if os.environ.get('MODE') == 'TEST':
+                  for photo in media: photo['caption']='آزمایشی | آخرین دادهٔ موجود | '+photo['caption']
               try:
                   with (root/'quality.png').open('rb') as q,(root/'wave.png').open('rb') as w:
                       r=requests.post('https://api.telegram.org/bot'+os.environ['TELEGRAM_BOT_TOKEN']+'/sendMediaGroup',data={'chat_id':os.environ['TELEGRAM_CHAT_ID'],'media':json.dumps(media)},files={'quality':('quality.png',q,'image/png'),'wave':('wave.png',w,'image/png')},timeout=(10,60))
