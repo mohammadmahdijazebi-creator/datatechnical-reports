@@ -1,15 +1,5 @@
 name: ذوب - Tehran market charts to Telegram
 on:
-  # UTC; Tehran 09:00 through 12:30 inclusive, Sat-Wed
-  schedule:
-    - cron: "30 5 * * 0-3,6"
-    - cron: "0 6 * * 0-3,6"
-    - cron: "30 6 * * 0-3,6"
-    - cron: "0 7 * * 0-3,6"
-    - cron: "30 7 * * 0-3,6"
-    - cron: "0 8 * * 0-3,6"
-    - cron: "30 8 * * 0-3,6"
-    - cron: "0 9 * * 0-3,6"
   workflow_dispatch:
     inputs:
       confirm:
@@ -27,7 +17,7 @@ jobs:
   calendar:
     if: >-
       github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
-      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'TEST')))
+      github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'TEST')
     runs-on: ubuntu-24.04
     outputs:
       open: ${{ steps.check.outputs.open }}
@@ -35,7 +25,6 @@ jobs:
       - name: Check Tehran trading date (1405)
         id: check
         env:
-          SLOT: ${{ github.event.schedule }}
           MODE: ${{ inputs.confirm || 'EXPORT' }}
         run: |
           python3 - <<'PY'
@@ -54,13 +43,8 @@ jobs:
               raise SystemExit('Calendar outside validated year: update before sending.')
           closed = key in holidays or today.weekday() in (3, 4)
           minute = now.hour*60 + now.minute
-          if os.environ.get('SLOT'):
-              m,h,*_ = os.environ['SLOT'].split()
-              due = int(h)*60 + int(m) + 210
-              # Allow runner delay, including the closing report; never replay a missed slot.
-              closed |= not (540 <= due <= 750 and 0 <= minute-due < 30)
-          else:
-              closed |= not 540 <= minute <= 750
+          # Allow up to 9 minutes of queue delay for the final 12:30 dispatch.
+          closed |= not 540 <= minute < 760
           print(key, 'MARKET_CLOSED' if closed else 'MARKET_OPEN')
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               print('open=' + ('false' if closed else 'true'), file=f)
