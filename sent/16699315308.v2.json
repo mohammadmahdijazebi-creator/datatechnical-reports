@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/178-CanadianDollar/05-03_Regression_Fibonacci.jpg",
       "message_id": 33888
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/178-CanadianDollar/06-26_CanadianDollar_Cash_Long_Term.jpg",
+      "message_id": 33889
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/178-CanadianDollar/06-26_CanadianDollar_Cash_Long_Term.jpg"
+  "in_flight": null
 }
