@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/203-CEKORD/30-30_Neely_Daily.jpg",
       "message_id": 34110
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/204-CELAR/01-CELAR_Dashboard.jpg",
+      "message_id": 34111
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/204-CELAR/01-CELAR_Dashboard.jpg"
+  "in_flight": null
 }
