@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/048-ARAM/14-ARAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33044
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/048-ARAM/29-29_Channel_EFG.jpg",
+      "message_id": 33045
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/048-ARAM/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
