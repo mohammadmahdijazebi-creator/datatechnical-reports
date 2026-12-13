@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/006-ABADA/14-ABADA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 32804
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/006-ABADA/29-29_Channel_EFG.jpg",
+      "message_id": 32805
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/006-ABADA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
