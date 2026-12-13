@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/040-AMIN/30-30_Neely_Daily.jpg",
       "message_id": 33001
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/041-AMITIS/01-AMITIS_Dashboard.jpg",
+      "message_id": 33002
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/041-AMITIS/01-AMITIS_Dashboard.jpg"
+  "in_flight": null
 }
