@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/059-ArmenianDram/29-29_Channel_EFG.jpg",
       "message_id": 33120
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/059-ArmenianDram/30-30_Neely_Daily.jpg",
+      "message_id": 33121
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/059-ArmenianDram/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
