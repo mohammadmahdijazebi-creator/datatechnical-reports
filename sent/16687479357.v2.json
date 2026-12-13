@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/002-30SherkateBozorg/29-29_Channel_EFG.jpg",
       "message_id": 32766
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/002-30SherkateBozorg/30-30_Neely_Daily.jpg",
+      "message_id": 32767
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/002-30SherkateBozorg/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
