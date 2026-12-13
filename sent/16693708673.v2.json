@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/101-BahrainiDinar/29-29_Channel_EFG.jpg",
       "message_id": 33375
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/101-BahrainiDinar/30-30_Neely_Daily.jpg",
+      "message_id": 33376
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/101-BahrainiDinar/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
