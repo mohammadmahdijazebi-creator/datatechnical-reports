@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1317-SAVEH/05-03_Regression_Fibonacci.jpg",
       "message_id": 32659
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1317-SAVEH/06-26_SAVEH_Cash_Long_Term.jpg",
+      "message_id": 32660
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1317-SAVEH/06-26_SAVEH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
