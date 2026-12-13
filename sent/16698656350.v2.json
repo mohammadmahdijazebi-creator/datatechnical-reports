@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/169-BEZENDEGI/30-30_Neely_Daily.jpg",
       "message_id": 33849
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/171-BIDAR/01-BIDAR_Dashboard.jpg",
+      "message_id": 33850
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/171-BIDAR/01-BIDAR_Dashboard.jpg"
+  "in_flight": null
 }
