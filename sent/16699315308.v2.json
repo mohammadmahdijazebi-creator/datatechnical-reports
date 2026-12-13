@@ -2,6 +2,11 @@
   "artifact": "16699315308",
   "fingerprint": "ffc33a79a46355ec39854d49640aa87579a373ac2d9cbeb5e810e89df70fc71e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/178-CanadianDollar/01-CanadianDollar_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/178-CanadianDollar/01-CanadianDollar_Dashboard.jpg",
+      "message_id": 33886
+    }
+  ],
+  "in_flight": null
 }
