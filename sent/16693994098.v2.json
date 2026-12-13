@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/105-Baltic/05-03_Regression_Fibonacci.jpg",
       "message_id": 33391
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/105-Baltic/06-26_Baltic_Cash_Long_Term.jpg",
+      "message_id": 33392
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/105-Baltic/06-26_Baltic_Cash_Long_Term.jpg"
+  "in_flight": null
 }
