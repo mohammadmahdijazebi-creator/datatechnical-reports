@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1310-SandoghZomorodAgah/02-00_Structure.jpg",
       "message_id": 32601
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1310-SandoghZomorodAgah/05-03_Regression_Fibonacci.jpg",
+      "message_id": 32602
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1310-SandoghZomorodAgah/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
