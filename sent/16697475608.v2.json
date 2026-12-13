@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/147-BEMOTO/01-BEMOTO_Dashboard.jpg",
       "message_id": 33682
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/147-BEMOTO/02-00_Structure.jpg",
+      "message_id": 33683
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/147-BEMOTO/02-00_Structure.jpg"
+  "in_flight": null
 }
