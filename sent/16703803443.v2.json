@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/245-CITIP2N12/29-29_Channel_EFG.jpg",
       "message_id": 34465
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/245-CITIP2N12/30-30_Neely_Daily.jpg",
+      "message_id": 34466
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/245-CITIP2N12/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
