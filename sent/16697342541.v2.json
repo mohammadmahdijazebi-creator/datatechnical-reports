@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/151-BEPAS/01-BEPAS_Dashboard.jpg",
       "message_id": 33728
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/151-BEPAS/02-00_Structure.jpg",
+      "message_id": 33729
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/151-BEPAS/02-00_Structure.jpg"
+  "in_flight": null
 }
