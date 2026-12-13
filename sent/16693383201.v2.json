@@ -2,6 +2,11 @@
   "artifact": "16693383201",
   "fingerprint": "06e49288313b930a8ffe6d328a13191cf3dbb0c80f3c486016fc6affd58b6396",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/091-AVAPARS/01-AVAPARS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/091-AVAPARS/01-AVAPARS_Dashboard.jpg",
+      "message_id": 33296
+    }
+  ],
+  "in_flight": null
 }
