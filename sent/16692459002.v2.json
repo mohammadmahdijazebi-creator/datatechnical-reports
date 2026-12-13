@@ -2,6 +2,11 @@
   "artifact": "16692459002",
   "fingerprint": "c3c6f5ea751e8d7ecc854f10c806e78d3f445fdbd9136e54207267c062340029",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/088-AVAK/01-AVAK_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/088-AVAK/01-AVAK_Dashboard.jpg",
+      "message_id": 33287
+    }
+  ],
+  "in_flight": null
 }
