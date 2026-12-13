@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/141-BEKAHNOJ/01-BEKAHNOJ_Dashboard.jpg",
       "message_id": 33634
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/141-BEKAHNOJ/02-00_Structure.jpg",
+      "message_id": 33635
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/141-BEKAHNOJ/02-00_Structure.jpg"
+  "in_flight": null
 }
