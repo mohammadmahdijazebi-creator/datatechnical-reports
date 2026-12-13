@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/197-CEKERMA/05-03_Regression_Fibonacci.jpg",
       "message_id": 34059
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/197-CEKERMA/06-26_CEKERMA_Cash_Long_Term.jpg",
+      "message_id": 34060
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/197-CEKERMA/06-26_CEKERMA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
