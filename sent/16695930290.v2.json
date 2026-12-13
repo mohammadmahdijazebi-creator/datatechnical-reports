@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/123-BazarMali/05-03_Regression_Fibonacci.jpg",
       "message_id": 33506
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/123-BazarMali/06-26_BazarMali_Cash_Long_Term.jpg",
+      "message_id": 33507
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/123-BazarMali/06-26_BazarMali_Cash_Long_Term.jpg"
+  "in_flight": null
 }
