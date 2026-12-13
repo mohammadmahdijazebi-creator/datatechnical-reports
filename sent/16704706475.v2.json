@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/258-CITIP2N25/01-CITIP2N25_Dashboard.jpg",
       "message_id": 34503
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/258-CITIP2N25/02-00_Structure.jpg",
+      "message_id": 34504
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/258-CITIP2N25/02-00_Structure.jpg"
+  "in_flight": null
 }
