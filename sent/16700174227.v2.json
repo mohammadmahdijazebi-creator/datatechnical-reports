@@ -2,6 +2,11 @@
   "artifact": "16700174227",
   "fingerprint": "49c576182b1cdd5ef48fbc028618a74180a83f2f741d12cfc443198d55c097bc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/199-CEKHASH/01-CEKHASH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/199-CEKHASH/01-CEKHASH_Dashboard.jpg",
+      "message_id": 34075
+    }
+  ],
+  "in_flight": null
 }
