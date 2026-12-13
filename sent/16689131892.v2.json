@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/020-AGAS/30-30_Neely_Daily.jpg",
       "message_id": 32863
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/021-AGHIGH/01-AGHIGH_Dashboard.jpg",
+      "message_id": 32864
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/021-AGHIGH/01-AGHIGH_Dashboard.jpg"
+  "in_flight": null
 }
