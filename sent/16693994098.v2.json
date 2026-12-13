@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/105-Baltic/01-Baltic_Dashboard.jpg",
       "message_id": 33389
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/105-Baltic/02-00_Structure.jpg",
+      "message_id": 33390
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/105-Baltic/02-00_Structure.jpg"
+  "in_flight": null
 }
