@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1317-SAVEH/14-SAVEH_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 32663
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1317-SAVEH/29-29_Channel_EFG.jpg",
+      "message_id": 32664
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1317-SAVEH/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
