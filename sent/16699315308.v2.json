@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/179-CD1SIB0001/30-30_Neely_Daily.jpg",
       "message_id": 33903
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/180-CEARAB/01-CEARAB_Dashboard.jpg",
+      "message_id": 33904
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/180-CEARAB/01-CEARAB_Dashboard.jpg"
+  "in_flight": null
 }
