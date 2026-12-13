@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/098-AZARIN/01-AZARIN_Dashboard.jpg",
       "message_id": 33341
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/098-AZARIN/02-00_Structure.jpg",
+      "message_id": 33342
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/098-AZARIN/02-00_Structure.jpg"
+  "in_flight": null
 }
