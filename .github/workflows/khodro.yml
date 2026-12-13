@@ -137,6 +137,9 @@ jobs:
                   # Confirm the control group from the map, not a chart-toolbar control.
                   if tl.count()!=1 or tr.get_by_text('نمادها',exact=True).count(): raise ValueError()
                   def rx(n):
+                      if n==60:
+                          hour=r'(?:[6۶٦][0۰٠]'+sep+r'(?:دق[یيى]قه|min(?:utes?)?|m)|[1۱١]'+sep+r'(?:ساعت|hours?|h)|[یي]ک'+sep+r'ساعت|ساعت[یي])'
+                          return re.compile('^'+sep+hour+r'(?:[\s‌]*ا[یيى])?'+sep+'$',re.I)
                       d='[5۵٥]' if n==5 else '[1۱١][5۵٥]'
                       return re.compile('^'+sep+d+sep+r'(?:دق[یيى]قه(?:[\s‌]*ا[یيى])?|min(?:utes?)?|m)'+sep+'$',re.I)
                   # A selected badge must contain its minute label and its small
@@ -144,7 +147,7 @@ jobs:
                   def displayed(n):
                       return tr.locator('span,div,button').filter(has_text=rx(n)).filter(has=page.locator('button,svg')).filter(visible=True)
                   def verify(n): expect(displayed(n).first).to_be_visible(timeout=5000)
-                  for n in (5,15):
+                  for n in (5,15,60):
                       if displayed(n).count(): continue
                       stage='OPEN_'+str(n)+'M'
                       print('ADD_BUTTONS='+str(add.count()),flush=True)
@@ -168,8 +171,8 @@ jobs:
                       page.locator('[data-fz-previsible]').evaluate_all("xs=>xs.forEach(x=>x.removeAttribute('data-fz-previsible'))")
                   stage='VERIFY_BOTH'
                   expect(chip).to_have_count(1)
-                  for n in (5,15): verify(n)
-                  print('TIME_CHIPS=5M,15M')
+                  for n in (5,15,60): verify(n)
+                  print('TIME_CHIPS=5M,15M,60M')
                   stage='CALCULATE_TEHRAN_RANGE'
                   start,end=page.evaluate('''() => {
                     const fmt=new Intl.DateTimeFormat('en-US-u-ca-persian-nu-latn',{timeZone:'Asia/Tehran',year:'numeric',month:'numeric',day:'numeric'});
@@ -279,6 +282,7 @@ jobs:
                   stage='VERIFY_FINAL_SYMBOL'; expect(chip).to_have_count(1)
                   stage='VERIFY_FINAL_5M'; verify(5)
                   stage='VERIFY_FINAL_15M'; verify(15)
+                  stage='VERIFY_FINAL_60M'; verify(60)
                   stage='VERIFY_FINAL_DATES'
                   if dates(fields.input_value())!=[start,end]: raise ValueError()
                   print('PLATFORM=PUBLIC',flush=True)
@@ -292,7 +296,8 @@ jobs:
                   card=queued
                   for _ in range(10):
                       t=card.inner_text().translate(digits)
-                      if re.search(re.escape(start)+r'\s*تا\s*'+re.escape(end),t) and 'خروجی عمومی' in t and sym.search(t) and all(re.search(r'(?<!\d)'+str(n)+r'\s*دقیقه',t) for n in (5,15)): break
+                      has_hour=re.search(r'(?<!\d)(?:60\s*(?:دقیقه|min|m)|(?:1|یک)\s*(?:ساعت|hour|h)|ساعتی)',t,re.I)
+                      if has_hour and re.search(re.escape(start)+r'\s*تا\s*'+re.escape(end),t) and 'خروجی عمومی' in t and sym.search(t) and all(re.search(r'(?<!\d)'+str(n)+r'\s*دقیقه',t) for n in (5,15)): break
                       card=card.locator('xpath=..')
                   else: raise ValueError()
                   if visible(card,'آماده').count() or visible(card,'خروجی های من').count() or visible(card,'در صف').count()!=1: raise ValueError()
@@ -311,9 +316,10 @@ jobs:
                       from decimal import Decimal
                       with zipfile.ZipFile(path) as archive:
                           print('FORMAT=ZIP',flush=True)
-                          for minutes in (5,15):
-                              base=f'IRO1IKCO0001/general-platforms/{minutes}minute/IRO1IKCO0001-{minutes}minute.csv'
-                              matches=[i for i in archive.infolist() if i.filename==base]
+                          for minutes in (5,15,60):
+                              labels=('60minute','1hour','60min','1hourly','hourly','1h') if minutes==60 else (f'{minutes}minute',)
+                              valid={f'IRO1IKCO0001/general-platforms/{p}/IRO1IKCO0001-{s}.csv'.lower() for p in labels for s in labels}
+                              matches=[i for i in archive.infolist() if i.filename.lower() in valid]
                               if len(matches)!=1 or matches[0].file_size>64*1024*1024: raise ValueError()
                               count=0; latest=None
                               with archive.open(matches[0]) as src, io.TextIOWrapper(src,encoding='utf-8-sig',newline='') as text:
@@ -339,14 +345,14 @@ jobs:
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
           PY
-      - name: Render both charts and send one album
+      - name: Render four charts and send one album plus Excel
         env:
           MODE: ${{ inputs.confirm }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
         run: |
           cd "$RUNNER_TEMP/khodro-album"
-          python -m zipfile -e "$GITHUB_WORKSPACE/ahrom-render-tools.zip" .
+          python -m zipfile -e "$GITHUB_WORKSPACE/ahrom-hourly-tools.zip" .
           python - . <<'PY'
           import sys, os, json
           from pathlib import Path
