@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/197-CEKERMA/14-CEKERMA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 34063
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/197-CEKERMA/29-29_Channel_EFG.jpg",
+      "message_id": 34064
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/197-CEKERMA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
