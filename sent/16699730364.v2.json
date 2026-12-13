@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/183-CEBAHAN/14-CEBAHAN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33937
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/183-CEBAHAN/29-29_Channel_EFG.jpg",
+      "message_id": 33938
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/183-CEBAHAN/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
