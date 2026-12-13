@@ -2,6 +2,11 @@
   "artifact": "16698541683",
   "fingerprint": "dc8327304f50665c45f2f718054ee0d52c599bb9795b314bff086db0e358b3b0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/167-BETIS/01-BETIS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/167-BETIS/01-BETIS_Dashboard.jpg",
+      "message_id": 33823
+    }
+  ],
+  "in_flight": null
 }
