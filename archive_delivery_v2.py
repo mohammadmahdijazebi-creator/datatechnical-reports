@@ -17,8 +17,8 @@ def plan(root, *, resume=False):
         expected = names(label)
         actual = [p.name for p in docs]
         # Old pending artifacts may finish only under their original journal fingerprint.
-        if actual != expected and not (resume and actual == expected[:-1]):
-            stop('Expected the eight approved photos. Nothing sent.')
+        if actual != expected and not (resume and actual in (expected[:-1], expected[:-2])):
+            stop('Expected nine approved photos. Nothing sent.')
         for i, p in enumerate(docs, 1):
             if not p.is_file() or not 0 < p.stat().st_size <= 9_500_000: stop('Invalid photo')
             data = p.read_bytes()
