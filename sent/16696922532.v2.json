@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/149-BENIROO/01-BENIROO_Dashboard.jpg",
       "message_id": 33710
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/149-BENIROO/02-00_Structure.jpg",
+      "message_id": 33711
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/149-BENIROO/02-00_Structure.jpg"
+  "in_flight": null
 }
