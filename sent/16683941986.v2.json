@@ -2,6 +2,11 @@
   "artifact": "16683941986",
   "fingerprint": "ea83030ee491891186822e397b9fd447fa0d36c6e8ed81e90a5550ac3e55d37c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1273-SandoghSarmayeDonya/01-SandoghSarmayeDonya_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1273-SandoghSarmayeDonya/01-SandoghSarmayeDonya_Dashboard.jpg",
+      "message_id": 32399
+    }
+  ],
+  "in_flight": null
 }
