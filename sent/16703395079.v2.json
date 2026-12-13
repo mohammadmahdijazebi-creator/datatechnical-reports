@@ -2,6 +2,11 @@
   "artifact": "16703395079",
   "fingerprint": "919ac05bc45716561b4b959aba148af1cfbc87e493a9772b7cdc72287c3fb7fc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/229-ChineseYuan/01-ChineseYuan_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/229-ChineseYuan/01-ChineseYuan_Dashboard.jpg",
+      "message_id": 34318
+    }
+  ],
+  "in_flight": null
 }
