@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/100-a/30-30_Neely_Daily.jpg",
       "message_id": 33367
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/101-BahrainiDinar/01-BahrainiDinar_Dashboard.jpg",
+      "message_id": 33368
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/101-BahrainiDinar/01-BahrainiDinar_Dashboard.jpg"
+  "in_flight": null
 }
