@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/163-BESWITHC/02-00_Structure.jpg",
       "message_id": 33801
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/163-BESWITHC/05-03_Regression_Fibonacci.jpg",
+      "message_id": 33802
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/163-BESWITHC/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
