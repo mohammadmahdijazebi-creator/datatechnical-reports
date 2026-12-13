@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/028-AKONTOR/05-03_Regression_Fibonacci.jpg",
       "message_id": 32911
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/028-AKONTOR/06-26_AKONTOR_Cash_Long_Term.jpg",
+      "message_id": 32912
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/028-AKONTOR/06-26_AKONTOR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
