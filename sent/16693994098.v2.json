@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/105-Baltic/02-00_Structure.jpg",
       "message_id": 33390
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/105-Baltic/05-03_Regression_Fibonacci.jpg",
+      "message_id": 33391
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/105-Baltic/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
