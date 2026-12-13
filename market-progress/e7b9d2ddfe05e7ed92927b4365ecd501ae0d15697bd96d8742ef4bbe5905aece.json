@@ -115,9 +115,14 @@
     [
       "BALOUT_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp8b8a8nev/tmp5_ifljws/build/BALOUT_20261213_error_20261213_200329_506625.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp8b8a8nev/tmp5_ifljws/build/tmppwh2p9p1/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "BANKIA_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp4jmml38h/tmpt67j_7z5/build/BANKIA_20261213_error_20261213_201247_222841.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp4jmml38h/tmpt67j_7z5/build/tmpishoujkw/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 108,
+  "next": 111,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16694224387"
 }
