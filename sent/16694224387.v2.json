@@ -2,6 +2,11 @@
   "artifact": "16694224387",
   "fingerprint": "77a61571d1fb3ac58598d2dbda6639b5fbcb15d65533e87e5b466991c8747b27",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/109-BANKDAR/01-BANKDAR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/109-BANKDAR/01-BANKDAR_Dashboard.jpg",
+      "message_id": 33419
+    }
+  ],
+  "in_flight": null
 }
