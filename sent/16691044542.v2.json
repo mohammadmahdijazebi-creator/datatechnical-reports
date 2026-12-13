@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/059-ArmenianDram/14-ArmenianDram_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33119
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/059-ArmenianDram/29-29_Channel_EFG.jpg",
+      "message_id": 33120
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/059-ArmenianDram/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
