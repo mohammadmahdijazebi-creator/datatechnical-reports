@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1325-SEALVAND/30-30_Neely_Daily.jpg",
       "message_id": 32728
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1326-SEAZARI/01-SEAZARI_Dashboard.jpg",
+      "message_id": 32729
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1326-SEAZARI/01-SEAZARI_Dashboard.jpg"
+  "in_flight": null
 }
