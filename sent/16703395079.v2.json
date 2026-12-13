@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/230-CHLOR/30-30_Neely_Daily.jpg",
       "message_id": 34335
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/231-Chob/01-Chob_Dashboard.jpg",
+      "message_id": 34336
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/231-Chob/01-Chob_Dashboard.jpg"
+  "in_flight": null
 }
