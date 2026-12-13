@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1314-SAROOJ/02-00_Structure.jpg",
       "message_id": 32631
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1314-SAROOJ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 32632
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1314-SAROOJ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
