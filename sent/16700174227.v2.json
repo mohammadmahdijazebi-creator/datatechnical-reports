@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/201-CEKHOOZ/08-28_Image_Atlas.jpg",
       "message_id": 34098
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/201-CEKHOOZ/14-CEKHOOZ_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 34099
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/201-CEKHOOZ/14-CEKHOOZ_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
