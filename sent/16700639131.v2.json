@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/212-CESHARGH/01-CESHARGH_Dashboard.jpg",
       "message_id": 34183
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/212-CESHARGH/02-00_Structure.jpg",
+      "message_id": 34184
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/212-CESHARGH/02-00_Structure.jpg"
+  "in_flight": null
 }
