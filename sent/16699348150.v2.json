@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/192-CEHEGMAT/08-28_Image_Atlas.jpg",
       "message_id": 34017
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/192-CEHEGMAT/14-CEHEGMAT_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 34018
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/192-CEHEGMAT/14-CEHEGMAT_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
