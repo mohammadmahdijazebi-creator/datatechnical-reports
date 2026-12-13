@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/033-ALIS/14-ALIS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 32942
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/033-ALIS/29-29_Channel_EFG.jpg",
+      "message_id": 32943
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/033-ALIS/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
