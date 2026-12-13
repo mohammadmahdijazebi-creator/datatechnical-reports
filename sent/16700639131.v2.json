@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/213-CESHOMAL/08-28_Image_Atlas.jpg",
       "message_id": 34197
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/213-CESHOMAL/14-CESHOMAL_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 34198
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/213-CESHOMAL/14-CESHOMAL_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
