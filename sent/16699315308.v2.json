@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/180-CEARAB/08-28_Image_Atlas.jpg",
       "message_id": 33909
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/180-CEARAB/14-CEARAB_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 33910
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/180-CEARAB/14-CEARAB_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
