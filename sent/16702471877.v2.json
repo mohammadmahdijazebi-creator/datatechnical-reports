@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/220-CHATR/30-30_Neely_Daily.jpg",
       "message_id": 34263
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/222-CHEFIBER/01-CHEFIBER_Dashboard.jpg",
+      "message_id": 34264
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/222-CHEFIBER/01-CHEFIBER_Dashboard.jpg"
+  "in_flight": null
 }
