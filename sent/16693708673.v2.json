@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/101-BahrainiDinar/05-03_Regression_Fibonacci.jpg",
       "message_id": 33370
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/101-BahrainiDinar/06-26_BahrainiDinar_Cash_Long_Term.jpg",
+      "message_id": 33371
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/101-BahrainiDinar/06-26_BahrainiDinar_Cash_Long_Term.jpg"
+  "in_flight": null
 }
