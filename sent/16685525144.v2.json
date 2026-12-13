@@ -2,6 +2,11 @@
   "artifact": "16685525144",
   "fingerprint": "c376e4a4b1272963f92d2ac088220ba235fbaadeea11b086418b635da0c817e3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1291-SandoghTavazonKorosh/01-SandoghTavazonKorosh_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1291-SandoghTavazonKorosh/01-SandoghTavazonKorosh_Dashboard.jpg",
+      "message_id": 32510
+    }
+  ],
+  "in_flight": null
 }
