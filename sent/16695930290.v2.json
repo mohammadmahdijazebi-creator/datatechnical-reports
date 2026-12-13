@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/123-BazarMali/01-BazarMali_Dashboard.jpg",
       "message_id": 33504
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/123-BazarMali/02-00_Structure.jpg",
+      "message_id": 33505
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/123-BazarMali/02-00_Structure.jpg"
+  "in_flight": null
 }
