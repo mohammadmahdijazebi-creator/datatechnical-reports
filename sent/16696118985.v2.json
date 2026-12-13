@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/141-BEKAHNOJ/02-00_Structure.jpg",
       "message_id": 33635
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/141-BEKAHNOJ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 33636
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/141-BEKAHNOJ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
