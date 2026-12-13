@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/198-CEKHAF/05-03_Regression_Fibonacci.jpg",
       "message_id": 34068
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/198-CEKHAF/06-26_CEKHAF_Cash_Long_Term.jpg",
+      "message_id": 34069
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/198-CEKHAF/06-26_CEKHAF_Cash_Long_Term.jpg"
+  "in_flight": null
 }
