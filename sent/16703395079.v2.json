@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/231-Chob/14-Chob_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 34342
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/231-Chob/29-29_Channel_EFG.jpg",
+      "message_id": 34343
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/231-Chob/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
