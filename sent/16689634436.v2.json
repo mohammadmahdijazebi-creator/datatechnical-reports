@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/038-AMINSHAHR/05-03_Regression_Fibonacci.jpg",
       "message_id": 32983
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/038-AMINSHAHR/06-26_AMINSHAHR_Cash_Long_Term.jpg",
+      "message_id": 32984
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/038-AMINSHAHR/06-26_AMINSHAHR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
