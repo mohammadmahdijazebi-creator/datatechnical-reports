@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/041-AMITIS/06-26_AMITIS_Cash_Long_Term.jpg",
       "message_id": 33005
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/041-AMITIS/07-27_Log_Waves.jpg",
+      "message_id": 33006
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/041-AMITIS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
