@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/021-AGHIGH/14-AGHIGH_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 32870
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/021-AGHIGH/29-29_Channel_EFG.jpg",
+      "message_id": 32871
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/021-AGHIGH/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
