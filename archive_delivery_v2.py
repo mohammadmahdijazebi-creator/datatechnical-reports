@@ -106,7 +106,12 @@ def main():
     def checkpoint():
         journal.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n'); git('add','--',str(journal),str(receipt)); git('commit','-qm','Checkpoint archive delivery '+aid); push_delivery_checkpoint()
     if fresh: receipt.write_bytes(started); checkpoint()
+    from market_cutover import check_current
+    previous = None
     for p, caption, key, _ in docs[len(done):]:
+        if previous != p.parent:
+            check_current()
+            previous = p.parent
         j['in_flight']=key; checkpoint()  # must reach main before making any sending request
         with p.open('rb') as f: msg=api(session,token,'sendPhoto',{'chat_id':cid,'caption':caption},{'photo':(p.name,f,'image/jpeg')})
         if msg['chat']['id'] != cid or not msg.get('photo') or msg.get('caption') != caption or type(msg['message_id']) is not int or msg['message_id']<=0: stop('Unverified photo reply')

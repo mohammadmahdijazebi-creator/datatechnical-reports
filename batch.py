@@ -39,7 +39,9 @@ def run():
         end = min(start + limit, len(rows))
         iso = f'{date[:4]}-{date[4:6]}-{date[6:]}'
         deliveries, failed, short = [], [], []
+        from market_cutover import check_current
         for i in range(start, end):
+            check_current()
             label, name, path = rows[i]
             with tempfile.TemporaryDirectory(dir=tmp) as work:
                 stage = Path(work)/'package'

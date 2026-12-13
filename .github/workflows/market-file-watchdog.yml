@@ -31,23 +31,25 @@ jobs:
             if [[ -n "$busy" ]]; then stop "Archive busy: $busy; no dispatch."; fi
           }
           idle
-          # Follow the archive being recovered, not an unrelated newer release.
-          tag=market-20261129
-          gh api "repos/$REPO/releases/tags/$tag" > release.json
-          jq -e --arg tag "$tag" '.tag_name==$tag' release.json >/dev/null
+          gh api "repos/$REPO/releases/latest" > release.json
+          tag=$(jq -er '.tag_name | select(test("^market-[0-9]{8}(-[0-9]+)?$"))' release.json)
           digest=$(jq -er '[.assets[] | select(.name=="BoorsData.rar" and .state=="uploaded")] | select(length==1) | .[0].digest | select(test("^sha256:[0-9a-f]{64}$"))' release.json)
-          [[ "$digest" == 'sha256:20c7fef3474019ba5c35df74013fe47b54c4840298b4963930e2d3a37efe28fe' ]]
+          # Never redirect a new release to an older interrupted archive.
           sha=$(gh api "repos/$REPO/commits/$MAIN" --jq '.sha')
           [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
           raw() { gh api -X GET "repos/$REPO/contents/$1" -f ref="$sha" -H 'Accept: application/vnd.github.raw+json'; }
-          raw "market-progress/${digest#sha256:}.json" > state.json
-          # Switch to the latest known archive only after recovery is fully complete.
-          if jq -e '.complete==true and .next==.total and .pending_delivery==null' state.json >/dev/null; then
-            gh api "repos/$REPO/releases/latest" > release.json
-            tag=$(jq -er '.tag_name | select(test("^market-[0-9]{8}$"))' release.json)
-            digest=$(jq -er '[.assets[] | select(.name=="BoorsData.rar" and .state=="uploaded")] | select(length==1) | .[0].digest | select(test("^sha256:[0-9a-f]{64}$"))' release.json)
-            raw "market-progress/${digest#sha256:}.json" > state.json
+          state="market-progress/${digest#sha256:}.json"
+          gh api "repos/$REPO/contents/market-progress?ref=$sha" > states.json
+          jq -e 'type=="array" and length<1000' states.json >/dev/null
+          if ! jq -e --arg path "$state" 'any(.[]; .path==$path)' states.json >/dev/null; then
+            # A stale queued dispatch can displace a release event. Only start an
+            # unseen archive if there are no existing checkpoints to reconcile.
+            idle
+            [[ "$(gh api "repos/$REPO/commits/$MAIN" --jq .sha)" == "$sha" ]] || stop 'Branch changed; recheck next cycle.'
+            gh workflow run archive.yml --repo "$REPO" --ref "$MAIN" -f release_tag="$tag"
+            stop "Requested first batch for $tag."
           fi
+          raw "$state" > state.json
           jq -e 'type=="object" and (.complete|type=="boolean") and (.next|type=="number") and (.total|type=="number") and .next>=0 and .next<=.total' state.json >/dev/null
           if jq -e '.pending_delivery != null' state.json >/dev/null; then
             id=$(jq -er '.pending_delivery | select(type=="string" and test("^[0-9]+$"))' state.json)
