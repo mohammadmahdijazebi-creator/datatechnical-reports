@@ -45,6 +45,15 @@ def push_delivery_checkpoint():
     git('check-ref-format', 'refs/heads/' + branch)
     target = 'refs/heads/' + branch
     base = rev('HEAD^')  # parent of the receipt commit just created locally
+    aid = os.environ['ARTIFACT_ID']
+    protected = ['sent/'+aid+'.txt', 'sent/'+aid+'.v2.json',
+                 'archive_delivery_v2.py', 'archive_photos.py', '.github/workflows/archive.yml']
+    # Resume steps may lack FILE. Locate the reservation using its artifact ID.
+    for state in Path('market-progress').glob('*.json'):
+        if str(json.loads(state.read_text()).get('pending_delivery')) == aid:
+            protected.append(state.as_posix())
+    if not any(p.startswith('market-progress/') for p in protected):
+        protected.append('market-progress')
     for delay in (2, 4, 8, 16, 32, 0):
         if subprocess.run(['git', 'push', 'origin', 'HEAD:' + target]).returncode == 0:
             return
@@ -54,12 +63,14 @@ def push_delivery_checkpoint():
             if not ancestor(base, remote): stop('Remote history changed; inspect delivery journal')
             if not ancestor(remote, head):
                 shared = subprocess.check_output(['git', 'merge-base', head, remote], text=True).strip()
-                # Only absorb the independent market-card scheduler's state. Do
-                # not merge even a clean edit to delivery state, code or manifests.
-                names = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', '-z', shared, remote]).split(b'\0')
-                if any(n not in (b'', b'monthly-markets/channel-state.json') for n in names):
-                    stop('Unexpected concurrent Git changes; inspect journal before continuing')
+                # Compare against the common ancestor, not our unpushed receipt.
+                # Refuse even clean merges touching this delivery's state or contract.
+                changed = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only',
+                                                   shared, remote, '--', *protected], text=True).splitlines()
+                if changed:
+                    stop('Concurrent edit to active delivery; inspect before resuming: '+repr(changed))
                 acknowledged = ancestor(head, remote)
+                print('Syncing independent Git updates; no Telegram retry', flush=True)
                 git('merge', '--no-edit', remote)
                 if acknowledged: return
         if delay: time.sleep(delay)
@@ -99,6 +110,7 @@ def main():
         j['in_flight']=key; checkpoint()  # must reach main before making any sending request
         with p.open('rb') as f: msg=api(session,token,'sendPhoto',{'chat_id':cid,'caption':caption},{'photo':(p.name,f,'image/jpeg')})
         if msg['chat']['id'] != cid or not msg.get('photo') or msg.get('caption') != caption or type(msg['message_id']) is not int or msg['message_id']<=0: stop('Unverified photo reply')
+        print('Telegram accepted; pending Git confirmation:',aid,caption,'message_id:',msg['message_id'],flush=True)
         done.append({'file':key,'message_id':msg['message_id']}); j['in_flight']=None; checkpoint(); print('Confirmed:',caption,flush=True); time.sleep(1.5)
     receipt.write_bytes(b'complete\n'); checkpoint()
 
