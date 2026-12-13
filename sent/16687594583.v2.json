@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/006-ABADA/01-ABADA_Dashboard.jpg",
       "message_id": 32798
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/006-ABADA/02-00_Structure.jpg",
+      "message_id": 32799
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/006-ABADA/02-00_Structure.jpg"
+  "in_flight": null
 }
