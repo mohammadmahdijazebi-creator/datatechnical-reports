@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1316-SaudiRiyal/30-30_Neely_Daily.jpg",
       "message_id": 32656
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1317-SAVEH/01-SAVEH_Dashboard.jpg",
+      "message_id": 32657
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1317-SAVEH/01-SAVEH_Dashboard.jpg"
+  "in_flight": null
 }
