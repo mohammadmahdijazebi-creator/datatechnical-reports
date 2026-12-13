@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/226-CHEKAVEH/30-30_Neely_Daily.jpg",
       "message_id": 34299
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/227-CHEKHAZAR/01-CHEKHAZAR_Dashboard.jpg",
+      "message_id": 34300
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/227-CHEKHAZAR/01-CHEKHAZAR_Dashboard.jpg"
+  "in_flight": null
 }
