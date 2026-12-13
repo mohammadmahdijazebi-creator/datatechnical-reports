@@ -2,6 +2,11 @@
   "artifact": "16686246911",
   "fingerprint": "f9d2669743782f6932ae0c51ac5803f72f7ad1c84246be25fe2c71cf73b584b0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1312-SARCHESHME/01-SARCHESHME_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1312-SARCHESHME/01-SARCHESHME_Dashboard.jpg",
+      "message_id": 32612
+    }
+  ],
+  "in_flight": null
 }
