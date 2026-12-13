@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/206-CEMOTAZ/01-CEMOTAZ_Dashboard.jpg",
       "message_id": 34129
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/206-CEMOTAZ/02-00_Structure.jpg",
+      "message_id": 34130
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/206-CEMOTAZ/02-00_Structure.jpg"
+  "in_flight": null
 }
