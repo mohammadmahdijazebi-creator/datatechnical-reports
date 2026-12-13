@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/219-CHASHNI/14-CHASHNI_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 34252
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/219-CHASHNI/29-29_Channel_EFG.jpg",
+      "message_id": 34253
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/219-CHASHNI/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
