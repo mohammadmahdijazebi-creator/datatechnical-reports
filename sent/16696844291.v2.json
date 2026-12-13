@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/161-BESAMA/02-00_Structure.jpg",
       "message_id": 33783
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/161-BESAMA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 33784
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/161-BESAMA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
