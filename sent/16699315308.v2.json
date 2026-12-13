@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/178-CanadianDollar/14-CanadianDollar_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33892
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/178-CanadianDollar/29-29_Channel_EFG.jpg",
+      "message_id": 33893
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/178-CanadianDollar/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
