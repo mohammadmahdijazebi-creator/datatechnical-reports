@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/150-BEPARDIS/05-03_Regression_Fibonacci.jpg",
       "message_id": 33721
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/150-BEPARDIS/06-26_BEPARDIS_Cash_Long_Term.jpg",
+      "message_id": 33722
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/150-BEPARDIS/06-26_BEPARDIS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
