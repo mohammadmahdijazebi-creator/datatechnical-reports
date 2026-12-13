@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/007-ABIN/01-ABIN_Dashboard.jpg",
       "message_id": 32807
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/007-ABIN/02-00_Structure.jpg",
+      "message_id": 32808
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/007-ABIN/02-00_Structure.jpg"
+  "in_flight": null
 }
