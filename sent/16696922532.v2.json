@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/148-BEMOVALED/14-BEMOVALED_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33707
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/148-BEMOVALED/29-29_Channel_EFG.jpg",
+      "message_id": 33708
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/148-BEMOVALED/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
