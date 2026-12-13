@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/246-CITIP2N13/08-28_Image_Atlas.jpg",
       "message_id": 34472
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/246-CITIP2N13/14-CITIP2N13_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 34473
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/246-CITIP2N13/14-CITIP2N13_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
