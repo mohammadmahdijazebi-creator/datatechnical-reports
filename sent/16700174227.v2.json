@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/200-CEKHAZAR/01-CEKHAZAR_Dashboard.jpg",
       "message_id": 34084
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/200-CEKHAZAR/02-00_Structure.jpg",
+      "message_id": 34085
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/200-CEKHAZAR/02-00_Structure.jpg"
+  "in_flight": null
 }
