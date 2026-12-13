@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/110-BANKER/02-00_Structure.jpg",
       "message_id": 33429
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/110-BANKER/05-03_Regression_Fibonacci.jpg",
+      "message_id": 33430
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/110-BANKER/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
