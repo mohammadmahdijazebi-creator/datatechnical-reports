@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/006-ABADA/05-03_Regression_Fibonacci.jpg",
       "message_id": 32800
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/006-ABADA/06-26_ABADA_Cash_Long_Term.jpg",
+      "message_id": 32801
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/006-ABADA/06-26_ABADA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
