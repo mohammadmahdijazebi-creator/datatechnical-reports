@@ -2,6 +2,11 @@
   "artifact": "16696118985",
   "fingerprint": "5489dc374eea21406c4bfdbecfadef996b4594c2576eaea89687647407b38290",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/139-BEKABL/01-BEKABL_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/139-BEKABL/01-BEKABL_Dashboard.jpg",
+      "message_id": 33616
+    }
+  ],
+  "in_flight": null
 }
