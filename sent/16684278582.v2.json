@@ -2,6 +2,11 @@
   "artifact": "16684278582",
   "fingerprint": "cd2083e40228d3b4afe6d0da3ce646b30db70374a452dc36ef044acfd24a7461",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1285-SandoghTadbirgaranFarda/01-SandoghTadbirgaranFarda_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1285-SandoghTadbirgaranFarda/01-SandoghTadbirgaranFarda_Dashboard.jpg",
+      "message_id": 32462
+    }
+  ],
+  "in_flight": null
 }
