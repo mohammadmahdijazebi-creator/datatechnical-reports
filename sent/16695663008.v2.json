@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/132-BEGILAN/01-BEGILAN_Dashboard.jpg",
       "message_id": 33553
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/132-BEGILAN/02-00_Structure.jpg",
+      "message_id": 33554
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/132-BEGILAN/02-00_Structure.jpg"
+  "in_flight": null
 }
