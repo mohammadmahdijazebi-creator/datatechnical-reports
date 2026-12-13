@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/086-AustralianDollar/08-28_Image_Atlas.jpg",
       "message_id": 33274
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/086-AustralianDollar/14-AustralianDollar_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 33275
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/086-AustralianDollar/14-AustralianDollar_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
