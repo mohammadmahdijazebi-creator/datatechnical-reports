@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/209-CEPAHA/01-CEPAHA_Dashboard.jpg",
       "message_id": 34156
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/209-CEPAHA/02-00_Structure.jpg",
+      "message_id": 34157
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/209-CEPAHA/02-00_Structure.jpg"
+  "in_flight": null
 }
