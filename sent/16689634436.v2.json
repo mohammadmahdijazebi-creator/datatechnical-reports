@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/037-ALTON/14-ALTON_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 32978
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/037-ALTON/29-29_Channel_EFG.jpg",
+      "message_id": 32979
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/037-ALTON/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
