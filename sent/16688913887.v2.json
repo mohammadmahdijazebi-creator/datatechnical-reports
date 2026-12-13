@@ -2,6 +2,11 @@
   "artifact": "16688913887",
   "fingerprint": "e76a058892a341e86091618b62c210d1e8d4a7a32c079fdb448cf379aaae589f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/022-Agriculture/01-Agriculture_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/022-Agriculture/01-Agriculture_Dashboard.jpg",
+      "message_id": 32873
+    }
+  ],
+  "in_flight": null
 }
