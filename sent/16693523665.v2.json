@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/099-AzerbaijaniManat/29-29_Channel_EFG.jpg",
       "message_id": 33357
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/099-AzerbaijaniManat/30-30_Neely_Daily.jpg",
+      "message_id": 33358
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/099-AzerbaijaniManat/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
