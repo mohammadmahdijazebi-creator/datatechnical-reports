@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/017-AfghanAfghani/01-AfghanAfghani_Dashboard.jpg",
       "message_id": 32834
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/017-AfghanAfghani/02-00_Structure.jpg",
+      "message_id": 32835
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/017-AfghanAfghani/02-00_Structure.jpg"
+  "in_flight": null
 }
