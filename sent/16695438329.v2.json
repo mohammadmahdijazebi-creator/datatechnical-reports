@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/134-BEHINRO/30-30_Neely_Daily.jpg",
       "message_id": 33579
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/135-BEHIR/01-BEHIR_Dashboard.jpg",
+      "message_id": 33580
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/135-BEHIR/01-BEHIR_Dashboard.jpg"
+  "in_flight": null
 }
