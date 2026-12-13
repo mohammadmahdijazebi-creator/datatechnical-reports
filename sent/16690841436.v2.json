@@ -2,6 +2,11 @@
   "artifact": "16690841436",
   "fingerprint": "186c47c83ab6c8bc67f260971a4369ebcb82288eb866b18ab39b63415eb23492",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/043-AnbohSazi/01-AnbohSazi_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/043-AnbohSazi/01-AnbohSazi_Dashboard.jpg",
+      "message_id": 33020
+    }
+  ],
+  "in_flight": null
 }
