@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/096-Ayar/08-28_Image_Atlas.jpg",
       "message_id": 33328
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/096-Ayar/14-Ayar_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 33329
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/096-Ayar/14-Ayar_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
