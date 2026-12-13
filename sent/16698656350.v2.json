@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/171-BIDAR/08-28_Image_Atlas.jpg",
       "message_id": 33855
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/171-BIDAR/14-BIDAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 33856
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/171-BIDAR/14-BIDAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
