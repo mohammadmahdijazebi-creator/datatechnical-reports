@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/109-BANKDAR/30-30_Neely_Daily.jpg",
       "message_id": 33427
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/110-BANKER/01-BANKER_Dashboard.jpg",
+      "message_id": 33428
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/110-BANKER/01-BANKER_Dashboard.jpg"
+  "in_flight": null
 }
