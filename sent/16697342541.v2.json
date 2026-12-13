@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/153-BEPOOYA/01-BEPOOYA_Dashboard.jpg",
       "message_id": 33746
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/153-BEPOOYA/02-00_Structure.jpg",
+      "message_id": 33747
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/153-BEPOOYA/02-00_Structure.jpg"
+  "in_flight": null
 }
