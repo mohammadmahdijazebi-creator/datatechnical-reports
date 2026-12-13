@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1315-SARV/07-27_Log_Waves.jpg",
       "message_id": 32643
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1315-SARV/08-28_Image_Atlas.jpg",
+      "message_id": 32644
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1315-SARV/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
