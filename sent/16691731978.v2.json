@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/063-ArzeshAfarinBazargardan/01-ArzeshAfarinBazargardan_Dashboard.jpg",
       "message_id": 33149
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/063-ArzeshAfarinBazargardan/02-00_Structure.jpg",
+      "message_id": 33150
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/063-ArzeshAfarinBazargardan/02-00_Structure.jpg"
+  "in_flight": null
 }
