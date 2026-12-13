@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/074-ASIA/05-03_Regression_Fibonacci.jpg",
       "message_id": 33205
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/074-ASIA/06-26_ASIA_Cash_Long_Term.jpg",
+      "message_id": 33206
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/074-ASIA/06-26_ASIA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
