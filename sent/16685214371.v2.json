@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1310-SandoghZomorodAgah/01-SandoghZomorodAgah_Dashboard.jpg",
       "message_id": 32600
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1310-SandoghZomorodAgah/02-00_Structure.jpg",
+      "message_id": 32601
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1310-SandoghZomorodAgah/02-00_Structure.jpg"
+  "in_flight": null
 }
