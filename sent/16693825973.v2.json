@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/096-Ayar/01-Ayar_Dashboard.jpg",
       "message_id": 33323
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/096-Ayar/02-00_Structure.jpg",
+      "message_id": 33324
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/096-Ayar/02-00_Structure.jpg"
+  "in_flight": null
 }
