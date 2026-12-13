@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1325-SEALVAND/05-03_Regression_Fibonacci.jpg",
       "message_id": 32722
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1325-SEALVAND/06-26_SEALVAND_Cash_Long_Term.jpg",
+      "message_id": 32723
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1325-SEALVAND/06-26_SEALVAND_Cash_Long_Term.jpg"
+  "in_flight": null
 }
