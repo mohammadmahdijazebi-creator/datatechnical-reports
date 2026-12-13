@@ -2,6 +2,11 @@
   "artifact": "16692633031",
   "fingerprint": "84745a38331f70575e90afedbd2850e588078c84df92dfefba69b60c292bcfc1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/079-ATASH/01-ATASH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/079-ATASH/01-ATASH_Dashboard.jpg",
+      "message_id": 33230
+    }
+  ],
+  "in_flight": null
 }
