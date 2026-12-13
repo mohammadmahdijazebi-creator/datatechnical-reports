@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/060-ARSH/14-ARSH_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33128
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/060-ARSH/29-29_Channel_EFG.jpg",
+      "message_id": 33129
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/060-ARSH/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
