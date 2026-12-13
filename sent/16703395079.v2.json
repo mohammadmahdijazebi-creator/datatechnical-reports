@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/230-CHLOR/01-CHLOR_Dashboard.jpg",
       "message_id": 34327
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/230-CHLOR/02-00_Structure.jpg",
+      "message_id": 34328
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/230-CHLOR/02-00_Structure.jpg"
+  "in_flight": null
 }
