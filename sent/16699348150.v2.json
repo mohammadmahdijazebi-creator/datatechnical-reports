@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/190-CEGHARB/01-CEGHARB_Dashboard.jpg",
       "message_id": 33994
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/190-CEGHARB/02-00_Structure.jpg",
+      "message_id": 33995
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/190-CEGHARB/02-00_Structure.jpg"
+  "in_flight": null
 }
