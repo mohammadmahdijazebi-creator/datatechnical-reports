@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/228-CHENOPA/05-03_Regression_Fibonacci.jpg",
       "message_id": 34311
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/228-CHENOPA/06-26_CHENOPA_Cash_Long_Term.jpg",
+      "message_id": 34312
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/228-CHENOPA/06-26_CHENOPA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
