@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/110-BANKER/05-03_Regression_Fibonacci.jpg",
       "message_id": 33430
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/110-BANKER/06-26_BANKER_Cash_Long_Term.jpg",
+      "message_id": 33431
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/110-BANKER/06-26_BANKER_Cash_Long_Term.jpg"
+  "in_flight": null
 }
