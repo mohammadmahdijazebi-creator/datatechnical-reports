@@ -103,9 +103,14 @@
     [
       "AVESTA_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmph7m2kuf_/tmp6ysjgyej/build/AVESTA_20261213_error_20261213_194602_190603.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmph7m2kuf_/tmp6ysjgyej/build/tmp86ss3uis/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "AVID_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpy557arlv/tmp5w0l0khx/build/AVID_20261213_error_20261213_194858_313105.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpy557arlv/tmp5w0l0khx/build/tmpfhhsr0hd/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 93,
+  "next": 96,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16693825973"
 }
