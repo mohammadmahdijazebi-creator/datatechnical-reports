@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/038-AMINSHAHR/14-AMINSHAHR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 32987
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/038-AMINSHAHR/29-29_Channel_EFG.jpg",
+      "message_id": 32988
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/038-AMINSHAHR/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
