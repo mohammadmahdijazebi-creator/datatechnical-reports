@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/188-CEFARS/30-30_Neely_Daily.jpg",
       "message_id": 33984
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/189-CEFAR/01-CEFAR_Dashboard.jpg",
+      "message_id": 33985
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/189-CEFAR/01-CEFAR_Dashboard.jpg"
+  "in_flight": null
 }
