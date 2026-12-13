@@ -71,9 +71,14 @@
     [
       "ASAN_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmps0hlvmws/tmpztez0jrf/build/ASAN_20261213_error_20261213_191558_553094.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmps0hlvmws/tmpztez0jrf/build/tmpbvu4adao/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "ASA_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpf3y68fnz/tmpk10244cn/build/ASA_20261213_error_20261213_191832_695663.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpf3y68fnz/tmpk10244cn/build/tmptty4rvx3/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 69,
+  "next": 72,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16692222814"
 }
