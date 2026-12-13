@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/042-ANAR/14-ANAR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33017
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/042-ANAR/29-29_Channel_EFG.jpg",
+      "message_id": 33018
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/042-ANAR/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
