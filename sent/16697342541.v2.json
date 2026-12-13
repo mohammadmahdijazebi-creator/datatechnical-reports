@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/152-BEPEYVAND/01-BEPEYVAND_Dashboard.jpg",
       "message_id": 33737
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/152-BEPEYVAND/02-00_Structure.jpg",
+      "message_id": 33738
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/152-BEPEYVAND/02-00_Structure.jpg"
+  "in_flight": null
 }
