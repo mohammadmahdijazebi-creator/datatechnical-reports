@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/236-CITIP2N03/07-27_Log_Waves.jpg",
       "message_id": 34367
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/236-CITIP2N03/08-28_Image_Atlas.jpg",
+      "message_id": 34368
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/236-CITIP2N03/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
