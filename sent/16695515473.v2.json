@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/116-Baran/05-03_Regression_Fibonacci.jpg",
       "message_id": 33470
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/116-Baran/06-26_Baran_Cash_Long_Term.jpg",
+      "message_id": 33471
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/116-Baran/06-26_Baran_Cash_Long_Term.jpg"
+  "in_flight": null
 }
