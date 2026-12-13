@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/031-ALBORZ/30-30_Neely_Daily.jpg",
       "message_id": 32926
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/032-ALIAJ/01-ALIAJ_Dashboard.jpg",
+      "message_id": 32927
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/032-ALIAJ/01-ALIAJ_Dashboard.jpg"
+  "in_flight": null
 }
