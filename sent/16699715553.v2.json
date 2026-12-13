@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/186-CEDOUR/02-00_Structure.jpg",
       "message_id": 33959
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/186-CEDOUR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 33960
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/186-CEDOUR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
