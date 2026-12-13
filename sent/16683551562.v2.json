@@ -2,6 +2,11 @@
   "artifact": "16683551562",
   "fingerprint": "3dccfc9edfc9ba0eeebcafd4a12b65dda0011b27ffa414473d86a53dd8b9a4fc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-09/1267-SandoghSahamBozorgKardan/01-SandoghSahamBozorgKardan_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-09/1267-SandoghSahamBozorgKardan/01-SandoghSahamBozorgKardan_Dashboard.jpg",
+      "message_id": 32354
+    }
+  ],
+  "in_flight": null
 }
