@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/168-BEZAGROS/08-28_Image_Atlas.jpg",
       "message_id": 33837
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/168-BEZAGROS/14-BEZAGROS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 33838
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/168-BEZAGROS/14-BEZAGROS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
