@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/237-CITIP2N04/14-CITIP2N04_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 34378
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/237-CITIP2N04/29-29_Channel_EFG.jpg",
+      "message_id": 34379
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/237-CITIP2N04/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
