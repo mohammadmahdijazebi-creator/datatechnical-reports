@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/034-ALKAN/30-30_Neely_Daily.jpg",
       "message_id": 32953
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/035-ALMAS/01-ALMAS_Dashboard.jpg",
+      "message_id": 32954
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/035-ALMAS/01-ALMAS_Dashboard.jpg"
+  "in_flight": null
 }
