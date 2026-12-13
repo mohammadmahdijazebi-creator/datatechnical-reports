@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/178-CanadianDollar/30-30_Neely_Daily.jpg",
       "message_id": 33894
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/179-CD1SIB0001/01-CD1SIB0001_Dashboard.jpg",
+      "message_id": 33895
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/179-CD1SIB0001/01-CD1SIB0001_Dashboard.jpg"
+  "in_flight": null
 }
