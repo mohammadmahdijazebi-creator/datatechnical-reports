@@ -2,6 +2,11 @@
   "artifact": "16695013142",
   "fingerprint": "0996864eb164233dca5f5edded1888c309ff7787e4094ccccb68d96f38c2eeaa",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/124-BAZBIMEH/01-BAZBIMEH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/124-BAZBIMEH/01-BAZBIMEH_Dashboard.jpg",
+      "message_id": 33517
+    }
+  ],
+  "in_flight": null
 }
