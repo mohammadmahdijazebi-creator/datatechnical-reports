@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/175-BOURSE/30-30_Neely_Daily.jpg",
       "message_id": 33876
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/177-BUALI/01-BUALI_Dashboard.jpg",
+      "message_id": 33877
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/177-BUALI/01-BUALI_Dashboard.jpg"
+  "in_flight": null
 }
