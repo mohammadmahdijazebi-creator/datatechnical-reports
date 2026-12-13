@@ -2,6 +2,11 @@
   "artifact": "16695438329",
   "fingerprint": "08e420d71ee7772f1fd3cb74798f37adf16b67137baeb21183f41458b2d22bcb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/133-BEHAMERS/01-BEHAMERS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/133-BEHAMERS/01-BEHAMERS_Dashboard.jpg",
+      "message_id": 33562
+    }
+  ],
+  "in_flight": null
 }
