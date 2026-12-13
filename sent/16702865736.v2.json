@@ -2,6 +2,11 @@
   "artifact": "16702865736",
   "fingerprint": "5812dbdf44a4441093161a065d2c0cf921a69dc0dfe7aa6520b262741dc3e00f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/223-CHEKAPA/01-CHEKAPA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/223-CHEKAPA/01-CHEKAPA_Dashboard.jpg",
+      "message_id": 34273
+    }
+  ],
+  "in_flight": null
 }
