@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1291-SandoghTavazonKorosh/30-30_Neely_Daily.jpg",
       "message_id": 32518
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1293-SandoghTooseMeli/01-SandoghTooseMeli_Dashboard.jpg",
+      "message_id": 32519
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1293-SandoghTooseMeli/01-SandoghTooseMeli_Dashboard.jpg"
+  "in_flight": null
 }
