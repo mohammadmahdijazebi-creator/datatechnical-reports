@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/059-ArmenianDram/05-03_Regression_Fibonacci.jpg",
       "message_id": 33115
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/059-ArmenianDram/06-26_ArmenianDram_Cash_Long_Term.jpg",
+      "message_id": 33116
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/059-ArmenianDram/06-26_ArmenianDram_Cash_Long_Term.jpg"
+  "in_flight": null
 }
