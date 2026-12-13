@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/031-ALBORZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 32920
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/031-ALBORZ/06-26_ALBORZ_Cash_Long_Term.jpg",
+      "message_id": 32921
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/031-ALBORZ/06-26_ALBORZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
