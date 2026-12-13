@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/112-BANKODARIUSH/30-30_Neely_Daily.jpg",
       "message_id": 33445
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/113-BANKO/01-BANKO_Dashboard.jpg",
+      "message_id": 33446
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/113-BANKO/01-BANKO_Dashboard.jpg"
+  "in_flight": null
 }
