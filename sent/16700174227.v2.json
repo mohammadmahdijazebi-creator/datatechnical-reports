@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/201-CEKHOOZ/01-CEKHOOZ_Dashboard.jpg",
       "message_id": 34093
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/201-CEKHOOZ/02-00_Structure.jpg",
+      "message_id": 34094
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/201-CEKHOOZ/02-00_Structure.jpg"
+  "in_flight": null
 }
