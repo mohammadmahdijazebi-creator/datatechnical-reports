@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/074-ASIA/01-ASIA_Dashboard.jpg",
       "message_id": 33203
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/074-ASIA/02-00_Structure.jpg",
+      "message_id": 33204
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/074-ASIA/02-00_Structure.jpg"
+  "in_flight": null
 }
