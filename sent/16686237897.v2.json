@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1316-SaudiRiyal/05-03_Regression_Fibonacci.jpg",
       "message_id": 32650
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1316-SaudiRiyal/06-26_SaudiRiyal_Cash_Long_Term.jpg",
+      "message_id": 32651
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1316-SaudiRiyal/06-26_SaudiRiyal_Cash_Long_Term.jpg"
+  "in_flight": null
 }
