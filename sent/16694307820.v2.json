@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/113-BANKO/08-28_Image_Atlas.jpg",
       "message_id": 33451
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/113-BANKO/14-BANKO_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 33452
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/113-BANKO/14-BANKO_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
