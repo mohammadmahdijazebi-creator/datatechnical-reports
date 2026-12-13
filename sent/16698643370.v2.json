@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/177-BUALI/05-03_Regression_Fibonacci.jpg",
       "message_id": 33879
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/177-BUALI/06-26_BUALI_Cash_Long_Term.jpg",
+      "message_id": 33880
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/177-BUALI/06-26_BUALI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
