@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/220-CHATR/01-CHATR_Dashboard.jpg",
       "message_id": 34255
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/220-CHATR/02-00_Structure.jpg",
+      "message_id": 34256
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/220-CHATR/02-00_Structure.jpg"
+  "in_flight": null
 }
