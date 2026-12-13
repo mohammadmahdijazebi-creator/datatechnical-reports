@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/099-AzerbaijaniManat/14-AzerbaijaniManat_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33356
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/099-AzerbaijaniManat/29-29_Channel_EFG.jpg",
+      "message_id": 33357
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/099-AzerbaijaniManat/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
