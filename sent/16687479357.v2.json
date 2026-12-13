@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/001-2X/07-27_Log_Waves.jpg",
       "message_id": 32754
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/001-2X/08-28_Image_Atlas.jpg",
+      "message_id": 32755
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/001-2X/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
