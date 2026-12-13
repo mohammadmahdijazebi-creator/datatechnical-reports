@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/110-BANKER/14-BANKER_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33434
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/110-BANKER/29-29_Channel_EFG.jpg",
+      "message_id": 33435
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/110-BANKER/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
