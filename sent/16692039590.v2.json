@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/085-AU-ETFs-INDEX/29-29_Channel_EFG.jpg",
       "message_id": 33267
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/085-AU-ETFs-INDEX/30-30_Neely_Daily.jpg",
+      "message_id": 33268
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/085-AU-ETFs-INDEX/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
