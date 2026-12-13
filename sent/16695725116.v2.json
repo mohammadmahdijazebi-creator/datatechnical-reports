@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/120-BazarAvalFarabourse/02-00_Structure.jpg",
       "message_id": 33487
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/120-BazarAvalFarabourse/05-03_Regression_Fibonacci.jpg",
+      "message_id": 33488
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/120-BazarAvalFarabourse/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
