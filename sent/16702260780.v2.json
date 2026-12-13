@@ -2,6 +2,11 @@
   "artifact": "16702260780",
   "fingerprint": "19bc2a3db3944cbc1c902c2960ab5618e0b52a61ee099e7b91d1e2bfd020c104",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/217-ChandReshteSanati/01-ChandReshteSanati_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/217-ChandReshteSanati/01-ChandReshteSanati_Dashboard.jpg",
+      "message_id": 34228
+    }
+  ],
+  "in_flight": null
 }
