@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/086-AustralianDollar/30-30_Neely_Daily.jpg",
       "message_id": 33277
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/087-AUTODARIUSH/01-AUTODARIUSH_Dashboard.jpg",
+      "message_id": 33278
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/087-AUTODARIUSH/01-AUTODARIUSH_Dashboard.jpg"
+  "in_flight": null
 }
