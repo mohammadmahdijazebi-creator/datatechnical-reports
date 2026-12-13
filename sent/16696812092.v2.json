@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/143-BEKHAVAR/14-BEKHAVAR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33658
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/143-BEKHAVAR/29-29_Channel_EFG.jpg",
+      "message_id": 33659
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/143-BEKHAVAR/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
