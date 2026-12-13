@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/225-CHEKAREN/01-CHEKAREN_Dashboard.jpg",
       "message_id": 34282
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/225-CHEKAREN/02-00_Structure.jpg",
+      "message_id": 34283
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/225-CHEKAREN/02-00_Structure.jpg"
+  "in_flight": null
 }
