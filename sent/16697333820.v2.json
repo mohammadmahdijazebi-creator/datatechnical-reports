@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/163-BESWITHC/30-30_Neely_Daily.jpg",
       "message_id": 33808
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/164-BETAK/01-BETAK_Dashboard.jpg",
+      "message_id": 33809
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/164-BETAK/01-BETAK_Dashboard.jpg"
+  "in_flight": null
 }
