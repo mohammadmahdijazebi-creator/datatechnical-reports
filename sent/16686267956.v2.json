@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-09/1320-SayerMadan/01-SayerMadan_Dashboard.jpg",
       "message_id": 32675
+    },
+    {
+      "file": "Ready-to-Send/2026-12-09/1320-SayerMadan/02-00_Structure.jpg",
+      "message_id": 32676
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-09/1320-SayerMadan/02-00_Structure.jpg"
+  "in_flight": null
 }
