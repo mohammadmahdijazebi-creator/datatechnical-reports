@@ -2,6 +2,11 @@
   "artifact": "16696812092",
   "fingerprint": "7290ad44a4fe78875dd0441a0371190bca724165fafb6d9f0761de5e08e498e7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/142-BEKAM/01-BEKAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/142-BEKAM/01-BEKAM_Dashboard.jpg",
+      "message_id": 33643
+    }
+  ],
+  "in_flight": null
 }
