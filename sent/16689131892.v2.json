@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/020-AGAS/07-27_Log_Waves.jpg",
       "message_id": 32859
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/020-AGAS/08-28_Image_Atlas.jpg",
+      "message_id": 32860
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/020-AGAS/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
