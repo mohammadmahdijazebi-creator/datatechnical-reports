@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/107-BANIAN/30-30_Neely_Daily.jpg",
       "message_id": 33409
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/108-BANKA/01-BANKA_Dashboard.jpg",
+      "message_id": 33410
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/108-BANKA/01-BANKA_Dashboard.jpg"
+  "in_flight": null
 }
