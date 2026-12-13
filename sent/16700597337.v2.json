@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/203-CEKORD/01-CEKORD_Dashboard.jpg",
       "message_id": 34102
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/203-CEKORD/02-00_Structure.jpg",
+      "message_id": 34103
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/203-CEKORD/02-00_Structure.jpg"
+  "in_flight": null
 }
