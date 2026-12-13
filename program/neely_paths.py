@@ -1,7 +1,7 @@
 """Conditional swing projections, not a classifier of complete NeoWave patterns."""
 from datetime import timedelta
 from pathlib import Path
-from io import BytesIO
+from zar_text import Zar
 import math
 import numpy as np
 import jdatetime
@@ -118,10 +118,9 @@ def compose(lower,out,symbol,label,dates,h,l,c,piv,e,num,pct):
     paths,reason=project(h,l,c,piv,e); n=len(c)-1
     days,partial=sessions(dates[-1],max((p['last']-n for p in paths),default=0))
     fig=plt.figure(figsize=(16,13 if len(paths)==2 else 8),facecolor='white')
+    ink=Zar()
     def text(y,s,size=14,color=NAVY,x=.96):
-        obj=fig.text(x,y,fa(s.translate(DIGITS)),fontproperties=F,ha='right',va='center',fontsize=size,color=color)
-        width=obj.get_window_extent(fig.canvas.get_renderer()).width
-        if width>fig.bbox.width*.88:obj.set_fontsize(size*fig.bbox.width*.88/width)
+        ink.line(x,y,s,size,color,size>=17,limit=.51 if y>.94 or y<.04 else .87)
     def stamp(i):return jal(days[i-n])[5:]
     def interval(i,j):return stamp(i) if i==j else stamp(i)+' تا '+stamp(j)
     two=len(paths)==2
@@ -176,7 +175,7 @@ def compose(lower,out,symbol,label,dates,h,l,c,piv,e,num,pct):
         text(.066,'زمان امتداد بر اساس سرعت متوسط حرکت است. تاریخ‌ها برآورد شمسی‌اند؛ توقف نماد یا تعطیلی پیش‌بینی‌نشده می‌تواند آن‌ها را تغییر دهد.',13,GRAY)
         text(.029,'برآورد مشروط به سبک نیلی، نه تأیید الگو یا پیش‌بینی قطعی',13,GREEN)
         fig.text(.08,.022,'@CharsooyeBazarBourse',size=12,color=GREEN)
-        top=BytesIO();fig.savefig(top,dpi=150)
+        top=ink.save(fig)
     finally:plt.close(fig)
     with Image.open(top) as a, Image.open(lower) as b:
         canvas=Image.new('RGB',(a.width,a.height+b.height),'white');canvas.paste(a);canvas.paste(b,(0,a.height))

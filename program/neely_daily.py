@@ -1,6 +1,6 @@
 """Two-panel daily chart. Extrema are selected by a reversal filter, not proof of a Neely pattern."""
 from datetime import date
-from io import BytesIO
+from zar_text import Zar
 from neely_paths import structure,compose
 from pathlib import Path
 import numpy as np
@@ -35,10 +35,11 @@ def render(rows,symbol,out,*,intraday=False):
         series=h if direction==1 else l
     start=max(0,piv[0][0]-5) if piv else max(0,n-119)
     def num(v):return f'{v:,.0f}' if abs(v)>=100 else f'{v:,.2f}'
-    def rtl(s):return fa(s.translate(DIGITS))
+    ink=Zar()
     fig=plt.figure(figsize=(16,13.5),facecolor='white')
     def txt(x,y,s,size=19,col=INK,bold=False,left=False):
-        fig.text(x,y,rtl(s),ha='left' if left else 'right',va='center',fontfamily=zar,fontsize=size,color=col,weight='bold' if bold else 'normal')
+        limit=.42 if y in (.92,.57) else .55 if y>.94 or y<.03 else .87
+        ink.line(x,y,s,size,col,bold,'left' if left else 'right',limit)
     def panel(begin,bottom,height,future):
         ax=fig.add_axes([.102,bottom,.86,height]);idx=np.arange(begin,n+1);span=max(1,n-begin)
         ax.set_facecolor('#f2f8f9');ax.axvspan(n,n+span*future+1,color='#fff6e6',zorder=0)
@@ -107,7 +108,7 @@ def render(rows,symbol,out,*,intraday=False):
         for i,s in enumerate(notes):txt(.96,.123-.034*i,s,17)
         txt(.96,.019,'مقیاس خطی بر حسب '+unit+' معاملاتی ـ ناحیه کرم خارج از داده است.',15,GRAY)
         fig.text(.085,.016,'@CharsooyeBazarBourse',size=12,color=TEAL)
-        lower=BytesIO();fig.savefig(lower,dpi=150,format='png')
+        lower=ink.save(fig)
     finally:plt.close(fig)
     if intraday:
         from intraday_paths import draw
