@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/103-BALAS/02-00_Structure.jpg",
       "message_id": 33381
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/103-BALAS/05-03_Regression_Fibonacci.jpg",
+      "message_id": 33382
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/103-BALAS/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
