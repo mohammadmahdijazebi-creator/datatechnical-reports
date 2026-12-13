@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/103-BALAS/08-28_Image_Atlas.jpg",
       "message_id": 33385
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/103-BALAS/14-BALAS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 33386
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/103-BALAS/14-BALAS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
