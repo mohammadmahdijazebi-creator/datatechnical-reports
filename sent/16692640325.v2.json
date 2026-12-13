@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/068-ASAM/14-ASAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 33182
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/068-ASAM/29-29_Channel_EFG.jpg",
+      "message_id": 33183
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/068-ASAM/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
