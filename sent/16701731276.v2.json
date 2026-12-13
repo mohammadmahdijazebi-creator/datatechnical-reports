@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/210-CEROOD/02-00_Structure.jpg",
       "message_id": 34166
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/210-CEROOD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 34167
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/210-CEROOD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
