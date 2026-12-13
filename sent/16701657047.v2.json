@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/214-CESOOFI/30-30_Neely_Daily.jpg",
       "message_id": 34209
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/215-CETRAN/01-CETRAN_Dashboard.jpg",
+      "message_id": 34210
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/215-CETRAN/01-CETRAN_Dashboard.jpg"
+  "in_flight": null
 }
