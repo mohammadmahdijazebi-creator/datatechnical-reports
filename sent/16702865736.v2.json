@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/223-CHEKAPA/30-30_Neely_Daily.jpg",
       "message_id": 34281
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/225-CHEKAREN/01-CHEKAREN_Dashboard.jpg",
+      "message_id": 34282
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/225-CHEKAREN/01-CHEKAREN_Dashboard.jpg"
+  "in_flight": null
 }
