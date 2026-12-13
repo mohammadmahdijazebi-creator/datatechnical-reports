@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/218-CHAP/14-CHAP_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 34243
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/218-CHAP/29-29_Channel_EFG.jpg",
+      "message_id": 34244
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/218-CHAP/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
