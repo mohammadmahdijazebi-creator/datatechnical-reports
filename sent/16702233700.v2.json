@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/228-CHENOPA/01-CHENOPA_Dashboard.jpg",
       "message_id": 34309
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/228-CHENOPA/02-00_Structure.jpg",
+      "message_id": 34310
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/228-CHENOPA/02-00_Structure.jpg"
+  "in_flight": null
 }
