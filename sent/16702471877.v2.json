@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/222-CHEFIBER/14-CHEFIBER_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 34270
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/222-CHEFIBER/29-29_Channel_EFG.jpg",
+      "message_id": 34271
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/222-CHEFIBER/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
