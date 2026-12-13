@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/046-APARDAZ/30-30_Neely_Daily.jpg",
       "message_id": 33037
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/048-ARAM/01-ARAM_Dashboard.jpg",
+      "message_id": 33038
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/048-ARAM/01-ARAM_Dashboard.jpg"
+  "in_flight": null
 }
