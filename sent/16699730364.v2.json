@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/181-CEARBIL/01-CEARBIL_Dashboard.jpg",
       "message_id": 33913
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/181-CEARBIL/02-00_Structure.jpg",
+      "message_id": 33914
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/181-CEARBIL/02-00_Structure.jpg"
+  "in_flight": null
 }
