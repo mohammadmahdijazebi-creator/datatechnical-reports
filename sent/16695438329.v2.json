@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/134-BEHINRO/08-28_Image_Atlas.jpg",
       "message_id": 33576
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/134-BEHINRO/14-BEHINRO_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 33577
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/134-BEHINRO/14-BEHINRO_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
