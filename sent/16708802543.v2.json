@@ -2,6 +2,11 @@
   "artifact": "16708802543",
   "fingerprint": "c67e52bebf5987ad15cd94075e9dace7c46d8214aff1c3d3f9b403048573ce2b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/320-DEOSVEH/01-DEOSVEH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/320-DEOSVEH/01-DEOSVEH_Dashboard.jpg",
+      "message_id": 34940
+    }
+  ],
+  "in_flight": null
 }
