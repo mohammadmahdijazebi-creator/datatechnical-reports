@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/768-KHEFOLA/02-00_Structure.jpg",
       "message_id": 38153
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/768-KHEFOLA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 38154
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/768-KHEFOLA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
