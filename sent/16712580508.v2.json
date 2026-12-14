@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/373-ESTARZ/30-30_Neely_Daily.jpg",
       "message_id": 35246
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/374-ESTEGHLAL/01-ESTEGHLAL_Dashboard.jpg",
+      "message_id": 35247
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/374-ESTEGHLAL/01-ESTEGHLAL_Dashboard.jpg"
+  "in_flight": null
 }
