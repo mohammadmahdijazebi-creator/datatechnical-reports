@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/566-GHSHEKAR/30-30_Neely_Daily.jpg",
       "message_id": 36774
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/567-GOHARAN/01-GOHARAN_Dashboard.jpg",
+      "message_id": 36775
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/567-GOHARAN/01-GOHARAN_Dashboard.jpg"
+  "in_flight": null
 }
