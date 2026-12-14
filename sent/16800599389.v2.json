@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/839-LEPAYAM/01-LEPAYAM_Dashboard.jpg",
       "message_id": 38725
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/839-LEPAYAM/02-00_Structure.jpg",
+      "message_id": 38726
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/839-LEPAYAM/02-00_Structure.jpg"
+  "in_flight": null
 }
