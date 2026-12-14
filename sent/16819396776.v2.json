@@ -2,6 +2,11 @@
   "artifact": "16819396776",
   "fingerprint": "77d04753a906a3d71ebf58fe716f5742ab874af10876c83b4e9e09b0ba8c1504",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/941-NIRVANA/01-NIRVANA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/941-NIRVANA/01-NIRVANA_Dashboard.jpg",
+      "message_id": 39369
+    }
+  ],
+  "in_flight": null
 }
