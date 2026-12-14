@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/795-KHOMRA/01-KHOMRA_Dashboard.jpg",
       "message_id": 38373
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/795-KHOMRA/02-00_Structure.jpg",
+      "message_id": 38374
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/795-KHOMRA/02-00_Structure.jpg"
+  "in_flight": null
 }
