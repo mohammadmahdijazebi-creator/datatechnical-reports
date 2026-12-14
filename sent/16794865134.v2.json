@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/804-KHRING/29-29_Channel_EFG.jpg",
       "message_id": 38443
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/804-KHRING/30-30_Neely_Daily.jpg",
+      "message_id": 38444
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/804-KHRING/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
