@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/303-DEALBOR/01-DEALBOR_Dashboard.jpg",
       "message_id": 34787
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/303-DEALBOR/02-00_Structure.jpg",
+      "message_id": 34788
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/303-DEALBOR/02-00_Structure.jpg"
+  "in_flight": null
 }
