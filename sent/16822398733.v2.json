@@ -2,6 +2,11 @@
   "artifact": "16822398733",
   "fingerprint": "45624738f070b158e7a0d809117496e6cfe68fba6db91cfdbf2b736da3d712a5",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/982-PALAYESH/01-PALAYESH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/982-PALAYESH/01-PALAYESH_Dashboard.jpg",
+      "message_id": 39576
+    }
+  ],
+  "in_flight": null
 }
