@@ -2,6 +2,11 @@
   "artifact": "16716445030",
   "fingerprint": "d6bdafb509633bdd78e937205867d93ab3fb195bff00739f51709108745ebcae",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/424-FEIRA/01-FEIRA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/424-FEIRA/01-FEIRA_Dashboard.jpg",
+      "message_id": 35576
+    }
+  ],
+  "in_flight": null
 }
