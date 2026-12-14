@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/780-KHKAR/02-00_Structure.jpg",
       "message_id": 38257
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/780-KHKAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 38258
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/780-KHKAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
