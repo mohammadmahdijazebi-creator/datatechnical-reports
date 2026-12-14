@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/711-KEFRA/01-KEFRA_Dashboard.jpg",
       "message_id": 37719
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/711-KEFRA/02-00_Structure.jpg",
+      "message_id": 37720
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/711-KEFRA/02-00_Structure.jpg"
+  "in_flight": null
 }
