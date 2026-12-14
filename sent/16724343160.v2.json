@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/536-GHEPINO/29-29_Channel_EFG.jpg",
       "message_id": 36482
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/536-GHEPINO/30-30_Neely_Daily.jpg",
+      "message_id": 36483
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/536-GHEPINO/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
