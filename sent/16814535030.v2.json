@@ -2,6 +2,11 @@
   "artifact": "16814535030",
   "fingerprint": "d1acd2943e50ec5b70aa16bad149ef72259c707f5bc41dfc008d3149f71d80af",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/913-NAMAK/01-NAMAK_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/913-NAMAK/01-NAMAK_Dashboard.jpg",
+      "message_id": 39199
+    }
+  ],
+  "in_flight": null
 }
