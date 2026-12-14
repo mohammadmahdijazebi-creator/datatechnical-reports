@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/822-KOOCHIN/01-KOOCHIN_Dashboard.jpg",
       "message_id": 38594
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/822-KOOCHIN/02-00_Structure.jpg",
+      "message_id": 38595
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/822-KOOCHIN/02-00_Structure.jpg"
+  "in_flight": null
 }
