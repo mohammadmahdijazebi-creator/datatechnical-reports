@@ -247,9 +247,18 @@
     [
       "CYAN_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpw22di737/tmpvasij18x/build/CYAN_20261213_error_20261214_002437_233186.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpw22di737/tmpvasij18x/build/tmp3o9868bi/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "DAMON_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpzj_grdl3/tmpxo_dwdbb/build/DAMON_20261213_error_20261214_002848_371079.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpzj_grdl3/tmpxo_dwdbb/build/tmpyfi31a4b/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "DANAYAN_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpzj_grdl3/tmpg0xjvxlo/build/DANAYAN_20261212_error_20261214_002849_594402.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpzj_grdl3/tmpg0xjvxlo/build/tmpv8bkvguo/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 279,
+  "next": 282,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16705334269"
 }
