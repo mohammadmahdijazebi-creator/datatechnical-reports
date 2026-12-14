@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/407-FARAZ/08-28_Image_Atlas.jpg",
       "message_id": 35441
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/407-FARAZ/14-FARAZ_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 35442
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/407-FARAZ/14-FARAZ_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
