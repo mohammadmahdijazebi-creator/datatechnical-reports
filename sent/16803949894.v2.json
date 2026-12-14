@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/872-MEHR/30-30_Neely_Daily.jpg",
       "message_id": 38946
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/873-MELAT/01-MELAT_Dashboard.jpg",
+      "message_id": 38947
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/873-MELAT/01-MELAT_Dashboard.jpg"
+  "in_flight": null
 }
