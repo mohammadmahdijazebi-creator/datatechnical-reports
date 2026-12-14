@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/738-KERMAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 37933
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/738-KERMAN/06-26_KERMAN_Cash_Long_Term.jpg",
+      "message_id": 37934
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/738-KERMAN/06-26_KERMAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
