@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/803-KHRIKHT/30-30_Neely_Daily.jpg",
       "message_id": 38435
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/804-KHRING/01-KHRING_Dashboard.jpg",
+      "message_id": 38436
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/804-KHRING/01-KHRING_Dashboard.jpg"
+  "in_flight": null
 }
