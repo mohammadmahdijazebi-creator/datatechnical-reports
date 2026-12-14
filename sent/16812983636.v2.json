@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/912-NAMAD/02-00_Structure.jpg",
       "message_id": 39191
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/912-NAMAD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 39192
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/912-NAMAD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
