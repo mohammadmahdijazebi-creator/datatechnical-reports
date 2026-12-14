@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/805-KHSAPA/01-KHSAPA_Dashboard.jpg",
       "message_id": 38459
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/805-KHSAPA/02-00_Structure.jpg",
+      "message_id": 38460
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/805-KHSAPA/02-00_Structure.jpg"
+  "in_flight": null
 }
