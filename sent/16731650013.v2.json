@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/600-HEGOHAR/02-00_Structure.jpg",
       "message_id": 37014
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/600-HEGOHAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 37073
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/600-HEGOHAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
