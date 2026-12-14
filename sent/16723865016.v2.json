@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/522-GHEKOROSH/02-00_Structure.jpg",
       "message_id": 36335
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/522-GHEKOROSH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 36336
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/522-GHEKOROSH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
