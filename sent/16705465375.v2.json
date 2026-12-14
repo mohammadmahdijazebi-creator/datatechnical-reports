@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/269-CITIP2N38/02-00_Structure.jpg",
       "message_id": 34585
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/269-CITIP2N38/05-03_Regression_Fibonacci.jpg",
+      "message_id": 34586
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/269-CITIP2N38/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
