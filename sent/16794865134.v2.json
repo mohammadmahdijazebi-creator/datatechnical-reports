@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/804-KHRING/08-28_Image_Atlas.jpg",
       "message_id": 38441
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/804-KHRING/14-KHRING_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 38442
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/804-KHRING/14-KHRING_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
