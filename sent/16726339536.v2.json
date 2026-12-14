@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/560-GHGOLPA/02-00_Structure.jpg",
       "message_id": 36722
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/560-GHGOLPA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 36723
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/560-GHGOLPA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
