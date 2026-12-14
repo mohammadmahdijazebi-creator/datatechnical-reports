@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/877-MESGON/30-30_Neely_Daily.jpg",
       "message_id": 38982
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/879-METAL/01-METAL_Dashboard.jpg",
+      "message_id": 38983
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/879-METAL/01-METAL_Dashboard.jpg"
+  "in_flight": null
 }
