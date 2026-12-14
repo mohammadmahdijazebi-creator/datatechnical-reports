@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/421-FEGHADIR/30-30_Neely_Daily.jpg",
       "message_id": 35557
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/422-FEGOSTAR/01-FEGOSTAR_Dashboard.jpg",
+      "message_id": 35558
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/422-FEGOSTAR/01-FEGOSTAR_Dashboard.jpg"
+  "in_flight": null
 }
