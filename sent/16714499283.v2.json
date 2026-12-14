@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/415-FBIRA/14-FBIRA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 35519
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/415-FBIRA/29-29_Channel_EFG.jpg",
+      "message_id": 35520
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/415-FBIRA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
