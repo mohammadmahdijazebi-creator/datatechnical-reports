@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/552-GHEVITA/01-GHEVITA_Dashboard.jpg",
       "message_id": 36634
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/552-GHEVITA/02-00_Structure.jpg",
+      "message_id": 36635
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/552-GHEVITA/02-00_Structure.jpg"
+  "in_flight": null
 }
