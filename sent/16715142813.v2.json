@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/422-FEGOSTAR/08-28_Image_Atlas.jpg",
       "message_id": 35563
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/422-FEGOSTAR/14-FEGOSTAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 35564
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/422-FEGOSTAR/14-FEGOSTAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
