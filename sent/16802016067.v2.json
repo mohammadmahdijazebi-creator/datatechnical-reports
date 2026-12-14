@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/837-LEKHAZAR/01-LEKHAZAR_Dashboard.jpg",
       "message_id": 38707
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/837-LEKHAZAR/02-00_Structure.jpg",
+      "message_id": 38708
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/837-LEKHAZAR/02-00_Structure.jpg"
+  "in_flight": null
 }
