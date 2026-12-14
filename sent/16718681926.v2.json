@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/464-FEZAR/29-29_Channel_EFG.jpg",
       "message_id": 35885
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/464-FEZAR/30-30_Neely_Daily.jpg",
+      "message_id": 35886
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/464-FEZAR/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
