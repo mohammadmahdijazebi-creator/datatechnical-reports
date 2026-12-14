@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/871-MEHRMOM/30-30_Neely_Daily.jpg",
       "message_id": 38932
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/872-MEHR/01-MEHR_Dashboard.jpg",
+      "message_id": 38933
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/872-MEHR/01-MEHR_Dashboard.jpg"
+  "in_flight": null
 }
