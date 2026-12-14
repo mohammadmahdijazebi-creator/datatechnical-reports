@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/339-DEY/02-00_Structure.jpg",
       "message_id": 35108
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/339-DEY/05-03_Regression_Fibonacci.jpg",
+      "message_id": 35109
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/339-DEY/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
