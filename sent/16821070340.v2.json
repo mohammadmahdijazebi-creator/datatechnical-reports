@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/959-NorwegianKrone/30-30_Neely_Daily.jpg",
       "message_id": 39422
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/960-NOVIN/01-NOVIN_Dashboard.jpg",
+      "message_id": 39423
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/960-NOVIN/01-NOVIN_Dashboard.jpg"
+  "in_flight": null
 }
