@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/284-DanishKrone/01-DanishKrone_Dashboard.jpg",
       "message_id": 34670
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/284-DanishKrone/02-00_Structure.jpg",
+      "message_id": 34671
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/284-DanishKrone/02-00_Structure.jpg"
+  "in_flight": null
 }
