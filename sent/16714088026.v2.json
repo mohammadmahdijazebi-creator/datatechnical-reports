@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/411-FARS/01-FARS_Dashboard.jpg",
       "message_id": 35477
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/411-FARS/02-00_Structure.jpg",
+      "message_id": 35478
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/411-FARS/02-00_Structure.jpg"
+  "in_flight": null
 }
