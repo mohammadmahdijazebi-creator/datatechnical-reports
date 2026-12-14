@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/821-KolHamVazn/01-KolHamVazn_Dashboard.jpg",
       "message_id": 38585
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/821-KolHamVazn/02-00_Structure.jpg",
+      "message_id": 38586
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/821-KolHamVazn/02-00_Structure.jpg"
+  "in_flight": null
 }
