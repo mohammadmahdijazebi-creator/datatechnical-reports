@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/622-HYBRID/30-30_Neely_Daily.jpg",
       "message_id": 37292
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/623-IndianRupee/01-IndianRupee_Dashboard.jpg",
+      "message_id": 37293
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/623-IndianRupee/01-IndianRupee_Dashboard.jpg"
+  "in_flight": null
 }
