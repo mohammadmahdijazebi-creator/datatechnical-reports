@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/791-KHODKAFA/01-KHODKAFA_Dashboard.jpg",
       "message_id": 38337
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/791-KHODKAFA/02-00_Structure.jpg",
+      "message_id": 38338
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/791-KHODKAFA/02-00_Structure.jpg"
+  "in_flight": null
 }
