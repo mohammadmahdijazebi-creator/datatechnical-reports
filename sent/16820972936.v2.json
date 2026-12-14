@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/970-OPAL/14-OPAL_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 39501
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/970-OPAL/29-29_Channel_EFG.jpg",
+      "message_id": 39502
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/970-OPAL/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
