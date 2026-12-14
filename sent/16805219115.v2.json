@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/867-MAZEH/05-03_Regression_Fibonacci.jpg",
       "message_id": 38889
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/867-MAZEH/06-26_MAZEH_Cash_Long_Term.jpg",
+      "message_id": 38890
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/867-MAZEH/06-26_MAZEH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
