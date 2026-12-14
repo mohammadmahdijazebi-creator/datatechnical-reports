@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/691-KASPIAN/30-30_Neely_Daily.jpg",
       "message_id": 37560
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/693-KAVEH/01-KAVEH_Dashboard.jpg",
+      "message_id": 37561
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/693-KAVEH/01-KAVEH_Dashboard.jpg"
+  "in_flight": null
 }
