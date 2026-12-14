@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/524-GHEMAHRA/30-30_Neely_Daily.jpg",
       "message_id": 36379
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/525-GHEMARG/01-GHEMARG_Dashboard.jpg",
+      "message_id": 36380
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/525-GHEMARG/01-GHEMARG_Dashboard.jpg"
+  "in_flight": null
 }
