@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/753-KETRAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 38023
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/753-KETRAM/06-26_KETRAM_Cash_Long_Term.jpg",
+      "message_id": 38024
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/753-KETRAM/06-26_KETRAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
