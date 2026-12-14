@@ -106,7 +106,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/846-MAFAKHER/29-29_Channel_EFG.jpg",
       "message_id": 38795
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/846-MAFAKHER/30-30_Neely_Daily.jpg",
+      "message_id": 38796
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/846-MAFAKHER/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
