@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/472-FOKA/29-29_Channel_EFG.jpg",
       "message_id": 35930
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/472-FOKA/30-30_Neely_Daily.jpg",
+      "message_id": 35931
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/472-FOKA/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
