@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/611-HESINA/01-HESINA_Dashboard.jpg",
       "message_id": 37175
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/611-HESINA/02-00_Structure.jpg",
+      "message_id": 37176
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/611-HESINA/02-00_Structure.jpg"
+  "in_flight": null
 }
