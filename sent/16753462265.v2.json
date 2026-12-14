@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/683-KARBON/30-30_Neely_Daily.jpg",
       "message_id": 37491
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/684-KARDAN/01-KARDAN_Dashboard.jpg",
+      "message_id": 37492
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/684-KARDAN/01-KARDAN_Dashboard.jpg"
+  "in_flight": null
 }
