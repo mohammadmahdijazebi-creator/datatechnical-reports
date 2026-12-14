@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/792-KHODRAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 38348
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/792-KHODRAN/06-26_KHODRAN_Cash_Long_Term.jpg",
+      "message_id": 38349
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/792-KHODRAN/06-26_KHODRAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
