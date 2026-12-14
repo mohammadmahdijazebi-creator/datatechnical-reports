@@ -2,6 +2,11 @@
   "artifact": "16722970100",
   "fingerprint": "4780cae50d39d4e1a871ef5d7b7120100db68bc66f31c07365a67b1f03e23ba0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/511-GHEDAM/01-GHEDAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/511-GHEDAM/01-GHEDAM_Dashboard.jpg",
+      "message_id": 36244
+    }
+  ],
+  "in_flight": null
 }
