@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/604-HEKMAT/14-HEKMAT_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 37118
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/604-HEKMAT/29-29_Channel_EFG.jpg",
+      "message_id": 37119
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/604-HEKMAT/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
