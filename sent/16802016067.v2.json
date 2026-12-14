@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/836-LEKHANE/30-30_Neely_Daily.jpg",
       "message_id": 38706
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/837-LEKHAZAR/01-LEKHAZAR_Dashboard.jpg",
+      "message_id": 38707
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/837-LEKHAZAR/01-LEKHAZAR_Dashboard.jpg"
+  "in_flight": null
 }
