@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/623-IndianRupee/08-28_Image_Atlas.jpg",
       "message_id": 37298
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/623-IndianRupee/14-IndianRupee_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 37299
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/623-IndianRupee/14-IndianRupee_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
