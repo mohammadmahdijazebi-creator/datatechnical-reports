@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/354-DORPAD/05-03_Regression_Fibonacci.jpg",
       "message_id": 35154
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/354-DORPAD/06-26_DORPAD_Cash_Long_Term.jpg",
+      "message_id": 35155
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/354-DORPAD/06-26_DORPAD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
