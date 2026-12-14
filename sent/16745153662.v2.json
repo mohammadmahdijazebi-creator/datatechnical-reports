@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/621-HUSHYAR/14-HUSHYAR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 37281
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/621-HUSHYAR/29-29_Channel_EFG.jpg",
+      "message_id": 37282
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/621-HUSHYAR/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
