@@ -2,6 +2,11 @@
   "artifact": "16747376098",
   "fingerprint": "e57eb859d9cd1b951dd0d2f88f535bfc719ed4598f7215e8f58cda587ade94ad",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/622-HYBRID/01-HYBRID_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/622-HYBRID/01-HYBRID_Dashboard.jpg",
+      "message_id": 37284
+    }
+  ],
+  "in_flight": null
 }
