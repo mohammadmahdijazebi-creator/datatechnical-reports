@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/698-KBOURSE/29-29_Channel_EFG.jpg",
       "message_id": 37613
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/698-KBOURSE/30-30_Neely_Daily.jpg",
+      "message_id": 37614
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/698-KBOURSE/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
