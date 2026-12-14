@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/291-DAROO/05-03_Regression_Fibonacci.jpg",
       "message_id": 34717
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/291-DAROO/06-26_DAROO_Cash_Long_Term.jpg",
+      "message_id": 34718
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/291-DAROO/06-26_DAROO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
