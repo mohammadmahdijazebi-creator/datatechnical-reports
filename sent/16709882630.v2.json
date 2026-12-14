@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/338-DEYRAN/01-DEYRAN_Dashboard.jpg",
       "message_id": 35098
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/338-DEYRAN/02-00_Structure.jpg",
+      "message_id": 35099
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/338-DEYRAN/02-00_Structure.jpg"
+  "in_flight": null
 }
