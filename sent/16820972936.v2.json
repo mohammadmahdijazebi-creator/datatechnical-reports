@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/970-OPAL/01-OPAL_Dashboard.jpg",
       "message_id": 39495
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/970-OPAL/02-00_Structure.jpg",
+      "message_id": 39496
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/970-OPAL/02-00_Structure.jpg"
+  "in_flight": null
 }
