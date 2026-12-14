@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/785-KHMEHR/30-30_Neely_Daily.jpg",
       "message_id": 38300
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/786-KHMEHVAR/01-KHMEHVAR_Dashboard.jpg",
+      "message_id": 38301
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/786-KHMEHVAR/01-KHMEHVAR_Dashboard.jpg"
+  "in_flight": null
 }
