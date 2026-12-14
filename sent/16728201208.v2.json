@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/566-GHSHEKAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 36768
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/566-GHSHEKAR/06-26_GHSHEKAR_Cash_Long_Term.jpg",
+      "message_id": 36769
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/566-GHSHEKAR/06-26_GHSHEKAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
