@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/315-DEKIMI/08-28_Image_Atlas.jpg",
       "message_id": 34900
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/315-DEKIMI/14-DEKIMI_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 34901
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/315-DEKIMI/14-DEKIMI_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
