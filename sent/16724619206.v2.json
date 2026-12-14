@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/543-GHESHAHD/05-03_Regression_Fibonacci.jpg",
       "message_id": 36550
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/543-GHESHAHD/06-26_GHESHAHD_Cash_Long_Term.jpg",
+      "message_id": 36551
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/543-GHESHAHD/06-26_GHESHAHD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
