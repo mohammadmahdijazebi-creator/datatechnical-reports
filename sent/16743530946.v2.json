@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/605-HEPARSA/30-30_Neely_Daily.jpg",
       "message_id": 37129
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/606-HEPARTO/01-HEPARTO_Dashboard.jpg",
+      "message_id": 37130
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/606-HEPARTO/01-HEPARTO_Dashboard.jpg"
+  "in_flight": null
 }
