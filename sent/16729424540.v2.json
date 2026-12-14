@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/588-HAMTARAZ/14-HAMTARAZ_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 36890
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/588-HAMTARAZ/29-29_Channel_EFG.jpg",
+      "message_id": 36891
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/588-HAMTARAZ/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
