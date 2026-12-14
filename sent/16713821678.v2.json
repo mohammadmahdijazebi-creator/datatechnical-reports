@@ -2,6 +2,11 @@
   "artifact": "16713821678",
   "fingerprint": "9061080c0707e1f32cce8898f1555c0caddcd8de81917fc08723a91856dbbb27",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/400-FaniMohandesi/01-FaniMohandesi_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/400-FaniMohandesi/01-FaniMohandesi_Dashboard.jpg",
+      "message_id": 35373
+    }
+  ],
+  "in_flight": null
 }
