@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/804-KHRING/14-KHRING_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 38442
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/804-KHRING/29-29_Channel_EFG.jpg",
+      "message_id": 38443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/804-KHRING/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
