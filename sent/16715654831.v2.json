@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/435-FEMORAD/01-FEMORAD_Dashboard.jpg",
       "message_id": 35675
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/435-FEMORAD/02-00_Structure.jpg",
+      "message_id": 35676
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/435-FEMORAD/02-00_Structure.jpg"
+  "in_flight": null
 }
