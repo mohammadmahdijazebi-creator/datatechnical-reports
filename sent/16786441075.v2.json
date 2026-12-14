@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/768-KHEFOLA/08-28_Image_Atlas.jpg",
       "message_id": 38157
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/768-KHEFOLA/14-KHEFOLA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 38158
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/768-KHEFOLA/14-KHEFOLA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
