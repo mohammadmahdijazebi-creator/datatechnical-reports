@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/434-FEMELI/01-FEMELI_Dashboard.jpg",
       "message_id": 35666
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/434-FEMELI/02-00_Structure.jpg",
+      "message_id": 35667
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/434-FEMELI/02-00_Structure.jpg"
+  "in_flight": null
 }
