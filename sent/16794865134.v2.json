@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/802-KHPOYESH/30-30_Neely_Daily.jpg",
       "message_id": 38426
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/803-KHRIKHT/01-KHRIKHT_Dashboard.jpg",
+      "message_id": 38427
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/803-KHRIKHT/01-KHRIKHT_Dashboard.jpg"
+  "in_flight": null
 }
