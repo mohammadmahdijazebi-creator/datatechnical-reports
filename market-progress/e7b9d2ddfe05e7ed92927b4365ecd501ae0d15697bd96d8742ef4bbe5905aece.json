@@ -701,7 +701,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpzgyqpg19/tmpg_zn2l6z/build/MaskanTehran_20240821_error_20261214_202005_217639.log\npzgyqpg19/tmpg_zn2l6z/build/tmpfeo1ndr1/program/main.py\", line 30, in <listcomp>\n    jobs=[prepare(f) for f in sorted((root/'inputs').glob('*.txt'))];(work/'jobs.json').write_text(json.dumps({s:[name,str(w/'input.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmpzgyqpg19/tmpg_zn2l6z/build/tmpfeo1ndr1/program/main.py\", line 14, in prepare\n    if missing.all():raise ValueError('No usable volume observations')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: No usable volume observations"
     ]
   ],
-  "next": 864,
+  "next": 867,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16805219115"
 }
