@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/641-JAVDAN/01-JAVDAN_Dashboard.jpg",
       "message_id": 37401
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/641-JAVDAN/02-00_Structure.jpg",
+      "message_id": 37402
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/641-JAVDAN/02-00_Structure.jpg"
+  "in_flight": null
 }
