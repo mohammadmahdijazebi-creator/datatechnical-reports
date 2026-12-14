@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/323-DERAKHSHAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 34974
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/323-DERAKHSHAN/06-26_DERAKHSHAN_Cash_Long_Term.jpg",
+      "message_id": 34975
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/323-DERAKHSHAN/06-26_DERAKHSHAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
