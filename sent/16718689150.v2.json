@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/467-FirstMarket/05-03_Regression_Fibonacci.jpg",
       "message_id": 35898
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/467-FirstMarket/06-26_FirstMarket_Cash_Long_Term.jpg",
+      "message_id": 35899
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/467-FirstMarket/06-26_FirstMarket_Cash_Long_Term.jpg"
+  "in_flight": null
 }
