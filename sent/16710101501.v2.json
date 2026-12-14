@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/333-DESOBHA/01-DESOBHA_Dashboard.jpg",
       "message_id": 35062
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/333-DESOBHA/02-00_Structure.jpg",
+      "message_id": 35063
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/333-DESOBHA/02-00_Structure.jpg"
+  "in_flight": null
 }
