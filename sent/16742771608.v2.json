@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/602-HEKESHTI/01-HEKESHTI_Dashboard.jpg",
       "message_id": 37094
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/602-HEKESHTI/02-00_Structure.jpg",
+      "message_id": 37095
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/602-HEKESHTI/02-00_Structure.jpg"
+  "in_flight": null
 }
