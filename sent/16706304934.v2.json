@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/299-DAVE/01-DAVE_Dashboard.jpg",
       "message_id": 34751
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/299-DAVE/02-00_Structure.jpg",
+      "message_id": 34752
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/299-DAVE/02-00_Structure.jpg"
+  "in_flight": null
 }
