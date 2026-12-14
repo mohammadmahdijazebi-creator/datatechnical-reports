@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/332-DESOBHAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 35055
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/332-DESOBHAN/06-26_DESOBHAN_Cash_Long_Term.jpg",
+      "message_id": 35056
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/332-DESOBHAN/06-26_DESOBHAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
