@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/838-LEPARS/05-03_Regression_Fibonacci.jpg",
       "message_id": 38718
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/838-LEPARS/06-26_LEPARS_Cash_Long_Term.jpg",
+      "message_id": 38719
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/838-LEPARS/06-26_LEPARS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
