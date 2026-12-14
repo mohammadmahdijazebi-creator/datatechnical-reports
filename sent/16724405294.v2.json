@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/528-GHEMINOO/05-03_Regression_Fibonacci.jpg",
       "message_id": 36409
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/528-GHEMINOO/06-26_GHEMINOO_Cash_Long_Term.jpg",
+      "message_id": 36410
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/528-GHEMINOO/06-26_GHEMINOO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
