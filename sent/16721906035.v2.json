@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/504-GHAZVIN/01-GHAZVIN_Dashboard.jpg",
       "message_id": 36170
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/504-GHAZVIN/02-00_Structure.jpg",
+      "message_id": 36171
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/504-GHAZVIN/02-00_Structure.jpg"
+  "in_flight": null
 }
