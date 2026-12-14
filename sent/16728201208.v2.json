@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/567-GOHARAN/02-00_Structure.jpg",
       "message_id": 36776
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/567-GOHARAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 36777
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/567-GOHARAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
