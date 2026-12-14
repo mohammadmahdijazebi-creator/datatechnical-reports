@@ -2,6 +2,11 @@
   "artifact": "16709882630",
   "fingerprint": "4e3ee711d2f6e17da58a3c4cd1bd624ce89956a52a10e4750906a4672fe6c13c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/337-DETOZI/01-DETOZI_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/337-DETOZI/01-DETOZI_Dashboard.jpg",
+      "message_id": 35089
+    }
+  ],
+  "in_flight": null
 }
