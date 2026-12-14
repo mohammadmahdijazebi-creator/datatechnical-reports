@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/456-FESADID/14-FESADID_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 35839
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/456-FESADID/29-29_Channel_EFG.jpg",
+      "message_id": 35840
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/456-FESADID/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
