@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/444-FEOLAY/14-FEOLAY_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 35744
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/444-FEOLAY/29-29_Channel_EFG.jpg",
+      "message_id": 35745
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/444-FEOLAY/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
