@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/589-HAMTA/30-30_Neely_Daily.jpg",
       "message_id": 36905
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/590-HAMVAZN/01-HAMVAZN_Dashboard.jpg",
+      "message_id": 36907
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/590-HAMVAZN/01-HAMVAZN_Dashboard.jpg"
+  "in_flight": null
 }
