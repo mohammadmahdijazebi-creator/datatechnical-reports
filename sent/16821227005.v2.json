@@ -2,6 +2,11 @@
   "artifact": "16821227005",
   "fingerprint": "5f52ef9ee4bb5986f17c70d0e3467b87e6e29f53b2f40942ff3410628c5b80ae",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/964-OJ/01-OJ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/964-OJ/01-OJ_Dashboard.jpg",
+      "message_id": 39450
+    }
+  ],
+  "in_flight": null
 }
