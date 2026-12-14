@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/524-GHEMAHRA/08-28_Image_Atlas.jpg",
       "message_id": 36370
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/524-GHEMAHRA/14-GHEMAHRA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 36372
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/524-GHEMAHRA/14-GHEMAHRA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
