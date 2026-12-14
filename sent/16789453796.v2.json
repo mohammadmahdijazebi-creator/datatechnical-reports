@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/795-KHOMRA/02-00_Structure.jpg",
       "message_id": 38374
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/795-KHOMRA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 38375
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/795-KHOMRA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
