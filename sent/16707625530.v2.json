@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/303-DEALBOR/05-03_Regression_Fibonacci.jpg",
       "message_id": 34789
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/303-DEALBOR/06-26_DEALBOR_Cash_Long_Term.jpg",
+      "message_id": 34790
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/303-DEALBOR/06-26_DEALBOR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
