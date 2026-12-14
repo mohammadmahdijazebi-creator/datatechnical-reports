@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/800-KHOSAZ/08-28_Image_Atlas.jpg",
       "message_id": 38405
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/800-KHOSAZ/14-KHOSAZ_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 38406
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/800-KHOSAZ/14-KHOSAZ_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
