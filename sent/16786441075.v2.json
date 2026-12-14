@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/767-KHEBORNA/01-KHEBORNA_Dashboard.jpg",
       "message_id": 38143
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/767-KHEBORNA/02-00_Structure.jpg",
+      "message_id": 38144
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/767-KHEBORNA/02-00_Structure.jpg"
+  "in_flight": null
 }
