@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/546-GHESHERIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 36577
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/546-GHESHERIN/06-26_GHESHERIN_Cash_Long_Term.jpg",
+      "message_id": 36578
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/546-GHESHERIN/06-26_GHESHERIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
