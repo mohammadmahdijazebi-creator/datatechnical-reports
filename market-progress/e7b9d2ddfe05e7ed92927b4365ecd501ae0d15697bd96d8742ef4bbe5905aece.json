@@ -525,7 +525,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpd4adydya/tmpkot84s93/build/HEARIA_20261212_error_20261214_082607_465495.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpd4adydya/tmpkot84s93/build/tmphuufgs17/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 609,
+  "next": 612,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16743754529"
 }
