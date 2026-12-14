@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/636-JAMTALA/01-JAMTALA_Dashboard.jpg",
       "message_id": 37356
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/636-JAMTALA/02-00_Structure.jpg",
+      "message_id": 37357
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/636-JAMTALA/02-00_Structure.jpg"
+  "in_flight": null
 }
