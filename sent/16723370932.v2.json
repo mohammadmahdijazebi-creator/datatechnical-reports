@@ -2,6 +2,11 @@
   "artifact": "16723370932",
   "fingerprint": "aa4d6ccfbc6dac0e8d6aed0b6bdacfecf6d12f6db023ea2661b005db9103a012",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/517-GHEGOLESTA/01-GHEGOLESTA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/517-GHEGOLESTA/01-GHEGOLESTA_Dashboard.jpg",
+      "message_id": 36289
+    }
+  ],
+  "in_flight": null
 }
