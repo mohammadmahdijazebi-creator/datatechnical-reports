@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/759-KHAVAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 38082
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/759-KHAVAR/06-26_KHAVAR_Cash_Long_Term.jpg",
+      "message_id": 38083
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/759-KHAVAR/06-26_KHAVAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
