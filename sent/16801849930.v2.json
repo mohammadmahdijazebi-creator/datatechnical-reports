@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/845-MADIRA/29-29_Channel_EFG.jpg",
       "message_id": 38786
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/845-MADIRA/30-30_Neely_Daily.jpg",
+      "message_id": 38787
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/845-MADIRA/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
