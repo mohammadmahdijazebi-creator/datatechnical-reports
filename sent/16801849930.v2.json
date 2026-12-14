@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/844-MADARAN/30-30_Neely_Daily.jpg",
       "message_id": 38778
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/845-MADIRA/01-MADIRA_Dashboard.jpg",
+      "message_id": 38779
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/845-MADIRA/01-MADIRA_Dashboard.jpg"
+  "in_flight": null
 }
