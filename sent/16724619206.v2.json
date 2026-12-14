@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/543-GHESHAHD/02-00_Structure.jpg",
       "message_id": 36549
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/543-GHESHAHD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 36550
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/543-GHESHAHD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
