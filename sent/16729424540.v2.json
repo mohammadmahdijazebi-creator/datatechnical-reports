@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/588-HAMTARAZ/29-29_Channel_EFG.jpg",
       "message_id": 36891
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/588-HAMTARAZ/30-30_Neely_Daily.jpg",
+      "message_id": 36892
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/588-HAMTARAZ/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
