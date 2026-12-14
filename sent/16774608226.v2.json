@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/733-KEPARS/30-30_Neely_Daily.jpg",
       "message_id": 37894
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/734-KEPARVAR/01-KEPARVAR_Dashboard.jpg",
+      "message_id": 37895
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/734-KEPARVAR/01-KEPARVAR_Dashboard.jpg"
+  "in_flight": null
 }
