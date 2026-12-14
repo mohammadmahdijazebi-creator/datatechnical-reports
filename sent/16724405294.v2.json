@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/527-GHEMAYE/08-28_Image_Atlas.jpg",
       "message_id": 36403
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/527-GHEMAYE/14-GHEMAYE_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 36404
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/527-GHEMAYE/14-GHEMAYE_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
