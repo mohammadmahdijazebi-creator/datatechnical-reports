@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/971-OPECOil/29-29_Channel_EFG.jpg",
       "message_id": 39511
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/971-OPECOil/30-30_Neely_Daily.jpg",
+      "message_id": 39512
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/971-OPECOil/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
