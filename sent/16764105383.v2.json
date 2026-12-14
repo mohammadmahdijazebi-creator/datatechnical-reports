@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/704-KEBAFGH/30-30_Neely_Daily.jpg",
       "message_id": 37673
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/705-KECERA/01-KECERA_Dashboard.jpg",
+      "message_id": 37674
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/705-KECERA/01-KECERA_Dashboard.jpg"
+  "in_flight": null
 }
