@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/674-KAKH/29-29_Channel_EFG.jpg",
       "message_id": 37454
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/674-KAKH/30-30_Neely_Daily.jpg",
+      "message_id": 37455
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/674-KAKH/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
