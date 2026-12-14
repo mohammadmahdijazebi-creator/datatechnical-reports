@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/930-NEMRINO/29-29_Channel_EFG.jpg",
       "message_id": 39306
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/930-NEMRINO/30-30_Neely_Daily.jpg",
+      "message_id": 39307
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/930-NEMRINO/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
