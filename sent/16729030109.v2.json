@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/569-GOLDA/30-30_Neely_Daily.jpg",
       "message_id": 36806
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/570-GOLDIRA/01-GOLDIRA_Dashboard.jpg",
+      "message_id": 36807
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/570-GOLDIRA/01-GOLDIRA_Dashboard.jpg"
+  "in_flight": null
 }
