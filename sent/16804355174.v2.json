@@ -2,6 +2,11 @@
   "artifact": "16804355174",
   "fingerprint": "7b711c60427dfd264d9740e236a6a3a38f6615fd99d64fc1c6b8d8f73123ee7c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/848-MahsolateCharmi/01-MahsolateCharmi_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/848-MahsolateCharmi/01-MahsolateCharmi_Dashboard.jpg",
+      "message_id": 38797
+    }
+  ],
+  "in_flight": null
 }
