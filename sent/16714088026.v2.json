@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/411-FARS/06-26_FARS_Cash_Long_Term.jpg",
       "message_id": 35480
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/411-FARS/07-27_Log_Waves.jpg",
+      "message_id": 35481
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/411-FARS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
