@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/831-LATIF/05-03_Regression_Fibonacci.jpg",
       "message_id": 38641
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/831-LATIF/06-26_LATIF_Cash_Long_Term.jpg",
+      "message_id": 38642
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/831-LATIF/06-26_LATIF_Cash_Long_Term.jpg"
+  "in_flight": null
 }
