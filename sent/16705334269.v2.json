@@ -2,6 +2,11 @@
   "artifact": "16705334269",
   "fingerprint": "18d65280420bf943e9fd0402b53f372a49fa4988bd35c84c7522276faf338a48",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/282-DANA/01-DANA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/282-DANA/01-DANA_Dashboard.jpg",
+      "message_id": 34638
+    }
+  ],
+  "in_flight": null
 }
