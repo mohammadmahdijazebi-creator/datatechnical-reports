@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/449-FEROJH/05-03_Regression_Fibonacci.jpg",
       "message_id": 35781
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/449-FEROJH/06-26_FEROJH_Cash_Long_Term.jpg",
+      "message_id": 35782
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/449-FEROJH/06-26_FEROJH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
