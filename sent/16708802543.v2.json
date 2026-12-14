@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/320-DEOSVEH/30-30_Neely_Daily.jpg",
       "message_id": 34948
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/321-DEPARS/01-DEPARS_Dashboard.jpg",
+      "message_id": 34949
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/321-DEPARS/01-DEPARS_Dashboard.jpg"
+  "in_flight": null
 }
