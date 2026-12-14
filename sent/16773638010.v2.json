@@ -2,6 +2,11 @@
   "artifact": "16773638010",
   "fingerprint": "95854025d1c706e5c4f97ae4d523c681cc9a56f2d66aec199ad48d5885849662",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/731-KENOOR/01-KENOOR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/731-KENOOR/01-KENOOR_Dashboard.jpg",
+      "message_id": 37877
+    }
+  ],
+  "in_flight": null
 }
