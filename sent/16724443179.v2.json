@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/532-GHENOOSH/30-30_Neely_Daily.jpg",
       "message_id": 36456
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/534-GHEPAK/01-GHEPAK_Dashboard.jpg",
+      "message_id": 36457
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/534-GHEPAK/01-GHEPAK_Dashboard.jpg"
+  "in_flight": null
 }
