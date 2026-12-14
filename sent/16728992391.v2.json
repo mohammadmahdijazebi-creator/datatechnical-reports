@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/575-GOVAHIZARFIAT/02-00_Structure.jpg",
       "message_id": 36835
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/575-GOVAHIZARFIAT/05-03_Regression_Fibonacci.jpg",
+      "message_id": 36836
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/575-GOVAHIZARFIAT/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
