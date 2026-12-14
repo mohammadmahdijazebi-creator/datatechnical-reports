@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/714-KEGOHAR/01-KEGOHAR_Dashboard.jpg",
       "message_id": 37746
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/714-KEGOHAR/02-00_Structure.jpg",
+      "message_id": 37747
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/714-KEGOHAR/02-00_Structure.jpg"
+  "in_flight": null
 }
