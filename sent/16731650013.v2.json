@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/599-HEGARDESH/30-30_Neely_Daily.jpg",
       "message_id": 37000
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/600-HEGOHAR/01-HEGOHAR_Dashboard.jpg",
+      "message_id": 37008
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/600-HEGOHAR/01-HEGOHAR_Dashboard.jpg"
+  "in_flight": null
 }
