@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/548-GHESHIR/01-GHESHIR_Dashboard.jpg",
       "message_id": 36593
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/548-GHESHIR/02-00_Structure.jpg",
+      "message_id": 36594
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/548-GHESHIR/02-00_Structure.jpg"
+  "in_flight": null
 }
