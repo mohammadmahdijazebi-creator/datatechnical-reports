@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/330-DESHIRI/14-DESHIRI_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 35041
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/330-DESHIRI/29-29_Channel_EFG.jpg",
+      "message_id": 35042
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/330-DESHIRI/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
