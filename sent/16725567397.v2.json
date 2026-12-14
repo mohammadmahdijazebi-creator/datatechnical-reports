@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/545-GHESHAZAR/01-GHESHAZAR_Dashboard.jpg",
       "message_id": 36566
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/545-GHESHAZAR/02-00_Structure.jpg",
+      "message_id": 36567
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/545-GHESHAZAR/02-00_Structure.jpg"
+  "in_flight": null
 }
