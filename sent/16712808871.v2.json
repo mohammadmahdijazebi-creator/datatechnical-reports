@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/398-FANAR/29-29_Channel_EFG.jpg",
       "message_id": 35362
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/398-FANAR/30-30_Neely_Daily.jpg",
+      "message_id": 35363
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/398-FANAR/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
