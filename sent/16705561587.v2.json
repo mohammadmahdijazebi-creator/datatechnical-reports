@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/274-CITITP2N29/30-30_Neely_Daily.jpg",
       "message_id": 34610
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/275-CoalMining/01-CoalMining_Dashboard.jpg",
+      "message_id": 34611
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/275-CoalMining/01-CoalMining_Dashboard.jpg"
+  "in_flight": null
 }
