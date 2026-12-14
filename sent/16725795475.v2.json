@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/540-GHESALEM/05-03_Regression_Fibonacci.jpg",
       "message_id": 36513
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/540-GHESALEM/06-26_GHESALEM_Cash_Long_Term.jpg",
+      "message_id": 36514
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/540-GHESALEM/06-26_GHESALEM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
