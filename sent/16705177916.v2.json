@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/279-DAMAVAND/08-28_Image_Atlas.jpg",
       "message_id": 34634
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/279-DAMAVAND/14-DAMAVAND_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 34635
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/279-DAMAVAND/14-DAMAVAND_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
