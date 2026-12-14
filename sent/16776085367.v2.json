@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/737-KERAZI/30-30_Neely_Daily.jpg",
       "message_id": 37930
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/738-KERMAN/01-KERMAN_Dashboard.jpg",
+      "message_id": 37931
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/738-KERMAN/01-KERMAN_Dashboard.jpg"
+  "in_flight": null
 }
