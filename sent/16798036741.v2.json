@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/808-KHTRAK/29-29_Channel_EFG.jpg",
       "message_id": 38493
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/808-KHTRAK/30-30_Neely_Daily.jpg",
+      "message_id": 38494
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/808-KHTRAK/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
