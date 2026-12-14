@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/318-DELOGHMA/02-00_Structure.jpg",
       "message_id": 34923
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/318-DELOGHMA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 34924
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/318-DELOGHMA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
