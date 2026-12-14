@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/449-FEROJH/14-FEROJH_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 35785
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/449-FEROJH/29-29_Channel_EFG.jpg",
+      "message_id": 35786
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/449-FEROJH/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
