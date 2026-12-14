@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/590-HAMVAZN/01-HAMVAZN_Dashboard.jpg",
       "message_id": 36907
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/590-HAMVAZN/02-00_Structure.jpg",
+      "message_id": 36908
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/590-HAMVAZN/02-00_Structure.jpg"
+  "in_flight": null
 }
