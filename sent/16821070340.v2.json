@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/960-NOVIN/01-NOVIN_Dashboard.jpg",
       "message_id": 39423
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/960-NOVIN/02-00_Structure.jpg",
+      "message_id": 39424
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/960-NOVIN/02-00_Structure.jpg"
+  "in_flight": null
 }
