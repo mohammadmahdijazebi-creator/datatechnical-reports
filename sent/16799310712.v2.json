@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/820-KolHamVaznIFB/30-30_Neely_Daily.jpg",
       "message_id": 38584
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/821-KolHamVazn/01-KolHamVazn_Dashboard.jpg",
+      "message_id": 38585
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/821-KolHamVazn/01-KolHamVazn_Dashboard.jpg"
+  "in_flight": null
 }
