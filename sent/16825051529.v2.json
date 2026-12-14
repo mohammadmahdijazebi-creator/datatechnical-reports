@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/980-PakistaniRupee/29-29_Channel_EFG.jpg",
       "message_id": 39565
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/980-PakistaniRupee/30-30_Neely_Daily.jpg",
+      "message_id": 39566
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/980-PakistaniRupee/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
