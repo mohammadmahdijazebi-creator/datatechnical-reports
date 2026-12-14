@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/359-EKALA/02-00_Structure.jpg",
       "message_id": 35180
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/359-EKALA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 35181
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/359-EKALA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
