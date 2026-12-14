@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/535-GHEPAZAR/30-30_Neely_Daily.jpg",
       "message_id": 36474
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/536-GHEPINO/01-GHEPINO_Dashboard.jpg",
+      "message_id": 36475
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/536-GHEPINO/01-GHEPINO_Dashboard.jpg"
+  "in_flight": null
 }
