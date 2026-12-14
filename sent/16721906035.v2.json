@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/502-GHARN/14-GHARN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 36158
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/502-GHARN/29-29_Channel_EFG.jpg",
+      "message_id": 36159
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/502-GHARN/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
