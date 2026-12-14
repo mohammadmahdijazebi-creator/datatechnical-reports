@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/839-LEPAYAM/08-28_Image_Atlas.jpg",
       "message_id": 38730
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/839-LEPAYAM/14-LEPAYAM_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 38731
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/839-LEPAYAM/14-LEPAYAM_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
