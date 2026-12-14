@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/416-FEAFZA/08-28_Image_Atlas.jpg",
       "message_id": 35527
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/416-FEAFZA/14-FEAFZA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 35528
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/416-FEAFZA/14-FEAFZA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
