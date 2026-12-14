@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/697-KBC/30-30_Neely_Daily.jpg",
       "message_id": 37605
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/698-KBOURSE/01-KBOURSE_Dashboard.jpg",
+      "message_id": 37606
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/698-KBOURSE/01-KBOURSE_Dashboard.jpg"
+  "in_flight": null
 }
