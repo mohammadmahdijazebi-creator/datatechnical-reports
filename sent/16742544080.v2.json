@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/609-HEREYL/01-HEREYL_Dashboard.jpg",
       "message_id": 37157
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/609-HEREYL/02-00_Structure.jpg",
+      "message_id": 37158
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/609-HEREYL/02-00_Structure.jpg"
+  "in_flight": null
 }
