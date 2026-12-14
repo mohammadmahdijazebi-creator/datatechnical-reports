@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/764-KHDIZEL/30-30_Neely_Daily.jpg",
       "message_id": 38124
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/765-KHEBAZRES/01-KHEBAZRES_Dashboard.jpg",
+      "message_id": 38125
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/765-KHEBAZRES/01-KHEBAZRES_Dashboard.jpg"
+  "in_flight": null
 }
