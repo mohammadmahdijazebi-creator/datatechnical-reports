@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/966-OmaniRial/05-03_Regression_Fibonacci.jpg",
       "message_id": 39470
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/966-OmaniRial/06-26_OmaniRial_Cash_Long_Term.jpg",
+      "message_id": 39471
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/966-OmaniRial/06-26_OmaniRial_Cash_Long_Term.jpg"
+  "in_flight": null
 }
