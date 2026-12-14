@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/636-JAMTALA/05-03_Regression_Fibonacci.jpg",
       "message_id": 37358
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/636-JAMTALA/06-26_JAMTALA_Cash_Long_Term.jpg",
+      "message_id": 37359
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/636-JAMTALA/06-26_JAMTALA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
