@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/779-KHGOSTAR/30-30_Neely_Daily.jpg",
       "message_id": 38255
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/780-KHKAR/01-KHKAR_Dashboard.jpg",
+      "message_id": 38256
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/780-KHKAR/01-KHKAR_Dashboard.jpg"
+  "in_flight": null
 }
