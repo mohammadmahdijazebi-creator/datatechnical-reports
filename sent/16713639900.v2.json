@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/407-FARAZ/14-FARAZ_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 35442
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/407-FARAZ/29-29_Channel_EFG.jpg",
+      "message_id": 35443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/407-FARAZ/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
