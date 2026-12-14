@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/783-KHKOMAK/02-00_Structure.jpg",
       "message_id": 38275
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/783-KHKOMAK/05-03_Regression_Fibonacci.jpg",
+      "message_id": 38276
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/783-KHKOMAK/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
