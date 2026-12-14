@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/330-DESHIRI/08-28_Image_Atlas.jpg",
       "message_id": 35040
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/330-DESHIRI/14-DESHIRI_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 35041
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/330-DESHIRI/14-DESHIRI_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
