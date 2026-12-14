@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/756-KHAHAN/14-KHAHAN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 38068
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/756-KHAHAN/29-29_Channel_EFG.jpg",
+      "message_id": 38069
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/756-KHAHAN/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
