@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/960-NOVIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 39425
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/960-NOVIN/06-26_NOVIN_Cash_Long_Term.jpg",
+      "message_id": 39426
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/960-NOVIN/06-26_NOVIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
