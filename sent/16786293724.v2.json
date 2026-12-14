@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/777-KHFANAR/08-28_Image_Atlas.jpg",
       "message_id": 38220
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/777-KHFANAR/14-KHFANAR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 38221
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/777-KHFANAR/14-KHFANAR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
