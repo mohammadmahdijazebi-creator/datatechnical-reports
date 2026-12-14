@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/409-FARMAKIAN/30-30_Neely_Daily.jpg",
       "message_id": 35462
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/410-FARMANI/01-FARMANI_Dashboard.jpg",
+      "message_id": 35463
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/410-FARMANI/01-FARMANI_Dashboard.jpg"
+  "in_flight": null
 }
