@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/712-KEGAZ/29-29_Channel_EFG.jpg",
       "message_id": 37735
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/712-KEGAZ/30-30_Neely_Daily.jpg",
+      "message_id": 37736
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/712-KEGAZ/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
