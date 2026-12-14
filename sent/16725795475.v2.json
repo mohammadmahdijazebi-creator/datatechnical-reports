@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/540-GHESALEM/07-27_Log_Waves.jpg",
       "message_id": 36515
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/540-GHESALEM/08-28_Image_Atlas.jpg",
+      "message_id": 36516
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/540-GHESALEM/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
