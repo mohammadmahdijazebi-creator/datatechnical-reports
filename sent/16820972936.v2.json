@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/970-OPAL/30-30_Neely_Daily.jpg",
       "message_id": 39503
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/971-OPECOil/01-OPECOil_Dashboard.jpg",
+      "message_id": 39504
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/971-OPECOil/01-OPECOil_Dashboard.jpg"
+  "in_flight": null
 }
