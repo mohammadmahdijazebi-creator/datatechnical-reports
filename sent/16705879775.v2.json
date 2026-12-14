@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/291-DAROO/14-DAROO_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 34721
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/291-DAROO/29-29_Channel_EFG.jpg",
+      "message_id": 34722
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/291-DAROO/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
