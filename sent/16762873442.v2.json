@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/700-KEAMA/30-30_Neely_Daily.jpg",
       "message_id": 37632
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/701-KEARA/01-KEARA_Dashboard.jpg",
+      "message_id": 37633
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/701-KEARA/01-KEARA_Dashboard.jpg"
+  "in_flight": null
 }
