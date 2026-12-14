@@ -77,6 +77,47 @@ def push_delivery_checkpoint():
     stop('Checkpoint not verified after bounded Git retries; inspect channel and journal')
 
 
+class MediaRejected(RuntimeError):
+    pass
+
+
+def compatible(p):
+    from io import BytesIO
+    try:
+        from PIL import Image, ImageOps
+    except ImportError:
+        # Pending deliveries can run before the workflow installs Python packages.
+        import shutil
+        exe = shutil.which('magick') or shutil.which('convert')
+        if not exe: stop('Install Pillow before pending delivery')
+        data = subprocess.check_output([exe, 'jpeg:-', '-auto-orient', '-strip', '-colorspace', 'sRGB', '-resize', '3200x3200>', '-interlace', 'none', '-quality', '90', 'jpeg:-'], input=p.read_bytes(), timeout=60)
+        out = BytesIO(data)
+    else:
+        out = BytesIO()
+        with Image.open(p) as src:
+            im = ImageOps.exif_transpose(src).convert('RGB')
+            im.thumbnail((3200, 3200), Image.Resampling.LANCZOS)
+            w,h = im.size
+            if max(w,h) > 19*min(w,h):
+                side = (max(w,h)+18)//19
+                im = ImageOps.pad(im,(max(w,side),max(h,side)),color='white')
+            im.save(out,'JPEG',quality=90,subsampling=0)
+    if not 0 < out.getbuffer().nbytes <= 9_500_000: stop('Converted JPEG size invalid')
+    out.seek(0)
+    return out
+
+
+def report(aid, caption, last, error):
+    repo = os.getenv('GITHUB_REPOSITORY','mohammadmahdijazebi-creator/datatechnical-reports')
+    url = f'https://github.com/{repo}/blob/main/sent/{aid}.v2.json'
+    text = f'{caption} | last confirmed in local journal: {last} | {error}'
+    text = ' '.join(text.replace(os.environ['REPORT_BOT_TOKEN'],'[redacted]').split())[:700]
+    print('::error::'+(text+' | '+url).replace('%','%25'),flush=True)
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf8') as s:
+            s.write(f'\n### Telegram delivery stopped\n\n    {text}\n\n[Open journal {aid}]({url}) — verify channel before resuming.\n')
+
+
 def api(session, token, method, fields, files=None):
     for attempt in range(4):
         try:
@@ -103,12 +144,29 @@ def api(session, token, method, fields, files=None):
                 from market_cutover import check_current
                 check_current()
             continue
-        stop(f'{method}: HTTP {status}, Telegram code {code if type(code) is int else "unknown"}; stopped, inspect journal')
+        desc = j.get('description')
+        desc = desc if isinstance(desc,str) else 'no description'
+        reason = f'{method}: HTTP {status}, Telegram code {code if type(code) is int else "unknown"}; {desc.replace(token,"[redacted]")[:240]!r}'
+        if (method == 'sendPhoto' and status == 400 and j.get('ok') is False
+                and type(code) is int and code == 400 and 'result' not in j
+                and desc.lower() in {'bad request: photo_invalid_dimensions','bad request: image_process_failed',
+                    'bad request: photo_invalid','bad request: file is too big','bad request: photo_save_file_invalid'}):
+            raise MediaRejected(reason)
+        stop(reason+'; stopped, inspect journal')
 
 
 def main():
     aid = os.environ['ARTIFACT_ID']; root = Path(os.getenv('PAYLOAD','payload'))
     if not re.fullmatch('[0-9]+',aid): stop('Bad artifact ID')
+    context = ['Preparing delivery', 'unknown']
+    try:
+        deliver(aid,root,context)
+    except Exception as exc:
+        report(aid,*context,exc)
+        raise
+
+
+def deliver(aid,root,context):
     receipt = Path('sent')/(aid+'.txt'); receipt.parent.mkdir(exist_ok=True)
     journal = receipt.with_suffix('.v2.json'); started = b'started; do not retry automatically\n'
     if receipt.exists() and receipt.read_bytes() == b'complete\n': return
@@ -127,15 +185,32 @@ def main():
     if fresh: receipt.write_bytes(started); checkpoint()
     from market_cutover import check_current
     previous = None
-    for p, caption, key, _ in docs[len(done):]:
+    context[1] = done[-1]['message_id'] if done else 'none'
+    for p, caption, key, digest in docs[len(done):]:
+        context[0] = caption
+        if hashlib.sha256(p.read_bytes()).hexdigest() != digest: stop('Photo changed')
+        repaired = j.get('normalize_once') == key
+        if j.get('normalize_once') and not repaired: stop('Wrong recovery target')
+        stream = compatible(p) if repaired else p.open('rb')
         if previous != p.parent:
             check_current()
             previous = p.parent
         j['in_flight']=key; checkpoint()  # must reach main before making any sending request
         print('Sending:',aid,caption,'journal: sent/'+aid+'.v2.json',flush=True)
-        with p.open('rb') as f: msg=api(session,token,'sendPhoto',{'chat_id':cid,'caption':caption},{'photo':(p.name,f,'image/jpeg')})
+        def send(f):
+            with f:
+                return api(session,token,'sendPhoto',{'chat_id':cid,'caption':caption},{'photo':(p.name,f,'image/jpeg')})
+        try:
+            msg = send(stream)
+        except MediaRejected as exc:
+            if repaired: raise
+            print('Explicit rejection:',exc,'Trying compatible JPEG once',flush=True)
+            check_current()
+            msg = send(compatible(p))
         if msg['chat']['id'] != cid or not msg.get('photo') or msg.get('caption') != caption or type(msg['message_id']) is not int or msg['message_id']<=0: stop('Unverified photo reply')
         print('Telegram accepted; pending Git confirmation:',aid,caption,'message_id:',msg['message_id'],flush=True)
+        j.pop('normalize_once',None)
+        context[1] = msg['message_id']
         done.append({'file':key,'message_id':msg['message_id']}); j['in_flight']=None; checkpoint(); print('Confirmed:',caption,flush=True); time.sleep(1.5)
     receipt.write_bytes(b'complete\n'); checkpoint()
 
