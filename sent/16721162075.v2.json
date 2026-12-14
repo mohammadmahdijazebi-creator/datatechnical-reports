@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/497-GhandVaShekar/01-GhandVaShekar_Dashboard.jpg",
       "message_id": 36106
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/497-GhandVaShekar/02-00_Structure.jpg",
+      "message_id": 36107
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/497-GhandVaShekar/02-00_Structure.jpg"
+  "in_flight": null
 }
