@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/855-MANA/02-00_Structure.jpg",
       "message_id": 38852
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/855-MANA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 38853
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/855-MANA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
