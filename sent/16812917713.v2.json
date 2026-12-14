@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/908-Naft-WTI/30-30_Neely_Daily.jpg",
       "message_id": 39171
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/909-NAHAL/01-NAHAL_Dashboard.jpg",
+      "message_id": 39172
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/909-NAHAL/01-NAHAL_Dashboard.jpg"
+  "in_flight": null
 }
