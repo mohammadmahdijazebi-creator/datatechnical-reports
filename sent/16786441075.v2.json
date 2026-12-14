@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/767-KHEBORNA/02-00_Structure.jpg",
       "message_id": 38144
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/767-KHEBORNA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 38145
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/767-KHEBORNA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
