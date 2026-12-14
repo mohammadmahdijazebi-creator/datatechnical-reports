@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/590-HAMVAZN/30-30_Neely_Daily.jpg",
       "message_id": 36915
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/591-HANICO/01-HANICO_Dashboard.jpg",
+      "message_id": 36916
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/591-HANICO/01-HANICO_Dashboard.jpg"
+  "in_flight": null
 }
