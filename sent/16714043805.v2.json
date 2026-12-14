@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/414-FBASTEM/01-FBASTEM_Dashboard.jpg",
       "message_id": 35504
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/414-FBASTEM/02-00_Structure.jpg",
+      "message_id": 35505
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/414-FBASTEM/02-00_Structure.jpg"
+  "in_flight": null
 }
