@@ -2,6 +2,11 @@
   "artifact": "16810574420",
   "fingerprint": "558e9fb19a34e7a20b149505f5a80f96aaf42af999ab2c6c800cee927ed6f1f6",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/895-MOIEN/01-MOIEN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/895-MOIEN/01-MOIEN_Dashboard.jpg",
+      "message_id": 39091
+    }
+  ],
+  "in_flight": null
 }
