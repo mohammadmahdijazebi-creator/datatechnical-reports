@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/808-KHTRAK/30-30_Neely_Daily.jpg",
       "message_id": 38494
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/809-KHZAMYA/01-KHZAMYA_Dashboard.jpg",
+      "message_id": 38495
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/809-KHZAMYA/01-KHZAMYA_Dashboard.jpg"
+  "in_flight": null
 }
