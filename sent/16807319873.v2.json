@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/876-MESGHAL/05-03_Regression_Fibonacci.jpg",
       "message_id": 38967
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/876-MESGHAL/06-26_MESGHAL_Cash_Long_Term.jpg",
+      "message_id": 38968
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/876-MESGHAL/06-26_MESGHAL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
