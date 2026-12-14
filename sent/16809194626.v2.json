@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/892-MODIRIAT/07-27_Log_Waves.jpg",
       "message_id": 39068
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/892-MODIRIAT/08-28_Image_Atlas.jpg",
+      "message_id": 39069
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/892-MODIRIAT/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
