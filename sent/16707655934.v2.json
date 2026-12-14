@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/305-DEBALK/30-30_Neely_Daily.jpg",
       "message_id": 34813
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/306-DEDAM/01-DEDAM_Dashboard.jpg",
+      "message_id": 34814
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/306-DEDAM/01-DEDAM_Dashboard.jpg"
+  "in_flight": null
 }
