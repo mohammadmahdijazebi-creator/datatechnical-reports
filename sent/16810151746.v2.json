@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/891-MOBIN/08-28_Image_Atlas.jpg",
       "message_id": 39060
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/891-MOBIN/14-MOBIN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 39061
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/891-MOBIN/14-MOBIN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
