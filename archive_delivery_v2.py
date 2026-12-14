@@ -78,13 +78,32 @@ def push_delivery_checkpoint():
 
 
 def api(session, token, method, fields, files=None):
-    try:
-        r = session.post('https://api.telegram.org/bot'+token+'/'+method, data=fields, files=files, timeout=(20,240), allow_redirects=False)
-        j = r.json()
-        if r.status_code != 200 or j.get('ok') is not True: raise ValueError()
-        return j['result']
-    except (requests.RequestException, KeyError, ValueError, TypeError):
-        stop('No verified Telegram success. Inspect channel and journal; no automatic retry.')
+    for attempt in range(4):
+        try:
+            r = session.post('https://api.telegram.org/bot'+token+'/'+method, data=fields, files=files, timeout=(20,240), allow_redirects=False)
+        except requests.RequestException as exc:
+            raise RuntimeError(f'{method}: {type(exc).__name__}; outcome unknown, no retry') from None
+        status = r.status_code
+        try:
+            j = r.json()
+        except ValueError:
+            raise RuntimeError(f'{method}: HTTP {status}, invalid JSON; no retry') from None
+        if not isinstance(j, dict): stop(f'{method}: HTTP {status}, unexpected body; no retry')
+        if status == 200 and j.get('ok') is True and isinstance(j.get('result'), dict):
+            return j['result']
+        code = j.get('error_code')
+        params = j.get('parameters')
+        delay = params.get('retry_after') if isinstance(params, dict) else None
+        if (status == 429 and j.get('ok') is False and code == 429 and 'result' not in j
+                and type(delay) is int and 1 <= delay <= 120 and attempt < 3):
+            print(f'{method}: Telegram rejected request (429); waiting {delay+1}s', flush=True)
+            time.sleep(delay+1)
+            for item in (files or {}).values(): item[1].seek(0)
+            if method == 'sendPhoto':
+                from market_cutover import check_current
+                check_current()
+            continue
+        stop(f'{method}: HTTP {status}, Telegram code {code if type(code) is int else "unknown"}; stopped, inspect journal')
 
 
 def main():
@@ -113,6 +132,7 @@ def main():
             check_current()
             previous = p.parent
         j['in_flight']=key; checkpoint()  # must reach main before making any sending request
+        print('Sending:',aid,caption,'journal: sent/'+aid+'.v2.json',flush=True)
         with p.open('rb') as f: msg=api(session,token,'sendPhoto',{'chat_id':cid,'caption':caption},{'photo':(p.name,f,'image/jpeg')})
         if msg['chat']['id'] != cid or not msg.get('photo') or msg.get('caption') != caption or type(msg['message_id']) is not int or msg['message_id']<=0: stop('Unverified photo reply')
         print('Telegram accepted; pending Git confirmation:',aid,caption,'message_id:',msg['message_id'],flush=True)
