@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/753-KETRAM/14-KETRAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 38027
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/753-KETRAM/29-29_Channel_EFG.jpg",
+      "message_id": 38028
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/753-KETRAM/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
