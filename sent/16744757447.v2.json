@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/617-HongKongDollar/30-30_Neely_Daily.jpg",
       "message_id": 37237
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/618-HOOSHMAND/01-HOOSHMAND_Dashboard.jpg",
+      "message_id": 37238
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/618-HOOSHMAND/01-HOOSHMAND_Dashboard.jpg"
+  "in_flight": null
 }
