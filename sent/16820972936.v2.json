@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/970-OPAL/08-28_Image_Atlas.jpg",
       "message_id": 39500
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/970-OPAL/14-OPAL_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 39501
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/970-OPAL/14-OPAL_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
