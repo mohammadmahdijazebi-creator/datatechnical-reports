@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/309-DEFRA/14-DEFRA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 34847
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/309-DEFRA/29-29_Channel_EFG.jpg",
+      "message_id": 34848
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/309-DEFRA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
