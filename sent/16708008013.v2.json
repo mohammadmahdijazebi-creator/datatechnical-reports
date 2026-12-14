@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/314-DEKAPSOL/30-30_Neely_Daily.jpg",
       "message_id": 34894
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/315-DEKIMI/01-DEKIMI_Dashboard.jpg",
+      "message_id": 34895
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/315-DEKIMI/01-DEKIMI_Dashboard.jpg"
+  "in_flight": null
 }
