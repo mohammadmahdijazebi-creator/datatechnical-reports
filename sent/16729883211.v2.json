@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/591-HANICO/01-HANICO_Dashboard.jpg",
       "message_id": 36916
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/591-HANICO/02-00_Structure.jpg",
+      "message_id": 36917
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/591-HANICO/02-00_Structure.jpg"
+  "in_flight": null
 }
