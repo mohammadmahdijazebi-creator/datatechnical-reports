@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/800-KHOSAZ/29-29_Channel_EFG.jpg",
       "message_id": 38407
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/800-KHOSAZ/30-30_Neely_Daily.jpg",
+      "message_id": 38408
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/800-KHOSAZ/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
