@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/792-KHODRAN/01-KHODRAN_Dashboard.jpg",
       "message_id": 38346
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/792-KHODRAN/02-00_Structure.jpg",
+      "message_id": 38347
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/792-KHODRAN/02-00_Structure.jpg"
+  "in_flight": null
 }
