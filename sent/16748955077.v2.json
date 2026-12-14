@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/638-JapaneseYen/14-JapaneseYen_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 37380
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/638-JapaneseYen/29-29_Channel_EFG.jpg",
+      "message_id": 37381
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/638-JapaneseYen/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
