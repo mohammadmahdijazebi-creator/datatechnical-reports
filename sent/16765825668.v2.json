@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/710-KEFPARS/01-KEFPARS_Dashboard.jpg",
       "message_id": 37710
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/710-KEFPARS/02-00_Structure.jpg",
+      "message_id": 37711
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/710-KEFPARS/02-00_Structure.jpg"
+  "in_flight": null
 }
