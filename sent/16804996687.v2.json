@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/855-MANA/14-MANA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 38857
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/855-MANA/29-29_Channel_EFG.jpg",
+      "message_id": 38858
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/855-MANA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
