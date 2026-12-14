@@ -2,6 +2,11 @@
   "artifact": "16818588983",
   "fingerprint": "2ff7c3f5102ecec85b094fb3d02622552422280306b3099713890123008845e2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/953-NOGHRIN/01-NOGHRIN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/953-NOGHRIN/01-NOGHRIN_Dashboard.jpg",
+      "message_id": 39396
+    }
+  ],
+  "in_flight": null
 }
