@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/967-OMEGA/29-29_Channel_EFG.jpg",
       "message_id": 39484
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/967-OMEGA/30-30_Neely_Daily.jpg",
+      "message_id": 39485
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/967-OMEGA/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
