@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/873-MELAT/08-28_Image_Atlas.jpg",
       "message_id": 38952
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/873-MELAT/14-MELAT_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 38953
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/873-MELAT/14-MELAT_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
