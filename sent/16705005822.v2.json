@@ -2,6 +2,11 @@
   "artifact": "16705005822",
   "fingerprint": "b5066e913e07ef85e1d89433a9ce4e348733c0805e65e5dd2485080d1ebb9bba",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/259-CITIP2N27/01-CITIP2N27_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/259-CITIP2N27/01-CITIP2N27_Dashboard.jpg",
+      "message_id": 34512
+    }
+  ],
+  "in_flight": null
 }
