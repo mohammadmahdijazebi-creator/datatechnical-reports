@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/914-NAMA/05-03_Regression_Fibonacci.jpg",
       "message_id": 39210
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/914-NAMA/06-26_NAMA_Cash_Long_Term.jpg",
+      "message_id": 39211
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/914-NAMA/06-26_NAMA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
