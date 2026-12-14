@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/882-METHANOLNORTHAMERICA/07-27_Log_Waves.jpg",
       "message_id": 39005
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/882-METHANOLNORTHAMERICA/08-28_Image_Atlas.jpg",
+      "message_id": 39006
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/882-METHANOLNORTHAMERICA/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
