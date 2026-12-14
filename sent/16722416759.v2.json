@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/510-GHECHIN/01-GHECHIN_Dashboard.jpg",
       "message_id": 36235
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/510-GHECHIN/02-00_Structure.jpg",
+      "message_id": 36236
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/510-GHECHIN/02-00_Structure.jpg"
+  "in_flight": null
 }
