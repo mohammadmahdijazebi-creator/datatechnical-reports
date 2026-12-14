@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/422-FEGOSTAR/29-29_Channel_EFG.jpg",
       "message_id": 35565
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/422-FEGOSTAR/30-30_Neely_Daily.jpg",
+      "message_id": 35566
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/422-FEGOSTAR/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
