@@ -2,6 +2,11 @@
   "artifact": "16715142813",
   "fingerprint": "8bf2ebfe066ac8a415a478d791de15caad10fec7e0f914abdceaca163fc61841",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/421-FEGHADIR/01-FEGHADIR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/421-FEGHADIR/01-FEGHADIR_Dashboard.jpg",
+      "message_id": 35549
+    }
+  ],
+  "in_flight": null
 }
