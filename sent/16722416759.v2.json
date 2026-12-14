@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/510-GHECHIN/08-28_Image_Atlas.jpg",
       "message_id": 36240
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/510-GHECHIN/14-GHECHIN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 36241
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/510-GHECHIN/14-GHECHIN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
