@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/751-KETOOKA/30-30_Neely_Daily.jpg",
       "message_id": 38011
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/752-KETOSE/01-KETOSE_Dashboard.jpg",
+      "message_id": 38012
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/752-KETOSE/01-KETOSE_Dashboard.jpg"
+  "in_flight": null
 }
