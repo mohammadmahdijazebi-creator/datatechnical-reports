@@ -2,6 +2,11 @@
   "artifact": "16743754529",
   "fingerprint": "cae55bff8eadff2efcbc5bd6174de4e2fd40c77a8edd1b58690b46e177ab7b67",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/610-HESHOKOH/01-HESHOKOH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/610-HESHOKOH/01-HESHOKOH_Dashboard.jpg",
+      "message_id": 37166
+    }
+  ],
+  "in_flight": null
 }
