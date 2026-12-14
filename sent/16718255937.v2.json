@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/452-FEROS/29-29_Channel_EFG.jpg",
       "message_id": 35804
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/452-FEROS/30-30_Neely_Daily.jpg",
+      "message_id": 35805
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/452-FEROS/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
