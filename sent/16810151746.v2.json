@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/890-MIRAS/30-30_Neely_Daily.jpg",
       "message_id": 39054
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/891-MOBIN/01-MOBIN_Dashboard.jpg",
+      "message_id": 39055
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/891-MOBIN/01-MOBIN_Dashboard.jpg"
+  "in_flight": null
 }
