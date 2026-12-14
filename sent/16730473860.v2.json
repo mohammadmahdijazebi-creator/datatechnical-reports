@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/597-HEBANDAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 36954
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/597-HEBANDAR/06-26_HEBANDAR_Cash_Long_Term.jpg",
+      "message_id": 36955
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/597-HEBANDAR/06-26_HEBANDAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
