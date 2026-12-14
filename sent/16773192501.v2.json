@@ -2,6 +2,11 @@
   "artifact": "16773192501",
   "fingerprint": "bc131bb0f2ea7c9d5a2e5ec4ccbb30bddc869b75a747800673f9491f95f4a6b2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/727-KEMASEH/01-KEMASEH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/727-KEMASEH/01-KEMASEH_Dashboard.jpg",
+      "message_id": 37859
+    }
+  ],
+  "in_flight": null
 }
