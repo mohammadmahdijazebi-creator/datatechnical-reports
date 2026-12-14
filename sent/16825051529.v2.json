@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/979-PAKHSH/30-30_Neely_Daily.jpg",
       "message_id": 39557
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/980-PakistaniRupee/01-PakistaniRupee_Dashboard.jpg",
+      "message_id": 39558
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/980-PakistaniRupee/01-PakistaniRupee_Dashboard.jpg"
+  "in_flight": null
 }
