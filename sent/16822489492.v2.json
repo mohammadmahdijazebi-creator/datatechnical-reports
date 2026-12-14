@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/987-PARDIS/08-28_Image_Atlas.jpg",
       "message_id": 39617
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/987-PARDIS/14-PARDIS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 39618
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/987-PARDIS/14-PARDIS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
