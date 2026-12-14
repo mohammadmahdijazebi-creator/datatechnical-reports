@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/492-GeorgianLari/07-27_Log_Waves.jpg",
       "message_id": 36074
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/492-GeorgianLari/08-28_Image_Atlas.jpg",
+      "message_id": 36075
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/492-GeorgianLari/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
