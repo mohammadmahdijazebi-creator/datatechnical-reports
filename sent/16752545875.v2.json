@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/671-JOVIN/14-JOVIN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 37435
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/671-JOVIN/29-29_Channel_EFG.jpg",
+      "message_id": 37436
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/671-JOVIN/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
