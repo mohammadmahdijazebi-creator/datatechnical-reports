@@ -2,6 +2,11 @@
   "artifact": "16803679153",
   "fingerprint": "6a7ab747832a3bc6edd465f58e4a34d526d35c307dcc54c8906f0772f088b9fa",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/862-MashinAlat/01-MashinAlat_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/862-MashinAlat/01-MashinAlat_Dashboard.jpg",
+      "message_id": 38869
+    }
+  ],
+  "in_flight": null
 }
