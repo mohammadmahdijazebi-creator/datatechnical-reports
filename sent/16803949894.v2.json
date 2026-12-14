@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/872-MEHR/29-29_Channel_EFG.jpg",
       "message_id": 38945
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/872-MEHR/30-30_Neely_Daily.jpg",
+      "message_id": 38946
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/872-MEHR/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
