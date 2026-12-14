@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/789-KHNASIR/14-KHNASIR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 38325
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/789-KHNASIR/29-29_Channel_EFG.jpg",
+      "message_id": 38326
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/789-KHNASIR/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
