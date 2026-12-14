@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/485-GarardadSandoghTalaeKahroba/30-30_Neely_Daily.jpg",
       "message_id": 35976
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/486-GazaeeBejozGhand/01-GazaeeBejozGhand_Dashboard.jpg",
+      "message_id": 35977
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/486-GazaeeBejozGhand/01-GazaeeBejozGhand_Dashboard.jpg"
+  "in_flight": null
 }
