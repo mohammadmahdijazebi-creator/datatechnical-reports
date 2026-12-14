@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/689-KASHANEH/30-30_Neely_Daily.jpg",
       "message_id": 37523
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/690-KashiVaSeramik/01-KashiVaSeramik_Dashboard.jpg",
+      "message_id": 37524
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/690-KashiVaSeramik/01-KashiVaSeramik_Dashboard.jpg"
+  "in_flight": null
 }
