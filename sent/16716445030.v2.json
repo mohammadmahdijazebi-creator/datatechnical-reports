@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/426-FEKAMAND/08-28_Image_Atlas.jpg",
       "message_id": 35599
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/426-FEKAMAND/14-FEKAMAND_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 35600
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/426-FEKAMAND/14-FEKAMAND_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
