@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/714-KEGOHAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 37748
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/714-KEGOHAR/06-26_KEGOHAR_Cash_Long_Term.jpg",
+      "message_id": 37749
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/714-KEGOHAR/06-26_KEGOHAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
