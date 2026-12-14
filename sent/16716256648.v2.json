@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/429-FelezateAsasi/01-FelezateAsasi_Dashboard.jpg",
       "message_id": 35621
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/429-FelezateAsasi/02-00_Structure.jpg",
+      "message_id": 35622
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/429-FelezateAsasi/02-00_Structure.jpg"
+  "in_flight": null
 }
