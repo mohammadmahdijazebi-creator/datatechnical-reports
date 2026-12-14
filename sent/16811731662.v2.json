@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/903-NAFIS/08-28_Image_Atlas.jpg",
       "message_id": 39150
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/903-NAFIS/14-NAFIS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 39151
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/903-NAFIS/14-NAFIS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
