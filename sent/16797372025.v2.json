@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/811-KIANA/01-KIANA_Dashboard.jpg",
       "message_id": 38513
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/811-KIANA/02-00_Structure.jpg",
+      "message_id": 38514
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/811-KIANA/02-00_Structure.jpg"
+  "in_flight": null
 }
