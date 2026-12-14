@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/779-KHGOSTAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 38249
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/779-KHGOSTAR/06-26_KHGOSTAR_Cash_Long_Term.jpg",
+      "message_id": 38250
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/779-KHGOSTAR/06-26_KHGOSTAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
