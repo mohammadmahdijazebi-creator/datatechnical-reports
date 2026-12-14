@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/623-IndianRupee/14-IndianRupee_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 37299
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/623-IndianRupee/29-29_Channel_EFG.jpg",
+      "message_id": 37300
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/623-IndianRupee/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
