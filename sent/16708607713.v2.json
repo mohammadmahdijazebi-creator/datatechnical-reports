@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/323-DERAKHSHAN/30-30_Neely_Daily.jpg",
       "message_id": 34980
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/324-DERAZAK/01-DERAZAK_Dashboard.jpg",
+      "message_id": 34981
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/324-DERAZAK/01-DERAZAK_Dashboard.jpg"
+  "in_flight": null
 }
