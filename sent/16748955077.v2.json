@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/637-JAM/30-30_Neely_Daily.jpg",
       "message_id": 37373
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/638-JapaneseYen/01-JapaneseYen_Dashboard.jpg",
+      "message_id": 37374
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/638-JapaneseYen/01-JapaneseYen_Dashboard.jpg"
+  "in_flight": null
 }
