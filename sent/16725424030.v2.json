@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/548-GHESHIR/08-28_Image_Atlas.jpg",
       "message_id": 36598
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/548-GHESHIR/14-GHESHIR_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 36599
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/548-GHESHIR/14-GHESHIR_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
