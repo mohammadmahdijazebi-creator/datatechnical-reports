@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/807-KHTOUR/14-KHTOUR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 38483
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/807-KHTOUR/29-29_Channel_EFG.jpg",
+      "message_id": 38484
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/807-KHTOUR/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
