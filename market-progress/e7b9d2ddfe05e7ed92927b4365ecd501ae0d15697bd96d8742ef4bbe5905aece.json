@@ -385,7 +385,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpfxsna8tj/tmpl9yqarou/build/FAKHER_20261213_error_20261214_030308_199685.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpfxsna8tj/tmpl9yqarou/build/tmpg8foj39w/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 399,
+  "next": 402,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16713821678"
 }
