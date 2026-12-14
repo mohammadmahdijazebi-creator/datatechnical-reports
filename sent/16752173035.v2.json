@@ -2,6 +2,11 @@
   "artifact": "16752173035",
   "fingerprint": "fa32672f7c45e2751fc9a5c53df60d69a83d9b371553e4b99c3931ec479b382f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/686-KARIS/01-KARIS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/686-KARIS/01-KARIS_Dashboard.jpg",
+      "message_id": 37501
+    }
+  ],
+  "in_flight": null
 }
