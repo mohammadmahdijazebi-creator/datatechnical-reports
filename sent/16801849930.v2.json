@@ -2,6 +2,11 @@
   "artifact": "16801849930",
   "fingerprint": "d6cecb0b6aac4a1bc6228253f0afdfd2a8a5041fc88462ad86ee2a0562e78277",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/844-MADARAN/01-MADARAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/844-MADARAN/01-MADARAN_Dashboard.jpg",
+      "message_id": 38770
+    }
+  ],
+  "in_flight": null
 }
