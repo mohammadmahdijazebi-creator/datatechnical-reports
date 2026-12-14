@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/610-HESHOKOH/30-30_Neely_Daily.jpg",
       "message_id": 37174
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/611-HESINA/01-HESINA_Dashboard.jpg",
+      "message_id": 37175
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/611-HESINA/01-HESINA_Dashboard.jpg"
+  "in_flight": null
 }
