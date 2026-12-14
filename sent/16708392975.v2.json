@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/316-DEKOSAR/30-30_Neely_Daily.jpg",
       "message_id": 34912
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/317-DELER/01-DELER_Dashboard.jpg",
+      "message_id": 34913
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/317-DELER/01-DELER_Dashboard.jpg"
+  "in_flight": null
 }
