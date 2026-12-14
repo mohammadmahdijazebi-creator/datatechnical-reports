@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/755-KEZOGHAL/01-KEZOGHAL_Dashboard.jpg",
       "message_id": 38053
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/755-KEZOGHAL/02-00_Structure.jpg",
+      "message_id": 38054
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/755-KEZOGHAL/02-00_Structure.jpg"
+  "in_flight": null
 }
