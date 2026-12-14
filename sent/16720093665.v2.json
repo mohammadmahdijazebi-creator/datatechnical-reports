@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/493-GEPARS/14-GEPARS_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 36085
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/493-GEPARS/29-29_Channel_EFG.jpg",
+      "message_id": 36086
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/493-GEPARS/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
