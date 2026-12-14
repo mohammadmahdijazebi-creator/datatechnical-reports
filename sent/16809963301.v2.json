@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/888-MILGERD/14-MILGERD_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 39043
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/888-MILGERD/29-29_Channel_EFG.jpg",
+      "message_id": 39044
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/888-MILGERD/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
