@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/725-KEMANGANEZ/30-30_Neely_Daily.jpg",
       "message_id": 37844
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/726-KEMARJAN/01-KEMARJAN_Dashboard.jpg",
+      "message_id": 37845
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/726-KEMARJAN/01-KEMARJAN_Dashboard.jpg"
+  "in_flight": null
 }
