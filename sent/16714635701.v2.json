@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/403-FARABOURSE/30-30_Neely_Daily.jpg",
       "message_id": 35408
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/404-FARAK/01-FARAK_Dashboard.jpg",
+      "message_id": 35409
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/404-FARAK/01-FARAK_Dashboard.jpg"
+  "in_flight": null
 }
