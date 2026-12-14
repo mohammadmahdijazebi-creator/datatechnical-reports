@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/537-GHEPIRA/14-GHEPIRA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 36490
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/537-GHEPIRA/29-29_Channel_EFG.jpg",
+      "message_id": 36491
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/537-GHEPIRA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
