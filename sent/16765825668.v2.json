@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/710-KEFPARS/05-03_Regression_Fibonacci.jpg",
       "message_id": 37712
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/710-KEFPARS/06-26_KEFPARS_Cash_Long_Term.jpg",
+      "message_id": 37713
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/710-KEFPARS/06-26_KEFPARS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
