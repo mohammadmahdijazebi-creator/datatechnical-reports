@@ -2,6 +2,11 @@
   "artifact": "16723672199",
   "fingerprint": "39d0898aee17aadda421546a94a2c0f7aa7df011594e23f55413ee6d90eb6c89",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/523-GHELOREST/01-GHELOREST_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/523-GHELOREST/01-GHELOREST_Dashboard.jpg",
+      "message_id": 36352
+    }
+  ],
+  "in_flight": null
 }
