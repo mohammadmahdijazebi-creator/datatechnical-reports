@@ -583,9 +583,18 @@
     [
       "KECHINI_Share_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp8es8zwdt/tmpvpivm4vl/build/KECHINI_20261212_error_20261214_143856_890244.log\n.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmp8es8zwdt/tmpvpivm4vl/build/tmpd4bs9wgl/program/main.py\", line 11, in prepare\n    m=mask[:,k];a[m,k]=np.interp(x[m],x[~m],a[~m,k]) if m.any() else []\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py\", line 1675, in interp\n    return interp_func(x, xp, fp, left, right)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: array of sample points is empty"
+    ],
+    [
+      "KEIGACH_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp8fswoemg/tmp0hp55giw/build/KEIGACH_20170507_error_20261214_151840_257615.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp8fswoemg/tmp0hp55giw/build/tmp3f6kfsdi/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "KEISFA_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp8fswoemg/tmp0u4glr4f/build/KEISFA_20261212_error_20261214_151840_816605.log\n.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmp8fswoemg/tmp0u4glr4f/build/tmpjlyq6nu8/program/main.py\", line 11, in prepare\n    m=mask[:,k];a[m,k]=np.interp(x[m],x[~m],a[~m,k]) if m.any() else []\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py\", line 1675, in interp\n    return interp_func(x, xp, fp, left, right)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: array of sample points is empty"
     ]
   ],
-  "next": 717,
+  "next": 720,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16769478925"
 }
