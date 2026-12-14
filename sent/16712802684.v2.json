@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/382-ETELA/05-03_Regression_Fibonacci.jpg",
       "message_id": 35294
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/382-ETELA/06-26_ETELA_Cash_Long_Term.jpg",
+      "message_id": 35295
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/382-ETELA/06-26_ETELA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
