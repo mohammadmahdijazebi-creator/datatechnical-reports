@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/529-GHENAB/05-03_Regression_Fibonacci.jpg",
       "message_id": 36418
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/529-GHENAB/06-26_GHENAB_Cash_Long_Term.jpg",
+      "message_id": 36419
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/529-GHENAB/06-26_GHENAB_Cash_Long_Term.jpg"
+  "in_flight": null
 }
