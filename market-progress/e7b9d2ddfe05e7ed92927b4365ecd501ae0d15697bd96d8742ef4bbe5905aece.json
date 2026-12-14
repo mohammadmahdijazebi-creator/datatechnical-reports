@@ -279,9 +279,21 @@
     [
       "DELTA_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpj_311on0/tmpzakylz4p/build/DELTA_20261213_error_20261214_013117_440626.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpj_311on0/tmpzakylz4p/build/tmph76rp6jp/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "DIBA_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpkr6jwng2/tmpwysznbra/build/DIBA_20261212_error_20261214_021333_179073.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpkr6jwng2/tmpwysznbra/build/tmpbunz47ik/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "DIGIKALAGOLD_D.txt",
+      "کندل روزانهٔ تکراری: 2026-03-16"
+    ],
+    [
+      "DINA_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpkr6jwng2/tmpr0442uix/build/DINA_20261213_error_20261214_021334_382322.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpkr6jwng2/tmpr0442uix/build/tmphm6kg8h2/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 342,
+  "next": 345,
   "total": 2074,
   "complete": false
 }
