@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/787-KHMOHAREKE/30-30_Neely_Daily.jpg",
       "message_id": 38318
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/789-KHNASIR/01-KHNASIR_Dashboard.jpg",
+      "message_id": 38319
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/789-KHNASIR/01-KHNASIR_Dashboard.jpg"
+  "in_flight": null
 }
