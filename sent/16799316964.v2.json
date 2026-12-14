@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/824-KOSAR/01-KOSAR_Dashboard.jpg",
       "message_id": 38612
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/824-KOSAR/02-00_Structure.jpg",
+      "message_id": 38613
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/824-KOSAR/02-00_Structure.jpg"
+  "in_flight": null
 }
