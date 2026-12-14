@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/698-KBOURSE/01-KBOURSE_Dashboard.jpg",
       "message_id": 37606
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/698-KBOURSE/02-00_Structure.jpg",
+      "message_id": 37607
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/698-KBOURSE/02-00_Structure.jpg"
+  "in_flight": null
 }
