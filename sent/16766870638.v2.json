@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/712-KEGAZ/14-KEGAZ_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 37734
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/712-KEGAZ/29-29_Channel_EFG.jpg",
+      "message_id": 37735
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/712-KEGAZ/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
