@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/560-GHGOLPA/01-GHGOLPA_Dashboard.jpg",
       "message_id": 36721
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/560-GHGOLPA/02-00_Structure.jpg",
+      "message_id": 36722
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/560-GHGOLPA/02-00_Structure.jpg"
+  "in_flight": null
 }
