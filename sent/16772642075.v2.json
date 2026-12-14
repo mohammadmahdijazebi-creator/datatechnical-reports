@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/726-KEMARJAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 37847
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/726-KEMARJAN/06-26_KEMARJAN_Cash_Long_Term.jpg",
+      "message_id": 37848
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/726-KEMARJAN/06-26_KEMARJAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
