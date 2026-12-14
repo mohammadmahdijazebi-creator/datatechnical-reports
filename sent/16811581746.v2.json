@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/899-MORVARID/14-MORVARID_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 39115
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/899-MORVARID/29-29_Channel_EFG.jpg",
+      "message_id": 39116
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/899-MORVARID/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
