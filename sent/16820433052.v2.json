@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/967-OMEGA/30-30_Neely_Daily.jpg",
       "message_id": 39485
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/968-OMID/01-OMID_Dashboard.jpg",
+      "message_id": 39486
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/968-OMID/01-OMID_Dashboard.jpg"
+  "in_flight": null
 }
