@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/624-Industry/06-26_Industry_Cash_Long_Term.jpg",
       "message_id": 37305
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/624-Industry/07-27_Log_Waves.jpg",
+      "message_id": 37306
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/624-Industry/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
