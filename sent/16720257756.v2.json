@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/491-GENEGIN/30-30_Neely_Daily.jpg",
       "message_id": 36069
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/492-GeorgianLari/01-GeorgianLari_Dashboard.jpg",
+      "message_id": 36070
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/492-GeorgianLari/01-GeorgianLari_Dashboard.jpg"
+  "in_flight": null
 }
