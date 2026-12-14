@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/987-PARDIS/01-PARDIS_Dashboard.jpg",
       "message_id": 39612
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/987-PARDIS/02-00_Structure.jpg",
+      "message_id": 39613
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/987-PARDIS/02-00_Structure.jpg"
+  "in_flight": null
 }
