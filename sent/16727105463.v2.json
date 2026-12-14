@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/551-GHETORBAT/30-30_Neely_Daily.jpg",
       "message_id": 36633
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/552-GHEVITA/01-GHEVITA_Dashboard.jpg",
+      "message_id": 36634
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/552-GHEVITA/01-GHEVITA_Dashboard.jpg"
+  "in_flight": null
 }
