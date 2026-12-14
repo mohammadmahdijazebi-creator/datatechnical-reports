@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/410-FARMANI/01-FARMANI_Dashboard.jpg",
       "message_id": 35463
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/410-FARMANI/02-00_Structure.jpg",
+      "message_id": 35464
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/410-FARMANI/02-00_Structure.jpg"
+  "in_flight": null
 }
