@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/300-DAYSAHAM/01-DAYSAHAM_Dashboard.jpg",
       "message_id": 34760
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/300-DAYSAHAM/02-00_Structure.jpg",
+      "message_id": 34761
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/300-DAYSAHAM/02-00_Structure.jpg"
+  "in_flight": null
 }
