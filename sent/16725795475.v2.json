@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/540-GHESALEM/14-GHESALEM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 36517
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/540-GHESALEM/29-29_Channel_EFG.jpg",
+      "message_id": 36518
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/540-GHESALEM/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
