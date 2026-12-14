@@ -2,6 +2,11 @@
   "artifact": "16804493826",
   "fingerprint": "67d2cb9930065b5eceab562e2e212539305dbd3de385ece053a85311fb551085",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/861-MAROON/01-MAROON_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/861-MAROON/01-MAROON_Dashboard.jpg",
+      "message_id": 38860
+    }
+  ],
+  "in_flight": null
 }
