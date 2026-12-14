@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/901-NAAB/30-30_Neely_Daily.jpg",
       "message_id": 39135
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/902-NABAT/01-NABAT_Dashboard.jpg",
+      "message_id": 39136
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/902-NABAT/01-NABAT_Dashboard.jpg"
+  "in_flight": null
 }
