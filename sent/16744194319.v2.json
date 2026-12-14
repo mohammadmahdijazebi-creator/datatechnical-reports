@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/613-HETOOKA/30-30_Neely_Daily.jpg",
       "message_id": 37201
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/614-HIVA/01-HIVA_Dashboard.jpg",
+      "message_id": 37202
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/614-HIVA/01-HIVA_Dashboard.jpg"
+  "in_flight": null
 }
