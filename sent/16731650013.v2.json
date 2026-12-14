@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/598-HEFARS/30-30_Neely_Daily.jpg",
       "message_id": 36978
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/599-HEGARDESH/01-HEGARDESH_Dashboard.jpg",
+      "message_id": 36979
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/599-HEGARDESH/01-HEGARDESH_Dashboard.jpg"
+  "in_flight": null
 }
