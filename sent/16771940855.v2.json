@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/723-KELID/05-03_Regression_Fibonacci.jpg",
       "message_id": 37811
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/723-KELID/06-26_KELID_Cash_Long_Term.jpg",
+      "message_id": 37812
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/723-KELID/06-26_KELID_Cash_Long_Term.jpg"
+  "in_flight": null
 }
