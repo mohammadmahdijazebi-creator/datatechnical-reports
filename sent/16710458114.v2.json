@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/342-DIAR/14-DIAR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 35140
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/342-DIAR/29-29_Channel_EFG.jpg",
+      "message_id": 35141
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/342-DIAR/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
