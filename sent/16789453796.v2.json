@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/794-KHODRO/30-30_Neely_Daily.jpg",
       "message_id": 38372
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/795-KHOMRA/01-KHOMRA_Dashboard.jpg",
+      "message_id": 38373
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/795-KHOMRA/01-KHOMRA_Dashboard.jpg"
+  "in_flight": null
 }
