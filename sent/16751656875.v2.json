@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/674-KAKH/02-00_Structure.jpg",
       "message_id": 37448
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/674-KAKH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 37449
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/674-KAKH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
