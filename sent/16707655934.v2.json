@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/305-DEBALK/05-03_Regression_Fibonacci.jpg",
       "message_id": 34807
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/305-DEBALK/06-26_DEBALK_Cash_Long_Term.jpg",
+      "message_id": 34808
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/305-DEBALK/06-26_DEBALK_Cash_Long_Term.jpg"
+  "in_flight": null
 }
