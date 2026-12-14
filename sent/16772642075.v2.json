@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/726-KEMARJAN/01-KEMARJAN_Dashboard.jpg",
       "message_id": 37845
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/726-KEMARJAN/02-00_Structure.jpg",
+      "message_id": 37846
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/726-KEMARJAN/02-00_Structure.jpg"
+  "in_flight": null
 }
