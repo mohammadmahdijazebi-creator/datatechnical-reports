@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/842-LOTOS/30-30_Neely_Daily.jpg",
       "message_id": 38760
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/843-MADAN/01-MADAN_Dashboard.jpg",
+      "message_id": 38761
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/843-MADAN/01-MADAN_Dashboard.jpg"
+  "in_flight": null
 }
