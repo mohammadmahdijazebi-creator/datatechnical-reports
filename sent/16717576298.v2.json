@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/444-FEOLAY/01-FEOLAY_Dashboard.jpg",
       "message_id": 35738
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/444-FEOLAY/02-00_Structure.jpg",
+      "message_id": 35739
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/444-FEOLAY/02-00_Structure.jpg"
+  "in_flight": null
 }
