@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/314-DEKAPSOL/05-03_Regression_Fibonacci.jpg",
       "message_id": 34888
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/314-DEKAPSOL/06-26_DEKAPSOL_Cash_Long_Term.jpg",
+      "message_id": 34889
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/314-DEKAPSOL/06-26_DEKAPSOL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
