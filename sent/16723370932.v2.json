@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/518-GHEGOL/30-30_Neely_Daily.jpg",
       "message_id": 36306
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/519-GHEGORJI/01-GHEGORJI_Dashboard.jpg",
+      "message_id": 36307
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/519-GHEGORJI/01-GHEGORJI_Dashboard.jpg"
+  "in_flight": null
 }
