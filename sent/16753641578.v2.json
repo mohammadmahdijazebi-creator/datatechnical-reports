@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/677-KAMAN/29-29_Channel_EFG.jpg",
       "message_id": 37472
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/677-KAMAN/30-30_Neely_Daily.jpg",
+      "message_id": 37473
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/677-KAMAN/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
