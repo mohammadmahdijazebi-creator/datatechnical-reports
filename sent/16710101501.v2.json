@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/333-DESOBHA/14-DESOBHA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 35068
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/333-DESOBHA/29-29_Channel_EFG.jpg",
+      "message_id": 35069
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/333-DESOBHA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
