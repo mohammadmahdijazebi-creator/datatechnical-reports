@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/785-KHMEHR/14-KHMEHR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 38298
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/785-KHMEHR/29-29_Channel_EFG.jpg",
+      "message_id": 38299
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/785-KHMEHR/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
