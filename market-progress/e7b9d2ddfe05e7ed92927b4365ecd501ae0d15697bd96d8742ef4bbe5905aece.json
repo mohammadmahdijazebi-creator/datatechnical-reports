@@ -795,9 +795,18 @@
     [
       "Noghresea_D.txt",
       "کندل روزانهٔ تکراری: 2026-05-16"
+    ],
+    [
+      "NOGHRFAM_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpszntrz5w/tmpx5o6_zsu/build/NOGHRFAM_20261213_error_20261214_225919_166523.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpszntrz5w/tmpx5o6_zsu/build/tmpus77m3ns/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "NOGHRSA_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpszntrz5w/tmptz7pf_7a/build/NOGHRSA_20261213_error_20261214_225945_314850.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpszntrz5w/tmptz7pf_7a/build/tmp_b3_rx37/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 951,
+  "next": 954,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16818588983"
 }
