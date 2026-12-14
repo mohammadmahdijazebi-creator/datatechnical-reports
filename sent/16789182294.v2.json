@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/774-KHETOGHA/05-03_Regression_Fibonacci.jpg",
       "message_id": 38199
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/774-KHETOGHA/06-26_KHETOGHA_Cash_Long_Term.jpg",
+      "message_id": 38200
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/774-KHETOGHA/06-26_KHETOGHA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
