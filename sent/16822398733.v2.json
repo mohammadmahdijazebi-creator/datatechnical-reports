@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/983-PANAH/30-30_Neely_Daily.jpg",
       "message_id": 39593
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/984-paper/01-paper_Dashboard.jpg",
+      "message_id": 39594
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/984-paper/01-paper_Dashboard.jpg"
+  "in_flight": null
 }
