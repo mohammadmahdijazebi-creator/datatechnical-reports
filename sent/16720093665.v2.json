@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/495-GESHAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 36090
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/495-GESHAN/06-26_GESHAN_Cash_Long_Term.jpg",
+      "message_id": 36091
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/495-GESHAN/06-26_GESHAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
