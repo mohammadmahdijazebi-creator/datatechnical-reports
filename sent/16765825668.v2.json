@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/710-KEFPARS/06-26_KEFPARS_Cash_Long_Term.jpg",
       "message_id": 37713
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/710-KEFPARS/07-27_Log_Waves.jpg",
+      "message_id": 37714
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/710-KEFPARS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
