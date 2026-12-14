@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/540-GHESALEM/08-28_Image_Atlas.jpg",
       "message_id": 36516
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/540-GHESALEM/14-GHESALEM_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 36517
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/540-GHESALEM/14-GHESALEM_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
