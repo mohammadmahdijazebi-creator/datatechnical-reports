@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/674-KAKH/30-30_Neely_Daily.jpg",
       "message_id": 37455
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/675-KALA/01-KALA_Dashboard.jpg",
+      "message_id": 37456
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/675-KALA/01-KALA_Dashboard.jpg"
+  "in_flight": null
 }
