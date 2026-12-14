@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/511-GHEDAM/14-GHEDAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 36250
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/511-GHEDAM/29-29_Channel_EFG.jpg",
+      "message_id": 36251
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/511-GHEDAM/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
