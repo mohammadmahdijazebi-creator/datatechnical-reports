@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/399-FANAVA/14-FANAVA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 35370
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/399-FANAVA/29-29_Channel_EFG.jpg",
+      "message_id": 35371
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/399-FANAVA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
