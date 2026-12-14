@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/800-KHOSAZ/01-KHOSAZ_Dashboard.jpg",
       "message_id": 38400
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/800-KHOSAZ/02-00_Structure.jpg",
+      "message_id": 38401
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/800-KHOSAZ/02-00_Structure.jpg"
+  "in_flight": null
 }
