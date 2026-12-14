@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/302-DEABOR/01-DEABOR_Dashboard.jpg",
       "message_id": 34778
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/302-DEABOR/02-00_Structure.jpg",
+      "message_id": 34779
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/302-DEABOR/02-00_Structure.jpg"
+  "in_flight": null
 }
