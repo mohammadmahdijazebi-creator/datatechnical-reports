@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/398-FANAR/30-30_Neely_Daily.jpg",
       "message_id": 35363
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/399-FANAVA/01-FANAVA_Dashboard.jpg",
+      "message_id": 35364
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/399-FANAVA/01-FANAVA_Dashboard.jpg"
+  "in_flight": null
 }
