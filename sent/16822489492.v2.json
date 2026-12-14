@@ -2,6 +2,11 @@
   "artifact": "16822489492",
   "fingerprint": "924ceba47eda825e72c41d4ab0a9e438cfef32d2806a7b8b7d4673dfd20e4941",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/986-PARDAKHT/01-PARDAKHT_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/986-PARDAKHT/01-PARDAKHT_Dashboard.jpg",
+      "message_id": 39603
+    }
+  ],
+  "in_flight": null
 }
