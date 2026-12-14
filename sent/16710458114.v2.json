@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/341-DEZAHRAVI/30-30_Neely_Daily.jpg",
       "message_id": 35133
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/342-DIAR/01-DIAR_Dashboard.jpg",
+      "message_id": 35134
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/342-DIAR/01-DIAR_Dashboard.jpg"
+  "in_flight": null
 }
