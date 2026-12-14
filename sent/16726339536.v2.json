@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/559-GHEZAR/30-30_Neely_Daily.jpg",
       "message_id": 36720
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/560-GHGOLPA/01-GHGOLPA_Dashboard.jpg",
+      "message_id": 36721
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/560-GHGOLPA/01-GHGOLPA_Dashboard.jpg"
+  "in_flight": null
 }
