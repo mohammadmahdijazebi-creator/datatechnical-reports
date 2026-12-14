@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/761-KHAZIN/30-30_Neely_Daily.jpg",
       "message_id": 38097
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/762-KHBAHMAN/01-KHBAHMAN_Dashboard.jpg",
+      "message_id": 38098
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/762-KHBAHMAN/01-KHBAHMAN_Dashboard.jpg"
+  "in_flight": null
 }
