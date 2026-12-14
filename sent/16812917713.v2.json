@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/908-Naft-WTI/14-Naft-WTI_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 39169
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/908-Naft-WTI/29-29_Channel_EFG.jpg",
+      "message_id": 39170
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/908-Naft-WTI/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
