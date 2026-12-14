@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/611-HESINA/05-03_Regression_Fibonacci.jpg",
       "message_id": 37177
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/611-HESINA/06-26_HESINA_Cash_Long_Term.jpg",
+      "message_id": 37178
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/611-HESINA/06-26_HESINA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
