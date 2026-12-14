@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/567-GOHARAN/14-GOHARAN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 36781
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/567-GOHARAN/29-29_Channel_EFG.jpg",
+      "message_id": 36782
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/567-GOHARAN/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
