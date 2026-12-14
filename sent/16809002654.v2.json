@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/883-MEYAR/01-MEYAR_Dashboard.jpg",
       "message_id": 39010
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/883-MEYAR/02-00_Structure.jpg",
+      "message_id": 39011
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/883-MEYAR/02-00_Structure.jpg"
+  "in_flight": null
 }
