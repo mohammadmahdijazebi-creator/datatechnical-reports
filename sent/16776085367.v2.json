@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/736-KEPSHIR/30-30_Neely_Daily.jpg",
       "message_id": 37921
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/737-KERAZI/01-KERAZI_Dashboard.jpg",
+      "message_id": 37922
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/737-KERAZI/01-KERAZI_Dashboard.jpg"
+  "in_flight": null
 }
