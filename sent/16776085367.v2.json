@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/737-KERAZI/06-26_KERAZI_Cash_Long_Term.jpg",
       "message_id": 37925
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/737-KERAZI/07-27_Log_Waves.jpg",
+      "message_id": 37926
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/737-KERAZI/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
