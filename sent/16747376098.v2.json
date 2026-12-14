@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/623-IndianRupee/01-IndianRupee_Dashboard.jpg",
       "message_id": 37293
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/623-IndianRupee/02-00_Structure.jpg",
+      "message_id": 37294
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/623-IndianRupee/02-00_Structure.jpg"
+  "in_flight": null
 }
