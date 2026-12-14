@@ -2,6 +2,11 @@
   "artifact": "16715447103",
   "fingerprint": "81e3b5a10826fb2ced5116fb39fc292dc07f399f257d3994208d5c016869d01f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/418-FEALUM/01-FEALUM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/418-FEALUM/01-FEALUM_Dashboard.jpg",
+      "message_id": 35531
+    }
+  ],
+  "in_flight": null
 }
