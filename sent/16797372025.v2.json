@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/811-KIANA/30-30_Neely_Daily.jpg",
       "message_id": 38521
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/813-KIA/01-KIA_Dashboard.jpg",
+      "message_id": 38522
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/813-KIA/01-KIA_Dashboard.jpg"
+  "in_flight": null
 }
