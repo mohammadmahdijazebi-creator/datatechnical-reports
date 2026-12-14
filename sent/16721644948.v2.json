@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/514-GHEDIS/30-30_Neely_Daily.jpg",
       "message_id": 36279
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/516-GHEGILA/01-GHEGILA_Dashboard.jpg",
+      "message_id": 36280
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/516-GHEGILA/01-GHEGILA_Dashboard.jpg"
+  "in_flight": null
 }
