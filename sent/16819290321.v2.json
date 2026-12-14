@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/936-NIAN/01-NIAN_Dashboard.jpg",
       "message_id": 39351
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/936-NIAN/02-00_Structure.jpg",
+      "message_id": 39352
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/936-NIAN/02-00_Structure.jpg"
+  "in_flight": null
 }
