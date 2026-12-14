@@ -55,6 +55,29 @@ jobs:
           fi
           digest=$(jq -er '[.assets[] | select(.name=="BoorsData.rar" and .state=="uploaded")] | select(length==1) | .[0].digest | select(test("^sha256:[0-9a-f]{64}$"))' "$RUNNER_TEMP/current.json")
           echo "MARKET_DIGEST=$digest" >> "$GITHUB_ENV"
+      - name: Prepare Python for Telegram recovery
+        if: steps.current.outputs.skip != 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify JPEG support before pending delivery
+        if: steps.current.outputs.skip != 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m pip install --only-binary=:all: --disable-pip-version-check 'Pillow>=11.3,<14' 'requests>=2.32.5,<3'
+          python3 - <<'PY'
+          import io, requests, PIL
+          from PIL import Image, ImageOps
+          buf = io.BytesIO()
+          Image.new('RGB', (64, 32), 'white').save(buf, 'JPEG')
+          buf.seek(0)
+          with Image.open(buf) as src:
+              img = ImageOps.exif_transpose(src).convert('RGB')
+              img.thumbnail((32, 32), Image.Resampling.LANCZOS)
+              img.save(io.BytesIO(), 'JPEG', quality=90, subsampling=0)
+          print('JPEG preflight OK; Pillow', PIL.__version__)
+          PY
       - name: Download release archive
         if: steps.current.outputs.skip != 'true'
         id: source
