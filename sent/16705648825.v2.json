@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/284-DanishKrone/05-03_Regression_Fibonacci.jpg",
       "message_id": 34672
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/284-DanishKrone/06-26_DanishKrone_Cash_Long_Term.jpg",
+      "message_id": 34673
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/284-DanishKrone/06-26_DanishKrone_Cash_Long_Term.jpg"
+  "in_flight": null
 }
