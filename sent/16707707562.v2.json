@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/311-DEHAVI/05-03_Regression_Fibonacci.jpg",
       "message_id": 34861
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/311-DEHAVI/06-26_DEHAVI_Cash_Long_Term.jpg",
+      "message_id": 34862
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/311-DEHAVI/06-26_DEHAVI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
