@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/612-HETAYD/14-HETAYD_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 37190
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/612-HETAYD/29-29_Channel_EFG.jpg",
+      "message_id": 37191
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/612-HETAYD/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
