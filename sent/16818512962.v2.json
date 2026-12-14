@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/946-NOGHRAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 39389
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/946-NOGHRAN/06-26_NOGHRAN_Cash_Long_Term.jpg",
+      "message_id": 39390
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/946-NOGHRAN/06-26_NOGHRAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
