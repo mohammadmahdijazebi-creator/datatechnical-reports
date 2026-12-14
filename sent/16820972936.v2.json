@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/971-OPECOil/07-27_Log_Waves.jpg",
       "message_id": 39508
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/971-OPECOil/08-28_Image_Atlas.jpg",
+      "message_id": 39509
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/971-OPECOil/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
