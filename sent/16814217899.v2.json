@@ -2,6 +2,11 @@
   "artifact": "16814217899",
   "fingerprint": "e3ae769bb3f1a2cdbfdd010a67770a3ab9947825177de4134502f129e2fb144c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/923-NBOURSE/01-NBOURSE_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/923-NBOURSE/01-NBOURSE_Dashboard.jpg",
+      "message_id": 39253
+    }
+  ],
+  "in_flight": null
 }
