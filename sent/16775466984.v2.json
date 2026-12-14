@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/741-KESADAF/14-KESADAF_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 37955
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/741-KESADAF/29-29_Channel_EFG.jpg",
+      "message_id": 37956
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/741-KESADAF/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
