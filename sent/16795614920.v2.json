@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/805-KHSAPA/30-30_Neely_Daily.jpg",
       "message_id": 38467
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/806-KHSHARGH/01-KHSHARGH_Dashboard.jpg",
+      "message_id": 38468
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/806-KHSHARGH/01-KHSHARGH_Dashboard.jpg"
+  "in_flight": null
 }
