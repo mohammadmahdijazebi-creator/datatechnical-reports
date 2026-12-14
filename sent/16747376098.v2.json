@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/623-IndianRupee/30-30_Neely_Daily.jpg",
       "message_id": 37301
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/624-Industry/01-Industry_Dashboard.jpg",
+      "message_id": 37302
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/624-Industry/01-Industry_Dashboard.jpg"
+  "in_flight": null
 }
