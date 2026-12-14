@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/697-KBC/29-29_Channel_EFG.jpg",
       "message_id": 37604
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/697-KBC/30-30_Neely_Daily.jpg",
+      "message_id": 37605
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/697-KBC/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
