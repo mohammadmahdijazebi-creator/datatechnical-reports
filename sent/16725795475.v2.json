@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/539-GHESABET/30-30_Neely_Daily.jpg",
       "message_id": 36510
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/540-GHESALEM/01-GHESALEM_Dashboard.jpg",
+      "message_id": 36511
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/540-GHESALEM/01-GHESALEM_Dashboard.jpg"
+  "in_flight": null
 }
