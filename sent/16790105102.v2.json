@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/779-KHGOSTAR/07-27_Log_Waves.jpg",
       "message_id": 38251
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/779-KHGOSTAR/08-28_Image_Atlas.jpg",
+      "message_id": 38252
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/779-KHGOSTAR/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
