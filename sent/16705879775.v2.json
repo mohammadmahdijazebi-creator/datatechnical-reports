@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/290-DARONO/30-30_Neely_Daily.jpg",
       "message_id": 34714
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/291-DAROO/01-DAROO_Dashboard.jpg",
+      "message_id": 34715
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/291-DAROO/01-DAROO_Dashboard.jpg"
+  "in_flight": null
 }
