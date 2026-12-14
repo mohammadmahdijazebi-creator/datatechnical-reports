@@ -2,6 +2,11 @@
   "artifact": "16798277400",
   "fingerprint": "3ac7f5da81676a39d2a546c1b0e6d35d54d9eb852e55dbd96a4c61c28ca7d2a0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/817-KISOUN/01-KISOUN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/817-KISOUN/01-KISOUN_Dashboard.jpg",
+      "message_id": 38549
+    }
+  ],
+  "in_flight": null
 }
