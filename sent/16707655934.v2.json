@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/304-DEAMIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 34798
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/304-DEAMIN/06-26_DEAMIN_Cash_Long_Term.jpg",
+      "message_id": 34799
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/304-DEAMIN/06-26_DEAMIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
