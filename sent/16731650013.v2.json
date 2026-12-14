@@ -2,6 +2,11 @@
   "artifact": "16731650013",
   "fingerprint": "e6df9cb5f0ae2dd8e63366db81f6da91fdeee47df7d766126a97d6d9f727747d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/598-HEFARS/01-HEFARS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/598-HEFARS/01-HEFARS_Dashboard.jpg",
+      "message_id": 36970
+    }
+  ],
+  "in_flight": null
 }
