@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/324-DERAZAK/08-28_Image_Atlas.jpg",
       "message_id": 34986
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/324-DERAZAK/14-DERAZAK_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 34987
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/324-DERAZAK/14-DERAZAK_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
