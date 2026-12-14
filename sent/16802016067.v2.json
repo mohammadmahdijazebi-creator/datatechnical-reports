@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/837-LEKHAZAR/02-00_Structure.jpg",
       "message_id": 38708
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/837-LEKHAZAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 38709
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/837-LEKHAZAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
