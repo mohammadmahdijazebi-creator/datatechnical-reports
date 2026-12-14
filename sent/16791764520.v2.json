@@ -2,6 +2,11 @@
   "artifact": "16791764520",
   "fingerprint": "7d53ddc76660d1c3df6295db85eabb308f0b63e1cddf3dc7edd94857dc57f891",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/800-KHOSAZ/01-KHOSAZ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/800-KHOSAZ/01-KHOSAZ_Dashboard.jpg",
+      "message_id": 38400
+    }
+  ],
+  "in_flight": null
 }
