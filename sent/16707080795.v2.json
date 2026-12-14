@@ -2,6 +2,11 @@
   "artifact": "16707080795",
   "fingerprint": "d07363fc33476eb653ef418487624e0a25918051db3e8ae7b72b9e8391b06c26",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/293-DARYA/01-DARYA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/293-DARYA/01-DARYA_Dashboard.jpg",
+      "message_id": 34724
+    }
+  ],
+  "in_flight": null
 }
