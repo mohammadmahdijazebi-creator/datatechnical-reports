@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/265-CITIP2N34/30-30_Neely_Daily.jpg",
       "message_id": 34565
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/266-CITIP2N35/01-CITIP2N35_Dashboard.jpg",
+      "message_id": 34566
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/266-CITIP2N35/01-CITIP2N35_Dashboard.jpg"
+  "in_flight": null
 }
