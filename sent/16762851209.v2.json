@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/695-KAYAZD/29-29_Channel_EFG.jpg",
       "message_id": 37586
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/695-KAYAZD/30-30_Neely_Daily.jpg",
+      "message_id": 37587
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/695-KAYAZD/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
