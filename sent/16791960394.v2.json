@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/786-KHMEHVAR/14-KHMEHVAR_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 38307
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/786-KHMEHVAR/29-29_Channel_EFG.jpg",
+      "message_id": 38308
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/786-KHMEHVAR/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
