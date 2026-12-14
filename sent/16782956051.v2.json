@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/755-KEZOGHAL/29-29_Channel_EFG.jpg",
       "message_id": 38060
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/755-KEZOGHAL/30-30_Neely_Daily.jpg",
+      "message_id": 38061
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/755-KEZOGHAL/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
