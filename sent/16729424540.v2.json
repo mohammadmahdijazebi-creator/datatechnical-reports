@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/586-HAMRAH/30-30_Neely_Daily.jpg",
       "message_id": 36883
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/588-HAMTARAZ/01-HAMTARAZ_Dashboard.jpg",
+      "message_id": 36884
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/588-HAMTARAZ/01-HAMTARAZ_Dashboard.jpg"
+  "in_flight": null
 }
