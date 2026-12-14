@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/963-OFOGH/05-03_Regression_Fibonacci.jpg",
       "message_id": 39443
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/963-OFOGH/06-26_OFOGH_Cash_Long_Term.jpg",
+      "message_id": 39444
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/963-OFOGH/06-26_OFOGH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
