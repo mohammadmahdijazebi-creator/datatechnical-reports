@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/834-LEBOTAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 38682
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/834-LEBOTAN/06-26_LEBOTAN_Cash_Long_Term.jpg",
+      "message_id": 38683
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/834-LEBOTAN/06-26_LEBOTAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
