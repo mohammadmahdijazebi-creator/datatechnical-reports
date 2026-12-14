@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/794-KHODRO/08-28_Image_Atlas.jpg",
       "message_id": 38369
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/794-KHODRO/14-KHODRO_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 38370
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/794-KHODRO/14-KHODRO_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
