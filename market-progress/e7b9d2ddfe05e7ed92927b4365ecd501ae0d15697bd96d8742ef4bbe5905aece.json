@@ -291,9 +291,13 @@
     [
       "DINA_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpkr6jwng2/tmpr0442uix/build/DINA_20261213_error_20261214_021334_382322.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpkr6jwng2/tmpr0442uix/build/tmphm6kg8h2/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "DollarAfshar_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpg7t82mer/tmpg0xtz9_o/build/DollarAfshar_20190717_error_20261214_021509_477093.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpg7t82mer/tmpg0xtz9_o/build/tmpcpedmtum/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 345,
+  "next": 348,
   "total": 2074,
   "complete": false
 }
