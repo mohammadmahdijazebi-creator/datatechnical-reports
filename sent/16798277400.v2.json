@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/817-KISOUN/30-30_Neely_Daily.jpg",
       "message_id": 38557
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/818-KMINA/01-KMINA_Dashboard.jpg",
+      "message_id": 38558
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/818-KMINA/01-KMINA_Dashboard.jpg"
+  "in_flight": null
 }
