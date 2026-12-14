@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/935-NEYSHEKAR/01-NEYSHEKAR_Dashboard.jpg",
       "message_id": 39342
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/935-NEYSHEKAR/02-00_Structure.jpg",
+      "message_id": 39343
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/935-NEYSHEKAR/02-00_Structure.jpg"
+  "in_flight": null
 }
