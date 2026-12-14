@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/843-MADAN/02-00_Structure.jpg",
       "message_id": 38762
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/843-MADAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 38763
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/843-MADAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
