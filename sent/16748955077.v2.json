@@ -2,6 +2,11 @@
   "artifact": "16748955077",
   "fingerprint": "6c16d1fed48876f979a003a62595dcffcb654b47410b7a1613ff4b9af028a2d5",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/637-JAM/01-JAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/637-JAM/01-JAM_Dashboard.jpg",
+      "message_id": 37365
+    }
+  ],
+  "in_flight": null
 }
