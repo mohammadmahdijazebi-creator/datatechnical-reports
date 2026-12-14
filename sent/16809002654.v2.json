@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/885-MIHAN/01-MIHAN_Dashboard.jpg",
       "message_id": 39028
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/885-MIHAN/02-00_Structure.jpg",
+      "message_id": 39029
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/885-MIHAN/02-00_Structure.jpg"
+  "in_flight": null
 }
