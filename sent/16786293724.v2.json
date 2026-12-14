@@ -2,6 +2,11 @@
   "artifact": "16786293724",
   "fingerprint": "acf4aad072fc28162160d0f06a1907d68f08334cd0a4e5f4a497768921028b69",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/776-KHEYAMAN/01-KHEYAMAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/776-KHEYAMAN/01-KHEYAMAN_Dashboard.jpg",
+      "message_id": 38206
+    }
+  ],
+  "in_flight": null
 }
