@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/686-KARIS/07-27_Log_Waves.jpg",
       "message_id": 37505
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/686-KARIS/08-28_Image_Atlas.jpg",
+      "message_id": 37506
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/686-KARIS/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
