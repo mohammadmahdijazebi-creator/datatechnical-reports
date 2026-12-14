@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/723-KELID/07-27_Log_Waves.jpg",
       "message_id": 37813
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/723-KELID/08-28_Image_Atlas.jpg",
+      "message_id": 37814
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/723-KELID/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
