@@ -2,6 +2,11 @@
   "artifact": "16710534839",
   "fingerprint": "bd6dee7910e11fec587fe0be4d0d773d6b3c743a5bfa9a4af590ad8e71b42202",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/359-EKALA/01-EKALA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/359-EKALA/01-EKALA_Dashboard.jpg",
+      "message_id": 35179
+    }
+  ],
+  "in_flight": null
 }
