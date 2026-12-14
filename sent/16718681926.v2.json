@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/464-FEZAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 35880
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/464-FEZAR/06-26_FEZAR_Cash_Long_Term.jpg",
+      "message_id": 35881
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/464-FEZAR/06-26_FEZAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
