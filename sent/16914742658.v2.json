@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1418-SHAFA/14-SHAFA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 42369
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1418-SHAFA/29-29_Channel_EFG.jpg",
+      "message_id": 42370
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1418-SHAFA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
