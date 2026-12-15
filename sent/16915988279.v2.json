@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1425-SHARAK/14-SHARAK_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 42432
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1425-SHARAK/29-29_Channel_EFG.jpg",
+      "message_id": 42433
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1425-SHARAK/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
