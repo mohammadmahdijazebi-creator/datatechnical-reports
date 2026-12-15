@@ -2,6 +2,11 @@
   "artifact": "16906437942",
   "fingerprint": "04906d501eef7aa06199f972e2994d8da6774d6257218e8da012e187183b7ec5",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1382-SENAM/01-SENAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1382-SENAM/01-SENAM_Dashboard.jpg",
+      "message_id": 42128
+    }
+  ],
+  "in_flight": null
 }
