@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1610-SHLIA/01-SHLIA_Dashboard.jpg",
       "message_id": 42774
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1610-SHLIA/02-00_Structure.jpg",
+      "message_id": 42775
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1610-SHLIA/02-00_Structure.jpg"
+  "in_flight": null
 }
