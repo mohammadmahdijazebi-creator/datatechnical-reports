@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1459-SHIRAN/07-27_Log_Waves.jpg",
       "message_id": 42682
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1459-SHIRAN/08-28_Image_Atlas.jpg",
+      "message_id": 42683
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1459-SHIRAN/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
