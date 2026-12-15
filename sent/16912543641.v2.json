@@ -2,6 +2,11 @@
   "artifact": "16912543641",
   "fingerprint": "57697b6c4f21e8301611b3d768c4f385c205de28d2431aac45980888a1384c11",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1405-SERVATAM/01-SERVATAM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1405-SERVATAM/01-SERVATAM_Dashboard.jpg",
+      "message_id": 42273
+    }
+  ],
+  "in_flight": null
 }
