@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1348-SEHAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 41950
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1348-SEHAM/06-26_SEHAM_Cash_Long_Term.jpg",
+      "message_id": 41951
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1348-SEHAM/06-26_SEHAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
