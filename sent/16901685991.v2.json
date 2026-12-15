@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1338-SEESFA/08-28_Image_Atlas.jpg",
       "message_id": 41881
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1338-SEESFA/14-SEESFA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 41882
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1338-SEESFA/14-SEESFA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
