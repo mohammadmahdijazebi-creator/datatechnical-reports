@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1425-SHARAK/01-SHARAK_Dashboard.jpg",
       "message_id": 42426
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1425-SHARAK/02-00_Structure.jpg",
+      "message_id": 42427
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1425-SHARAK/02-00_Structure.jpg"
+  "in_flight": null
 }
