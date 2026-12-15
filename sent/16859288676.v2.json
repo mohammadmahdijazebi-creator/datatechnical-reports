@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1086-RITON/29-29_Channel_EFG.jpg",
       "message_id": 40288
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1086-RITON/30-30_Neely_Daily.jpg",
+      "message_id": 40289
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1086-RITON/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
