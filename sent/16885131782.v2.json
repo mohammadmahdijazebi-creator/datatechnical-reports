@@ -2,6 +2,11 @@
   "artifact": "16885131782",
   "fingerprint": "e80406959074988ad7b82732918cf845163c9e6d996e518b6828a5b842b0b071",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1291-SandoghTasmimsaz/01-SandoghTasmimsaz_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1291-SandoghTasmimsaz/01-SandoghTasmimsaz_Dashboard.jpg",
+      "message_id": 41525
+    }
+  ],
+  "in_flight": null
 }
