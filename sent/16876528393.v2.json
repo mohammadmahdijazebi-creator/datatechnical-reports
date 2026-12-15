@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1236-SandoghNovinPaydar/01-SandoghNovinPaydar_Dashboard.jpg",
       "message_id": 41148
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1236-SandoghNovinPaydar/02-00_Structure.jpg",
+      "message_id": 41149
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1236-SandoghNovinPaydar/02-00_Structure.jpg"
+  "in_flight": null
 }
