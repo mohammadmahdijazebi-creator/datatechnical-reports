@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1433-SHBEHRAN/30-30_Neely_Daily.jpg",
       "message_id": 42497
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1434-SHDOOS/01-SHDOOS_Dashboard.jpg",
+      "message_id": 42498
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1434-SHDOOS/01-SHDOOS_Dashboard.jpg"
+  "in_flight": null
 }
