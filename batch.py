@@ -14,7 +14,6 @@ from classic_elliott import render as render_classic, FILE as CLASSIC_IMAGE
 from archive_photos import package
 from studio_service import single
 from full26 import build
-from channel_efg import FILE as CHANNEL_IMAGE, render as render_channel
 
 
 def run():
@@ -50,8 +49,7 @@ def run():
                     data, _ = single(path)
                     if len(data['1day']) < 52:
                         short.append(name); continue
-                    (_, image), _ = build(data, label, Path(work)/'build', print)
-                    render_channel(data['1day'], label, image.parent / CHANNEL_IMAGE)
+                    (_, image), _ = build(data, label, Path(work)/'build', print, include_atlas=False)
                     render_daily(data['1day'], label, image.parent / DAILY_IMAGE)
                     render_classic(data['1day'], label, image.parent / CLASSIC_IMAGE)
                 except (MemoryError, OSError) as exc:

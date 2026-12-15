@@ -7,7 +7,7 @@ sys.path.insert(0,str(BASE/'Ichimoku_SAT_v4_Circular'))
 from core import generate
 from integration import safe_part
 
-def build(data,symbol,folder,notify=lambda message:None,zip_mode=False):
+def build(data,symbol,folder,notify=lambda message:None,zip_mode=False,*,include_atlas=True):
     if '1day' not in data:raise ValueError('موتور ۲۶ تحلیل به کندل روزانه نیاز دارد؛ تایم روزانه در ورودی نیست')
     if any(len(rows)<52 for rows in data.values()):raise ValueError('برای هر تایم‌فریم حداقل ۵۲ کندل لازم است')
     if safe_part(symbol)!=symbol or not symbol or '_' in symbol:raise ValueError('نام نماد نامعتبر است')
@@ -46,6 +46,8 @@ def build(data,symbol,folder,notify=lambda message:None,zip_mode=False):
         for filename in ('metrics.json','pivots.csv'):
             shutil.copy2(job.parent/'fib'/filename,audit)
         out=out.rename(target)
+        if not include_atlas:
+            return (next(out.glob('*_Dashboard_Final.xlsx')),out/image), 'ساخت گزارش پایان یافت'
         notify('ساخت تصویر اطلس از نمودارهای همین اجرا')
         atlas=out/'28_Image_Atlas.png'
         tmp_png=stage/atlas.name
