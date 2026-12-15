@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1031-PETOSEE/01-PETOSEE_Dashboard.jpg",
       "message_id": 39932
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1031-PETOSEE/02-00_Structure.jpg",
+      "message_id": 39933
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1031-PETOSEE/02-00_Structure.jpg"
+  "in_flight": null
 }
