@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1364-Seke1Geram/01-Seke1Geram_Dashboard.jpg",
       "message_id": 42056
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1364-Seke1Geram/02-00_Structure.jpg",
+      "message_id": 42057
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1364-Seke1Geram/02-00_Structure.jpg"
+  "in_flight": null
 }
