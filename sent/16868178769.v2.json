@@ -2,6 +2,11 @@
   "artifact": "16868178769",
   "fingerprint": "6b1e60a9b0b902c1c67cca0b5dfbab444f3773da75832d994327aeb667fb2713",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1164-SandoghEftekharHafez/01-SandoghEftekharHafez_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1164-SandoghEftekharHafez/01-SandoghEftekharHafez_Dashboard.jpg",
+      "message_id": 40770
+    }
+  ],
+  "in_flight": null
 }
