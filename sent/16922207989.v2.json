@@ -2,6 +2,11 @@
   "artifact": "16922207989",
   "fingerprint": "00e6ca2b18d24d57f1e43acb00b713e6d5d53e51e60875ef2134686bdd1f9ebb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1448-SHETAB/01-SHETAB_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1448-SHETAB/01-SHETAB_Dashboard.jpg",
+      "message_id": 42588
+    }
+  ],
+  "in_flight": null
 }
