@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1428-SHASTAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 42446
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1428-SHASTAN/06-26_SHASTAN_Cash_Long_Term.jpg",
+      "message_id": 42447
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1428-SHASTAN/06-26_SHASTAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
