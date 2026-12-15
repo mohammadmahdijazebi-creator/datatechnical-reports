@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1234-SandoghNovinNegar/30-30_Neely_Daily.jpg",
       "message_id": 41147
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1236-SandoghNovinPaydar/01-SandoghNovinPaydar_Dashboard.jpg",
+      "message_id": 41148
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1236-SandoghNovinPaydar/01-SandoghNovinPaydar_Dashboard.jpg"
+  "in_flight": null
 }
