@@ -10,6 +10,7 @@ import traceback
 from inventory import inventory
 import channel_run  # configures the shared program import path
 from neely_daily import render as render_daily, FILE as DAILY_IMAGE
+from classic_elliott import render as render_classic, FILE as CLASSIC_IMAGE
 from archive_photos import package
 from studio_service import single
 from full26 import build
@@ -52,6 +53,7 @@ def run():
                     (_, image), _ = build(data, label, Path(work)/'build', print)
                     render_channel(data['1day'], label, image.parent / CHANNEL_IMAGE)
                     render_daily(data['1day'], label, image.parent / DAILY_IMAGE)
+                    render_classic(data['1day'], label, image.parent / CLASSIC_IMAGE)
                 except (MemoryError, OSError) as exc:
                     if isinstance(exc, MemoryError) or exc.errno in (28, 12, 30): raise
                     traceback.print_exc(); failed.append([name, str(exc)[-1500:]]); continue
