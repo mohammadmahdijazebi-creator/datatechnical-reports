@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1434-SHDOOS/08-28_Image_Atlas.jpg",
       "message_id": 42503
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1434-SHDOOS/14-SHDOOS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 42504
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1434-SHDOOS/14-SHDOOS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
