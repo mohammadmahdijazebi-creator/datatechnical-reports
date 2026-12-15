@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1404-SEROOD/07-27_Log_Waves.jpg",
       "message_id": 42268
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1404-SEROOD/08-28_Image_Atlas.jpg",
+      "message_id": 42269
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1404-SEROOD/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
