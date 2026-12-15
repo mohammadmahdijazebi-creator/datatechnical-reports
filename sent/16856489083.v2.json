@@ -2,6 +2,11 @@
   "artifact": "16856489083",
   "fingerprint": "0cf543324541cb4bcde462a10883e6f66f0d0ec1cd0718450814465175a50bff",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1058-QatariRial/01-QatariRial_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1058-QatariRial/01-QatariRial_Dashboard.jpg",
+      "message_id": 40109
+    }
+  ],
+  "in_flight": null
 }
