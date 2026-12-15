@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1249-SandoghPargar/30-30_Neely_Daily.jpg",
       "message_id": 41251
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1250-SandoghParsianZarin/01-SandoghParsianZarin_Dashboard.jpg",
+      "message_id": 41252
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1250-SandoghParsianZarin/01-SandoghParsianZarin_Dashboard.jpg"
+  "in_flight": null
 }
