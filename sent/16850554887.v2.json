@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1001-PEDERAKHSH/30-30_Neely_Daily.jpg",
       "message_id": 39752
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1002-PEKAVIR/01-PEKAVIR_Dashboard.jpg",
+      "message_id": 39753
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1002-PEKAVIR/01-PEKAVIR_Dashboard.jpg"
+  "in_flight": null
 }
