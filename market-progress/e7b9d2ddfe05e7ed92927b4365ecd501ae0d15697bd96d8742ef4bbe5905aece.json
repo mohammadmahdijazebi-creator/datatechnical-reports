@@ -1039,9 +1039,14 @@
     [
       "SandoghGanjineAlma.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpwlkvh95f/tmpn87qh4ke/build/SandoghGanjineAlmas_20260612_error_20261215_104535_675523.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpwlkvh95f/tmpn87qh4ke/build/tmp6o2m_oow/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGanjinehOmi.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpb0gedlmg/tmphafbr59z/build/SandoghGanjinehOmidIranian_20261212_error_20261215_104856_666414.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpb0gedlmg/tmphafbr59z/build/tmp2lwzfkzj/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1173,
+  "next": 1176,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16867934457"
 }
