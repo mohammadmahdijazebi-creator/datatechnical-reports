@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1456-SHIFTEH/07-27_Log_Waves.jpg",
       "message_id": 42664
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1456-SHIFTEH/08-28_Image_Atlas.jpg",
+      "message_id": 42665
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1456-SHIFTEH/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
