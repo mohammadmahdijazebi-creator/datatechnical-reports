@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1106-SAHAMDAR/01-SAHAMDAR_Dashboard.jpg",
       "message_id": 40412
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1106-SAHAMDAR/02-00_Structure.jpg",
+      "message_id": 40413
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1106-SAHAMDAR/02-00_Structure.jpg"
+  "in_flight": null
 }
