@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1359-SEKE0310P04/07-27_Log_Waves.jpg",
       "message_id": 42024
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1359-SEKE0310P04/08-28_Image_Atlas.jpg",
+      "message_id": 42025
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1359-SEKE0310P04/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
