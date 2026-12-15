@@ -8,11 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'EXPORT = normal hours; TEST = Telegram anytime, including holidays; CHECK = files only'
+        description: 'Type EXPORT to create one real request'
         required: true
-        type: choice
-        default: CHECK
-        options: [CHECK, EXPORT, TEST]
+        type: string
 concurrency:
   group: faraz-export-once
   cancel-in-progress: false
@@ -22,7 +20,7 @@ jobs:
   calendar:
     if: >-
       github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
-      ((github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'TEST' || inputs.confirm == 'CHECK')) ||
+      ((github.event_name == 'workflow_dispatch' && inputs.confirm == 'EXPORT') ||
        (github.event_name == 'schedule' && vars.AHROM_SCHEDULE_ENABLED == 'true'))
     runs-on: ubuntu-24.04
     outputs:
@@ -30,8 +28,6 @@ jobs:
     steps:
       - name: Check Tehran trading date (1405)
         id: check
-        env:
-          MODE: ${{ inputs.confirm || 'EXPORT' }}
         run: |
           python3 - <<'PY'
           from datetime import datetime
@@ -42,23 +38,18 @@ jobs:
           2026-05-27 2026-06-04 2026-06-05 2026-06-24 2026-06-25 2026-08-04 2026-08-12 2026-08-13
           2026-08-21 2026-08-30 2026-11-13 2026-12-23 2027-01-06 2027-01-24 2027-02-11
           2027-02-28 2027-03-10 2027-03-11 2027-03-20'''.split())
-          now = datetime.now(ZoneInfo('Asia/Tehran'))
-          today = now.date()
+          today = datetime.now(ZoneInfo('Asia/Tehran')).date()
           key = today.isoformat()
-          if os.environ['MODE'] == 'EXPORT' and not '2026-03-21' <= key <= '2027-03-20':
+          if not '2026-03-21' <= key <= '2027-03-20':
               raise SystemExit('Calendar outside validated year: update before sending.')
-          closed = key in holidays or today.weekday() in (3, 4) or not 540 <= now.hour*60+now.minute <= 790
+          closed = key in holidays or today.weekday() in (3, 4)
           print(key, 'MARKET_CLOSED' if closed else 'MARKET_OPEN')
-          mode=os.environ['MODE']
-          outcome='SKIPPED: outside market hours or holiday; Telegram OFF' if closed and mode=='EXPORT' else ('Files only; Telegram OFF' if mode=='CHECK' else 'Telegram requested')
-          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:
-              print(f'{now:%Y-%m-%d %H:%M} Tehran | {mode} | {outcome}',file=summary)
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               print('open=' + ('false' if closed else 'true'), file=f)
           PY
   login:
     needs: calendar
-    if: needs.calendar.result == 'success' && (needs.calendar.outputs.open == 'true' || inputs.confirm == 'TEST' || inputs.confirm == 'CHECK')
+    if: needs.calendar.outputs.open == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -66,7 +57,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Check Telegram settings
-        if: inputs.confirm != 'CHECK'
         env:
           BOT: ${{ secrets.REPORT_BOT_TOKEN }}
           CHAT: ${{ secrets.REPORT_CHANNEL_ID }}
@@ -106,10 +96,38 @@ jobs:
                       field.press('Enter')
                   stage = 'PHONE_FORM'
                   submit('input[type=tel],input[autocomplete=tel],input[inputmode=numeric],input[name*=mobile i],input[name*=phone i],input[autocomplete=username],input[type=text]',os.environ['F_USER'],'/account/entry')
+                  from playwright.sync_api import TimeoutError as LoginTimeout
+                  def dashboard(url):
+                      u=urlsplit(url)
+                      return (u.scheme,u.netloc,u.path.rstrip('/'))==('https','faraz.io','/dashboard')
+                  def login_state():
+                      u=urlsplit(page.url)
+                      if (u.scheme,u.netloc)!=('https','faraz.io'): return 'OTHER_ORIGIN'
+                      if dashboard(page.url): return 'DASHBOARD'
+                      route={'/account/login':'PASSWORD_PAGE','/account/entry':'ENTRY_PAGE'}.get(u.path.rstrip('/'),'OTHER_PAGE')
+                      try:
+                          if page.locator('input[autocomplete=one-time-code]:visible').count(): return 'OTP_FIELD'
+                          if page.locator('[role=alert]:visible, input[aria-invalid=true]:visible').count(): return route+'_ALERT'
+                      except Exception: pass
+                      return route
+                  print('FARAZ_LOGIN_V8',flush=True)
                   stage = 'PASSWORD_FORM'
                   submit('input[type=password]',os.environ['F_PASS'],'/account/login')
                   stage = 'DASHBOARD_NOT_CONFIRMED'
-                  page.wait_for_url(lambda url: urlsplit(url)[:3] == ('https','faraz.io','/dashboard'),timeout=20000)
+                  for seconds in (20,40,60):
+                      try:
+                          page.wait_for_url(dashboard,wait_until='commit',timeout=seconds*1000)
+                          break
+                      except LoginTimeout:
+                          state=login_state()
+                          print('LOGIN_STATE='+state,flush=True)
+                          if state=='DASHBOARD': break
+                          if seconds==60 or state in ('OTP_FIELD','OTHER_ORIGIN'): raise
+                  stage='DASHBOARD_DOM'
+                  page.wait_for_load_state('domcontentloaded',timeout=30000)
+                  if not dashboard(page.url):
+                      print('LOGIN_STATE='+login_state(),flush=True)
+                      raise ValueError()
                   stage = 'EXPORT_FORM'
                   page.goto(target+'&dialog=export-chart',wait_until='domcontentloaded')
                   page.get_by_text('دانلود دیتای چارت',exact=True).filter(visible=True).first.wait_for()
@@ -361,45 +379,15 @@ jobs:
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
           PY
-      - name: Render six charts and send one album plus Excel
+      - name: Render four charts and send one album plus Excel
         env:
-          MODE: ${{ inputs.confirm || 'EXPORT' }}
-          TELEGRAM_BOT_TOKEN: ${{ inputs.confirm != 'CHECK' && secrets.REPORT_BOT_TOKEN || '' }}
-          TELEGRAM_CHAT_ID: ${{ inputs.confirm != 'CHECK' && secrets.REPORT_CHANNEL_ID || '' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
         run: |
           cd "$RUNNER_TEMP/ahrom-album"
           python -m zipfile -e "$GITHUB_WORKSPACE/ahrom-hourly-tools.zip" .
-          python - . <<'PY'
-          import sys, os, json
-          from pathlib import Path
-          from zipfile import ZipFile
-          from ahrom_album_once import render,send
-          import shutil,os
-          root=Path.cwd();symbol='اهرم'
-          stamps=render(root)
-          shutil.copyfile(root/'report.xlsx',Path(os.environ['GITHUB_WORKSPACE'])/'ahrom-report.xlsx')
-          if os.environ['MODE'] not in ('TEST','EXPORT','CHECK'): raise ValueError('Invalid mode')
-          if os.environ['MODE']=='CHECK':
-              from PIL import Image
-              names=['pair15','pair60','quality','hourly','wave','wave_h1']
-              with ZipFile('report.xlsx') as book: assert book.testzip() is None
-              dest=Path(os.environ['GITHUB_WORKSPACE'])/'preview'
-              dest.mkdir(exist_ok=True)
-              for i,name in enumerate(names,1):
-                  with Image.open(name+'.png') as im: im.verify()
-                  shutil.copyfile(name+'.png',dest/f'{i}-{name}.png')
-              print('CHECK_OK=YES; PHOTOS=6; XLSX=YES; TELEGRAM=OFF')
-          else:
-              send(root,stamps,symbol)
-          PY
-      - name: Save private preview
-        if: inputs.confirm == 'CHECK'
-        uses: actions/upload-artifact@v4
-        with:
-          name: ahrom-preview-${{ github.run_id }}
-          path: preview/*.png
-          retention-days: 1
-          if-no-files-found: error
+          trap 'if test -s report.xlsx; then cp report.xlsx "$GITHUB_WORKSPACE/ahrom-report.xlsx"; fi' EXIT
+          python ahrom_album_once.py .
       - name: Save Excel report
         if: ${{ !cancelled() && hashFiles('ahrom-report.xlsx') != '' }}
         uses: actions/upload-artifact@v4

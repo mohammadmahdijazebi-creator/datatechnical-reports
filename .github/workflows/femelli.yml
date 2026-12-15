@@ -112,11 +112,11 @@ jobs:
                           if page.locator('[role=alert]:visible, input[aria-invalid=true]:visible').count(): return route+'_ALERT'
                       except Exception: pass
                       return route
-                  print('FEMELLI_LOGIN_V7',flush=True)
+                  print('FARAZ_LOGIN_V8',flush=True)
                   stage = 'PASSWORD_FORM'
                   submit('input[type=password]',os.environ['F_PASS'],'/account/login')
                   stage = 'DASHBOARD_NOT_CONFIRMED'
-                  for seconds in (20,40):
+                  for seconds in (20,40,60):
                       try:
                           page.wait_for_url(dashboard,wait_until='commit',timeout=seconds*1000)
                           break
@@ -124,7 +124,7 @@ jobs:
                           state=login_state()
                           print('LOGIN_STATE='+state,flush=True)
                           if state=='DASHBOARD': break
-                          if seconds==40 or state in ('OTP_FIELD','OTHER_ORIGIN'): raise
+                          if seconds==60 or state in ('OTP_FIELD','OTHER_ORIGIN'): raise
                   stage='DASHBOARD_DOM'
                   page.wait_for_load_state('domcontentloaded',timeout=30000)
                   if not dashboard(page.url):
