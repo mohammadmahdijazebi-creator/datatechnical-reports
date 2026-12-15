@@ -2,6 +2,11 @@
   "artifact": "16921706041",
   "fingerprint": "674dff3f9ab1942a8911d69a53a1f9e3904ad4b77e394f140e515783950898ed",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1438-SHEGOSTAR/01-SHEGOSTAR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1438-SHEGOSTAR/01-SHEGOSTAR_Dashboard.jpg",
+      "message_id": 42525
+    }
+  ],
+  "in_flight": null
 }
