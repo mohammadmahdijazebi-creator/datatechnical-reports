@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1401-Sepordeseke/05-03_Regression_Fibonacci.jpg",
       "message_id": 42238
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1401-Sepordeseke/06-26_Sepordeseke_Cash_Long_Term.jpg",
+      "message_id": 42239
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1401-Sepordeseke/06-26_Sepordeseke_Cash_Long_Term.jpg"
+  "in_flight": null
 }
