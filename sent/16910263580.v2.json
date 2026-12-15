@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1398-SEPID/05-03_Regression_Fibonacci.jpg",
       "message_id": 42220
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1398-SEPID/06-26_SEPID_Cash_Long_Term.jpg",
+      "message_id": 42221
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1398-SEPID/06-26_SEPID_Cash_Long_Term.jpg"
+  "in_flight": null
 }
