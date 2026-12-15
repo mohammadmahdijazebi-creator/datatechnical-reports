@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1078-REMAS/05-03_Regression_Fibonacci.jpg",
       "message_id": 40229
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1078-REMAS/06-26_REMAS_Cash_Long_Term.jpg",
+      "message_id": 40230
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1078-REMAS/06-26_REMAS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
