@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1607-SHKHARK/01-SHKHARK_Dashboard.jpg",
       "message_id": 42744
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1607-SHKHARK/02-00_Structure.jpg",
+      "message_id": 42745
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1607-SHKHARK/02-00_Structure.jpg"
+  "in_flight": null
 }
