@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1439-SHEKAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 42536
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1439-SHEKAM/06-26_SHEKAM_Cash_Long_Term.jpg",
+      "message_id": 42537
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1439-SHEKAM/06-26_SHEKAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
