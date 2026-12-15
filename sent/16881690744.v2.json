@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1265-SandoghSabanik/01-SandoghSabanik_Dashboard.jpg",
       "message_id": 41358
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1265-SandoghSabanik/02-00_Structure.jpg",
+      "message_id": 41359
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1265-SandoghSabanik/02-00_Structure.jpg"
+  "in_flight": null
 }
