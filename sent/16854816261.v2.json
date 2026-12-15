@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1030-PETIRE/30-30_Neely_Daily.jpg",
       "message_id": 39931
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1031-PETOSEE/01-PETOSEE_Dashboard.jpg",
+      "message_id": 39932
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1031-PETOSEE/01-PETOSEE_Dashboard.jpg"
+  "in_flight": null
 }
