@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1366-SEKE981203/30-30_Neely_Daily.jpg",
       "message_id": 42082
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1367-SEKE9912P04/01-SEKE9912P04_Dashboard.jpg",
+      "message_id": 42083
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1367-SEKE9912P04/01-SEKE9912P04_Dashboard.jpg"
+  "in_flight": null
 }
