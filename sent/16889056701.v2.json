@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1314-SarmayeGozari/01-SarmayeGozari_Dashboard.jpg",
       "message_id": 41685
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1314-SarmayeGozari/02-00_Structure.jpg",
+      "message_id": 41686
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1314-SarmayeGozari/02-00_Structure.jpg"
+  "in_flight": null
 }
