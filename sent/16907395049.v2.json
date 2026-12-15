@@ -2,6 +2,11 @@
   "artifact": "16907395049",
   "fingerprint": "a1d6e7290cfc85d797a870fc8c749a05f53cba30936005cc41edfa2e44de9442",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1372-SekeJadid/01-SekeJadid_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1372-SekeJadid/01-SekeJadid_Dashboard.jpg",
+      "message_id": 42092
+    }
+  ],
+  "in_flight": null
 }
