@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1155-SandoghBankSaderat/07-27_Log_Waves.jpg",
       "message_id": 40729
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1155-SandoghBankSaderat/08-28_Image_Atlas.jpg",
+      "message_id": 40730
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1155-SandoghBankSaderat/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
