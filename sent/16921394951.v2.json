@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1453-SHFARS/30-30_Neely_Daily.jpg",
       "message_id": 42641
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1454-SHGHADIR/01-SHGHADIR_Dashboard.jpg",
+      "message_id": 42642
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1454-SHGHADIR/01-SHGHADIR_Dashboard.jpg"
+  "in_flight": null
 }
