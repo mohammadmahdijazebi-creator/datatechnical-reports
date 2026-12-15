@@ -108,10 +108,38 @@ jobs:
                       field.press('Enter')
                   stage = 'PHONE_FORM'
                   submit('input[type=tel],input[autocomplete=tel],input[inputmode=numeric],input[name*=mobile i],input[name*=phone i],input[autocomplete=username],input[type=text]',os.environ['F_USER'],'/account/entry')
+                  from playwright.sync_api import TimeoutError as LoginTimeout
+                  def dashboard(url):
+                      u=urlsplit(url)
+                      return (u.scheme,u.netloc,u.path.rstrip('/'))==('https','faraz.io','/dashboard')
+                  def login_state():
+                      u=urlsplit(page.url)
+                      if (u.scheme,u.netloc)!=('https','faraz.io'): return 'OTHER_ORIGIN'
+                      if dashboard(page.url): return 'DASHBOARD'
+                      route={'/account/login':'PASSWORD_PAGE','/account/entry':'ENTRY_PAGE'}.get(u.path.rstrip('/'),'OTHER_PAGE')
+                      try:
+                          if page.locator('input[autocomplete=one-time-code]:visible').count(): return 'OTP_FIELD'
+                          if page.locator('[role=alert]:visible, input[aria-invalid=true]:visible').count(): return route+'_ALERT'
+                      except Exception: pass
+                      return route
+                  print('XAU_LOGIN_V7',flush=True)
                   stage = 'PASSWORD_FORM'
                   submit('input[type=password]',os.environ['F_PASS'],'/account/login')
                   stage = 'DASHBOARD_NOT_CONFIRMED'
-                  page.wait_for_url(lambda url: urlsplit(url)[:3] == ('https','faraz.io','/dashboard'),timeout=20000)
+                  for seconds in (20,40):
+                      try:
+                          page.wait_for_url(dashboard,wait_until='commit',timeout=seconds*1000)
+                          break
+                      except LoginTimeout:
+                          state=login_state()
+                          print('LOGIN_STATE='+state,flush=True)
+                          if state=='DASHBOARD': break
+                          if seconds==40 or state in ('OTP_FIELD','OTHER_ORIGIN'): raise
+                  stage='DASHBOARD_DOM'
+                  page.wait_for_load_state('domcontentloaded',timeout=30000)
+                  if not dashboard(page.url):
+                      print('LOGIN_STATE='+login_state(),flush=True)
+                      raise ValueError()
                   stage = 'EXPORT_FORM'
                   page.goto(target+'&dialog=export-chart',wait_until='domcontentloaded')
                   page.get_by_text('دانلود دیتای چارت',exact=True).filter(visible=True).first.wait_for()
