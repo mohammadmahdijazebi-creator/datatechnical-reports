@@ -132,16 +132,13 @@ jobs:
                   if not pattern: raise ValueError()
                   sym=re.compile(r'(?<!\w)'+pattern+r'(?!\w)',re.I)
                   exact=re.compile('^'+sep+pattern+sep+'$',re.I)
-                  selected=box.locator('xpath=preceding-sibling::span').filter(visible=True)
+                  selected=box.locator('xpath=preceding-sibling::span').filter(visible=True).filter(has_text=re.compile(r'[^\s\u200b-\u200f\ufeff]'))
                   chip=selected.filter(has_text=exact)
-                  stage = 'VERIFY_EXISTING_CHIP'
+                  stage='VERIFY_EXISTING_CHIP'
+                  print('SYMBOL_SEARCH_V2 BEFORE='+str(selected.count()),flush=True)
                   if chip.count()==0:
-                      stage = 'SEARCH_SYMBOL'
+                      stage='SEARCH_SYMBOL'
                       box.click()
-                      if selected.count()==1 and not box.input_value():
-                          box.press('Backspace')
-                          expect(selected).to_have_count(0,timeout=2000)
-                      if selected.count(): raise ValueError('Unexpected selected instrument')
                       box.fill(query)
                       stage = 'MATCH_SYMBOL'
                       role = page.get_by_role('option',name=exact).filter(visible=True)
@@ -154,6 +151,17 @@ jobs:
                       option.click()
                       stage = 'VERIFY_NEW_CHIP'
                   expect(chip).to_have_count(1,timeout=6000)
+                  stage='VERIFY_SINGLE_SYMBOL'
+                  print('LABELS_AFTER_SELECTION='+str(selected.count()),flush=True)
+                  if selected.count()==2:
+                      previous=selected.filter(has_not_text=exact)
+                      remove=previous.locator('button:not([type=submit]),[role=button],[aria-label*="remove" i],[aria-label*="حذف"]').filter(visible=True)
+                      if previous.count()==1 and remove.count()==1:
+                          stage='REMOVE_PREVIOUS_SYMBOL'
+                          remove.click(timeout=3000)
+                  stage='VERIFY_SINGLE_SYMBOL'
+                  expect(selected).to_have_count(1,timeout=3000)
+                  expect(chip).to_have_count(1,timeout=3000)
                   print('SYMBOL_CHIP='+query)
                   stage='TIME_ROW'
                   sep=r'[\s\u200b-\u200f\ufeffـ-]*'
