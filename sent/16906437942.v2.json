@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1383-SENEZAM/01-SENEZAM_Dashboard.jpg",
       "message_id": 42137
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1383-SENEZAM/02-00_Structure.jpg",
+      "message_id": 42138
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1383-SENEZAM/02-00_Structure.jpg"
+  "in_flight": null
 }
