@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1059-QUANTUM/01-QUANTUM_Dashboard.jpg",
       "message_id": 40118
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1059-QUANTUM/02-00_Structure.jpg",
+      "message_id": 40119
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1059-QUANTUM/02-00_Structure.jpg"
+  "in_flight": null
 }
