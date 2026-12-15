@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1612-SHMAVAD/05-03_Regression_Fibonacci.jpg",
       "message_id": 42804
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1612-SHMAVAD/06-26_SHMAVAD_Cash_Long_Term.jpg",
+      "message_id": 42805
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1612-SHMAVAD/06-26_SHMAVAD_Cash_Long_Term.jpg"
+  "in_flight": null
 }
