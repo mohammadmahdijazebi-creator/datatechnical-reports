@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1034-PETROAGAH/29-29_Channel_EFG.jpg",
       "message_id": 39957
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1034-PETROAGAH/30-30_Neely_Daily.jpg",
+      "message_id": 39958
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1034-PETROAGAH/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
