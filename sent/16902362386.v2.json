@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1342-SEGAZ04GH/01-SEGAZ04GH_Dashboard.jpg",
       "message_id": 41912
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1342-SEGAZ04GH/02-00_Structure.jpg",
+      "message_id": 41913
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1342-SEGAZ04GH/02-00_Structure.jpg"
+  "in_flight": null
 }
