@@ -1187,9 +1187,18 @@
     [
       "SandoghSabetNamiMo.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpjbuw9tfg/tmp5j8epbk3/build/SandoghSabetNamiMofid_20241201_error_20261215_125142_471917.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpjbuw9tfg/tmp5j8epbk3/build/tmp0kl8mpp3/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghSanadvMadan_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpdaao4jo6/tmpkp_3fsvc/build/SandoghSanadvMadan_20261022_error_20261215_130204_578980.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpdaao4jo6/tmpkp_3fsvc/build/tmpkqxgptmb/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghSarmayeNoaf.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpdaao4jo6/tmpdgtjmo0h/build/SandoghSarmayeNoafarin_20261212_error_20261215_130239_894798.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpdaao4jo6/tmpdgtjmo0h/build/tmp6uao0kv6/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1272,
+  "next": 1275,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16881318763"
 }
