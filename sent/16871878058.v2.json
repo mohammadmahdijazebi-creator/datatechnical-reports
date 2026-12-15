@@ -2,6 +2,11 @@
   "artifact": "16871878058",
   "fingerprint": "90f2a130ba5a3c2b46c2e6ea6b29f7ebf6f84489db3208775b4e729189740f29",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1198-SandoghKargozariBankMellat/01-SandoghKargozariBankMellat_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1198-SandoghKargozariBankMellat/01-SandoghKargozariBankMellat_Dashboard.jpg",
+      "message_id": 40923
+    }
+  ],
+  "in_flight": null
 }
