@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1433-SHBEHRAN/01-SHBEHRAN_Dashboard.jpg",
       "message_id": 42489
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1433-SHBEHRAN/02-00_Structure.jpg",
+      "message_id": 42490
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1433-SHBEHRAN/02-00_Structure.jpg"
+  "in_flight": null
 }
