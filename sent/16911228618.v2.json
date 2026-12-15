@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1399-SEPINUD/01-SEPINUD_Dashboard.jpg",
       "message_id": 42227
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1399-SEPINUD/02-00_Structure.jpg",
+      "message_id": 42228
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1399-SEPINUD/02-00_Structure.jpg"
+  "in_flight": null
 }
