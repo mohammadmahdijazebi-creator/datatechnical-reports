@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1104-SADAF/14-SADAF_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 40400
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1104-SADAF/29-29_Channel_EFG.jpg",
+      "message_id": 40401
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1104-SADAF/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
