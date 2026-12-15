@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1204-SandoghKoshaAlgoritm/30-30_Neely_Daily.jpg",
       "message_id": 40967
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1206-SandoghLajevardDamavand/01-SandoghLajevardDamavand_Dashboard.jpg",
+      "message_id": 40968
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1206-SandoghLajevardDamavand/01-SandoghLajevardDamavand_Dashboard.jpg"
+  "in_flight": null
 }
