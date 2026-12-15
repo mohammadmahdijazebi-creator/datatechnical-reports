@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1248-SandoghPardis/01-SandoghPardis_Dashboard.jpg",
       "message_id": 41234
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1248-SandoghPardis/02-00_Structure.jpg",
+      "message_id": 41235
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1248-SandoghPardis/02-00_Structure.jpg"
+  "in_flight": null
 }
