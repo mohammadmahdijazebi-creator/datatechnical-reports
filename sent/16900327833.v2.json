@@ -2,6 +2,11 @@
   "artifact": "16900327833",
   "fingerprint": "ed216ec52a8d3382d390ad79ca3efbc3c3a8a9a73dc0485bb58bddaa2c16c2e6",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1339-SEFAROD/01-SEFAROD_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1339-SEFAROD/01-SEFAROD_Dashboard.jpg",
+      "message_id": 41885
+    }
+  ],
+  "in_flight": null
 }
