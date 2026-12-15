@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1364-Seke1Geram/08-28_Image_Atlas.jpg",
       "message_id": 42061
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1364-Seke1Geram/14-Seke1Geram_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 42062
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1364-Seke1Geram/14-Seke1Geram_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
