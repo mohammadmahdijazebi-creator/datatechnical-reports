@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1406-SERVATSAZ/30-30_Neely_Daily.jpg",
       "message_id": 42290
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1407-SERVAT/01-SERVAT_Dashboard.jpg",
+      "message_id": 42291
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1407-SERVAT/01-SERVAT_Dashboard.jpg"
+  "in_flight": null
 }
