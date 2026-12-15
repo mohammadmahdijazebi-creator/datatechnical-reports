@@ -2,6 +2,11 @@
   "artifact": "16914742658",
   "fingerprint": "a84dad817da48cc52df083bc47ca578c5bf9cd43cfc44aecfcecb7a3eb86ef31",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1417-SHABRIZ/01-SHABRIZ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1417-SHABRIZ/01-SHABRIZ_Dashboard.jpg",
+      "message_id": 42354
+    }
+  ],
+  "in_flight": null
 }
