@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1263-SandoghRefah/05-03_Regression_Fibonacci.jpg",
       "message_id": 41342
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1263-SandoghRefah/06-26_SandoghRefah_Cash_Long_Term.jpg",
+      "message_id": 41343
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1263-SandoghRefah/06-26_SandoghRefah_Cash_Long_Term.jpg"
+  "in_flight": null
 }
