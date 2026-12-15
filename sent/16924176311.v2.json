@@ -2,6 +2,11 @@
   "artifact": "16924176311",
   "fingerprint": "2fafd36807f5a5844be682b4d7273945c3a94948f8f48a1a82a1ff4ff0dbc78d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1456-SHIFTEH/01-SHIFTEH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1456-SHIFTEH/01-SHIFTEH_Dashboard.jpg",
+      "message_id": 42660
+    }
+  ],
+  "in_flight": null
 }
