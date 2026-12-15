@@ -385,43 +385,70 @@ jobs:
                   download=event.value; from pathlib import Path
                   if download.failure() or Path(download.path()).stat().st_size<=0: raise ValueError()
                   print('DOWNLOAD_NONEMPTY=YES',flush=True)
-                  def inspect_archive(path):
-                      import csv, io, zipfile
+                  def inspect_archive(path,dest):
+                      import csv,io,zipfile,re
                       from datetime import datetime
-                      from decimal import Decimal
-                      with zipfile.ZipFile(path) as archive:
-                          roots={i.filename.split('/')[0] for i in archive.infolist() if i.filename.lower().endswith('.csv')}
-                          if len(roots)!=1: raise ValueError('Only one instrument allowed')
+                      from decimal import Decimal,InvalidOperation
+                      def fail(reason):
+                          print(f'ARCHIVE_ERROR={reason} TF={minutes}M LINE={line}',flush=True)
+                          raise ValueError(reason)
+                      minutes=line=0
+                      with zipfile.ZipFile(path) as archive, zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED) as out:
+                          files=[i for i in archive.infolist() if i.filename.lower().endswith('.csv')]
+                          roots={i.filename.split('/')[0] for i in files}
+                          print('ARCHIVE_V4 CSV_COUNT='+str(len(files)),flush=True)
+                          if len(roots)!=1: fail('EXPECTED_ONE_SYMBOL')
                           code=roots.pop()
-                          if not re.fullmatch(r'[A-Za-z0-9_.:-]{1,100}',code) or code in ('.','..'): raise ValueError()
+                          if not re.fullmatch(r'[A-Za-z0-9_.:-]{1,100}',code) or code in ('.','..'): fail('INVALID_ID')
+                          if pin and pin.casefold()!=code.casefold(): fail('PIN_MISMATCH')
                           print('FARAZ_ID='+code,flush=True)
-                          if pin and pin.casefold()!=code.casefold(): raise ValueError('Wrong instrument')
-                          print('FORMAT=ZIP',flush=True)
                           for minutes in (5,15,60):
-                              labels=('60minute','1hour','60min','1hourly','hourly','1h') if minutes==60 else (f'{minutes}minute',)
-                              valid={f'{code}/general-platforms/{p}/{code}-{s}.csv'.lower() for p in labels for s in labels}
-                              matches=[i for i in archive.infolist() if i.filename.lower() in valid]
-                              if len(matches)!=1 or matches[0].file_size>64*1024*1024: raise ValueError()
-                              count=0; latest=None
-                              with archive.open(matches[0]) as src, io.TextIOWrapper(src,encoding='utf-8-sig',newline='') as text:
-                                  for row in csv.reader(text):
+                              line=0
+                              labels=('60minute','1hour','60min','1hourly','hourly','1h','60m') if minutes==60 else (f'{minutes}minute',f'{minutes}min',f'{minutes}m')
+                              valid={f'{code}/general-platforms/{p}/{code}-{q}.csv'.lower() for p in labels for q in labels}
+                              matches=[i for i in files if i.filename.lower() in valid]
+                              print(f'TF={minutes}M MATCHES={len(matches)}',flush=True)
+                              if len(matches)!=1:
+                                  for i in files[:8]: print('CSV_PATH='+re.sub('[^a-zA-Z0-9_./-]','?',i.filename[:160]),flush=True)
+                                  fail('CSV_PATH_OR_DUPLICATE')
+                              if matches[0].file_size>64*1024*1024: fail('SIZE_LIMIT')
+                              count=0; latest=None; header=False
+                              target=f'{code}/general-platforms/{minutes}minute/{code}-{minutes}minute.csv'
+                              with archive.open(matches[0]) as src, io.TextIOWrapper(src,encoding='utf-8-sig',newline='') as text, out.open(target,'w') as destfile, io.TextIOWrapper(destfile,encoding='utf-8',newline='') as buf:
+                                  writer=csv.writer(buf); first=text.readline(65536)
+                                  delimiter=';' if first.count(';')==6 and ',' not in first else ','
+                                  import itertools
+                                  reader=csv.reader(itertools.chain([first],text),delimiter=delimiter,strict=True)
+                                  for row in reader:
+                                      line=reader.line_num
                                       if not row: continue
-                                      if len(row)!=7: raise ValueError()
-                                      dt=datetime.strptime(row[0]+' '+row[1],'%Y.%m.%d %H:%M')
-                                      o,h,l,c,v=map(Decimal,row[2:])
-                                      if not all(x.is_finite() for x in (o,h,l,c,v)) or not l<=min(o,c)<=max(o,c)<=h or v<0: raise ValueError()
+                                      if len(row)!=7: fail('COLUMNS_'+str(len(row)))
+                                      row=[x.strip() for x in row]
+                                      if not count and not header and [x.lower().strip('<>') for x in row] in (['date','time','open','high','low','close',v] for v in ('vol','volume')):
+                                          header=True; continue
+                                      clock=row[1].removesuffix(':00') if row[1].count(':')==2 else row[1]
+                                      stamp=row[0].replace('-','.').replace('/','.')+' '+clock
+                                      try: dt=datetime.strptime(stamp,'%Y.%m.%d %H:%M')
+                                      except ValueError: fail('DATE_TIME_FORMAT')
+                                      values=[]
+                                      for k,x in zip('OHLCV',row[2:]):
+                                          try: values.append(Decimal(x))
+                                          except InvalidOperation: fail('NON_NUMERIC_'+k)
+                                      o,h,l,c,v=values
+                                      if not all(x.is_finite() for x in (o,h,l,c,v)): fail('NONFINITE')
+                                      if not l<=min(o,c)<=max(o,c)<=h: fail('OHLC_RANGE')
+                                      if v<0: fail('NEGATIVE_VOLUME')
+                                      writer.writerow([dt.strftime('%Y.%m.%d'),dt.strftime('%H:%M'),o,h,l,c,v])
                                       latest=max(latest,dt) if latest else dt; count+=1
-                              if not count: raise ValueError()
+                              if not count: fail('NO_ROWS')
                               print(f'TF={minutes}M ROWS={count} LAST_FILE_TIME={latest:%Y-%m-%d %H:%M}',flush=True)
-                          print('HEADER=NONE SCHEMA=date,time,open,high,low,close,volume')
                           print('INSPECT_OK=YES',flush=True)
                           return code
                   stage='INSPECT_ARCHIVE'
                   try:
-                      code=inspect_archive(download.path())
-                      with open(os.environ['GITHUB_ENV'],'a') as f: print('EXPORT_CODE='+code,file=f)
                       folder=Path(os.environ['RUNNER_TEMP'])/'tepix-album'; folder.mkdir()
-                      download.save_as(folder/'data.zip')
+                      code=inspect_archive(download.path(),folder/'data.zip')
+                      with open(os.environ['GITHUB_ENV'],'a') as f: print('EXPORT_CODE='+code,file=f)
                   finally:
                       download.delete(); print('TEMP_FILE_DELETED=YES',flush=True)
                   browser.close()
