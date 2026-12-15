@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1096-ROZGOLD/30-30_Neely_Daily.jpg",
       "message_id": 40341
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1097-RUIN/01-RUIN_Dashboard.jpg",
+      "message_id": 40342
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1097-RUIN/01-RUIN_Dashboard.jpg"
+  "in_flight": null
 }
