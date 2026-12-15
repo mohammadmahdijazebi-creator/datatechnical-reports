@@ -2,6 +2,11 @@
   "artifact": "16862907559",
   "fingerprint": "5ba72864d0dfcfd1fbd9404e561b99cf3e021127b9443364f32ce5de1305161d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1114-SALIM/01-SALIM_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1114-SALIM/01-SALIM_Dashboard.jpg",
+      "message_id": 40473
+    }
+  ],
+  "in_flight": null
 }
