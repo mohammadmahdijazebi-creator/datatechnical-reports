@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1402-SEPORDE/30-30_Neely_Daily.jpg",
       "message_id": 42254
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1403-SEP/01-SEP_Dashboard.jpg",
+      "message_id": 42255
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1403-SEP/01-SEP_Dashboard.jpg"
+  "in_flight": null
 }
