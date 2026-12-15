@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1323-sa/01-sa_Dashboard.jpg",
       "message_id": 41795
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1323-sa/02-00_Structure.jpg",
+      "message_id": 41796
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1323-sa/02-00_Structure.jpg"
+  "in_flight": null
 }
