@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1013-PEST0008P09/06-26_PEST0008P09_Cash_Long_Term.jpg",
       "message_id": 39851
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1013-PEST0008P09/07-27_Log_Waves.jpg",
+      "message_id": 39852
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1013-PEST0008P09/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
