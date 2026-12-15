@@ -1291,9 +1291,18 @@
     [
       "SekeGadim_D.txt",
       "کندل روزانهٔ تکراری: 2012-10-15"
+    ],
+    [
+      "SekenimTGN_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpnmrummic/tmpcon8huy0/build/SekenimTGN_20260614_error_20261215_165017_191312.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpnmrummic/tmpcon8huy0/build/tmp43zb08dr/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SekeNim_D.txt",
+      "کندل روزانهٔ تکراری: 2011-10-17"
     ]
   ],
-  "next": 1371,
+  "next": 1374,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16907395049"
 }
