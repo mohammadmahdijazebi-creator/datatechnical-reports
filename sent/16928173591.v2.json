@@ -2,6 +2,11 @@
   "artifact": "16928173591",
   "fingerprint": "88c20dc54c59291952f692f48cf966d00f27d9fa0021ca3087ceea49277812d2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1542-SHISHE21N/01-SHISHE21N_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1542-SHISHE21N/01-SHISHE21N_Dashboard.jpg",
+      "message_id": 42715
+    }
+  ],
+  "in_flight": null
 }
