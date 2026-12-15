@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1098-RussianRuble/02-00_Structure.jpg",
       "message_id": 40352
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1098-RussianRuble/05-03_Regression_Fibonacci.jpg",
+      "message_id": 40353
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1098-RussianRuble/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
