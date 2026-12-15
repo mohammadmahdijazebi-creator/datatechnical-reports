@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1042-PETROSABA/05-03_Regression_Fibonacci.jpg",
       "message_id": 40013
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1042-PETROSABA/06-26_PETROSABA_Cash_Long_Term.jpg",
+      "message_id": 40014
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1042-PETROSABA/06-26_PETROSABA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
