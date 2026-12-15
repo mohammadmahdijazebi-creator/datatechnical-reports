@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1084-RETAP/30-30_Neely_Daily.jpg",
       "message_id": 40280
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1086-RITON/01-RITON_Dashboard.jpg",
+      "message_id": 40281
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1086-RITON/01-RITON_Dashboard.jpg"
+  "in_flight": null
 }
