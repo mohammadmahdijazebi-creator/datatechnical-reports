@@ -2,6 +2,11 @@
   "artifact": "16871135522",
   "fingerprint": "6fc221dd2e29ad11cb258c50d1ff117a62fc0c500ef91653215f9d1bd3e97c2d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1180-SandoghGolchin/01-SandoghGolchin_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1180-SandoghGolchin/01-SandoghGolchin_Dashboard.jpg",
+      "message_id": 40833
+    }
+  ],
+  "in_flight": null
 }
