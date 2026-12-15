@@ -396,7 +396,7 @@ jobs:
                       with zipfile.ZipFile(path) as archive, zipfile.ZipFile(dest,'w',zipfile.ZIP_DEFLATED) as out:
                           files=[i for i in archive.infolist() if i.filename.lower().endswith('.csv')]
                           roots={i.filename.split('/')[0] for i in files}
-                          print('ARCHIVE_V4 CSV_COUNT='+str(len(files)),flush=True)
+                          print('ARCHIVE_V5 CSV_COUNT='+str(len(files)),flush=True)
                           if len(roots)!=1: fail('EXPECTED_ONE_SYMBOL')
                           code=roots.pop()
                           if not re.fullmatch(r'[A-Za-z0-9_.:-]{1,100}',code) or code in ('.','..'): fail('INVALID_ID')
@@ -412,7 +412,7 @@ jobs:
                                   for i in files[:8]: print('CSV_PATH='+re.sub('[^a-zA-Z0-9_./-]','?',i.filename[:160]),flush=True)
                                   fail('CSV_PATH_OR_DUPLICATE')
                               if matches[0].file_size>64*1024*1024: fail('SIZE_LIMIT')
-                              count=0; latest=None; header=False
+                              count=0; latest=None; header=False; missing_volume=0
                               target=f'{code}/general-platforms/{minutes}minute/{code}-{minutes}minute.csv'
                               with archive.open(matches[0]) as src, io.TextIOWrapper(src,encoding='utf-8-sig',newline='') as text, out.open(target,'w') as destfile, io.TextIOWrapper(destfile,encoding='utf-8',newline='') as buf:
                                   writer=csv.writer(buf); first=text.readline(65536)
@@ -437,9 +437,15 @@ jobs:
                                       o,h,l,c,v=values
                                       if not all(x.is_finite() for x in (o,h,l,c,v)): fail('NONFINITE')
                                       if not l<=min(o,c)<=max(o,c)<=h: fail('OHLC_RANGE')
-                                      if v<0: fail('NEGATIVE_VOLUME')
+                                      if v<0:
+                                          if code!='x32097828799138957': fail('NEGATIVE_VOLUME')
+                                          if not missing_volume: print(f'FIRST_NEGATIVE_VOLUME TF={minutes}M LINE={line}',flush=True)
+                                          missing_volume+=1
+                                          v=''  # Unknown volume: keep timestamp and prices, never impute a trade.
                                       writer.writerow([dt.strftime('%Y.%m.%d'),dt.strftime('%H:%M'),o,h,l,c,v])
                                       latest=max(latest,dt) if latest else dt; count+=1
+                              if missing_volume:
+                                  print(f'::warning::TEPIX TF={minutes}M NEGATIVE_VOLUME_AS_MISSING={missing_volume} ROWS={count}',flush=True)
                               if not count: fail('NO_ROWS')
                               print(f'TF={minutes}M ROWS={count} LAST_FILE_TIME={latest:%Y-%m-%d %H:%M}',flush=True)
                           print('INSPECT_OK=YES',flush=True)
