@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1358-SEKE0211P02/14-SEKE0211P02_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 42008
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1358-SEKE0211P02/29-29_Channel_EFG.jpg",
+      "message_id": 42009
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1358-SEKE0211P02/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
