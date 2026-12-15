@@ -2,6 +2,11 @@
   "artifact": "16855817898",
   "fingerprint": "41d65b0d41e685f750e6114609cbc5367d24f56f96935c20f95270fc9d77526b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1042-PETROSABA/01-PETROSABA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1042-PETROSABA/01-PETROSABA_Dashboard.jpg",
+      "message_id": 40011
+    }
+  ],
+  "in_flight": null
 }
