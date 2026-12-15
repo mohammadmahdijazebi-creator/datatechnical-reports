@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1439-SHEKAM/29-29_Channel_EFG.jpg",
       "message_id": 42541
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1439-SHEKAM/30-30_Neely_Daily.jpg",
+      "message_id": 42542
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1439-SHEKAM/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
