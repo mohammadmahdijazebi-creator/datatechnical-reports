@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1617-SHPAKSA/05-03_Regression_Fibonacci.jpg",
       "message_id": 42828
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1617-SHPAKSA/06-26_SHPAKSA_Cash_Long_Term.jpg",
+      "message_id": 42829
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1617-SHPAKSA/06-26_SHPAKSA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
