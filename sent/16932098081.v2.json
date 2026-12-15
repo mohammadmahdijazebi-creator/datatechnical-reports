@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1609-SHLEAB/01-SHLEAB_Dashboard.jpg",
       "message_id": 42764
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1609-SHLEAB/02-00_Structure.jpg",
+      "message_id": 42765
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1609-SHLEAB/02-00_Structure.jpg"
+  "in_flight": null
 }
