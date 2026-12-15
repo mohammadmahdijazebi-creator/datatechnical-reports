@@ -2,6 +2,11 @@
   "artifact": "16873530913",
   "fingerprint": "d920e175fb14233125c7542d11399b282a60e897e0d79f89ec8331533e1406ad",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1204-SandoghKoshaAlgoritm/01-SandoghKoshaAlgoritm_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1204-SandoghKoshaAlgoritm/01-SandoghKoshaAlgoritm_Dashboard.jpg",
+      "message_id": 40959
+    }
+  ],
+  "in_flight": null
 }
