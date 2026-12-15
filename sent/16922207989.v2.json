@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1448-SHETAB/01-SHETAB_Dashboard.jpg",
       "message_id": 42588
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1448-SHETAB/02-00_Structure.jpg",
+      "message_id": 42589
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1448-SHETAB/02-00_Structure.jpg"
+  "in_flight": null
 }
