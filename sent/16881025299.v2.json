@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1260-SandoghRahnama/01-SandoghRahnama_Dashboard.jpg",
       "message_id": 41322
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1260-SandoghRahnama/02-00_Structure.jpg",
+      "message_id": 41323
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1260-SandoghRahnama/02-00_Structure.jpg"
+  "in_flight": null
 }
