@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1131-SandoghAminMelat/01-SandoghAminMelat_Dashboard.jpg",
       "message_id": 40572
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1131-SandoghAminMelat/02-00_Structure.jpg",
+      "message_id": 40573
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1131-SandoghAminMelat/02-00_Structure.jpg"
+  "in_flight": null
 }
