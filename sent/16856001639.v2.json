@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1041-PETROPADASH/01-PETROPADASH_Dashboard.jpg",
       "message_id": 40002
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1041-PETROPADASH/02-00_Structure.jpg",
+      "message_id": 40003
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1041-PETROPADASH/02-00_Structure.jpg"
+  "in_flight": null
 }
