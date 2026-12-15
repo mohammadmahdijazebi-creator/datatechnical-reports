@@ -895,9 +895,18 @@
     [
       "Radio_D.txt",
       "کندل روزانهٔ تکراری: 2016-01-16"
+    ],
+    [
+      "RAVAL_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpp5wfj3j9/tmpl2jx5aq8/build/RAVAL_20261213_error_20261215_082146_730976.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpp5wfj3j9/tmpl2jx5aq8/build/tmprv868nvo/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "Rayaneh_D.txt",
+      "کندل روزانهٔ تکراری: 2016-01-16"
     ]
   ],
-  "next": 1068,
+  "next": 1071,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16859315124"
 }
