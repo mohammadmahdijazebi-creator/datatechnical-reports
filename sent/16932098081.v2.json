@@ -2,6 +2,11 @@
   "artifact": "16932098081",
   "fingerprint": "7ace8f404145e57e0107e203ca7890ffee7d6980379ebcc7275c9d7648f1edc6",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1609-SHLEAB/01-SHLEAB_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1609-SHLEAB/01-SHLEAB_Dashboard.jpg",
+      "message_id": 42764
+    }
+  ],
+  "in_flight": null
 }
