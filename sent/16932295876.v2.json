@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1603-SHJAM/30-30_Neely_Daily.jpg",
       "message_id": 42732
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1603-SHJAM/31-31_Classic_Elliott.jpg",
+      "message_id": 42733
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1603-SHJAM/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
