@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1382-SENAM/30-30_Neely_Daily.jpg",
       "message_id": 42136
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1383-SENEZAM/01-SENEZAM_Dashboard.jpg",
+      "message_id": 42137
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1383-SENEZAM/01-SENEZAM_Dashboard.jpg"
+  "in_flight": null
 }
