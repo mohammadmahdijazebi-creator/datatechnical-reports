@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1428-SHASTAN/01-SHASTAN_Dashboard.jpg",
       "message_id": 42444
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1428-SHASTAN/02-00_Structure.jpg",
+      "message_id": 42445
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1428-SHASTAN/02-00_Structure.jpg"
+  "in_flight": null
 }
