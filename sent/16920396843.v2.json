@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1435-SHEFAM/30-30_Neely_Daily.jpg",
       "message_id": 42515
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1437-SHEGOOYA/01-SHEGOOYA_Dashboard.jpg",
+      "message_id": 42516
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1437-SHEGOOYA/01-SHEGOOYA_Dashboard.jpg"
+  "in_flight": null
 }
