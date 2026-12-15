@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1406-SERVATSAZ/08-28_Image_Atlas.jpg",
       "message_id": 42287
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1406-SERVATSAZ/14-SERVATSAZ_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 42288
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1406-SERVATSAZ/14-SERVATSAZ_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
