@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1340-SEFARS/30-30_Neely_Daily.jpg",
       "message_id": 41902
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1341-SEFASI/01-SEFASI_Dashboard.jpg",
+      "message_id": 41903
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1341-SEFASI/01-SEFASI_Dashboard.jpg"
+  "in_flight": null
 }
