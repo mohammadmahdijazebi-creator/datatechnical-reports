@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1135-SandoghApadana/30-30_Neely_Daily.jpg",
       "message_id": 40598
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1136-SandoghArg/01-SandoghArg_Dashboard.jpg",
+      "message_id": 40599
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1136-SandoghArg/01-SandoghArg_Dashboard.jpg"
+  "in_flight": null
 }
