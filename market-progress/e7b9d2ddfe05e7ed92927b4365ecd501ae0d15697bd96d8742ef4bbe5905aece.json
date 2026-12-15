@@ -1307,9 +1307,14 @@
     [
       "SekeRobe_D.txt",
       "کندل روزانهٔ تکراری: 2012-10-15"
+    ],
+    [
+      "SEMEHRIZ_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpxe54iw8o/tmpge5fbvw4/build/SEMEHRIZ_20261213_error_20261215_165714_315590.log\nin main\n    out=root/'Outputs'/tag;out.mkdir(exist_ok=True,parents=True);paths,note=generate_bundle({'1day':rows},{'1day'},name,w);src=paths[0].parent;assert len(list(src.iterdir()))==18,note;shutil.copytree(src,out,dirs_exist_ok=True);subprocess.run([sys.executable,str(base/'build_report.py'),str(w/'input.txt'),'--symbol',s,'--out',str(w/'fib')],check=True);shutil.copy(base/'output'/f'{s}_Structure.png',out/'00_Structure.png');\n                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: دو خروجی اصلی ساخته شد؛ مجموعهٔ کامل SAT حداقل ۷۸ کندل روزانه لازم دارد."
     ]
   ],
-  "next": 1377,
+  "next": 1380,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16906676997"
 }
