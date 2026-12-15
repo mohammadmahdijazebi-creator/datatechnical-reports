@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1052-PISHRAN/30-30_Neely_Daily.jpg",
       "message_id": 40071
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1053-PLATA/01-PLATA_Dashboard.jpg",
+      "message_id": 40072
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1053-PLATA/01-PLATA_Dashboard.jpg"
+  "in_flight": null
 }
