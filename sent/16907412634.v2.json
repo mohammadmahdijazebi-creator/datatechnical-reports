@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1384-SENOOR/30-30_Neely_Daily.jpg",
       "message_id": 42154
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1385-SENOSA/01-SENOSA_Dashboard.jpg",
+      "message_id": 42155
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1385-SENOSA/01-SENOSA_Dashboard.jpg"
+  "in_flight": null
 }
