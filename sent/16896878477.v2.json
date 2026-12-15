@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1317-SaudiRiyal/02-00_Structure.jpg",
       "message_id": 41742
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1317-SaudiRiyal/05-03_Regression_Fibonacci.jpg",
+      "message_id": 41743
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1317-SaudiRiyal/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
