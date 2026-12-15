@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1036-PETROFARS/30-30_Neely_Daily.jpg",
       "message_id": 39976
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1038-PETROL/01-PETROL_Dashboard.jpg",
+      "message_id": 39977
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1038-PETROL/01-PETROL_Dashboard.jpg"
+  "in_flight": null
 }
