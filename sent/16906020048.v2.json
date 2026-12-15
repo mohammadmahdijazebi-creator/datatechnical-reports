@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1364-Seke1Geram/14-Seke1Geram_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 42062
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1364-Seke1Geram/29-29_Channel_EFG.jpg",
+      "message_id": 42063
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1364-Seke1Geram/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
