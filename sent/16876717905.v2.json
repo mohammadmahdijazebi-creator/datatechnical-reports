@@ -2,6 +2,11 @@
   "artifact": "16876717905",
   "fingerprint": "5f32eab30d87f0e744fe1aa03bcd603a1aa7ca7b96a95244c59c9468771eda55",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1232-SandoghNikoukariBankGardeshgari/01-SandoghNikoukariBankGardeshgari_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1232-SandoghNikoukariBankGardeshgari/01-SandoghNikoukariBankGardeshgari_Dashboard.jpg",
+      "message_id": 41121
+    }
+  ],
+  "in_flight": null
 }
