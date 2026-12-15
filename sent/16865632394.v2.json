@@ -2,6 +2,11 @@
   "artifact": "16865632394",
   "fingerprint": "dad9596559f3fd5e34c0f153864c0693df4f54a7eb8fc2548c10aa540d7d0b27",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1142-SandoghArmanTadbirNaghshAfarin/01-SandoghArmanTadbirNaghshAfarin_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1142-SandoghArmanTadbirNaghshAfarin/01-SandoghArmanTadbirNaghshAfarin_Dashboard.jpg",
+      "message_id": 40635
+    }
+  ],
+  "in_flight": null
 }
