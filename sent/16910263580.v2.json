@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1396-SEPIDAR/30-30_Neely_Daily.jpg",
       "message_id": 42217
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1398-SEPID/01-SEPID_Dashboard.jpg",
+      "message_id": 42218
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1398-SEPID/01-SEPID_Dashboard.jpg"
+  "in_flight": null
 }
