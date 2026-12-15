@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1437-SHEGOOYA/01-SHEGOOYA_Dashboard.jpg",
       "message_id": 42516
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1437-SHEGOOYA/02-00_Structure.jpg",
+      "message_id": 42517
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1437-SHEGOOYA/02-00_Structure.jpg"
+  "in_flight": null
 }
