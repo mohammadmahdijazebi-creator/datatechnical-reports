@@ -2,6 +2,11 @@
   "artifact": "16876528393",
   "fingerprint": "1f48e9a21d697bc194d478c11196a00d2c8dab253ce868d57e4cf83e1484e9cc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1234-SandoghNovinNegar/01-SandoghNovinNegar_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1234-SandoghNovinNegar/01-SandoghNovinNegar_Dashboard.jpg",
+      "message_id": 41139
+    }
+  ],
+  "in_flight": null
 }
