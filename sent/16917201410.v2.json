@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1430-SHAVAN/01-SHAVAN_Dashboard.jpg",
       "message_id": 42462
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1430-SHAVAN/02-00_Structure.jpg",
+      "message_id": 42463
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1430-SHAVAN/02-00_Structure.jpg"
+  "in_flight": null
 }
