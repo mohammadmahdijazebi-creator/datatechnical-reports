@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1103-SABZEVA/08-28_Image_Atlas.jpg",
       "message_id": 40390
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1103-SABZEVA/14-SABZEVA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 40391
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1103-SABZEVA/14-SABZEVA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
