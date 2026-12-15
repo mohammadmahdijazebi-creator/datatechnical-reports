@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1342-SEGAZ04GH/14-SEGAZ04GH_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 41918
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1342-SEGAZ04GH/29-29_Channel_EFG.jpg",
+      "message_id": 41919
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1342-SEGAZ04GH/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
