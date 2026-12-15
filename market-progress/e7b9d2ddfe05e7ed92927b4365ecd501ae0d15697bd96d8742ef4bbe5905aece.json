@@ -1051,9 +1051,18 @@
     [
       "SandoghGardeshgari.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp16w5osgp/tmp_p7yx9kz/build/SandoghGardeshgariBank_20261212_error_20261215_105155_131532.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp16w5osgp/tmp_p7yx9kz/build/tmptehspa6r/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGolrang_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpg41_l1c7/tmpkv6v4veg/build/SandoghGolrang_20250420_error_20261215_105527_117593.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpg41_l1c7/tmpkv6v4veg/build/tmpforq2gm_/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghGoshtareshS.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpg41_l1c7/tmpyi249qib/build/SandoghGoshtareshSanaateDarou_20260628_error_20261215_105528_146622.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpg41_l1c7/tmpyi249qib/build/tmpy3t15qj1/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1179,
+  "next": 1182,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16871135522"
 }
