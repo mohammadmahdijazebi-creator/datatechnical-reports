@@ -2,6 +2,11 @@
   "artifact": "16915988279",
   "fingerprint": "df61e2c2168dcf990e23f9824175bab5eb6d989711947cccb7ea7f6c67eec7fd",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1423-SHAPDIS/01-SHAPDIS_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1423-SHAPDIS/01-SHAPDIS_Dashboard.jpg",
+      "message_id": 42408
+    }
+  ],
+  "in_flight": null
 }
