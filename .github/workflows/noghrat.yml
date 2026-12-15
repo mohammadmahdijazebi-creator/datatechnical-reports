@@ -163,7 +163,17 @@ jobs:
                   expect(selected).to_have_count(1,timeout=3000)
                   expect(chip).to_have_count(1,timeout=3000)
                   print('SYMBOL_CHIP='+query)
-                  stage='TIME_ROW'
+                  stage='CLOSE_SYMBOL_SEARCH'
+                  from playwright.sync_api import TimeoutError as PlaywrightTimeout
+                  def dismiss_search():
+                      if box.get_attribute('aria-expanded')=='true' and box.evaluate('e=>e===document.activeElement'):
+                          box.press('Escape',timeout=2000)
+                      box.evaluate('e=>{const a=document.activeElement;if(e.parentElement.contains(a)) a.blur()}')
+                      expect(selected).to_have_count(1,timeout=3000)
+                      expect(chip).to_have_count(1,timeout=3000)
+                  dismiss_search()
+                  print('TIMEFRAME_V3 SINGLE_SYMBOL_OK',flush=True)
+                  stage='TIME_ROW' 
                   sep=r'[\s\u200b-\u200f\ufeffـ-]*'
                   word=sep.join(['ت','ا','[یيى]','م','ف','ر','[یيى]','م'])
                   scope=label.locator('xpath=ancestor::*[.//*[normalize-space(text())="سفارشی"]][1]')
@@ -189,10 +199,38 @@ jobs:
                       stage='OPEN_'+str(n)+'M'
                       print('ADD_BUTTONS='+str(add.count()),flush=True)
                       expect(add).to_have_count(1)
+                      def add_state():
+                          state=add.evaluate('''e=>{const r=e.getBoundingClientRect(), t=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);
+                              return {disabled:e.matches(':disabled,[aria-disabled=true]'),visible:!!(r.width&&r.height),covered:!!t&&!e.contains(t),top:t?.tagName||'NONE'}}''',timeout=2000)
+                          print('ADD_STATE='+str(state),flush=True)
+                      stage='READY_'+str(n)+'M'
+                      try:
+                          add.click(trial=True,timeout=3000)
+                      except PlaywrightTimeout:
+                          add_state()
+                          stage='DISMISS_LIST_'+str(n)+'M'
+                          if n==5: dismiss_search()
+                          # Click only a static heading, never a submit or toggle control.
+                          for heading in (label,tl):
+                              if heading.evaluate("e=>!!e.closest('button,a,input,label,[role=button]')"): continue
+                              try:
+                                  heading.click(timeout=1400)
+                                  break
+                              except PlaywrightTimeout: pass
+                          stage='WAIT_BUTTON_'+str(n)+'M'
+                          try: add.click(trial=True,timeout=6000)
+                          except PlaywrightTimeout:
+                              add_state()
+                              raise
+                      stage='MARK_LABELS_'+str(n)+'M'
                       # Exclude exact labels already visible elsewhere before opening.
                       texts=page.get_by_text(rx(n)).filter(visible=True)
                       texts.evaluate_all("xs=>xs.forEach(x=>x.setAttribute('data-fz-previsible','yes'))")
-                      add.click()
+                      stage='CLICK_ADD_'+str(n)+'M'
+                      try: add.click(timeout=6000)
+                      except PlaywrightTimeout:
+                          add_state()
+                          raise
                       stage='OPTIONS_'+str(n)+'M'
                       new=texts.and_(page.locator(':not([data-fz-previsible])'))
                       role=page.get_by_role('option',name=rx(n)).filter(visible=True).and_(page.locator(':not([data-fz-previsible])'))
