@@ -2,6 +2,11 @@
   "artifact": "16907412634",
   "fingerprint": "811283a2f98505e21f02b3af25b985c4fbe1dbd681e163c0d7ffb9a9eece022e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1384-SENOOR/01-SENOOR_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1384-SENOOR/01-SENOOR_Dashboard.jpg",
+      "message_id": 42146
+    }
+  ],
+  "in_flight": null
 }
