@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1029-PEST990808/01-PEST990808_Dashboard.jpg",
       "message_id": 39891
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1029-PEST990808/02-00_Structure.jpg",
+      "message_id": 39892
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1029-PEST990808/02-00_Structure.jpg"
+  "in_flight": null
 }
