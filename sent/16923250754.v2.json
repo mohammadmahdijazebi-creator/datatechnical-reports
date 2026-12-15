@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1451-SHFAN/01-SHFAN_Dashboard.jpg",
       "message_id": 42615
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1451-SHFAN/02-00_Structure.jpg",
+      "message_id": 42616
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1451-SHFAN/02-00_Structure.jpg"
+  "in_flight": null
 }
