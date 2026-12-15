@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1224-SandoghNahayatNegar/07-27_Log_Waves.jpg",
       "message_id": 41071
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1224-SandoghNahayatNegar/08-28_Image_Atlas.jpg",
+      "message_id": 41072
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1224-SandoghNahayatNegar/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
