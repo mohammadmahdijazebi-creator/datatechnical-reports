@@ -10,6 +10,7 @@ for i,delay in enumerate([1.04,4.8,9,13.28,17.95]):
  x=read(str(i)+'.mp3');x=x[:int((np.where(abs(x)>.004)[0][-1]/sr+.18)*sr)]; t=np.arange(int(len(x)/ratio))/sr; w=2*np.pi*t;sp=ratio*(1+.005*np.sin(4.7*w)+.003*np.sin(6.19*w)-.022*(t/t[-1])**3);a=np.interp(np.cumsum(sp),np.arange(len(x)),x);a=sosfilt(butter(2,62,'high',fs=sr,output='sos'),a);low=sosfilt(butter(2,[center*.68,center*1.52],'band',fs=sr,output='sos'),a);a+=.36*low
  if len(a)>3.15*sr:
   a=np.frombuffer(s.check_output(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-af',f'atempo={len(a)/(sr*3.1)}','-f','f32le','-'],input=a.astype('<f4').tobytes()),'<f4').copy()
+  t=np.arange(len(a))/sr;w=2*np.pi*t
  a*=1+depth*(.6*np.sin(w*41+2*np.sin(w*3.9))+.4*np.sin(w*57)+.45*np.interp(t,t[::230],rng.normal(size=len(t[::230]))));a=.58*np.tanh(a*.12/a.std()/.58);a*=.117/a.std();pos=int(sr*delay);voice[pos:pos+len(a)]=a
  print(i,round(delay+len(a)/sr,2))
 v=voice.copy()

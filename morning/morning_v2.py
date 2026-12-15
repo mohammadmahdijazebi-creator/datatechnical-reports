@@ -53,8 +53,9 @@ def gate(test):
         if time.time()<record.get('retry_after',0):raise RuntimeError('Wait for Telegram cooldown')
         base=dt.date(2026,12,16)
         current=(t.date()-base).days
-        n=record.get('index',current+4)+1
-        while (n-current)%20 in (0,1,19) or (n-record.get('index',current))%20==0:n+=1
+        size=1000 if Path('bank1000.zip').is_file() else 20
+        n=record.get('index',current+size//2-1)+1
+        while (n-current)%size in (0,1,size-1) or (n-record.get('index',current))%size==0:n+=1
         day=(base+dt.timedelta(days=n)).isoformat()
         Path('manual.json').write_text(json.dumps(dict(index=n,sha=sha,run=E['GITHUB_RUN_ID'])))
     else:

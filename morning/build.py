@@ -11,15 +11,18 @@ def probe(path):
 def prepare(day,offline=False):
     if not features.check('raqm'):raise RuntimeError('Persian shaping unavailable')
     n=(dt.date.fromisoformat(day)-dt.date(2026,12,16)).days
-    stories=P('stories.txt').read_text().strip().split('\n\n');i=n%len(stories)
-    lines=[x.split('|') for x in stories[i].splitlines()]
-    assert len(lines)==5 and all(len(x)==2 for x in lines)
-    with zipfile.ZipFile('speech.zip') as z:
-        for j in range(5):P(f'{j}.mp3').write_bytes(z.read(f'{i}-{j}.mp3'))
+    i=n%1000
+    with zipfile.ZipFile('bank1000.zip') as z:
+        item=json.loads(z.read('bank.json'))[i]
+        lines=item['lines'];voice=item['voice']
+        if len(lines)!=5 or len(item['audio'])!=5:raise ValueError('Incomplete story')
+        for j,name in enumerate(item['audio']):P(f'{j}.mp3').write_bytes(z.read(name))
     clips=json.loads(P('clips.json').read_text());source=P('source.media')
-    for k in range(0 if offline else 3):
-        name,author,license,water=clips[(n+k*3)%len(clips)]
-        if name.startswith(('Sahalie_','Sunrise_')):break
+    if len(clips)!=211 or len({row[0] for row in clips})!=211:raise ValueError('Expected 211 unique sources')
+    local={c[0]:('sunrise.webm' if c[0].startswith('Sunrise_Glow_') else 'reserve.mp4') for c in clips if c[0].startswith(('Sunrise_Glow_','Sahalie_Falls_'))}
+    for k in range(0 if offline else 4):
+        name,author,license,water=clips[(n+k*47)%len(clips)]
+        if name in local:break
         md=hashlib.md5(name.encode()).hexdigest()
         url=f'https://upload.wikimedia.org/wikipedia/commons/{md[0]}/{md[:2]}/'+up.quote(name)
         try:
@@ -27,20 +30,19 @@ def prepare(day,offline=False):
             dur,v,_=probe(source)
             if dur>=12 and v['height']>=720:break
         except Exception:print('Source unavailable:',name)
-    else:name='Sunrise_' if n%2==0 else 'Sahalie_'
-    if name.startswith(('Sahalie_','Sunrise_')):
-        sunrise=name.startswith('Sunrise_')
-        name,author,license,water=next(c for c in clips if c[0].startswith('Sunrise_' if sunrise else 'Sahalie_'))
-        shutil.copyfile('sunrise.webm' if sunrise else 'reserve.mp4',source);dur=probe(source)[0]
+    else:name=next(x for x in local if local[x]==('sunrise.webm' if n%2==0 else 'reserve.mp4'))
+    if name in local:
+        name,author,license,water=next(c for c in clips if c[0]==name)
+        shutil.copyfile(local[name],source);dur=probe(source)[0]
     seek=round(max(0,dur-23)*((n//len(clips))%4)/4,3)
     page='https://commons.wikimedia.org/wiki/File:'+up.quote(name)
     caption='☀️ صبح بخیر\n@CharsooyeBazarBourse'
     credit=f'{name} • {author} • {page} • CC {license} • cropped, retimed, new audio and subtitles'
     if license!='0':
         link='https://creativecommons.org/licenses/by/'+license+'/'
-        caption+=f'\n🎥 <a href="{page}">{escape(name[:-5].replace("_"," "))}</a> · {escape(author)} · <a href="{link}">CC BY {license}</a> · تدوین‌شده'
+        caption+=f'\n🎥 <a href="{page}">{escape(P(name).stem.replace("_"," "))}</a> · {escape(author)} · <a href="{link}">CC BY {license}</a> · تدوین‌شده'
         credit+=' '+link
-    cfg=dict(day=n,voice=int('00100020010002001002'[i]),lines=lines,seek=seek,stretch=max(1,22.8/dur),credit=credit,water=water,caption=caption,date=day)
+    cfg=dict(day=n,voice=voice,lines=lines,seek=seek,stretch=max(1,22.8/dur),credit=credit,water=water,caption=caption,date=day)
     P('config.json').write_text(json.dumps(cfg));print('Story',i+1,'Voice',cfg['voice']+1,name,flush=True)
 
 def validate():
