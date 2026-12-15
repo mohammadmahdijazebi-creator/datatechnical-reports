@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1403-SEP/01-SEP_Dashboard.jpg",
       "message_id": 42255
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1403-SEP/02-00_Structure.jpg",
+      "message_id": 42256
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1403-SEP/02-00_Structure.jpg"
+  "in_flight": null
 }
