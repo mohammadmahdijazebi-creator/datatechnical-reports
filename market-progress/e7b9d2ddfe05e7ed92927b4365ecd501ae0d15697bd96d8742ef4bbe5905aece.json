@@ -1079,9 +1079,14 @@
     [
       "SandoghIranZaminBa.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp1l9j7fw7/tmpapzzqy6n/build/SandoghIranZaminBank_20261212_error_20261215_111020_576458.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp1l9j7fw7/tmpapzzqy6n/build/tmpke9eoiqc/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghKardan_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpyfjl7piu/tmpennr9gmc/build/SandoghKardan_20261211_error_20261215_111441_431554.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpyfjl7piu/tmpennr9gmc/build/tmpvl5ebnbn/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1194,
+  "next": 1197,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16872351380"
 }
