@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1121-SANAM/14-SANAM_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 40524
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1121-SANAM/29-29_Channel_EFG.jpg",
+      "message_id": 40525
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1121-SANAM/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
