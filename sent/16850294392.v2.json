@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/991-PARS/08-28_Image_Atlas.jpg",
       "message_id": 39690
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/991-PARS/14-PARS_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 39691
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/991-PARS/14-PARS_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
