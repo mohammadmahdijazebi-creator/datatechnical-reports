@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1443-shemsh/01-shemsh_Dashboard.jpg",
       "message_id": 42552
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1443-shemsh/02-00_Structure.jpg",
+      "message_id": 42553
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1443-shemsh/02-00_Structure.jpg"
+  "in_flight": null
 }
