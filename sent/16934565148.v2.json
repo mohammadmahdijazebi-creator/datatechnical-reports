@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1617-SHPAKSA/02-00_Structure.jpg",
       "message_id": 42827
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1617-SHPAKSA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 42828
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1617-SHPAKSA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
