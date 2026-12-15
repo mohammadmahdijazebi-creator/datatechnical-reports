@@ -82,7 +82,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1107-SahamGabelSarmayeGozari/02-00_Structure.jpg",
       "message_id": 40422
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1107-SahamGabelSarmayeGozari/05-03_Regression_Fibonacci.jpg",
+      "message_id": 40423
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1107-SahamGabelSarmayeGozari/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
