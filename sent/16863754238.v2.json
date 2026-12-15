@@ -94,7 +94,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1137-SandoghArmaghanYekomMelal/07-27_Log_Waves.jpg",
       "message_id": 40612
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1137-SandoghArmaghanYekomMelal/08-28_Image_Atlas.jpg",
+      "message_id": 40613
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1137-SandoghArmaghanYekomMelal/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
