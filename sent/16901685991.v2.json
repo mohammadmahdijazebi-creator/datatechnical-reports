@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1338-SEESFA/01-SEESFA_Dashboard.jpg",
       "message_id": 41876
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1338-SEESFA/02-00_Structure.jpg",
+      "message_id": 41877
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1338-SEESFA/02-00_Structure.jpg"
+  "in_flight": null
 }
