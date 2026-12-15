@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1610-SHLIA/30-30_Neely_Daily.jpg",
       "message_id": 42791
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1610-SHLIA/31-31_Classic_Elliott.jpg",
+      "message_id": 42792
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1610-SHLIA/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
