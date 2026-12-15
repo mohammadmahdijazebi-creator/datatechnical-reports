@@ -2,6 +2,11 @@
   "artifact": "16869230043",
   "fingerprint": "9de7c599ab10e223bc1701e842176102c289a36bd9bb93fbe51a6f4bcab901b9",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1160-SandoghDamasanj/01-SandoghDamasanj_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1160-SandoghDamasanj/01-SandoghDamasanj_Dashboard.jpg",
+      "message_id": 40761
+    }
+  ],
+  "in_flight": null
 }
