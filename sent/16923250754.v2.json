@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1451-SHFAN/07-27_Log_Waves.jpg",
       "message_id": 42619
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1451-SHFAN/08-28_Image_Atlas.jpg",
+      "message_id": 42620
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1451-SHFAN/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
