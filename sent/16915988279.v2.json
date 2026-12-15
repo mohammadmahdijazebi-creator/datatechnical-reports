@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1423-SHAPDIS/06-26_SHAPDIS_Cash_Long_Term.jpg",
       "message_id": 42411
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1423-SHAPDIS/07-27_Log_Waves.jpg",
+      "message_id": 42412
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1423-SHAPDIS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
