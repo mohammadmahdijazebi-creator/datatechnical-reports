@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1314-SarmayeGozari/02-00_Structure.jpg",
       "message_id": 41686
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1314-SarmayeGozari/05-03_Regression_Fibonacci.jpg",
+      "message_id": 41687
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1314-SarmayeGozari/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
