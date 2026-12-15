@@ -1253,7 +1253,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpr55y9mfx/tmpdobj59u1/build/SAYAND_20261213_error_20261215_152936_704241.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpr55y9mfx/tmpdobj59u1/build/tmpkmx1fz8_/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1320,
+  "next": 1323,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16898192627"
 }
