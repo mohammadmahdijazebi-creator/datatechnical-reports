@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1415-SETRAN/14-SETRAN_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 42342
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1415-SETRAN/29-29_Channel_EFG.jpg",
+      "message_id": 42343
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1415-SETRAN/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
