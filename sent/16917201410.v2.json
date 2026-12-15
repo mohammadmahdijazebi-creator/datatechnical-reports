@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1429-SHASTA/01-SHASTA_Dashboard.jpg",
       "message_id": 42453
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1429-SHASTA/02-00_Structure.jpg",
+      "message_id": 42454
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1429-SHASTA/02-00_Structure.jpg"
+  "in_flight": null
 }
