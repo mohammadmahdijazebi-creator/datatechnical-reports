@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1445-SHESAKHT/07-27_Log_Waves.jpg",
       "message_id": 42583
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1445-SHESAKHT/08-28_Image_Atlas.jpg",
+      "message_id": 42584
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1445-SHESAKHT/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
