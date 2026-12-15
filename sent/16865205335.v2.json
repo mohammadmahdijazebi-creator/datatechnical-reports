@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1129-SandoghAminGlobal/30-30_Neely_Daily.jpg",
       "message_id": 40571
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1131-SandoghAminMelat/01-SandoghAminMelat_Dashboard.jpg",
+      "message_id": 40572
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1131-SandoghAminMelat/01-SandoghAminMelat_Dashboard.jpg"
+  "in_flight": null
 }
