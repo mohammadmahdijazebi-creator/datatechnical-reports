@@ -78,7 +78,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1068-RAVAJ/01-RAVAJ_Dashboard.jpg",
       "message_id": 40161
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1068-RAVAJ/02-00_Structure.jpg",
+      "message_id": 40162
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1068-RAVAJ/02-00_Structure.jpg"
+  "in_flight": null
 }
