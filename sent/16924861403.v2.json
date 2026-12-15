@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1460-SHIRAZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 42689
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1460-SHIRAZ/06-26_SHIRAZ_Cash_Long_Term.jpg",
+      "message_id": 42690
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1460-SHIRAZ/06-26_SHIRAZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
