@@ -2,6 +2,11 @@
   "artifact": "16899314886",
   "fingerprint": "80cdb1b8cb2453ef354dba8264bd014cfdae056d9f13546f54bdf2129e3f6e1f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1335-SEBEHSAZ/01-SEBEHSAZ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1335-SEBEHSAZ/01-SEBEHSAZ_Dashboard.jpg",
+      "message_id": 41849
+    }
+  ],
+  "in_flight": null
 }
