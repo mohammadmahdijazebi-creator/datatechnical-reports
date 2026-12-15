@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1437-SHEGOOYA/08-28_Image_Atlas.jpg",
       "message_id": 42521
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1437-SHEGOOYA/14-SHEGOOYA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 42522
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1437-SHEGOOYA/14-SHEGOOYA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
