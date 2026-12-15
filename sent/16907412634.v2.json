@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1386-SENOVINFUND/05-03_Regression_Fibonacci.jpg",
       "message_id": 42166
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1386-SENOVINFUND/06-26_SENOVINFUND_Cash_Long_Term.jpg",
+      "message_id": 42167
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1386-SENOVINFUND/06-26_SENOVINFUND_Cash_Long_Term.jpg"
+  "in_flight": null
 }
