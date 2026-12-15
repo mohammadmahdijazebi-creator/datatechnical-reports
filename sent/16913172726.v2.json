@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1412-SETEMA/14-SETEMA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 42324
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1412-SETEMA/29-29_Channel_EFG.jpg",
+      "message_id": 42325
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1412-SETEMA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
