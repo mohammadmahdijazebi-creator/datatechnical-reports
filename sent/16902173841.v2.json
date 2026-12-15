@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1347-SEGHAZVI/01-SEGHAZVI_Dashboard.jpg",
       "message_id": 41939
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1347-SEGHAZVI/02-00_Structure.jpg",
+      "message_id": 41940
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1347-SEGHAZVI/02-00_Structure.jpg"
+  "in_flight": null
 }
