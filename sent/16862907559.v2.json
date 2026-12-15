@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1115-Samaan/01-Samaan_Dashboard.jpg",
       "message_id": 40482
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1115-Samaan/02-00_Structure.jpg",
+      "message_id": 40483
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1115-Samaan/02-00_Structure.jpg"
+  "in_flight": null
 }
