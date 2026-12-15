@@ -90,7 +90,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1326-SEALVAND/06-26_SEALVAND_Cash_Long_Term.jpg",
       "message_id": 41825
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1326-SEALVAND/07-27_Log_Waves.jpg",
+      "message_id": 41826
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1326-SEALVAND/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
