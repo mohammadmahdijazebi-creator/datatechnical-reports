@@ -2,6 +2,11 @@
   "artifact": "16878029316",
   "fingerprint": "5c51ad8b13002bba81d2bf59346522d0f9e881fc1f7e5a2594035e68b7c67d15",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1241-SandoghOmidFarabi/01-SandoghOmidFarabi_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1241-SandoghOmidFarabi/01-SandoghOmidFarabi_Dashboard.jpg",
+      "message_id": 41173
+    }
+  ],
+  "in_flight": null
 }
