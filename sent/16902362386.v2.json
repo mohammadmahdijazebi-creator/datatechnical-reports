@@ -2,6 +2,11 @@
   "artifact": "16902362386",
   "fingerprint": "8599180bea677c8d67268d267798f625cf962884e05d16c523e9353a9d09824c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1342-SEGAZ04GH/01-SEGAZ04GH_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1342-SEGAZ04GH/01-SEGAZ04GH_Dashboard.jpg",
+      "message_id": 41912
+    }
+  ],
+  "in_flight": null
 }
