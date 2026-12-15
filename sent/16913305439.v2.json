@@ -2,6 +2,11 @@
   "artifact": "16913305439",
   "fingerprint": "3742dc5d8ee7655859c0b758c8ef4da747b740b69bc2bfc3bcce82be007d8a6b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1402-SEPORDE/01-SEPORDE_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1402-SEPORDE/01-SEPORDE_Dashboard.jpg",
+      "message_id": 42246
+    }
+  ],
+  "in_flight": null
 }
