@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1399-SEPINUD/08-28_Image_Atlas.jpg",
       "message_id": 42232
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1399-SEPINUD/14-SEPINUD_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 42233
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1399-SEPINUD/14-SEPINUD_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
