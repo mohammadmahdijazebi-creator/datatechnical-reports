@@ -2,6 +2,11 @@
   "artifact": "16856596985",
   "fingerprint": "c2b3716ade0126d6993e0682b5f27091878b6b724a606878ae9dbb73548623db",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1054-POOLAD/01-POOLAD_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1054-POOLAD/01-POOLAD_Dashboard.jpg",
+      "message_id": 40100
+    }
+  ],
+  "in_flight": null
 }
