@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1157-SandoghBourse24/29-29_Channel_EFG.jpg",
       "message_id": 40750
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1157-SandoghBourse24/30-30_Neely_Daily.jpg",
+      "message_id": 40751
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1157-SandoghBourse24/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
