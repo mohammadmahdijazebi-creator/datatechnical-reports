@@ -1,0 +1,56 @@
+name: Charsoo Morning Video
+on:
+  workflow_dispatch:
+  schedule:
+    # UTC -> Tehran 06:51; 07:03, 07:17, 07:33, 07:47 and 07:53
+    - cron: '21,33,47 3 * * *'
+    - cron: '3,17,23 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: charsoo-morning-${{ github.event_name }}
+  cancel-in-progress: false
+jobs:
+  morning:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.run_attempt == '1')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 19
+    defaults:
+      run:
+        working-directory: morning
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /morning/
+          sparse-checkout-cone-mode: false
+      - name: Check Tehran time and journal (manual runs are preview only)
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 delivery.py gate
+      - name: Install media tools
+        if: steps.gate.outputs.day != ''
+        run: |
+          sudo apt-get -o Acquire::Retries=2 update -qq
+          sudo apt-get -o Acquire::Retries=2 install -y --no-install-recommends ffmpeg fonts-dejavu-core
+          python3 -m venv "$RUNNER_TEMP/morning-env"
+          "$RUNNER_TEMP/morning-env/bin/pip" install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 Pillow==11.3.0
+      - name: Produce and check video
+        if: steps.gate.outputs.day != ''
+        run: '"$RUNNER_TEMP/morning-env/bin/python" build.py "${{ steps.gate.outputs.day }}"'
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && steps.gate.outputs.day != ''
+        with:
+          name: morning-preview-${{ steps.gate.outputs.day }}
+          path: morning/morning.mp4
+          retention-days: 3
+          if-no-files-found: error
+      - name: Wait for 07:00 and publish once before 08:00 Tehran
+        if: github.event_name == 'schedule' && steps.gate.outputs.day != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOT: ${{ secrets.REPORT_BOT_TOKEN }}
+          CHAT: ${{ secrets.REPORT_CHANNEL_ID }}
+        run: python3 delivery.py send "${{ steps.gate.outputs.day }}"
