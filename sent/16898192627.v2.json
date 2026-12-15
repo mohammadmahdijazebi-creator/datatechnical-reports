@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1322-SayerMali/30-30_Neely_Daily.jpg",
       "message_id": 41794
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1323-sa/01-sa_Dashboard.jpg",
+      "message_id": 41795
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1323-sa/01-sa_Dashboard.jpg"
+  "in_flight": null
 }
