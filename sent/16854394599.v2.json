@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1034-PETROAGAH/05-03_Regression_Fibonacci.jpg",
       "message_id": 39952
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1034-PETROAGAH/06-26_PETROAGAH_Cash_Long_Term.jpg",
+      "message_id": 39953
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1034-PETROAGAH/06-26_PETROAGAH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
