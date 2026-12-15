@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1043-PETROSORIN/08-28_Image_Atlas.jpg",
       "message_id": 40032
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1043-PETROSORIN/14-PETROSORIN_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 40033
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1043-PETROSORIN/14-PETROSORIN_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
