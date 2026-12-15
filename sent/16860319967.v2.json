@@ -2,6 +2,11 @@
   "artifact": "16860319967",
   "fingerprint": "c8e9e8ddfb19a3691c31a63e8ce6f9c82131b7b52753a5f6fca7d369946e5446",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1108-SAHARKHIZ/01-SAHARKHIZ_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1108-SAHARKHIZ/01-SAHARKHIZ_Dashboard.jpg",
+      "message_id": 40430
+    }
+  ],
+  "in_flight": null
 }
