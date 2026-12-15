@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1402-SEPORDE/01-SEPORDE_Dashboard.jpg",
       "message_id": 42246
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1402-SEPORDE/02-00_Structure.jpg",
+      "message_id": 42247
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1402-SEPORDE/02-00_Structure.jpg"
+  "in_flight": null
 }
