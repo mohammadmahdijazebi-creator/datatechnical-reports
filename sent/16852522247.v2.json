@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1004-PELASK/14-PELASK_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 39777
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1004-PELASK/29-29_Channel_EFG.jpg",
+      "message_id": 39784
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1004-PELASK/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
