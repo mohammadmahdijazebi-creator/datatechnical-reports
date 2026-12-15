@@ -74,7 +74,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1115-Samaan/30-30_Neely_Daily.jpg",
       "message_id": 40490
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1116-SAMANBANK/01-SAMANBANK_Dashboard.jpg",
+      "message_id": 40491
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1116-SAMANBANK/01-SAMANBANK_Dashboard.jpg"
+  "in_flight": null
 }
