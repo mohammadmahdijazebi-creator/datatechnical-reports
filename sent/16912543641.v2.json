@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1406-SERVATSAZ/01-SERVATSAZ_Dashboard.jpg",
       "message_id": 42282
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1406-SERVATSAZ/02-00_Structure.jpg",
+      "message_id": 42283
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1406-SERVATSAZ/02-00_Structure.jpg"
+  "in_flight": null
 }
