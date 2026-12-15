@@ -2,6 +2,11 @@
   "artifact": "16866462585",
   "fingerprint": "237aa8d02cea368ad9952afef60fa5a8cc57a68648da6cfc9a990b15dfff79a4",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1150-SandoghAytamBarakat/01-SandoghAytamBarakat_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1150-SandoghAytamBarakat/01-SandoghAytamBarakat_Dashboard.jpg",
+      "message_id": 40680
+    }
+  ],
+  "in_flight": null
 }
