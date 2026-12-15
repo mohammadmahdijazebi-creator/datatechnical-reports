@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1193-SandoghIranPostbank/01-SandoghIranPostbank_Dashboard.jpg",
       "message_id": 40896
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1193-SandoghIranPostbank/02-00_Structure.jpg",
+      "message_id": 40897
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1193-SandoghIranPostbank/02-00_Structure.jpg"
+  "in_flight": null
 }
