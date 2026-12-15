@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1038-PETROL/01-PETROL_Dashboard.jpg",
       "message_id": 39977
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1038-PETROL/02-00_Structure.jpg",
+      "message_id": 39978
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1038-PETROL/02-00_Structure.jpg"
+  "in_flight": null
 }
