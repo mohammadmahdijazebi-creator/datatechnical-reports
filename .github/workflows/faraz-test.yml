@@ -38,11 +38,12 @@ jobs:
           2026-05-27 2026-06-04 2026-06-05 2026-06-24 2026-06-25 2026-08-04 2026-08-12 2026-08-13
           2026-08-21 2026-08-30 2026-11-13 2026-12-23 2027-01-06 2027-01-24 2027-02-11
           2027-02-28 2027-03-10 2027-03-11 2027-03-20'''.split())
-          today = datetime.now(ZoneInfo('Asia/Tehran')).date()
+          now = datetime.now(ZoneInfo('Asia/Tehran'))
+          today = now.date()
           key = today.isoformat()
           if not '2026-03-21' <= key <= '2027-03-20':
               raise SystemExit('Calendar outside validated year: update before sending.')
-          closed = key in holidays or today.weekday() in (3, 4)
+          closed = key in holidays or today.weekday() in (3, 4) or not 540 <= now.hour*60+now.minute <= 790
           print(key, 'MARKET_CLOSED' if closed else 'MARKET_OPEN')
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               print('open=' + ('false' if closed else 'true'), file=f)
@@ -351,7 +352,7 @@ jobs:
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
           PY
-      - name: Render four charts and send one album plus Excel
+      - name: Render six charts and send one album plus Excel
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
