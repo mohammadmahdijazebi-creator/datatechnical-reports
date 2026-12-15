@@ -2,6 +2,11 @@
   "artifact": "16935040104",
   "fingerprint": "d121fdeddbe311a96c6886e74a16d846180f914b89c4af0963537515178bc23c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1621-SHPETRO/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1621-SHPETRO/02-00_Structure.jpg",
+      "message_id": 42845
+    }
+  ],
+  "in_flight": null
 }
