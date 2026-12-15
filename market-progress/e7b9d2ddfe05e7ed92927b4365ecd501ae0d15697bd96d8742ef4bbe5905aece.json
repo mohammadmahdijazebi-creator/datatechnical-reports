@@ -1347,9 +1347,14 @@
     [
       "SETARE_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpsop0a9t7/tmpsuj6mzv7/build/SETARE_20261213_error_20261215_181000_007136.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpsop0a9t7/tmpsuj6mzv7/build/tmph8a8kf58/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SHAMIM_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpcj2plktw/tmpcml2j9gm/build/SHAMIM_20261213_error_20261215_182612_856052.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpcj2plktw/tmpcml2j9gm/build/tmpel691xiq/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1419,
+  "next": 1422,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16914059394"
 }
