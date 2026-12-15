@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1608-SHKOLOR/01-SHKOLOR_Dashboard.jpg",
       "message_id": 42754
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1608-SHKOLOR/02-00_Structure.jpg",
+      "message_id": 42755
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1608-SHKOLOR/02-00_Structure.jpg"
+  "in_flight": null
 }
