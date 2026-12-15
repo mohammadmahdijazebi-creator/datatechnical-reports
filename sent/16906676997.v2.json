@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1378-SEMAYEH/30-30_Neely_Daily.jpg",
       "message_id": 42118
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1379-SEMEGA/01-SEMEGA_Dashboard.jpg",
+      "message_id": 42119
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1379-SEMEGA/01-SEMEGA_Dashboard.jpg"
+  "in_flight": null
 }
