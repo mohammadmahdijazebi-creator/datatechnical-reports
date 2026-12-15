@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1339-SEFAROD/30-30_Neely_Daily.jpg",
       "message_id": 41893
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1340-SEFARS/01-SEFARS_Dashboard.jpg",
+      "message_id": 41894
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1340-SEFARS/01-SEFARS_Dashboard.jpg"
+  "in_flight": null
 }
