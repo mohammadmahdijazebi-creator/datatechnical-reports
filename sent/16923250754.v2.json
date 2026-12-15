@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1452-SHFARA/14-SHFARA_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 42630
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1452-SHFARA/29-29_Channel_EFG.jpg",
+      "message_id": 42631
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1452-SHFARA/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
