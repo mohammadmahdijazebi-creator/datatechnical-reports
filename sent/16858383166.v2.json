@@ -102,7 +102,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1083-RETAKO/14-RETAKO_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 40269
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1083-RETAKO/29-29_Channel_EFG.jpg",
+      "message_id": 40270
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1083-RETAKO/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
