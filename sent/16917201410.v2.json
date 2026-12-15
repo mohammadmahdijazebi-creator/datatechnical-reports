@@ -2,6 +2,11 @@
   "artifact": "16917201410",
   "fingerprint": "0f5a19502a084a3891b608047e17a12220f68aab7e7e0dbd0c4fa17b3e2cabbd",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1429-SHASTA/01-SHASTA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1429-SHASTA/01-SHASTA_Dashboard.jpg",
+      "message_id": 42453
+    }
+  ],
+  "in_flight": null
 }
