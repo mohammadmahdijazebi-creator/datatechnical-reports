@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1265-SandoghSabanik/07-27_Log_Waves.jpg",
       "message_id": 41362
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1265-SandoghSabanik/08-28_Image_Atlas.jpg",
+      "message_id": 41363
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1265-SandoghSabanik/08-28_Image_Atlas.jpg"
+  "in_flight": null
 }
