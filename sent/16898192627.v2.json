@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1322-SayerMali/01-SayerMali_Dashboard.jpg",
       "message_id": 41786
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1322-SayerMali/02-00_Structure.jpg",
+      "message_id": 41787
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1322-SayerMali/02-00_Structure.jpg"
+  "in_flight": null
 }
