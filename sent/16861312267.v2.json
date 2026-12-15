@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1100-SABA/29-29_Channel_EFG.jpg",
       "message_id": 40383
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1100-SABA/30-30_Neely_Daily.jpg",
+      "message_id": 40384
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1100-SABA/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
