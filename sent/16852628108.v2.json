@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1012-PEST0008P08/30-30_Neely_Daily.jpg",
       "message_id": 39847
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1013-PEST0008P09/01-PEST0008P09_Dashboard.jpg",
+      "message_id": 39848
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1013-PEST0008P09/01-PEST0008P09_Dashboard.jpg"
+  "in_flight": null
 }
