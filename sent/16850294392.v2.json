@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/993-PARTOSA/29-29_Channel_EFG.jpg",
       "message_id": 39701
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/993-PARTOSA/30-30_Neely_Daily.jpg",
+      "message_id": 39702
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/993-PARTOSA/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
