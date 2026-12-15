@@ -78,7 +78,7 @@ for symbol,path in inputs().items():
     ax.axvline(n-1,color='#ccc',lw=.6,ls=':')
     ax.scatter([n-1],[last],s=15,color='black',zorder=5)
     ticks=np.linspace(0,n-1,6).astype(int);ax.set_xticks(ticks);ax.set_xticklabels([jal(d.date.iloc[i]) for i in ticks],rotation=20,ha='right')
-    ax.text(.5,.48,'Ali Jazebi',transform=ax.transAxes,fontsize=55,color='#000',alpha=.035,ha='center',weight='bold')
+    ax.text(.5,.48,'@CharsooyeBazarBourse',transform=ax.transAxes,fontsize=38,color='#000',alpha=.035,ha='center',weight='bold')
     name='اهرم' if name=='AHROM' else name
     rtl=any('\u0600'<=ch<='\u06ff' for ch in name)
     bold=FontProperties(family='DejaVu Sans',weight='bold')
