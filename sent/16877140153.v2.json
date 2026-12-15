@@ -2,6 +2,11 @@
   "artifact": "16877140153",
   "fingerprint": "fc10294952cad6d5abf6880f1412952fbb5bed8199a0bbd0f86558649dc7f9b3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1219-SandoghMoienBehgozin/01-SandoghMoienBehgozin_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1219-SandoghMoienBehgozin/01-SandoghMoienBehgozin_Dashboard.jpg",
+      "message_id": 41040
+    }
+  ],
+  "in_flight": null
 }
