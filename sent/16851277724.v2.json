@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/989-PARSAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 39669
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/989-PARSAN/06-26_PARSAN_Cash_Long_Term.jpg",
+      "message_id": 39670
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/989-PARSAN/06-26_PARSAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
