@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1619-SHPARS/31-31_Classic_Elliott.jpg",
       "message_id": 42838
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1620-SHPAS/02-00_Structure.jpg",
+      "message_id": 42839
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1620-SHPAS/02-00_Structure.jpg"
+  "in_flight": null
 }
