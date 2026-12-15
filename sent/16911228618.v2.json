@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1399-SEPINUD/14-SEPINUD_SAT_06_Cash_Wave_Targets.jpg",
       "message_id": 42233
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1399-SEPINUD/29-29_Channel_EFG.jpg",
+      "message_id": 42234
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1399-SEPINUD/29-29_Channel_EFG.jpg"
+  "in_flight": null
 }
