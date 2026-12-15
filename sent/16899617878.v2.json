@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1327-SEAZARI/30-30_Neely_Daily.jpg",
       "message_id": 41839
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1328-SEBAGH/01-SEBAGH_Dashboard.jpg",
+      "message_id": 41840
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1328-SEBAGH/01-SEBAGH_Dashboard.jpg"
+  "in_flight": null
 }
