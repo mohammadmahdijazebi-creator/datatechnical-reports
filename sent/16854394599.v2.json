@@ -86,7 +86,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1035-PETRODARIUSH/05-03_Regression_Fibonacci.jpg",
       "message_id": 39961
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1035-PETRODARIUSH/06-26_PETRODARIUSH_Cash_Long_Term.jpg",
+      "message_id": 39962
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1035-PETRODARIUSH/06-26_PETRODARIUSH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
