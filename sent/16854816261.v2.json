@@ -2,6 +2,11 @@
   "artifact": "16854816261",
   "fingerprint": "2205df6d8dd5627a8a3a1748e5b69fc06ee9c83b948cb256c3febcd7d7311117",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1030-PETIRE/01-PETIRE_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1030-PETIRE/01-PETIRE_Dashboard.jpg",
+      "message_id": 39909
+    }
+  ],
+  "in_flight": null
 }
