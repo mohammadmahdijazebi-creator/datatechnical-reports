@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1423-SHAPDIS/30-30_Neely_Daily.jpg",
       "message_id": 42416
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1424-SHAPNA/01-SHAPNA_Dashboard.jpg",
+      "message_id": 42417
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1424-SHAPNA/01-SHAPNA_Dashboard.jpg"
+  "in_flight": null
 }
