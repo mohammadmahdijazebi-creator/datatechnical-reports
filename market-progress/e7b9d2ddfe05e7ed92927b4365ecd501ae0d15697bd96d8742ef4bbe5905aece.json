@@ -1259,9 +1259,14 @@
     [
       "SEGAZ04O_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp1maou6_j/tmprc1bs0bg/build/SEGAZ04O_20260603_error_20261215_160656_446215.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp1maou6_j/tmprc1bs0bg/build/tmprwdue1zd/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SEGHARBFUND_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpsc00b07w/tmpou232sr2/build/SEGHARBFUND_20190325_error_20261215_161039_796081.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpsc00b07w/tmpou232sr2/build/tmpxdsi86o9/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1344,
+  "next": 1347,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16902173841"
 }
