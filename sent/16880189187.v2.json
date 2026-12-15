@@ -2,6 +2,11 @@
   "artifact": "16880189187",
   "fingerprint": "c5e060c9238e17ba21f118d8e5bb31165c2177c89d2e26594f14b1dd6e718a3a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1261-SandoghRazavi/01-SandoghRazavi_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1261-SandoghRazavi/01-SandoghRazavi_Dashboard.jpg",
+      "message_id": 41331
+    }
+  ],
+  "in_flight": null
 }
