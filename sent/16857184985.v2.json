@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1077-REMAPNA/01-REMAPNA_Dashboard.jpg",
       "message_id": 40197
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1077-REMAPNA/02-00_Structure.jpg",
+      "message_id": 40198
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1077-REMAPNA/02-00_Structure.jpg"
+  "in_flight": null
 }
