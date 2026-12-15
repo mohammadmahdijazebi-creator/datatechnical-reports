@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1034-PETROAGAH/01-PETROAGAH_Dashboard.jpg",
       "message_id": 39950
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1034-PETROAGAH/02-00_Structure.jpg",
+      "message_id": 39951
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1034-PETROAGAH/02-00_Structure.jpg"
+  "in_flight": null
 }
