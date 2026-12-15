@@ -2,6 +2,11 @@
   "artifact": "16850554887",
   "fingerprint": "267736d58923f5d9df956cafc81e1af5f4502be9f4a7a896ac45d12fcdaa0d62",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1000-PEASA/01-PEASA_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1000-PEASA/01-PEASA_Dashboard.jpg",
+      "message_id": 39735
+    }
+  ],
+  "in_flight": null
 }
