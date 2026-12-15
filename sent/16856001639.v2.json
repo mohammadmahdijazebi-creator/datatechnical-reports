@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1039-PETROMA/01-PETROMA_Dashboard.jpg",
       "message_id": 39986
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1039-PETROMA/02-00_Structure.jpg",
+      "message_id": 39987
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1039-PETROMA/02-00_Structure.jpg"
+  "in_flight": null
 }
