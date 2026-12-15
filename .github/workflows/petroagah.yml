@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'CHECK = files only; EXPORT = normal; TEST = send even on holidays'
+        description: 'EXPORT = normal hours; TEST = Telegram anytime, including holidays; CHECK = files only'
         required: true
         type: choice
         default: CHECK
@@ -45,6 +45,10 @@ jobs:
           minute = now.hour*60 + now.minute
           closed |= not 540 <= minute <= 790
           print(key, 'MARKET_CLOSED' if closed else 'MARKET_OPEN')
+          mode=os.environ['MODE']
+          outcome='SKIPPED: outside market hours or holiday; Telegram OFF' if closed and mode=='EXPORT' else ('Files only; Telegram OFF' if mode=='CHECK' else 'Telegram requested')
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:
+              print(f'{now:%Y-%m-%d %H:%M} Tehran | {mode} | {outcome}',file=summary)
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               print('open=' + ('false' if closed else 'true'), file=f)
           PY
@@ -395,6 +399,7 @@ jobs:
           root=Path.cwd();symbol='پتروآگاه'
           stamps=render(root,os.environ['EXPORT_CODE'],symbol)
           shutil.copyfile(root/'report.xlsx',Path(os.environ['GITHUB_WORKSPACE'])/'petroagah-report.xlsx')
+          if os.environ['MODE'] not in ('TEST','EXPORT','CHECK'): raise ValueError('Invalid mode')
           if os.environ['MODE']=='CHECK':
               from PIL import Image
               names=['pair15','pair60','quality','hourly','wave','wave_h1']

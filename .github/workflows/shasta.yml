@@ -3,11 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'EXPORT = normal; TEST = send a labeled test album even on holidays'
+        description: 'EXPORT = normal hours; TEST = Telegram anytime, including holidays; CHECK = files only'
         required: true
         type: choice
-        default: EXPORT
-        options: [EXPORT, TEST]
+        default: CHECK
+        options: [CHECK, EXPORT, TEST]
 concurrency:
   group: faraz-shasta
   cancel-in-progress: false
@@ -17,7 +17,7 @@ jobs:
   calendar:
     if: >-
       github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
-      github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'TEST')
+      github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'TEST' || inputs.confirm == 'CHECK')
     runs-on: ubuntu-24.04
     outputs:
       open: ${{ steps.check.outputs.open }}
@@ -39,18 +39,22 @@ jobs:
           now = datetime.now(ZoneInfo('Asia/Tehran'))
           today = now.date()
           key = today.isoformat()
-          if os.environ['MODE'] != 'TEST' and not '2026-03-21' <= key <= '2027-03-20':
+          if os.environ['MODE'] == 'EXPORT' and not '2026-03-21' <= key <= '2027-03-20':
               raise SystemExit('Calendar outside validated year: update before sending.')
           closed = key in holidays or today.weekday() in (3, 4)
           minute = now.hour*60 + now.minute
           closed |= not 540 <= minute <= 790
           print(key, 'MARKET_CLOSED' if closed else 'MARKET_OPEN')
+          mode=os.environ['MODE']
+          outcome='SKIPPED: outside market hours or holiday; Telegram OFF' if closed and mode=='EXPORT' else ('Files only; Telegram OFF' if mode=='CHECK' else 'Telegram requested')
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:
+              print(f'{now:%Y-%m-%d %H:%M} Tehran | {mode} | {outcome}',file=summary)
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
               print('open=' + ('false' if closed else 'true'), file=f)
           PY
   login:
     needs: calendar
-    if: needs.calendar.result == 'success' && (needs.calendar.outputs.open == 'true' || inputs.confirm == 'TEST')
+    if: needs.calendar.result == 'success' && (needs.calendar.outputs.open == 'true' || inputs.confirm == 'TEST' || inputs.confirm == 'CHECK')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -58,6 +62,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Check Telegram settings
+        if: inputs.confirm != 'CHECK'
         env:
           BOT: ${{ secrets.REPORT_BOT_TOKEN }}
           CHAT: ${{ secrets.REPORT_CHANNEL_ID }}
@@ -355,8 +360,8 @@ jobs:
       - name: Render six charts and send one album plus Excel
         env:
           MODE: ${{ inputs.confirm || 'EXPORT' }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.REPORT_CHANNEL_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ inputs.confirm != 'CHECK' && secrets.REPORT_BOT_TOKEN || '' }}
+          TELEGRAM_CHAT_ID: ${{ inputs.confirm != 'CHECK' && secrets.REPORT_CHANNEL_ID || '' }}
         run: |
           cd "$RUNNER_TEMP/shasta-album"
           python -m zipfile -e "$GITHUB_WORKSPACE/ahrom-hourly-tools.zip" .
@@ -369,8 +374,28 @@ jobs:
           root=Path.cwd();symbol='شستا'
           stamps=render(root,'IRO1TAMN0001',symbol)
           shutil.copyfile(root/'report.xlsx',Path(os.environ['GITHUB_WORKSPACE'])/'shasta-report.xlsx')
-          send(root,stamps,symbol)
+          if os.environ['MODE'] not in ('TEST','EXPORT','CHECK'): raise ValueError('Invalid mode')
+          if os.environ['MODE']=='CHECK':
+              from PIL import Image
+              names=['pair15','pair60','quality','hourly','wave','wave_h1']
+              with ZipFile('report.xlsx') as book: assert book.testzip() is None
+              dest=Path(os.environ['GITHUB_WORKSPACE'])/'preview'
+              dest.mkdir(exist_ok=True)
+              for i,name in enumerate(names,1):
+                  with Image.open(name+'.png') as im: im.verify()
+                  shutil.copyfile(name+'.png',dest/f'{i}-{name}.png')
+              print('CHECK_OK=YES; PHOTOS=6; XLSX=YES; TELEGRAM=OFF')
+          else:
+              send(root,stamps,symbol)
           PY
+      - name: Save private preview
+        if: inputs.confirm == 'CHECK'
+        uses: actions/upload-artifact@v4
+        with:
+          name: shasta-preview-${{ github.run_id }}
+          path: preview/*.png
+          retention-days: 1
+          if-no-files-found: error
       - name: Save Excel report
         if: ${{ !cancelled() && hashFiles('shasta-report.xlsx') != '' }}
         uses: actions/upload-artifact@v4

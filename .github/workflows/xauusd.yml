@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'CHECK = files only; EXPORT = normal; TEST = send even on holidays'
+        description: 'EXPORT = normal hours; TEST = Telegram anytime, including holidays; CHECK = files only'
         required: true
         type: choice
         default: CHECK
@@ -362,6 +362,7 @@ jobs:
           root=Path.cwd();symbol='XAUUSD'
           stamps=render(root,os.environ['EXPORT_CODE'],symbol)
           shutil.copyfile(root/'report.xlsx',Path(os.environ['GITHUB_WORKSPACE'])/'xauusd-report.xlsx')
+          if os.environ['MODE'] not in ('TEST','EXPORT','CHECK'): raise ValueError('Invalid mode')
           if os.environ['MODE']=='CHECK':
               from PIL import Image
               names=['pair15','pair60','quality','hourly','wave','wave_h1']
