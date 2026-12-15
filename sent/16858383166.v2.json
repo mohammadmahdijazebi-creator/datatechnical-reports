@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1083-RETAKO/08-28_Image_Atlas.jpg",
       "message_id": 40268
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1083-RETAKO/14-RETAKO_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 40269
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1083-RETAKO/14-RETAKO_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
