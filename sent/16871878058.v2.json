@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1199-SandoghKargozariSepah/01-SandoghKargozariSepah_Dashboard.jpg",
       "message_id": 40932
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1199-SandoghKargozariSepah/02-00_Structure.jpg",
+      "message_id": 40933
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1199-SandoghKargozariSepah/02-00_Structure.jpg"
+  "in_flight": null
 }
