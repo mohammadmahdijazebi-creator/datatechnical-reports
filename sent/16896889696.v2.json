@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1318-SAVEH/08-28_Image_Atlas.jpg",
       "message_id": 41764
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1318-SAVEH/14-SAVEH_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 41765
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1318-SAVEH/14-SAVEH_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
