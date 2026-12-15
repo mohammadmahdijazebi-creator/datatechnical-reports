@@ -2,6 +2,11 @@
   "artifact": "16855534241",
   "fingerprint": "4a7595938cc71c9ab1d78cba026a39aaea6d93f91c0635ed55f529354ae33376",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1052-PISHRAN/01-PISHRAN_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1052-PISHRAN/01-PISHRAN_Dashboard.jpg",
+      "message_id": 40063
+    }
+  ],
+  "in_flight": null
 }
