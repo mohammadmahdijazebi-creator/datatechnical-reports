@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1243-SandoghOmidLotusParsian/02-00_Structure.jpg",
       "message_id": 41192
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1243-SandoghOmidLotusParsian/05-03_Regression_Fibonacci.jpg",
+      "message_id": 41193
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1243-SandoghOmidLotusParsian/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
