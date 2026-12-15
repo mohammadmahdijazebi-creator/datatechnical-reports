@@ -2,6 +2,11 @@
   "artifact": "16871510683",
   "fingerprint": "2cadabf3c2db93f3ab1d8983c5c5049db3260b8bc33e6ccf62f808bee3234623",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1186-SandoghHamiAval/01-SandoghHamiAval_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1186-SandoghHamiAval/01-SandoghHamiAval_Dashboard.jpg",
+      "message_id": 40860
+    }
+  ],
+  "in_flight": null
 }
