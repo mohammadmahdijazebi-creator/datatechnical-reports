@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1139-SandoghArmanAnsar/01-SandoghArmanAnsar_Dashboard.jpg",
       "message_id": 40626
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1139-SandoghArmanAnsar/02-00_Structure.jpg",
+      "message_id": 40627
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1139-SandoghArmanAnsar/02-00_Structure.jpg"
+  "in_flight": null
 }
