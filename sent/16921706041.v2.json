@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1438-SHEGOSTAR/29-29_Channel_EFG.jpg",
       "message_id": 42532
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1438-SHEGOSTAR/30-30_Neely_Daily.jpg",
+      "message_id": 42533
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1438-SHEGOSTAR/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
