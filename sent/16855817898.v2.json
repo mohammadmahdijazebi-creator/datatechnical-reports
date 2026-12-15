@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1043-PETROSORIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 40029
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1043-PETROSORIN/06-26_PETROSORIN_Cash_Long_Term.jpg",
+      "message_id": 40030
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1043-PETROSORIN/06-26_PETROSORIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
