@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1042-PETROSABA/30-30_Neely_Daily.jpg",
       "message_id": 40026
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1043-PETROSORIN/01-PETROSORIN_Dashboard.jpg",
+      "message_id": 40027
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1043-PETROSORIN/01-PETROSORIN_Dashboard.jpg"
+  "in_flight": null
 }
