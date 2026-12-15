@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1180-SandoghGolchin/29-29_Channel_EFG.jpg",
       "message_id": 40840
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1180-SandoghGolchin/30-30_Neely_Daily.jpg",
+      "message_id": 40841
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1180-SandoghGolchin/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
