@@ -2,6 +2,11 @@
   "artifact": "16884306336",
   "fingerprint": "7971d1320eae4d45e0c11a51673e91470766dd60bdb71a65e31613bd2868dea7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1288-SandoghTajrobeiranian/01-SandoghTajrobeiranian_Dashboard.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1288-SandoghTajrobeiranian/01-SandoghTajrobeiranian_Dashboard.jpg",
+      "message_id": 41498
+    }
+  ],
+  "in_flight": null
 }
