@@ -98,7 +98,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1116-SAMANBANK/08-28_Image_Atlas.jpg",
       "message_id": 40496
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1116-SAMANBANK/14-SAMANBANK_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 40497
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1116-SAMANBANK/14-SAMANBANK_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
