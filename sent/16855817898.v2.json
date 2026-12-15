@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1042-PETROSABA/08-28_Image_Atlas.jpg",
       "message_id": 40016
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1042-PETROSABA/14-PETROSABA_SAT_06_Cash_Wave_Targets.jpg",
+      "message_id": 40017
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1042-PETROSABA/14-PETROSABA_SAT_06_Cash_Wave_Targets.jpg"
+  "in_flight": null
 }
