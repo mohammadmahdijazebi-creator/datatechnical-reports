@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1342-SEGAZ04GH/30-30_Neely_Daily.jpg",
       "message_id": 41920
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1344-SEGHADIR/01-SEGHADIR_Dashboard.jpg",
+      "message_id": 41921
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1344-SEGHADIR/01-SEGHADIR_Dashboard.jpg"
+  "in_flight": null
 }
