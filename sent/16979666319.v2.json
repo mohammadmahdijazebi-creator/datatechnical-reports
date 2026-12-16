@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1878-VATEJARAT/02-00_Structure.jpg",
       "message_id": 44334
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1878-VATEJARAT/05-03_Regression_Fibonacci.jpg",
+      "message_id": 44335
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1878-VATEJARAT/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
