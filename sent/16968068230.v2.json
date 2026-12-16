@@ -2,6 +2,11 @@
   "artifact": "16968068230",
   "fingerprint": "8e653d3e375ce714a0ca5420b7466108c26d8f4dc5527d38375c59642932a98b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1771-VAGOSTAR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1771-VAGOSTAR/02-00_Structure.jpg",
+      "message_id": 43590
+    }
+  ],
+  "in_flight": null
 }
