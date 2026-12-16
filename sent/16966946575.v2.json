@@ -2,6 +2,11 @@
   "artifact": "16966946575",
   "fingerprint": "e00b08c594199453b063df664ba45598d49b1eb288aeb2152926d2ac42231430",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1750-VAATI/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1750-VAATI/02-00_Structure.jpg",
+      "message_id": 43437
+    }
+  ],
+  "in_flight": null
 }
