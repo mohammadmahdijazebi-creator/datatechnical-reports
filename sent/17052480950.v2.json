@@ -2,6 +2,11 @@
   "artifact": "17052480950",
   "fingerprint": "d7580d4e839e1e66d226def03259f4247f6cceb5dbb2a482a5a92daa892240da",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/335-DETMAD/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/335-DETMAD/02-00_Structure.jpg",
+      "message_id": 46609
+    }
+  ],
+  "in_flight": null
 }
