@@ -2,6 +2,11 @@
   "artifact": "16962611297",
   "fingerprint": "1fe6c8a9ed17a36ae0d796ae1bf556c223e06d09b5831eca817988258ec01c91",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1681-TAKPAD/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1681-TAKPAD/02-00_Structure.jpg",
+      "message_id": 43161
+    }
+  ],
+  "in_flight": null
 }
