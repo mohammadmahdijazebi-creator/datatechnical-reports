@@ -2,6 +2,11 @@
   "artifact": "17018419259",
   "fingerprint": "0cb94889812dff950c2fd4cc27800b0e9ea0d3d3510aa664d65829c398ac89c3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/070-ASAS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/070-ASAS/02-00_Structure.jpg",
+      "message_id": 45366
+    }
+  ],
+  "in_flight": null
 }
