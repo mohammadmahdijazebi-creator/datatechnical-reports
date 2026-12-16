@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1974-ZAF0410P22/02-00_Structure.jpg",
       "message_id": 44916
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1974-ZAF0410P22/05-03_Regression_Fibonacci.jpg",
+      "message_id": 44917
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1974-ZAF0410P22/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
