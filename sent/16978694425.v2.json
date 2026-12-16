@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1886-VEALMAS/31-31_Classic_Elliott.jpg",
       "message_id": 44408
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1887-VEAMIN/02-00_Structure.jpg",
+      "message_id": 44409
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1887-VEAMIN/02-00_Structure.jpg"
+  "in_flight": null
 }
