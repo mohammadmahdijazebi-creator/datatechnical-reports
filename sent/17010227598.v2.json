@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/006-ABADA/30-30_Neely_Daily.jpg",
       "message_id": 45118
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/006-ABADA/31-31_Classic_Elliott.jpg",
+      "message_id": 45119
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/006-ABADA/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
