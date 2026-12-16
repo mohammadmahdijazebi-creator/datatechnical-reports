@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1637-SIGLO/05-03_Regression_Fibonacci.jpg",
       "message_id": 42972
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1637-SIGLO/06-26_SIGLO_Cash_Long_Term.jpg",
+      "message_id": 42973
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1637-SIGLO/06-26_SIGLO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
