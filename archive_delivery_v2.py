@@ -168,6 +168,7 @@ def main():
 
 def deliver(aid,root,context):
     receipt = Path('sent')/(aid+'.txt'); receipt.parent.mkdir(exist_ok=True)
+    if (receipt.parent/'history'/aid[-2:]/receipt.name).exists(): stop('Archived delivery; do not resend')
     journal = receipt.with_suffix('.v2.json'); started = b'started; do not retry automatically\n'
     if receipt.exists() and receipt.read_bytes() == b'complete\n': return
     if receipt.exists() != journal.exists() or (receipt.exists() and receipt.read_bytes() != started): stop('Legacy or inconsistent receipt; inspect manually')
