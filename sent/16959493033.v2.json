@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1662-SwedishKrona/07-27_Log_Waves.jpg",
       "message_id": 43080
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1662-SwedishKrona/30-30_Neely_Daily.jpg",
+      "message_id": 43081
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1662-SwedishKrona/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
