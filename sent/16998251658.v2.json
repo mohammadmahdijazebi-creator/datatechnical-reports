@@ -2,6 +2,11 @@
   "artifact": "16998251658",
   "fingerprint": "3c4130269e1ecf22c816ce29fd7eb4e6b11dcaee997cac001ae2baa5e0e1b70b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1954-ZAF0310P05/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1954-ZAF0310P05/02-00_Structure.jpg",
+      "message_id": 44808
+    }
+  ],
+  "in_flight": null
 }
