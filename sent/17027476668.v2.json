@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/140-BEKAB/06-26_BEKAB_Cash_Long_Term.jpg",
       "message_id": 45650
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/140-BEKAB/07-27_Log_Waves.jpg",
+      "message_id": 45651
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/140-BEKAB/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
