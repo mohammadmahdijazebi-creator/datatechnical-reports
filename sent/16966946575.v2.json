@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1751-VAATOS/05-03_Regression_Fibonacci.jpg",
       "message_id": 43453
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1751-VAATOS/06-26_VAATOS_Cash_Long_Term.jpg",
+      "message_id": 43462
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1751-VAATOS/06-26_VAATOS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
