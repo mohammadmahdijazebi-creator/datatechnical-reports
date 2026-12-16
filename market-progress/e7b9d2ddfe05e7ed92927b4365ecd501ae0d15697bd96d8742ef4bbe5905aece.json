@@ -1715,9 +1715,18 @@
     [
       "VASEBOSHEHR_Share_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpjlkg3ijp/tmpp09jozek/build/VASEBOSHEHR_20210309_error_20261216_082016_704481.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpjlkg3ijp/tmpp09jozek/build/tmp0fwzwlxu/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "VASEFARS_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpg4pyys6m/tmpq416t2fk/build/VASEFARS_20220213_error_20261216_082249_291518.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpg4pyys6m/tmpq416t2fk/build/tmp3il1xmgh/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "VASEGHOM_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpg4pyys6m/tmpl03nuasb/build/VASEGHOM_20220219_error_20261216_082250_200175.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpg4pyys6m/tmpl03nuasb/build/tmpmrmp9_io/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1842,
+  "next": 1845,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16976788326"
 }
