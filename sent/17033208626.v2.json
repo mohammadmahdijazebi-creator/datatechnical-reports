@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/195-CEJAM/06-26_CEJAM_Cash_Long_Term.jpg",
       "message_id": 45914
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/195-CEJAM/07-27_Log_Waves.jpg",
+      "message_id": 45915
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/195-CEJAM/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
