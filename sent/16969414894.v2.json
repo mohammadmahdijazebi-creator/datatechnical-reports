@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1790-VALEMELLAT/05-03_Regression_Fibonacci.jpg",
       "message_id": 43747
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1790-VALEMELLAT/06-26_VALEMELLAT_Cash_Long_Term.jpg",
+      "message_id": 43748
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1790-VALEMELLAT/06-26_VALEMELLAT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
