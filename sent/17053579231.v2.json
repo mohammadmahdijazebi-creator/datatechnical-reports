@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/380-ETEKAM/02-00_Structure.jpg",
       "message_id": 46735
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/380-ETEKAM/05-03_Regression_Fibonacci.jpg",
+      "message_id": 46736
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/380-ETEKAM/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
