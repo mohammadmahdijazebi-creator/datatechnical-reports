@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1662-SwedishKrona/05-03_Regression_Fibonacci.jpg",
       "message_id": 43078
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1662-SwedishKrona/06-26_SwedishKrona_Cash_Long_Term.jpg",
+      "message_id": 43079
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1662-SwedishKrona/06-26_SwedishKrona_Cash_Long_Term.jpg"
+  "in_flight": null
 }
