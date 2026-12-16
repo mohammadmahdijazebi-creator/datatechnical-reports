@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/026-AKHABER/31-31_Classic_Elliott.jpg",
       "message_id": 45179
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/027-AKHSHAN/02-00_Structure.jpg",
+      "message_id": 45180
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/027-AKHSHAN/02-00_Structure.jpg"
+  "in_flight": null
 }
