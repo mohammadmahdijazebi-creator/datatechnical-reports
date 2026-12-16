@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/099-AzerbaijaniManat/07-27_Log_Waves.jpg",
       "message_id": 45477
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/099-AzerbaijaniManat/30-30_Neely_Daily.jpg",
+      "message_id": 45478
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/099-AzerbaijaniManat/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
