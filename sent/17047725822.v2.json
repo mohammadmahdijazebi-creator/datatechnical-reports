@@ -2,6 +2,11 @@
   "artifact": "17047725822",
   "fingerprint": "126a35a00c013781ba0afe2c577d5afd47c4fb5ea175199b26f218829abb2aad",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/296-DATAM/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/296-DATAM/02-00_Structure.jpg",
+      "message_id": 46383
+    }
+  ],
+  "in_flight": null
 }
