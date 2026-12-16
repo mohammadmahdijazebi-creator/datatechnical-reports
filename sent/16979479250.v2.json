@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1890-VEAZAR/02-00_Structure.jpg",
       "message_id": 44427
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1890-VEAZAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 44428
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1890-VEAZAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
