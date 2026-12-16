@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1639-SilverFutureContract/02-00_Structure.jpg",
       "message_id": 42977
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1639-SilverFutureContract/05-03_Regression_Fibonacci.jpg",
+      "message_id": 42978
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1639-SilverFutureContract/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
