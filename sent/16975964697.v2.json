@@ -2,6 +2,11 @@
   "artifact": "16975964697",
   "fingerprint": "dc73dc1d435c1b004b9f0583721dc7fe18c2d3d15043c49b35f67c570f79513b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1840-VASEAGHARBI/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1840-VASEAGHARBI/02-00_Structure.jpg",
+      "message_id": 44187
+    }
+  ],
+  "in_flight": null
 }
