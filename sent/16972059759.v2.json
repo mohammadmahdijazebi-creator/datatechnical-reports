@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1824-VARAZI/05-03_Regression_Fibonacci.jpg",
       "message_id": 44008
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1824-VARAZI/06-26_VARAZI_Cash_Long_Term.jpg",
+      "message_id": 44009
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1824-VARAZI/06-26_VARAZI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
