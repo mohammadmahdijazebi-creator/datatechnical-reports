@@ -2,6 +2,11 @@
   "artifact": "17050542142",
   "fingerprint": "eb514e91943c279e843d6f51e9d41975e077eb3676b1421ccc7c5351ff039d85",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/322-DERAHAVAR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/322-DERAHAVAR/02-00_Structure.jpg",
+      "message_id": 46528
+    }
+  ],
+  "in_flight": null
 }
