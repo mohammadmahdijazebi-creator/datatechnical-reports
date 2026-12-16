@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1628-SHSINA/31-31_Classic_Elliott.jpg",
       "message_id": 42940
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1629-SHSPA/02-00_Structure.jpg",
+      "message_id": 42941
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1629-SHSPA/02-00_Structure.jpg"
+  "in_flight": null
 }
