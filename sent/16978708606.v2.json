@@ -2,6 +2,11 @@
   "artifact": "16978708606",
   "fingerprint": "6e021f7aa9fb5150eb69e5ade50d7ef00fd1de610406f7034eb07aee492113e7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1882-VATOOS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1882-VATOOS/02-00_Structure.jpg",
+      "message_id": 44385
+    }
+  ],
+  "in_flight": null
 }
