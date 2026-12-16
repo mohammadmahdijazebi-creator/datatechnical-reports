@@ -107,9 +107,14 @@
     [
       "AVID_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpnl_gn8_w/tmp10of3fx3/build/AVID_20261216_error_20261216_161707_958969.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpnl_gn8_w/tmp10of3fx3/build/tmpaic9fyen/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "BALAD_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpav_07vgq/tmpinpxbcp0/build/BALAD_20261216_error_20261216_162748_468970.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpav_07vgq/tmpinpxbcp0/build/tmp_xmpfby5/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 99,
+  "next": 102,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17022298804"
 }
