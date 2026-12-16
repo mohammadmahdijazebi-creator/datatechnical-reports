@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/198-CEKHAF/06-26_CEKHAF_Cash_Long_Term.jpg",
       "message_id": 45932
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/198-CEKHAF/07-27_Log_Waves.jpg",
+      "message_id": 45933
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/198-CEKHAF/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
