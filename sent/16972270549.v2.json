@@ -2,6 +2,11 @@
   "artifact": "16972270549",
   "fingerprint": "14df8b676254ac5c0ecf745a7d6b34002accac2e053c0225179edc150b1feeaa",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1813-VANOVIN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1813-VANOVIN/02-00_Structure.jpg",
+      "message_id": 43911
+    }
+  ],
+  "in_flight": null
 }
