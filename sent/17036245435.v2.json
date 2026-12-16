@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/199-CEKHASH/31-31_Classic_Elliott.jpg",
       "message_id": 45941
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/200-CEKHAZAR/02-00_Structure.jpg",
+      "message_id": 45942
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/200-CEKHAZAR/02-00_Structure.jpg"
+  "in_flight": null
 }
