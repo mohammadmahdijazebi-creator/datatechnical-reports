@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/218-CHAP/06-26_CHAP_Cash_Long_Term.jpg",
       "message_id": 46046
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/218-CHAP/07-27_Log_Waves.jpg",
+      "message_id": 46047
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/218-CHAP/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
