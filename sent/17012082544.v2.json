@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/021-AGHIGH/05-03_Regression_Fibonacci.jpg",
       "message_id": 45157
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/021-AGHIGH/06-26_AGHIGH_Cash_Long_Term.jpg",
+      "message_id": 45158
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/021-AGHIGH/06-26_AGHIGH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
