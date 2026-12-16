@@ -2,6 +2,11 @@
   "artifact": "17053321805",
   "fingerprint": "956eb2c059127ddba677cde6f7ec78d3d1c952f11fe56e5373c2dddee295d49b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/355-DORSA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/355-DORSA/02-00_Structure.jpg",
+      "message_id": 46669
+    }
+  ],
+  "in_flight": null
 }
