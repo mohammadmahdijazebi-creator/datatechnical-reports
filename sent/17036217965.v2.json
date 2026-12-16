@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/207-CENEYR/05-03_Regression_Fibonacci.jpg",
       "message_id": 45979
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/207-CENEYR/06-26_CENEYR_Cash_Long_Term.jpg",
+      "message_id": 45980
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/207-CENEYR/06-26_CENEYR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
