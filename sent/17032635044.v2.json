@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/167-BETIS/31-31_Classic_Elliott.jpg",
       "message_id": 45773
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/168-BEZAGROS/02-00_Structure.jpg",
+      "message_id": 45774
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/168-BEZAGROS/02-00_Structure.jpg"
+  "in_flight": null
 }
