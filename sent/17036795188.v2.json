@@ -2,6 +2,11 @@
   "artifact": "17036795188",
   "fingerprint": "30fc146c87a07c355fd589d92b825d543b5c279dd8a87cfc9b98ab6e58d58901",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/203-CEKORD/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/203-CEKORD/02-00_Structure.jpg",
+      "message_id": 45954
+    }
+  ],
+  "in_flight": null
 }
