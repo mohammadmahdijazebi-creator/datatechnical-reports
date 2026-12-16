@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1709-TEKALA/07-27_Log_Waves.jpg",
       "message_id": 43281
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1709-TEKALA/30-30_Neely_Daily.jpg",
+      "message_id": 43282
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1709-TEKALA/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
