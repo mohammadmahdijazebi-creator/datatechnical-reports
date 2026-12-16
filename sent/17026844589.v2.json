@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/143-BEKHAVAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 45667
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/143-BEKHAVAR/06-26_BEKHAVAR_Cash_Long_Term.jpg",
+      "message_id": 45668
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/143-BEKHAVAR/06-26_BEKHAVAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
