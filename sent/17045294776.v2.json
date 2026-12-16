@@ -2,6 +2,11 @@
   "artifact": "17045294776",
   "fingerprint": "c792d9e9ef64c32cad5cda02e6c094754d666466cb6f43d66d615fb40b32c276",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/289-Daroee/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/289-Daroee/02-00_Structure.jpg",
+      "message_id": 46359
+    }
+  ],
+  "in_flight": null
 }
