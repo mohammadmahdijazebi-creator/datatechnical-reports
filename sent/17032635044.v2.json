@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/168-BEZAGROS/05-03_Regression_Fibonacci.jpg",
       "message_id": 45775
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/168-BEZAGROS/06-26_BEZAGROS_Cash_Long_Term.jpg",
+      "message_id": 45776
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/168-BEZAGROS/06-26_BEZAGROS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
