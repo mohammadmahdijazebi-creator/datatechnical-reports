@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1739-TPOULA/02-00_Structure.jpg",
       "message_id": 43392
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1739-TPOULA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 43393
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1739-TPOULA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
