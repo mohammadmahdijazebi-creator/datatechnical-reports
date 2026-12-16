@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1689-TAPKISH/05-03_Regression_Fibonacci.jpg",
       "message_id": 43210
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1689-TAPKISH/06-26_TAPKISH_Cash_Long_Term.jpg",
+      "message_id": 43211
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1689-TAPKISH/06-26_TAPKISH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
