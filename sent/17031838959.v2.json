@@ -2,6 +2,11 @@
   "artifact": "17031838959",
   "fingerprint": "383406ab9e7a5eeb4fa169a9503a948c8ea48f66aa5f4cc3f78250897b442337",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/184-CEBOJNOO/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/184-CEBOJNOO/02-00_Structure.jpg",
+      "message_id": 45846
+    }
+  ],
+  "in_flight": null
 }
