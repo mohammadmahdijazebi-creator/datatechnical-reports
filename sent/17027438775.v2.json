@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/146-BEMILA/31-31_Classic_Elliott.jpg",
       "message_id": 45683
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/147-BEMOTO/02-00_Structure.jpg",
+      "message_id": 45684
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/147-BEMOTO/02-00_Structure.jpg"
+  "in_flight": null
 }
