@@ -2,6 +2,11 @@
   "artifact": "16983762206",
   "fingerprint": "d90e87db759622dac6ab0afa6b85e87334846299ecadc9c7ddc02deddfc4c3cb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1911-YEKOM/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1911-YEKOM/02-00_Structure.jpg",
+      "message_id": 44544
+    }
+  ],
+  "in_flight": null
 }
