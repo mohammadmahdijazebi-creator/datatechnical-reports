@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1653-SISCO/07-27_Log_Waves.jpg",
       "message_id": 43050
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1653-SISCO/30-30_Neely_Daily.jpg",
+      "message_id": 43051
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1653-SISCO/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
