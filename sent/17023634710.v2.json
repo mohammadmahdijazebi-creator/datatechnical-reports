@@ -2,6 +2,11 @@
   "artifact": "17023634710",
   "fingerprint": "c260ef21fd9cf4b120b0cf7d3deab501adda2ef4ebea260e37dd7d799c4a1080",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/120-BazarAvalFarabourse/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/120-BazarAvalFarabourse/02-00_Structure.jpg",
+      "message_id": 45558
+    }
+  ],
+  "in_flight": null
 }
