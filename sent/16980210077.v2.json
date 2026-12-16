@@ -2,6 +2,11 @@
   "artifact": "16980210077",
   "fingerprint": "ae53b1901164a440a98eefa5ef591933736d4d69ad8b2588d1093eca99fbafa5",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1870-VASINA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1870-VASINA/02-00_Structure.jpg",
+      "message_id": 44310
+    }
+  ],
+  "in_flight": null
 }
