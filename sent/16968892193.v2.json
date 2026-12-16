@@ -2,6 +2,11 @@
   "artifact": "16968892193",
   "fingerprint": "ee33d708b5cdf00231b1d4c9f041d7cd7487026334c634a918eb14c2596a27c4",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1777-VAKADO/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1777-VAKADO/02-00_Structure.jpg",
+      "message_id": 43662
+    }
+  ],
+  "in_flight": null
 }
