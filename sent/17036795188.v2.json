@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/204-CELAR/06-26_CELAR_Cash_Long_Term.jpg",
       "message_id": 45962
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/204-CELAR/07-27_Log_Waves.jpg",
+      "message_id": 45963
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/204-CELAR/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
