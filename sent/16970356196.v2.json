@@ -2,6 +2,11 @@
   "artifact": "16970356196",
   "fingerprint": "dd95822ddb9f6410bf18cb171461da754f3b03fe49dd5396c0df639db0f21740",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1792-VALEPARS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1792-VALEPARS/02-00_Structure.jpg",
+      "message_id": 43758
+    }
+  ],
+  "in_flight": null
 }
