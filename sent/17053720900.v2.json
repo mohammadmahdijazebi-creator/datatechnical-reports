@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/354-DORPAD/02-00_Structure.jpg",
       "message_id": 46663
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/354-DORPAD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 46664
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/354-DORPAD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
