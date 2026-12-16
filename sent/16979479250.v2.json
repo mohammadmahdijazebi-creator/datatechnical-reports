@@ -2,6 +2,11 @@
   "artifact": "16979479250",
   "fingerprint": "959e4e4ce98e1fa7742c64a311217fe82240479f426ee5f63c676f4c025c002c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1888-VEAMIR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1888-VEAMIR/02-00_Structure.jpg",
+      "message_id": 44415
+    }
+  ],
+  "in_flight": null
 }
