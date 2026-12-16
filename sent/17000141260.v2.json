@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1977-ZAF0510P05/05-03_Regression_Fibonacci.jpg",
       "message_id": 44935
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1977-ZAF0510P05/06-26_ZAF0510P05_Cash_Long_Term.jpg",
+      "message_id": 44936
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1977-ZAF0510P05/06-26_ZAF0510P05_Cash_Long_Term.jpg"
+  "in_flight": null
 }
