@@ -2,6 +2,11 @@
   "artifact": "17048177620",
   "fingerprint": "25ce3676f3b631cbfe719922392b57121f1b12728b189c449a339b00e47fb5ba",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/313-DEJABER/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/313-DEJABER/02-00_Structure.jpg",
+      "message_id": 46479
+    }
+  ],
+  "in_flight": null
 }
