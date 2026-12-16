@@ -241,7 +241,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp36tolgo8/tmpaud4nv0h/build/CITIP2N36_20231219_error_20261216_200748_858819.log\nin main\n    out=root/'Outputs'/tag;out.mkdir(exist_ok=True,parents=True);paths,note=generate_bundle({'1day':rows},{'1day'},name,w);src=paths[0].parent;assert len(list(src.iterdir()))==18,note;shutil.copytree(src,out,dirs_exist_ok=True);subprocess.run([sys.executable,str(base/'build_report.py'),str(w/'input.txt'),'--symbol',s,'--out',str(w/'fib')],check=True);shutil.copy(base/'output'/f'{s}_Structure.png',out/'00_Structure.png');\n                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: دو خروجی اصلی ساخته شد؛ مجموعهٔ کامل SAT حداقل ۷۸ کندل روزانه لازم دارد."
     ]
   ],
-  "next": 270,
+  "next": 273,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17044449073"
 }
