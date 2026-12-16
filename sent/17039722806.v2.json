@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/231-Chob/06-26_Chob_Cash_Long_Term.jpg",
       "message_id": 46121
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/231-Chob/07-27_Log_Waves.jpg",
+      "message_id": 46122
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/231-Chob/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
