@@ -2,6 +2,11 @@
   "artifact": "17026371372",
   "fingerprint": "7066a94f03d88fbdda2d0bd1c10ef0deb62310a3a42219fcfed42c7ec5b1fcdb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/127-BAZR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/127-BAZR/02-00_Structure.jpg",
+      "message_id": 45582
+    }
+  ],
+  "in_flight": null
 }
