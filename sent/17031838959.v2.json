@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/186-CEDOUR/05-03_Regression_Fibonacci.jpg",
       "message_id": 45859
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/186-CEDOUR/06-26_CEDOUR_Cash_Long_Term.jpg",
+      "message_id": 45860
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/186-CEDOUR/06-26_CEDOUR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
