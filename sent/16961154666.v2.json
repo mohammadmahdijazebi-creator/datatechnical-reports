@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1676-TADICO/05-03_Regression_Fibonacci.jpg",
       "message_id": 43138
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1676-TADICO/06-26_TADICO_Cash_Long_Term.jpg",
+      "message_id": 43139
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1676-TADICO/06-26_TADICO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
