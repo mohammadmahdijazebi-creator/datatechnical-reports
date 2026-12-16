@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/169-BEZENDEGI/02-00_Structure.jpg",
       "message_id": 45780
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/169-BEZENDEGI/05-03_Regression_Fibonacci.jpg",
+      "message_id": 45781
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/169-BEZENDEGI/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
