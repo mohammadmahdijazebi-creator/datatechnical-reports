@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/006-ABADA/02-00_Structure.jpg",
       "message_id": 45114
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/006-ABADA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 45115
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/006-ABADA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
