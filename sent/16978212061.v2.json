@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1861-VASEPAHAN/31-31_Classic_Elliott.jpg",
       "message_id": 44267
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1862-VASEPAH/02-00_Structure.jpg",
+      "message_id": 44268
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1862-VASEPAH/02-00_Structure.jpg"
+  "in_flight": null
 }
