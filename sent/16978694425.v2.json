@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1886-VEALMAS/02-00_Structure.jpg",
       "message_id": 44403
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1886-VEALMAS/05-03_Regression_Fibonacci.jpg",
+      "message_id": 44404
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1886-VEALMAS/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
