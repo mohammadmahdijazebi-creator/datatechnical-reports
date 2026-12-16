@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1980-ZAF0510P11/07-27_Log_Waves.jpg",
       "message_id": 44955
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1980-ZAF0510P11/30-30_Neely_Daily.jpg",
+      "message_id": 44956
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1980-ZAF0510P11/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
