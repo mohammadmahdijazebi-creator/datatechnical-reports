@@ -2,6 +2,11 @@
   "artifact": "17055952472",
   "fingerprint": "1662e4ec9af3a4b1f4dfed386ef24272bbce237d1e8544be97b921aa3039febd",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/385-ETKASA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/385-ETKASA/02-00_Structure.jpg",
+      "message_id": 46762
+    }
+  ],
+  "in_flight": null
 }
