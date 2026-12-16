@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/123-BazarMali/30-30_Neely_Daily.jpg",
       "message_id": 45574
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/123-BazarMali/31-31_Classic_Elliott.jpg",
+      "message_id": 45575
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/123-BazarMali/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
