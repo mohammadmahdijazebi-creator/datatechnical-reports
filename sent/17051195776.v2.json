@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/327-DEROOZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 46559
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/327-DEROOZ/06-26_DEROOZ_Cash_Long_Term.jpg",
+      "message_id": 46560
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/327-DEROOZ/06-26_DEROOZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
