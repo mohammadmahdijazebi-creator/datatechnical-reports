@@ -2,6 +2,11 @@
   "artifact": "17031539014",
   "fingerprint": "3a70588f8db22260c62e2f502bfbdf4c0b6c344e2b0ef5bc586b27045eaf1e8f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/187-CEFANO/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/187-CEFANO/02-00_Structure.jpg",
+      "message_id": 45864
+    }
+  ],
+  "in_flight": null
 }
