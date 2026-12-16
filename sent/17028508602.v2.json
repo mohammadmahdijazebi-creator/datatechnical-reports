@@ -2,6 +2,11 @@
   "artifact": "17028508602",
   "fingerprint": "00de5119d0c1e07a86c532271b98784a386cc30fcf84a6a3d7556b2e2d73081b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/154-BERELIAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/154-BERELIAN/02-00_Structure.jpg",
+      "message_id": 45726
+    }
+  ],
+  "in_flight": null
 }
