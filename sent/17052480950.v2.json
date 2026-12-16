@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/336-DETOLID/05-03_Regression_Fibonacci.jpg",
       "message_id": 46616
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/336-DETOLID/06-26_DETOLID_Cash_Long_Term.jpg",
+      "message_id": 46617
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/336-DETOLID/06-26_DETOLID_Cash_Long_Term.jpg"
+  "in_flight": null
 }
