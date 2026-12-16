@@ -1,0 +1,85 @@
+name: Prepare pending 16983964224 (no Telegram)
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: 'ONLY if zero photos for P16, P18, P19 in this batch: type ZERO-16983964224. Normal workflow may send after this.'
+        required: true
+        type: string
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: market-file-latest-only-v2
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Require manual channel check
+        env:
+          CONFIRM: ${{ inputs.confirmation }}
+        run: |
+          test "$GITHUB_REF" = refs/heads/main
+          test "$CONFIRM" = ZERO-16983964224
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Verify and initialize only the missing journal pair
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          id=16983964224
+          sha=e7b9d2ddfe05e7ed92927b4365ecd501ae0d15697bd96d8742ef4bbe5905aece
+          repo="repos/$GITHUB_REPOSITORY"
+          git log --full-history HEAD --format=%H -- "sent/$id.*" "sent/**/$id.*" > "$RUNNER_TEMP/history"
+          test ! -s "$RUNNER_TEMP/history" || { echo 'Receipt history exists; stop'; exit 1; }
+          jq -e --arg id "$id" '.pending_delivery==$id and .next==1929 and .total==2074 and .complete==false' "market-progress/$sha.json"
+          gh api "$repo/releases/latest" > "$RUNNER_TEMP/latest.json"
+          tag=$(jq -er --arg digest "sha256:$sha" 'select([.assets[]|select(.name=="BoorsData.rar" and .state=="uploaded")|.digest]==[$digest])|.tag_name|select(test("^market-[0-9]{8}(-[0-9]+)?$"))' "$RUNNER_TEMP/latest.json")
+          api="$repo/actions/artifacts/$id"
+          gh api "$api" > "$RUNNER_TEMP/meta.json"
+          digest=$(jq -er 'select(.id==16983964224 and .expired==false and .workflow_run.id==49770524932)|.digest|select(test("^sha256:[0-9a-f]{64}$"))' "$RUNNER_TEMP/meta.json")
+          gh api "$api/zip" > "$RUNNER_TEMP/batch.zip"
+          echo "${digest#sha256:}  $RUNNER_TEMP/batch.zip" | sha256sum -c -
+          python3 - "$id" "$sha" "$RUNNER_TEMP/batch.zip" <<'PY'
+          import sys,json,hashlib,zipfile
+          from pathlib import Path
+          from archive_photos import names
+          aid,sha,path=sys.argv[1:]
+          def require(ok,msg):
+              if not ok: raise SystemExit(msg)
+          chat=-1005957626477
+          prev=json.loads(Path('sent/16984266973.v2.json').read_text())
+          require(prev['chat']==chat and prev['confirmed'][-1]['message_id']==44633 and prev['in_flight'] is None,'Previous delivery mismatch')
+          folders=['1927-ZAF0110P16','1928-ZAF0110P18','1929-ZAF0110P19']
+          expected=[f'Ready-to-Send/2026-12-13/{d}/{n}' for d in folders for n in names(d.split('-')[1])]
+          require(len(expected)==18 and expected==sorted(expected),'Unexpected album rules')
+          for p in Path('sent').rglob('*.v2.json'):
+              text=p.read_text()
+              if any('/2026-12-13/'+d+'/' in text for d in folders): raise SystemExit('Matching journal: '+str(p))
+          pairs=[]
+          with zipfile.ZipFile(path) as z:
+              require(z.namelist().count('batch-info.json')==1 and z.getinfo('batch-info.json').file_size<4000000,'Invalid metadata')
+              b=json.loads(z.read('batch-info.json'))
+              require([b[k] for k in ('sha','date','start','next','total','built')]==[sha,'20261213',1926,1929,2074,3],'Wrong batch')
+              require(sorted(n for n in z.namelist() if n.startswith('Ready-to-Send/') and not n.endswith('/'))==expected,'Unexpected photos')
+              for n in expected:
+                  require(0<z.getinfo(n).file_size<=9500000,'Invalid size')
+                  data=z.read(n)
+                  require(data.startswith(b'\xff\xd8') and data.endswith(b'\xff\xd9'),'Invalid JPEG')
+                  pairs.append((n,hashlib.sha256(data).hexdigest()))
+          fp=hashlib.sha256(json.dumps(pairs,ensure_ascii=False).encode()).hexdigest()
+          j=dict(artifact=aid,fingerprint=fp,chat=chat,confirmed=[],in_flight=None)
+          with open('sent/'+aid+'.v2.json','x') as f: f.write(json.dumps(j,indent=2)+'\n')
+          with open('sent/'+aid+'.txt','x') as f: f.write('started; do not retry automatically\n')
+          PY
+          git config user.name archive-builder
+          git config user.email archive-builder@users.noreply.github.com
+          git add -- "sent/$id.txt" "sent/$id.v2.json"
+          git commit -m "Prepare $id after manual zero-delivery check; preserve pending state"
+          git push origin HEAD:refs/heads/main
+          echo "Prepared only. Market reports from file → release_tag: $tag" | tee -a "$GITHUB_STEP_SUMMARY"
