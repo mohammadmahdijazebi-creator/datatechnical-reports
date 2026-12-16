@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1892-VEFARDA/31-31_Classic_Elliott.jpg",
       "message_id": 44462
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1893-VEFTEKHAR/02-00_Structure.jpg",
+      "message_id": 44463
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1893-VEFTEKHAR/02-00_Structure.jpg"
+  "in_flight": null
 }
