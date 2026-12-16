@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/298-DATRA/05-03_Regression_Fibonacci.jpg",
       "message_id": 46390
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/298-DATRA/06-26_DATRA_Cash_Long_Term.jpg",
+      "message_id": 46391
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/298-DATRA/06-26_DATRA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
