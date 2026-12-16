@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/112-BANKODARIUSH/02-00_Structure.jpg",
       "message_id": 45528
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/112-BANKODARIUSH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 45529
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/112-BANKODARIUSH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
