@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1893-VEFTEKHAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 44464
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1893-VEFTEKHAR/06-26_VEFTEKHAR_Cash_Long_Term.jpg",
+      "message_id": 44465
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1893-VEFTEKHAR/06-26_VEFTEKHAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
