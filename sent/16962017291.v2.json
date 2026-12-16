@@ -2,6 +2,11 @@
   "artifact": "16962017291",
   "fingerprint": "dedaed82ff984d6fc8e06ab34fee9670381a7630cbedd3834152c263f5504667",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1684-TALISE/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1684-TALISE/02-00_Structure.jpg",
+      "message_id": 43179
+    }
+  ],
+  "in_flight": null
 }
