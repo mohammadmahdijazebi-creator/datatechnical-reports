@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/201-CEKHOOZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 45949
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/201-CEKHOOZ/06-26_CEKHOOZ_Cash_Long_Term.jpg",
+      "message_id": 45950
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/201-CEKHOOZ/06-26_CEKHOOZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
