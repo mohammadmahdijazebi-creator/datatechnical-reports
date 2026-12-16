@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1637-SIGLO/30-30_Neely_Daily.jpg",
       "message_id": 42975
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1637-SIGLO/31-31_Classic_Elliott.jpg",
+      "message_id": 42976
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1637-SIGLO/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
