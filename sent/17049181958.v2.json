@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/321-DEPARS/02-00_Structure.jpg",
       "message_id": 46522
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/321-DEPARS/05-03_Regression_Fibonacci.jpg",
+      "message_id": 46523
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/321-DEPARS/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
