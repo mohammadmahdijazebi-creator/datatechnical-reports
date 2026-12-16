@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1852-VASEKERMAN/31-31_Classic_Elliott.jpg",
       "message_id": 44225
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1853-VASEKERSHA/02-00_Structure.jpg",
+      "message_id": 44226
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1853-VASEKERSHA/02-00_Structure.jpg"
+  "in_flight": null
 }
