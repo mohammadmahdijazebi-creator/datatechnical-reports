@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1835-VASAPA/05-03_Regression_Fibonacci.jpg",
       "message_id": 44152
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1835-VASAPA/06-26_VASAPA_Cash_Long_Term.jpg",
+      "message_id": 44153
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1835-VASAPA/06-26_VASAPA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
