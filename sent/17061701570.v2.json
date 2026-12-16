@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/433-FEMAK/05-03_Regression_Fibonacci.jpg",
       "message_id": 47000
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/433-FEMAK/06-26_FEMAK_Cash_Long_Term.jpg",
+      "message_id": 47001
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/433-FEMAK/06-26_FEMAK_Cash_Long_Term.jpg"
+  "in_flight": null
 }
