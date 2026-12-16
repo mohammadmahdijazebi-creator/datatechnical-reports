@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1630-SHTOOKA/31-31_Classic_Elliott.jpg",
       "message_id": 42952
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1632-SHVASH/02-00_Structure.jpg",
+      "message_id": 42953
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1632-SHVASH/02-00_Structure.jpg"
+  "in_flight": null
 }
