@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/442-FEOLAD/02-00_Structure.jpg",
       "message_id": 47041
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/442-FEOLAD/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47042
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/442-FEOLAD/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
