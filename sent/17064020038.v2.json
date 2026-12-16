@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/452-FEROS/31-31_Classic_Elliott.jpg",
       "message_id": 47088
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/453-FEROY/02-00_Structure.jpg",
+      "message_id": 47089
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/453-FEROY/02-00_Structure.jpg"
+  "in_flight": null
 }
