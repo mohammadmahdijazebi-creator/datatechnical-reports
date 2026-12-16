@@ -2,6 +2,11 @@
   "artifact": "17013920989",
   "fingerprint": "7b7f1c5994d31e0b8a0102b7c8d0e70b65bfef1b62762cdf828d122374d9df4d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/031-ALBORZ/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/031-ALBORZ/02-00_Structure.jpg",
+      "message_id": 45192
+    }
+  ],
+  "in_flight": null
 }
