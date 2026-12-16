@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/402-FARAALGORITHM/02-00_Structure.jpg",
       "message_id": 46822
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/402-FARAALGORITHM/05-03_Regression_Fibonacci.jpg",
+      "message_id": 46823
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/402-FARAALGORITHM/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
