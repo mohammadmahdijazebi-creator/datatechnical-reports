@@ -2,6 +2,11 @@
   "artifact": "16961734492",
   "fingerprint": "745a6c797337f086e4e87ea489974a315b5b23c49cd10f46b135ba4cb01c81f4",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1702-TECSHA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1702-TECSHA/02-00_Structure.jpg",
+      "message_id": 43260
+    }
+  ],
+  "in_flight": null
 }
