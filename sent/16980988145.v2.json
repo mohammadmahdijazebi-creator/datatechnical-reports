@@ -2,6 +2,11 @@
   "artifact": "16980988145",
   "fingerprint": "b806b97429ceb62164422af6b652f1a0964d3d5e36fdf39681c1ebc1f53c3384",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1894-VEHAMON/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1894-VEHAMON/02-00_Structure.jpg",
+      "message_id": 44469
+    }
+  ],
+  "in_flight": null
 }
