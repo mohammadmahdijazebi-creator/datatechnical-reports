@@ -2,6 +2,11 @@
   "artifact": "16967079344",
   "fingerprint": "20b1559f8cc57a5af260b7d4dfa0307ac10cfa0c9c54cc63871e96ea13eb824b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1765-VAEHYA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1765-VAEHYA/02-00_Structure.jpg",
+      "message_id": 43560
+    }
+  ],
+  "in_flight": null
 }
