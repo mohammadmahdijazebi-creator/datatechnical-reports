@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/438-FENAVAL/05-03_Regression_Fibonacci.jpg",
       "message_id": 47024
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/438-FENAVAL/06-26_FENAVAL_Cash_Long_Term.jpg",
+      "message_id": 47025
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/438-FENAVAL/06-26_FENAVAL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
