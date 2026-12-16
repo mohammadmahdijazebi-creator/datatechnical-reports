@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/233-CHROMITE/31-31_Classic_Elliott.jpg",
       "message_id": 46130
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/234-CITIP2N01/02-00_Structure.jpg",
+      "message_id": 46131
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/234-CITIP2N01/02-00_Structure.jpg"
+  "in_flight": null
 }
