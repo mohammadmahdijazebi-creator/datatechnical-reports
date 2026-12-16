@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/218-CHAP/30-30_Neely_Daily.jpg",
       "message_id": 46048
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/218-CHAP/31-31_Classic_Elliott.jpg",
+      "message_id": 46049
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/218-CHAP/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
