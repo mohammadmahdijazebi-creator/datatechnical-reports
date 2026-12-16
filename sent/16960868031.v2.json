@@ -2,6 +2,11 @@
   "artifact": "16960868031",
   "fingerprint": "8c5143265c59e50f4ca7e2f2ed8f63e8801ed9b0e277d4b76cd7b3b8061269e0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1670-TABAROK/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1670-TABAROK/02-00_Structure.jpg",
+      "message_id": 43113
+    }
+  ],
+  "in_flight": null
 }
