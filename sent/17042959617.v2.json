@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/274-CITITP2N29/31-31_Classic_Elliott.jpg",
       "message_id": 46301
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/275-CoalMining/02-00_Structure.jpg",
+      "message_id": 46302
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/275-CoalMining/02-00_Structure.jpg"
+  "in_flight": null
 }
