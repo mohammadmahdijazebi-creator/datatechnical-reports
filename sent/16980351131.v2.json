@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1879-VATOBA/31-31_Classic_Elliott.jpg",
       "message_id": 44345
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1880-VATOOKA/02-00_Structure.jpg",
+      "message_id": 44346
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1880-VATOOKA/02-00_Structure.jpg"
+  "in_flight": null
 }
