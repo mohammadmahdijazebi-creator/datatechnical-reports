@@ -1,0 +1,67 @@
+name: Organize sent receipts
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: organize-sent-only
+  cancel-in-progress: false
+jobs:
+  organize:
+    if: github.ref_name == 'main' && github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Archive only completed non-pending receipts
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,re
+          root=Path('sent')
+          if not root.is_dir() or root.is_symlink(): raise SystemExit('Invalid sent directory')
+          if 'test ! -e "sent/history/${ARTIFACT_ID: -2}/$ARTIFACT_ID.txt"' not in Path('.github/workflows/send.yml').read_text(): raise SystemExit('Install guarded send.yml first')
+          protected={'16935040104','15636073371'}
+          states=list(Path('market-progress').glob('*.json'))
+          if not states: raise SystemExit('Missing progress')
+          for f in states:
+              val=json.loads(f.read_bytes()).get('pending_delivery')
+              if val is not None:
+                  if not re.fullmatch('[0-9]+',str(val)): raise SystemExit('Unknown pending format')
+                  protected.add(str(val))
+          script=Path('archive_delivery_v2.py')
+          src=script.read_text()
+          anchor="    receipt = Path('sent')/(aid+'.txt'); receipt.parent.mkdir(exist_ok=True)"
+          guard="    if (receipt.parent/'history'/aid[-2:]/receipt.name).exists(): stop('Archived delivery; do not resend')"
+          if src.count(anchor)!=1: raise SystemExit('Check current delivery code')
+          if guard not in src:
+              src=src.replace(anchor,anchor+'\n'+guard)
+              compile(src,str(script),'exec')
+              script.write_text(src)
+          moved=0
+          for f in list(root.glob('*.txt')):
+              key=f.stem
+              if not re.fullmatch('[0-9]{2,}',key) or key in protected or f.is_symlink() or f.read_bytes()!=b'complete\n': continue
+              j=f.with_suffix('.v2.json')
+              if j.is_symlink(): continue
+              if j.exists():
+                  data=json.loads(j.read_bytes())
+                  if str(data.get('artifact'))!=key or data.get('in_flight',True) is not None or not data.get('confirmed'): continue
+              dest=root/'history'/key[-2:]
+              if dest.parent.is_symlink() or dest.is_symlink(): raise SystemExit('Unsafe history path')
+              dest.mkdir(parents=True,exist_ok=True)
+              for p in (f,j):
+                  target=dest/p.name
+                  if target.exists() or target.is_symlink(): raise SystemExit('Conflicting archive entry')
+                  if p.exists():
+                      p.rename(target)
+                      moved+=1
+          print('Archived files:',moved,'Root entries:',len(list(root.iterdir())))
+          PY
+          git add -f -A -- sent archive_delivery_v2.py
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Organize completed receipts and block archived delivery retries'
+          git push origin HEAD:refs/heads/main

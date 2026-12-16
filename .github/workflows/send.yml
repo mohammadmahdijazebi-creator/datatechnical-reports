@@ -40,6 +40,7 @@ jobs:
           set -eu
           [[ "$ARTIFACT_ID" =~ ^[0-9]+$ ]]
           test ! -e "sent/$ARTIFACT_ID.txt"
+          test ! -e "sent/history/${ARTIFACT_ID: -2}/$ARTIFACT_ID.txt"
           api="repos/$GITHUB_REPOSITORY/actions"
           run=$(gh api "$api/artifacts/$ARTIFACT_ID" --jq .workflow_run.id)
           gh api "$api/runs/$run" | jq -e --arg b "$BRANCH" '.path==".github/workflows/archive.yml" and .head_branch==$b and .conclusion=="success"'
