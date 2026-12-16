@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/303-DEALBOR/06-26_DEALBOR_Cash_Long_Term.jpg",
       "message_id": 46421
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/303-DEALBOR/07-27_Log_Waves.jpg",
+      "message_id": 46422
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/303-DEALBOR/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
