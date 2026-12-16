@@ -2,6 +2,11 @@
   "artifact": "17053720900",
   "fingerprint": "fb0befbbacf3395c9653434c224c949d58881a8fc746c366d036912304bcfc05",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/353-DORNA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/353-DORNA/02-00_Structure.jpg",
+      "message_id": 46657
+    }
+  ],
+  "in_flight": null
 }
