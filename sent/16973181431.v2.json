@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1826-VARENA/05-03_Regression_Fibonacci.jpg",
       "message_id": 44014
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1826-VARENA/06-26_VARENA_Cash_Long_Term.jpg",
+      "message_id": 44015
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1826-VARENA/06-26_VARENA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
