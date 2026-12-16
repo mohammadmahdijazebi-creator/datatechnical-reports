@@ -2,6 +2,11 @@
   "artifact": "16963738444",
   "fingerprint": "e9ac629a19cb073fb0aafd850e104a9b896220f2376e481dc4e639bd3b491741",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1714-TEMELLAT/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1714-TEMELLAT/02-00_Structure.jpg",
+      "message_id": 43302
+    }
+  ],
+  "in_flight": null
 }
