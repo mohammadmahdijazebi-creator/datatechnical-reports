@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/434-FEMELI/06-26_FEMELI_Cash_Long_Term.jpg",
       "message_id": 47007
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/434-FEMELI/07-27_Log_Waves.jpg",
+      "message_id": 47008
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/434-FEMELI/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
