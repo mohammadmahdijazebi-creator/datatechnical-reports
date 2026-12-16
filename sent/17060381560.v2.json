@@ -2,6 +2,11 @@
   "artifact": "17060381560",
   "fingerprint": "8285f6c13b6fd7f7947336676e49d180382b73045dfc0e61d92d2f846f26e0a3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/427-FEKHAS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/427-FEKHAS/02-00_Structure.jpg",
+      "message_id": 46954
+    }
+  ],
+  "in_flight": null
 }
