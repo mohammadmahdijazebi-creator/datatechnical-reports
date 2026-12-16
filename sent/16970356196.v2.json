@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1794-VALESANAM/02-00_Structure.jpg",
       "message_id": 43779
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1794-VALESANAM/05-03_Regression_Fibonacci.jpg",
+      "message_id": 43780
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1794-VALESANAM/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
