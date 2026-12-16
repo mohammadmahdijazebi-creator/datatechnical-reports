@@ -97,8 +97,8 @@ jobs:
           fi
           if test -f "$file" && jq -e '.pending_delivery != null' "$file" >/dev/null; then
             id=$(jq -er '.pending_delivery | select(type == "string") | select(test("^[0-9]+$"))' "$file")
-            if ! git show "HEAD:sent/$id.txt" | cmp -s - <(printf 'complete\n'); then
-              test -f "sent/$id.v2.json" && jq -e '.in_flight == null' "sent/$id.v2.json" >/dev/null || { echo '::error::Uncertain or legacy receipt: inspect channel. Nothing resent.'; exit 1; }
+            if ! git show "HEAD:sent/$id.txt" 2>/dev/null | cmp -s - <(printf 'complete\n'); then
+              cmp -s "sent/$id.txt" <(printf 'started; do not retry automatically\n') && jq -e --arg id "$id" '.artifact==$id and has("in_flight") and .in_flight==null and (.confirmed|type=="array")' "sent/$id.v2.json" >/dev/null || { echo '::error::Missing, inconsistent or uncertain receipt: inspect channel. Nothing resent.'; exit 1; }
               gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/pending.zip"
               mkdir -p "$RUNNER_TEMP/pending"
               python3 - "$RUNNER_TEMP/pending.zip" "$RUNNER_TEMP/pending" <<'PY'
@@ -163,27 +163,70 @@ jobs:
             batch-info.json
           retention-days: 7
           if-no-files-found: error
-      - name: Reserve batch before any delivery
+      - name: Reserve batch and initialize receipts in one commit
         id: reserve
         if: steps.generated.outputs.ready == 'true'
         env:
           FILE: ${{ steps.source.outputs.file }}
           ARTIFACT_ID: ${{ steps.artifact.outputs.artifact-id }}
+          REPORT_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+          REPORT_CHANNEL_ID: ${{ secrets.REPORT_CHANNEL_ID }}
+        shell: bash
         run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, json, os, re, subprocess
+          from pathlib import Path
+          import requests
+          from archive_delivery_v2 import api, plan
+          from market_cutover import check_current
+
+          def require(ok, msg):
+              if not ok:
+                  raise SystemExit(msg)
+
+          aid = os.environ['ARTIFACT_ID']
+          require(re.fullmatch('[0-9]+', aid), 'Invalid artifact ID')
+          batch = json.loads(Path('batch-info.json').read_text())
+          file = Path(os.environ['FILE'])
+          require(file.as_posix() == 'market-progress/'+batch['sha']+'.json' and
+                  os.environ['MARKET_DIGEST'] == 'sha256:'+batch['sha'], 'Archive mismatch')
+          state = json.loads(file.read_text())
+          require(state.get('pending_delivery') is None and state['next']==batch['next'] and
+                  state['total']==batch['total'] and 0 <= batch['start'] < batch['next'] <= batch['total'] and
+                  type(batch['built']) is int and 0 <= batch['built'] <= batch['next']-batch['start'],
+                  'Progress or batch mismatch')
+          if file.as_posix() in subprocess.check_output(['git','ls-tree','--name-only','HEAD','--',str(file)],text=True).splitlines():
+              old = json.loads(subprocess.check_output(['git','show','HEAD:'+str(file)]))
+              require(old.get('pending_delivery') is None and old.get('next',0)==batch['start'], 'Cursor changed')
+          if batch['built']:
+              sent = Path('sent')
+              sent.mkdir(exist_ok=True)
+              require(not any(sent.rglob(aid+'.*')), 'Existing receipt; nothing sent')
+              docs = plan(Path('.'))
+              require(len(docs)==6*batch['built'], 'Unexpected photo count')
+              pairs = [(key,digest) for _,_,key,digest in docs]
+              fp = hashlib.sha256(json.dumps(pairs,ensure_ascii=False).encode()).hexdigest()
+              with requests.Session() as session:
+                  cid = api(session,os.environ['REPORT_BOT_TOKEN'],'getChat',{'chat_id':os.environ['REPORT_CHANNEL_ID']})['id']
+              require(type(cid) is int and cid != 0, 'Invalid Telegram destination')
+              journal = dict(artifact=aid,fingerprint=fp,chat=cid,confirmed=[],in_flight=None)
+              with (sent/(aid+'.txt')).open('xb') as f:
+                  f.write(b'started; do not retry automatically\n')
+              with (sent/(aid+'.v2.json')).open('x') as f:
+                  f.write(json.dumps(journal,ensure_ascii=False,indent=2)+'\n')
+              state['pending_delivery'] = aid
+              file.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
+          check_current()
+          PY
+          paths=("$FILE")
           if jq -e '.built > 0' batch-info.json >/dev/null; then
-            [[ "$ARTIFACT_ID" =~ ^[0-9]+$ ]]
-            jq --arg id "$ARTIFACT_ID" '.pending_delivery=$id' "$FILE" > state.tmp && mv state.tmp "$FILE"
-            echo 'send=true' >> "$GITHUB_OUTPUT"
+            paths+=("sent/$ARTIFACT_ID.txt" "sent/$ARTIFACT_ID.v2.json")
           fi
-          git config user.name archive-builder
-          git config user.email archive-builder@users.noreply.github.com
-          git add "$FILE"
-          git commit -m 'Checkpoint market archive batch'
-          for n in 1 2 3; do
-            git pull --rebase origin "$MAIN"
-            if git push origin "HEAD:$MAIN"; then break; fi
-            test "$n" -lt 3 || exit 1
-          done
+          git add -- "${paths[@]}"
+          git commit --only -m "Checkpoint market batch and delivery state $ARTIFACT_ID" -- "${paths[@]}"
+          python -c 'from archive_delivery_v2 import push_delivery_checkpoint; push_delivery_checkpoint()'
+          if (( ${#paths[@]} == 3 )); then echo 'send=true' >> "$GITHUB_OUTPUT"; fi
           jq '{start,next,total,built,failed}' batch-info.json >> "$GITHUB_STEP_SUMMARY"
       - name: Deliver verified local bundles once
         if: steps.reserve.outputs.send == 'true'
