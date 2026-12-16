@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1793-VALERAZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 43774
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1793-VALERAZ/06-26_VALERAZ_Cash_Long_Term.jpg",
+      "message_id": 43775
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1793-VALERAZ/06-26_VALERAZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
