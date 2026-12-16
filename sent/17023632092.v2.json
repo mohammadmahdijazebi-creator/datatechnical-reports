@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/108-BANKA/02-00_Structure.jpg",
       "message_id": 45510
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/108-BANKA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 45511
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/108-BANKA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
