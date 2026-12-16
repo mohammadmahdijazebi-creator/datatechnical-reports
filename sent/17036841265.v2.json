@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/208-CEOROUM/05-03_Regression_Fibonacci.jpg",
       "message_id": 45985
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/208-CEOROUM/06-26_CEOROUM_Cash_Long_Term.jpg",
+      "message_id": 45986
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/208-CEOROUM/06-26_CEOROUM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
