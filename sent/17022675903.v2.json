@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/099-AzerbaijaniManat/05-03_Regression_Fibonacci.jpg",
       "message_id": 45475
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/099-AzerbaijaniManat/06-26_AzerbaijaniManat_Cash_Long_Term.jpg",
+      "message_id": 45476
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/099-AzerbaijaniManat/06-26_AzerbaijaniManat_Cash_Long_Term.jpg"
+  "in_flight": null
 }
