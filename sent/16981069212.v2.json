@@ -2,6 +2,11 @@
   "artifact": "16981069212",
   "fingerprint": "498b2cbc0bbdbc9af6bf22108c97bd1688dcf1f28985cea0b93a70ec3498846b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1891-VEBAZAR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1891-VEBAZAR/02-00_Structure.jpg",
+      "message_id": 44442
+    }
+  ],
+  "in_flight": null
 }
