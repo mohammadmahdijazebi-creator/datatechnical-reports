@@ -2,6 +2,11 @@
   "artifact": "17026051885",
   "fingerprint": "ca76c76bfc17548eec8fdba28d0c492f7b7d28aa9eff95113acd84fdc69342cd",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/131-BEFAJR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/131-BEFAJR/02-00_Structure.jpg",
+      "message_id": 45594
+    }
+  ],
+  "in_flight": null
 }
