@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1904-VISTA/06-26_VISTA_Cash_Long_Term.jpg",
       "message_id": 44522
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1904-VISTA/07-27_Log_Waves.jpg",
+      "message_id": 44523
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1904-VISTA/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
