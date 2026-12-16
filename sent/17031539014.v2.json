@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/187-CEFANO/31-31_Classic_Elliott.jpg",
       "message_id": 45869
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/188-CEFARS/02-00_Structure.jpg",
+      "message_id": 45870
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/188-CEFARS/02-00_Structure.jpg"
+  "in_flight": null
 }
