@@ -5,9 +5,9 @@ on:
   workflow_dispatch:
     inputs:
       release_tag:
-        description: 'Release tag containing BoorsData.rar'
+        description: 'Keep latest for the newest published BoorsData.rar, or enter its exact release tag'
         required: true
-        default: 'market-20261129'
+        default: 'latest'
         type: string
 permissions:
   contents: write
@@ -48,13 +48,19 @@ jobs:
           set -euo pipefail
           gh api "repos/$GITHUB_REPOSITORY/releases/latest" > "$RUNNER_TEMP/current.json"
           latest=$(jq -er '.tag_name | select(test("^market-[0-9]{8}(-[0-9]+)?$"))' "$RUNNER_TEMP/current.json")
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch && "$RELEASE_TAG" == latest ]]; then
+            RELEASE_TAG="$latest"
+            echo "RELEASE_TAG=$latest" >> "$GITHUB_ENV"
+          fi
           if [[ "$latest" != "$RELEASE_TAG" ]]; then
-            echo "Superseded by $latest. No old archive will be sent."
+            echo "::warning::Skipped: requested tag is not the current published release ($latest). No delivery started."
+            echo "Skipped before download. Current published release: $latest. Verify the release before starting a new run." >> "$GITHUB_STEP_SUMMARY"
             echo 'skip=true' >> "$GITHUB_OUTPUT"
             exit 0
           fi
           digest=$(jq -er '[.assets[] | select(.name=="BoorsData.rar" and .state=="uploaded")] | select(length==1) | .[0].digest | select(test("^sha256:[0-9a-f]{64}$"))' "$RUNNER_TEMP/current.json")
           echo "MARKET_DIGEST=$digest" >> "$GITHUB_ENV"
+          echo "Selected release: $latest (BoorsData.rar)." >> "$GITHUB_STEP_SUMMARY"
       - name: Prepare Python for Telegram recovery
         if: steps.current.outputs.skip != 'true'
         uses: actions/setup-python@v5
