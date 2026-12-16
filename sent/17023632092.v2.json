@@ -2,6 +2,11 @@
   "artifact": "17023632092",
   "fingerprint": "02092dc4b43f2280411afecbd7d6a8cde79d989c3c5fb4496cafe12691c8d36a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/107-BANIAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/107-BANIAN/02-00_Structure.jpg",
+      "message_id": 45504
+    }
+  ],
+  "in_flight": null
 }
