@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1754-VABANK/06-26_VABANK_Cash_Long_Term.jpg",
       "message_id": 43490
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1754-VABANK/07-27_Log_Waves.jpg",
+      "message_id": 43491
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1754-VABANK/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
