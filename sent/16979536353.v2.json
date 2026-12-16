@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1869-VASHOMAL/02-00_Structure.jpg",
       "message_id": 44286
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1869-VASHOMAL/05-03_Regression_Fibonacci.jpg",
+      "message_id": 44287
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1869-VASHOMAL/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
