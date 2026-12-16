@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/002-30SherkateBozorg/05-03_Regression_Fibonacci.jpg",
       "message_id": 45091
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/002-30SherkateBozorg/06-26_30SherkateBozorg_Cash_Long_Term.jpg",
+      "message_id": 45092
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/002-30SherkateBozorg/06-26_30SherkateBozorg_Cash_Long_Term.jpg"
+  "in_flight": null
 }
