@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/397-FANAFZAR/02-00_Structure.jpg",
       "message_id": 46792
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/397-FANAFZAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 46793
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/397-FANAFZAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
