@@ -2,6 +2,11 @@
   "artifact": "16972875178",
   "fingerprint": "216670642ea06a94ea248d30ac3914c931f581de00eed4483b47d8c9983aae57",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1819-VAPETRO/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1819-VAPETRO/02-00_Structure.jpg",
+      "message_id": 43983
+    }
+  ],
+  "in_flight": null
 }
