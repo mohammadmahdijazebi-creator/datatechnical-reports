@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/135-BEHIR/05-03_Regression_Fibonacci.jpg",
       "message_id": 45619
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/135-BEHIR/06-26_BEHIR_Cash_Long_Term.jpg",
+      "message_id": 45620
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/135-BEHIR/06-26_BEHIR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
