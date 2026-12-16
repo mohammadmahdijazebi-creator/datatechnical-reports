@@ -2,6 +2,11 @@
   "artifact": "16968539168",
   "fingerprint": "a43ce4fd5ca1a70c27cabdaa3889ae6fde8633c396210ed8dc36ac11c442eec2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1783-VAKHAVAR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1783-VAKHAVAR/02-00_Structure.jpg",
+      "message_id": 43710
+    }
+  ],
+  "in_flight": null
 }
