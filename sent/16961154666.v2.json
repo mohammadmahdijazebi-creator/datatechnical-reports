@@ -2,6 +2,11 @@
   "artifact": "16961154666",
   "fingerprint": "027687f691fe335120dcdb65936a275a35bd5dae98efdef2a71fc8314ad5bb29",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1675-TADBIR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1675-TADBIR/02-00_Structure.jpg",
+      "message_id": 43131
+    }
+  ],
+  "in_flight": null
 }
