@@ -2,6 +2,11 @@
   "artifact": "16982292559",
   "fingerprint": "7cd93f597df68d11644427df1f4347da56f2e7dd297f871c713c99209fd84019",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1897-VEMAHAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1897-VEMAHAN/02-00_Structure.jpg",
+      "message_id": 44487
+    }
+  ],
+  "in_flight": null
 }
