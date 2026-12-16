@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/194-CEILAM/31-31_Classic_Elliott.jpg",
       "message_id": 45911
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/195-CEJAM/02-00_Structure.jpg",
+      "message_id": 45912
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/195-CEJAM/02-00_Structure.jpg"
+  "in_flight": null
 }
