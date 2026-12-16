@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/382-ETELA/02-00_Structure.jpg",
       "message_id": 46747
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/382-ETELA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 46748
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/382-ETELA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
