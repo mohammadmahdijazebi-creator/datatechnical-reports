@@ -2,6 +2,11 @@
   "artifact": "17023888850",
   "fingerprint": "e84af165711d47a47de5c2f0fbba9577e9d94c9698f0c97bd3fd6ff9dc04d6b0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/115-Bank/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/115-Bank/02-00_Structure.jpg",
+      "message_id": 45540
+    }
+  ],
+  "in_flight": null
 }
