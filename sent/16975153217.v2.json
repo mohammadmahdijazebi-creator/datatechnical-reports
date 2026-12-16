@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1829-VASAKHT/02-00_Structure.jpg",
       "message_id": 44121
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1829-VASAKHT/05-03_Regression_Fibonacci.jpg",
+      "message_id": 44122
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1829-VASAKHT/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
