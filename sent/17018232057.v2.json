@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/068-ASAM/30-30_Neely_Daily.jpg",
       "message_id": 45364
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/068-ASAM/31-31_Classic_Elliott.jpg",
+      "message_id": 45365
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/068-ASAM/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
