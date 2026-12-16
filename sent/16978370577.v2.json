@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1853-VASEKERSHA/05-03_Regression_Fibonacci.jpg",
       "message_id": 44227
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1853-VASEKERSHA/06-26_VASEKERSHA_Cash_Long_Term.jpg",
+      "message_id": 44228
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1853-VASEKERSHA/06-26_VASEKERSHA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
