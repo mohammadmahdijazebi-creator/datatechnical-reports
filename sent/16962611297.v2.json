@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1682-TalaMesghal/05-03_Regression_Fibonacci.jpg",
       "message_id": 43168
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1682-TalaMesghal/06-26_TalaMesghal_Cash_Long_Term.jpg",
+      "message_id": 43169
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1682-TalaMesghal/06-26_TalaMesghal_Cash_Long_Term.jpg"
+  "in_flight": null
 }
