@@ -1,0 +1,51 @@
+name: Audit BoorsData 16983964224 (no sending)
+on: workflow_dispatch
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check history and original batch without Telegram
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          id=16983964224
+          sha=e7b9d2ddfe05e7ed92927b4365ecd501ae0d15697bd96d8742ef4bbe5905aece
+          exec > >(tee -a "$GITHUB_STEP_SUMMARY") 2>&1
+          echo '### Receipt history on main (no messages sent)'
+          git log HEAD --format='%h %cI' --name-status -- "sent/$id.*" "sent/history/24/$id.*"
+          echo '### Current progress'
+          jq '{next,total,complete,pending_delivery}' "market-progress/$sha.json"
+          api="repos/$GITHUB_REPOSITORY/actions"
+          gh api "$api/artifacts/$id" > "$RUNNER_TEMP/meta.json"
+          jq '{id,expired,created_at,run:.workflow_run.id}' "$RUNNER_TEMP/meta.json"
+          run=$(jq -er '.workflow_run.id' "$RUNNER_TEMP/meta.json")
+          echo "[Original run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$run)"
+          gh api "$api/runs/$run" | jq -e '.path==".github/workflows/archive.yml" and .head_branch=="main"'
+          gh api "$api/runs/$run/jobs?filter=all" --paginate --jq '.jobs[] | .steps[] | select(.name | test("Reserve batch|Deliver verified")) | [.name,.conclusion] | @tsv'
+          jq -e '.expired==false' "$RUNNER_TEMP/meta.json"
+          gh api "$api/artifacts/$id/zip" > "$RUNNER_TEMP/batch.zip"
+          python3 - "$RUNNER_TEMP/batch.zip" "$sha" <<'PY'
+          import json,sys,zipfile,re
+          with zipfile.ZipFile(sys.argv[1]) as z:
+              info=z.getinfo('batch-info.json')
+              if info.file_size>4000000: raise SystemExit('Unexpected metadata size')
+              b=json.loads(z.read(info))
+              print('### Original batch')
+              print({k:b[k] for k in ('date','start','next','total','built')})
+              if b['sha']!=sys.argv[2] or b['next']!=1929 or b['total']!=2074: raise SystemExit('Batch mismatch')
+              files=[n for n in z.namelist() if n.startswith('Ready-to-Send/') and not n.endswith('/')]
+              if not files or len(set(files))!=len(files) or len(files)!=6*b['built']: raise SystemExit('Unexpected file count')
+              for n in sorted(files):
+                  if not re.fullmatch(r'Ready-to-Send/2026-12-13/[0-9]+-[\w.-]+/[\w.-]+\.jpg',n): raise SystemExit('Unexpected file name')
+                  print('- `'+n+'`')
+          PY
