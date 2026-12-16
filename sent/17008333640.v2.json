@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/2016-ZAF9908P05/07-27_Log_Waves.jpg",
       "message_id": 45081
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/2016-ZAF9908P05/30-30_Neely_Daily.jpg",
+      "message_id": 45082
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/2016-ZAF9908P05/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
