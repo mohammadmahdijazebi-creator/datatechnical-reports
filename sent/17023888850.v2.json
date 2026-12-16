@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/116-Baran/02-00_Structure.jpg",
       "message_id": 45546
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/116-Baran/05-03_Regression_Fibonacci.jpg",
+      "message_id": 45547
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/116-Baran/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
