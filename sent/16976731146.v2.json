@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1832-VASANAT/31-31_Classic_Elliott.jpg",
       "message_id": 44138
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1833-VASANA/02-00_Structure.jpg",
+      "message_id": 44139
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1833-VASANA/02-00_Structure.jpg"
+  "in_flight": null
 }
