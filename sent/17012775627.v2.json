@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/017-AfghanAfghani/05-03_Regression_Fibonacci.jpg",
       "message_id": 45139
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/017-AfghanAfghani/06-26_AfghanAfghani_Cash_Long_Term.jpg",
+      "message_id": 45140
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/017-AfghanAfghani/06-26_AfghanAfghani_Cash_Long_Term.jpg"
+  "in_flight": null
 }
