@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/443-FEOLAJH/31-31_Classic_Elliott.jpg",
       "message_id": 47052
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/444-FEOLAY/02-00_Structure.jpg",
+      "message_id": 47053
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/444-FEOLAY/02-00_Structure.jpg"
+  "in_flight": null
 }
