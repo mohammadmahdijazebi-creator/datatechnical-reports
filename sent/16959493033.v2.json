@@ -2,6 +2,11 @@
   "artifact": "16959493033",
   "fingerprint": "3a0876591c3ca2d5742ea56aed9d7c35cb1b33962785579a326fbd26d0873e88",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1660-SORENAFOOD/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1660-SORENAFOOD/02-00_Structure.jpg",
+      "message_id": 43065
+    }
+  ],
+  "in_flight": null
 }
