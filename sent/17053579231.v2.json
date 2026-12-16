@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/380-ETEKAM/31-31_Classic_Elliott.jpg",
       "message_id": 46740
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/381-EtelaatVaErtebatat/02-00_Structure.jpg",
+      "message_id": 46741
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/381-EtelaatVaErtebatat/02-00_Structure.jpg"
+  "in_flight": null
 }
