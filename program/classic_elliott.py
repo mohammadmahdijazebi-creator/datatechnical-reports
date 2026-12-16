@@ -79,6 +79,15 @@ def channel(b,piv,s):
     return k,gap,i
 
 
+def support_offset(b,piv,s):
+    # Translate only the support rail outward to the extreme wick in the active leg.
+    # Signed log prices mirror this operation for a descending channel.
+    o,v,_=piv[-3]; u,h,_=piv[-1]
+    slope=s*log(h/v)/(u-o)
+    side=2 if s>0 else 1
+    return max(0.0,max(slope*(j-o)-s*log(b[j][side]/v) for j in range(o,len(b))))
+
+
 def projection(b,M,start):
     P,s,_,_,t,m,z=M
     rails=channel(b,P,s)
@@ -193,13 +202,14 @@ def render(rows,symbol,out):
         if M:
             P,s,F,q,t,m,z=M;tags=[]
             origin,one,two=map(pt,P[-3:]); ox,oy=origin;ax,ay=one;bx,by=two
-            # Solid rails: base anchored to origin and correction, opposing tangent to highs.
+            # Keep the projection and pivot path intact; fit the parallel rail after selection.
+            base_y=oy+s*support_offset(b,P,s)*(bottom-top)/(hi-lo)
             k=(by-oy)/(bx-ox)
             upper=k
             cap=Y(b[contact][1 if s>0 else 2]);end=X(contact)
             def ceiling(y):return end+(y-cap)/upper
             third,fourth,fifth=(x3,Y(t)),(x4,Y(m)),(x5,Y(z))
-            for base,slope,left,right in [(oy,k,ox-5,x5+22),(cap+k*(ox-end),upper,ox-34,max(ceiling(Y(z))+19,last+8))]:
+            for base,slope,left,right in [(base_y,k,ox-5,x5+22),(cap+k*(ox-end),upper,ox-34,max(ceiling(Y(z))+19,last+8))]:
                 aa,bb=sorted(ox+(y-base)/slope for y in (63,766))
                 left=max(left,aa);right=min(right,bb,1200)
                 if right>left:line([(u,base+slope*(u-ox)) for u in (left,right)],1.2)
