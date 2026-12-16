@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1688-TAPIKO/30-30_Neely_Daily.jpg",
       "message_id": 43207
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1688-TAPIKO/31-31_Classic_Elliott.jpg",
+      "message_id": 43208
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1688-TAPIKO/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
