@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1773-VAHOOR/02-00_Structure.jpg",
       "message_id": 43602
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1773-VAHOOR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 43603
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1773-VAHOOR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
