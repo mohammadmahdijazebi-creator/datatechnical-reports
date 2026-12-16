@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1697-TAVAN/31-31_Classic_Elliott.jpg",
       "message_id": 43241
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1698-TEATMOS/02-00_Structure.jpg",
+      "message_id": 43242
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1698-TEATMOS/02-00_Structure.jpg"
+  "in_flight": null
 }
