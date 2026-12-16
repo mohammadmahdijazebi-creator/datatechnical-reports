@@ -2,6 +2,11 @@
   "artifact": "16976788326",
   "fingerprint": "fe8aa9ebe74a8df8e0c8dd70cac1f7d595277969ffee8b5ce552301d6f7473bb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1845-VASEGILA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1845-VASEGILA/02-00_Structure.jpg",
+      "message_id": 44199
+    }
+  ],
+  "in_flight": null
 }
