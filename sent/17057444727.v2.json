@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/411-FARS/02-00_Structure.jpg",
       "message_id": 46870
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/411-FARS/05-03_Regression_Fibonacci.jpg",
+      "message_id": 46871
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/411-FARS/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
