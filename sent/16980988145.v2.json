@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1895-VEHONAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 44476
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1895-VEHONAR/06-26_VEHONAR_Cash_Long_Term.jpg",
+      "message_id": 44477
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1895-VEHONAR/06-26_VEHONAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
