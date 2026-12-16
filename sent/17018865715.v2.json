@@ -2,6 +2,11 @@
   "artifact": "17018865715",
   "fingerprint": "9dee6636e65686d61809137794cd37177d773ff6ad7f10eed5e1931abd38a044",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/061-ARVAND/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/061-ARVAND/02-00_Structure.jpg",
+      "message_id": 45330
+    }
+  ],
+  "in_flight": null
 }
