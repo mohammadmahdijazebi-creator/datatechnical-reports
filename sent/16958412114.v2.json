@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1629-SHSPA/05-03_Regression_Fibonacci.jpg",
       "message_id": 42942
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1629-SHSPA/06-26_SHSPA_Cash_Long_Term.jpg",
+      "message_id": 42943
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1629-SHSPA/06-26_SHSPA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
