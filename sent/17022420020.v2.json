@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/092-AVA/06-26_AVA_Cash_Long_Term.jpg",
       "message_id": 45446
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/092-AVA/07-27_Log_Waves.jpg",
+      "message_id": 45447
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/092-AVA/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
