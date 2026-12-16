@@ -2,6 +2,11 @@
   "artifact": "16975838139",
   "fingerprint": "d58f822fb360e9d70321bfb1fa54a539669c419bfe02da0942a1ab6991918513",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1834-VASANDOGH/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1834-VASANDOGH/02-00_Structure.jpg",
+      "message_id": 44145
+    }
+  ],
+  "in_flight": null
 }
