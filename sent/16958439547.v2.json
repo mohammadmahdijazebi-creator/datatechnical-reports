@@ -2,6 +2,11 @@
   "artifact": "16958439547",
   "fingerprint": "e414e90c7c0bf401be4385ecad305730a36a5340dbe42c554c9585416d0fa06d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1648-SIMORGH/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1648-SIMORGH/02-00_Structure.jpg",
+      "message_id": 43029
+    }
+  ],
+  "in_flight": null
 }
