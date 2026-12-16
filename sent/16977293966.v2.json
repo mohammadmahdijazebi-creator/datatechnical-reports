@@ -2,6 +2,11 @@
   "artifact": "16977293966",
   "fingerprint": "df4bf52be58edab3dde860760788c32661785d8618941a177a9bab2bd8826f25",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1850-VASEKAB/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1850-VASEKAB/02-00_Structure.jpg",
+      "message_id": 44205
+    }
+  ],
+  "in_flight": null
 }
