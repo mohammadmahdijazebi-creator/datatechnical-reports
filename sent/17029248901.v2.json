@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/161-BESAMA/05-03_Regression_Fibonacci.jpg",
       "message_id": 45745
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/161-BESAMA/06-26_BESAMA_Cash_Long_Term.jpg",
+      "message_id": 45746
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/161-BESAMA/06-26_BESAMA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
