@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1754-VABANK/05-03_Regression_Fibonacci.jpg",
       "message_id": 43489
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1754-VABANK/06-26_VABANK_Cash_Long_Term.jpg",
+      "message_id": 43490
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1754-VABANK/06-26_VABANK_Cash_Long_Term.jpg"
+  "in_flight": null
 }
