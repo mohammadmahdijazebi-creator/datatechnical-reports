@@ -2,6 +2,11 @@
   "artifact": "16969840275",
   "fingerprint": "0a3a4ec13eaf42b3a9fef9e17efae1e1f31497798163deb1f8c1e363ee94c1c6",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1786-VALBER/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1786-VALBER/02-00_Structure.jpg",
+      "message_id": 43722
+    }
+  ],
+  "in_flight": null
 }
