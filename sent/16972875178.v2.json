@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1819-VAPETRO/31-31_Classic_Elliott.jpg",
       "message_id": 43988
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1820-VAPOST/02-00_Structure.jpg",
+      "message_id": 43989
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1820-VAPOST/02-00_Structure.jpg"
+  "in_flight": null
 }
