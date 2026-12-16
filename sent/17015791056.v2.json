@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/041-AMITIS/31-31_Classic_Elliott.jpg",
       "message_id": 45251
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/042-ANAR/02-00_Structure.jpg",
+      "message_id": 45252
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/042-ANAR/02-00_Structure.jpg"
+  "in_flight": null
 }
