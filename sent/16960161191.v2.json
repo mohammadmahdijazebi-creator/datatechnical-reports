@@ -2,6 +2,11 @@
   "artifact": "16960161191",
   "fingerprint": "ebe2b203073232b71d3b19f856249c90fa85be0a8868a0b48530b45f392dd463",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1657-SOHA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1657-SOHA/02-00_Structure.jpg",
+      "message_id": 43059
+    }
+  ],
+  "in_flight": null
 }
