@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1752-VAAYANDEH/02-00_Structure.jpg",
       "message_id": 43476
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1752-VAAYANDEH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 43477
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1752-VAAYANDEH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
