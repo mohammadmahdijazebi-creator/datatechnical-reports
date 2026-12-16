@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/296-DATAM/02-00_Structure.jpg",
       "message_id": 46383
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/296-DATAM/05-03_Regression_Fibonacci.jpg",
+      "message_id": 46384
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/296-DATAM/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
