@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/275-CoalMining/07-27_Log_Waves.jpg",
       "message_id": 46305
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/275-CoalMining/30-30_Neely_Daily.jpg",
+      "message_id": 46306
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/275-CoalMining/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
