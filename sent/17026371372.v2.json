@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/129-BEALBOR/06-26_BEALBOR_Cash_Long_Term.jpg",
       "message_id": 45590
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/129-BEALBOR/07-27_Log_Waves.jpg",
+      "message_id": 45591
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/129-BEALBOR/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
