@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/046-APARDAZ/31-31_Classic_Elliott.jpg",
       "message_id": 45269
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/048-ARAM/02-00_Structure.jpg",
+      "message_id": 45270
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/048-ARAM/02-00_Structure.jpg"
+  "in_flight": null
 }
