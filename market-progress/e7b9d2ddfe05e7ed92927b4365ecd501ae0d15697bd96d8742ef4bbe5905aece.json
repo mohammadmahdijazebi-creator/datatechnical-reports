@@ -1611,9 +1611,14 @@
     [
       "TASMIM_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpak18h38c/tmpnb6e5nde/build/TASMIM_20261213_error_20261216_042802_803977.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpak18h38c/tmpnb6e5nde/build/tmp_0841mi8/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "tavannormal_D.txt",
+      "کندل روزانهٔ تکراری: 2022-11-16"
     ]
   ],
-  "next": 1695,
+  "next": 1698,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "16963190751"
 }
