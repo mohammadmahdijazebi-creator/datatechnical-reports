@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1688-TAPIKO/02-00_Structure.jpg",
       "message_id": 43203
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1688-TAPIKO/05-03_Regression_Fibonacci.jpg",
+      "message_id": 43204
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1688-TAPIKO/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
