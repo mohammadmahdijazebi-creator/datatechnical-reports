@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1903-VISA/02-00_Structure.jpg",
       "message_id": 44514
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1903-VISA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 44515
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1903-VISA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
