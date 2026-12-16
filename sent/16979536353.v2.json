@@ -2,6 +2,11 @@
   "artifact": "16979536353",
   "fingerprint": "334738fee2077dab48983802c9001591635a3301b7df7ff43691880fbecaca68",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1868-VASHAHR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1868-VASHAHR/02-00_Structure.jpg",
+      "message_id": 44280
+    }
+  ],
+  "in_flight": null
 }
