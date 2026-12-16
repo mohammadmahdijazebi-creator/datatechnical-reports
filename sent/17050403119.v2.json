@@ -2,6 +2,11 @@
   "artifact": "17050403119",
   "fingerprint": "46d2a0889d267938f6de046a13f83b6169018f02f08b489cc44ece3150d6fea4",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/331-DESINA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/331-DESINA/02-00_Structure.jpg",
+      "message_id": 46591
+    }
+  ],
+  "in_flight": null
 }
