@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1898-VEMODIR/02-00_Structure.jpg",
       "message_id": 44493
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1898-VEMODIR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 44494
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1898-VEMODIR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
