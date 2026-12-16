@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/306-DEDAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 46438
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/306-DEDAM/06-26_DEDAM_Cash_Long_Term.jpg",
+      "message_id": 46439
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/306-DEDAM/06-26_DEDAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
