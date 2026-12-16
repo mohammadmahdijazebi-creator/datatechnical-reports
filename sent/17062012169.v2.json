@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/444-FEOLAY/05-03_Regression_Fibonacci.jpg",
       "message_id": 47054
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/444-FEOLAY/06-26_FEOLAY_Cash_Long_Term.jpg",
+      "message_id": 47055
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/444-FEOLAY/06-26_FEOLAY_Cash_Long_Term.jpg"
+  "in_flight": null
 }
