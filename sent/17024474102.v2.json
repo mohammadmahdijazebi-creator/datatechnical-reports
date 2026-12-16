@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/134-BEHINRO/31-31_Classic_Elliott.jpg",
       "message_id": 45617
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/135-BEHIR/02-00_Structure.jpg",
+      "message_id": 45618
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/135-BEHIR/02-00_Structure.jpg"
+  "in_flight": null
 }
