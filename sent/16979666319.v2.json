@@ -2,6 +2,11 @@
   "artifact": "16979666319",
   "fingerprint": "7d9f0e335e62daaeab8468ca9ec4b390fa9ad499db867b0f1cb8404e429cda53",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1876-VATAAVON/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1876-VATAAVON/02-00_Structure.jpg",
+      "message_id": 44328
+    }
+  ],
+  "in_flight": null
 }
