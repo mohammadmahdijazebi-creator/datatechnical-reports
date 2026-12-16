@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/398-FANAR/02-00_Structure.jpg",
       "message_id": 46798
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/398-FANAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 46799
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/398-FANAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
