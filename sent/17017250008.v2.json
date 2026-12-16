@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/050-ARDINEH/05-03_Regression_Fibonacci.jpg",
       "message_id": 45283
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/050-ARDINEH/06-26_ARDINEH_Cash_Long_Term.jpg",
+      "message_id": 45284
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/050-ARDINEH/06-26_ARDINEH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
