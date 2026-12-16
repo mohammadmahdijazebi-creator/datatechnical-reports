@@ -2,6 +2,11 @@
   "artifact": "17028089641",
   "fingerprint": "932e5bfbd30dedc39e936d0db1a54f7f2cf412e2b14de833eaf265c49b5ee425",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/148-BEMOVALED/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/148-BEMOVALED/02-00_Structure.jpg",
+      "message_id": 45690
+    }
+  ],
+  "in_flight": null
 }
