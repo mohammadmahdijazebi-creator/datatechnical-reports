@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-13/1948-ZAF0210P23/31-31_Classic_Elliott.jpg",
       "message_id": 44789
+    },
+    {
+      "file": "Ready-to-Send/2026-12-13/1949-ZAF0210P24/02-00_Structure.jpg",
+      "message_id": 44790
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-13/1949-ZAF0210P24/02-00_Structure.jpg"
+  "in_flight": null
 }
