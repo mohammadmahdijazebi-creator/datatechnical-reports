@@ -2,6 +2,11 @@
   "artifact": "17056828124",
   "fingerprint": "556a59053393fe766183c975e6cdec07d4109197a3574f6f0554eb2a3e38392c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/403-FARABOURSE/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/403-FARABOURSE/02-00_Structure.jpg",
+      "message_id": 46828
+    }
+  ],
+  "in_flight": null
 }
