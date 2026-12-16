@@ -2,6 +2,11 @@
   "artifact": "16964076041",
   "fingerprint": "a47d2b19b8e14cd50b4144b585d1373ca869e9b92465e136853be084422d70f2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1708-TEJARAT/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1708-TEJARAT/02-00_Structure.jpg",
+      "message_id": 43272
+    }
+  ],
+  "in_flight": null
 }
