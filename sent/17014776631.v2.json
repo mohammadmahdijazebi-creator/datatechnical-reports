@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/036-ALOMINA/05-03_Regression_Fibonacci.jpg",
       "message_id": 45223
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/036-ALOMINA/06-26_ALOMINA_Cash_Long_Term.jpg",
+      "message_id": 45224
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/036-ALOMINA/06-26_ALOMINA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
