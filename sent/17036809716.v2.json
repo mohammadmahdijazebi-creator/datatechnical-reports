@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/215-CETRAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 46027
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/215-CETRAN/06-26_CETRAN_Cash_Long_Term.jpg",
+      "message_id": 46028
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/215-CETRAN/06-26_CETRAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
