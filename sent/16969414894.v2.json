@@ -2,6 +2,11 @@
   "artifact": "16969414894",
   "fingerprint": "34a766daf03cbc11a2eb67e1540d82ec613ec1f38d5c3944c42299ae9cfb90a0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-13/1789-VALEKAR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-13/1789-VALEKAR/02-00_Structure.jpg",
+      "message_id": 43740
+    }
+  ],
+  "in_flight": null
 }
