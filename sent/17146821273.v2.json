@@ -2,6 +2,11 @@
   "artifact": "17146821273",
   "fingerprint": "90ac3a5eaead2bcd604838d5cacd8eff5313289ce440504ac66c94f1b6ae4472",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1243-SandoghOmidLotusParsian/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1243-SandoghOmidLotusParsian/02-00_Structure.jpg",
+      "message_id": 50354
+    }
+  ],
+  "in_flight": null
 }
