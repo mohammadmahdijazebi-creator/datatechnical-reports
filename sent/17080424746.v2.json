@@ -2,6 +2,11 @@
   "artifact": "17080424746",
   "fingerprint": "8631371007c2252844426d8b44a7840593c39b14a83856f64fbf7c788108911b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/691-KASPIAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/691-KASPIAN/02-00_Structure.jpg",
+      "message_id": 48071
+    }
+  ],
+  "in_flight": null
 }
