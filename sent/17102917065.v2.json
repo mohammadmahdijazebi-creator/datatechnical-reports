@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/936-NIAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 49224
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/936-NIAN/06-26_NIAN_Cash_Long_Term.jpg",
+      "message_id": 49225
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/936-NIAN/06-26_NIAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
