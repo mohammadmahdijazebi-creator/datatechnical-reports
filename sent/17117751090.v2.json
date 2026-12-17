@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1083-RETAKO/05-03_Regression_Fibonacci.jpg",
       "message_id": 49740
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1083-RETAKO/06-26_RETAKO_Cash_Long_Term.jpg",
+      "message_id": 49741
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1083-RETAKO/06-26_RETAKO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
