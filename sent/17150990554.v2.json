@@ -2,6 +2,11 @@
   "artifact": "17150990554",
   "fingerprint": "2620138f772508468f54fd306bfb3a1255920436f7558a873c6f27c51e86ba10",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1255-SandoghPishgam/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1255-SandoghPishgam/02-00_Structure.jpg",
+      "message_id": 50408
+    }
+  ],
+  "in_flight": null
 }
