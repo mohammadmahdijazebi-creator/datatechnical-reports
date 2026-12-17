@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/618-HOOSHMAND/05-03_Regression_Fibonacci.jpg",
       "message_id": 47898
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/618-HOOSHMAND/06-26_HOOSHMAND_Cash_Long_Term.jpg",
+      "message_id": 47899
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/618-HOOSHMAND/06-26_HOOSHMAND_Cash_Long_Term.jpg"
+  "in_flight": null
 }
