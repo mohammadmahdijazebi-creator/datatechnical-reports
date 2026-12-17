@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/909-NAHAL/05-03_Regression_Fibonacci.jpg",
       "message_id": 49122
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/909-NAHAL/06-26_NAHAL_Cash_Long_Term.jpg",
+      "message_id": 49123
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/909-NAHAL/06-26_NAHAL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
