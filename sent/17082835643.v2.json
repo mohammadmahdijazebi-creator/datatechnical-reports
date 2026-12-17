@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/698-KBOURSE/02-00_Structure.jpg",
       "message_id": 48107
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/698-KBOURSE/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48108
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/698-KBOURSE/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
