@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/804-KHRING/05-03_Regression_Fibonacci.jpg",
       "message_id": 48642
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/804-KHRING/06-26_KHRING_Cash_Long_Term.jpg",
+      "message_id": 48643
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/804-KHRING/06-26_KHRING_Cash_Long_Term.jpg"
+  "in_flight": null
 }
