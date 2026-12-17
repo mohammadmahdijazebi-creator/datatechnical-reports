@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1108-SAHARKHIZ/02-00_Structure.jpg",
       "message_id": 49841
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1108-SAHARKHIZ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49842
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1108-SAHARKHIZ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
