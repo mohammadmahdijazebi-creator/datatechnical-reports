@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/907-NAFTODARIUSH/02-00_Structure.jpg",
       "message_id": 49109
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/907-NAFTODARIUSH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49110
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/907-NAFTODARIUSH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
