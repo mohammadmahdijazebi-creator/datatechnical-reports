@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/980-PakistaniRupee/31-31_Classic_Elliott.jpg",
       "message_id": 49369
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/981-PAKSHOO/02-00_Structure.jpg",
+      "message_id": 49370
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/981-PAKSHOO/02-00_Structure.jpg"
+  "in_flight": null
 }
