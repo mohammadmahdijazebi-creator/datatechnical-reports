@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/754-KEVARZ/02-00_Structure.jpg",
       "message_id": 48380
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/754-KEVARZ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48381
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/754-KEVARZ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
