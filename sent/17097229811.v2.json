@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/883-MEYAR/31-31_Classic_Elliott.jpg",
       "message_id": 49015
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/884-MIDKO/02-00_Structure.jpg",
+      "message_id": 49016
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/884-MIDKO/02-00_Structure.jpg"
+  "in_flight": null
 }
