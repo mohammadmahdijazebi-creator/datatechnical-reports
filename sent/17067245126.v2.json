@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/492-GeorgianLari/02-00_Structure.jpg",
       "message_id": 47239
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/492-GeorgianLari/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47240
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/492-GeorgianLari/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
