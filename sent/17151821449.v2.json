@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1269-SandoghSahamGostaranSharghYekom/02-00_Structure.jpg",
       "message_id": 50471
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1269-SandoghSahamGostaranSharghYekom/05-03_Regression_Fibonacci.jpg",
+      "message_id": 50472
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1269-SandoghSahamGostaranSharghYekom/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
