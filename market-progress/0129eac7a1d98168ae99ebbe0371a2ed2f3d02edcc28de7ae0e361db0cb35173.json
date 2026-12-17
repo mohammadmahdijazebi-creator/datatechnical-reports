@@ -481,7 +481,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpr26piu6t/tmpiak7h4ml/build/GHEZANJAN_20261216_error_20261217_021958_954278.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpr26piu6t/tmpiak7h4ml/build/tmpuzog50ey/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 558,
+  "next": 561,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17071689945"
 }
