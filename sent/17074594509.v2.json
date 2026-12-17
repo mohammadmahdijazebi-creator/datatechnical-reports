@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/602-HEKESHTI/05-03_Regression_Fibonacci.jpg",
       "message_id": 47798
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/602-HEKESHTI/06-26_HEKESHTI_Cash_Long_Term.jpg",
+      "message_id": 47799
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/602-HEKESHTI/06-26_HEKESHTI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
