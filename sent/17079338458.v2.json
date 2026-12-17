@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/671-JOVIN/02-00_Structure.jpg",
       "message_id": 48005
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/671-JOVIN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48006
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/671-JOVIN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
