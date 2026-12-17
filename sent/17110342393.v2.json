@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1030-PETIRE/02-00_Structure.jpg",
       "message_id": 49553
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1030-PETIRE/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49554
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1030-PETIRE/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
