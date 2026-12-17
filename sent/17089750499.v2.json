@@ -2,6 +2,11 @@
   "artifact": "17089750499",
   "fingerprint": "404ac359f14176f50108404cc7a959ddf55588a9ac6fce390ee20c3373331a36",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/787-KHMOHAREKE/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/787-KHMOHAREKE/02-00_Structure.jpg",
+      "message_id": 48557
+    }
+  ],
+  "in_flight": null
 }
