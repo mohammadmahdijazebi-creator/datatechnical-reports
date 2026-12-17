@@ -2,6 +2,11 @@
   "artifact": "17116991923",
   "fingerprint": "938d406b683fb5b2ae376f887b715731f23ca40a9320c56c752dce20f71f9352",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1084-RETAP/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1084-RETAP/02-00_Structure.jpg",
+      "message_id": 49745
+    }
+  ],
+  "in_flight": null
 }
