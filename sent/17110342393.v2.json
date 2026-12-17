@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1031-PETOSEE/02-00_Structure.jpg",
       "message_id": 49559
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1031-PETOSEE/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49560
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1031-PETOSEE/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
