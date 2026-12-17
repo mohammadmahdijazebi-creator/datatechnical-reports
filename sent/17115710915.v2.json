@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1058-QatariRial/31-31_Classic_Elliott.jpg",
       "message_id": 49660
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1059-QUANTUM/02-00_Structure.jpg",
+      "message_id": 49661
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1059-QUANTUM/02-00_Structure.jpg"
+  "in_flight": null
 }
