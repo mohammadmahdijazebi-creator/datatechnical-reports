@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/882-METHANOLNORTHAMERICA/02-00_Structure.jpg",
       "message_id": 49004
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/882-METHANOLNORTHAMERICA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49005
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/882-METHANOLNORTHAMERICA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
