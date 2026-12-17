@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/868-MA/31-31_Classic_Elliott.jpg",
       "message_id": 48949
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/869-MEHRGAN/02-00_Structure.jpg",
+      "message_id": 48950
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/869-MEHRGAN/02-00_Structure.jpg"
+  "in_flight": null
 }
