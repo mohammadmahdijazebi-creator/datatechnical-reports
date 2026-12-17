@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/521-GHEJAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 47390
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/521-GHEJAM/06-26_GHEJAM_Cash_Long_Term.jpg",
+      "message_id": 47391
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/521-GHEJAM/06-26_GHEJAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
