@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1115-Samaan/07-27_Log_Waves.jpg",
       "message_id": 49874
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1115-Samaan/30-30_Neely_Daily.jpg",
+      "message_id": 49875
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1115-Samaan/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
