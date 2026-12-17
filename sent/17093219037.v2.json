@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/845-MADIRA/02-00_Structure.jpg",
       "message_id": 48860
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/845-MADIRA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48861
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/845-MADIRA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
