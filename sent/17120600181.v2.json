@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1105-SAF0410P16/05-03_Regression_Fibonacci.jpg",
       "message_id": 49824
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1105-SAF0410P16/06-26_SAF0410P16_Cash_Long_Term.jpg",
+      "message_id": 49825
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1105-SAF0410P16/06-26_SAF0410P16_Cash_Long_Term.jpg"
+  "in_flight": null
 }
