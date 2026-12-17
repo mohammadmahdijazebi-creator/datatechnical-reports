@@ -2,6 +2,11 @@
   "artifact": "17089212995",
   "fingerprint": "37ddaad2ece542825322bc1a9da6b2a53bb705bb80a31be9945e47ad7e0f4c24",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/793-khodrosazi/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/793-khodrosazi/02-00_Structure.jpg",
+      "message_id": 48587
+    }
+  ],
+  "in_flight": null
 }
