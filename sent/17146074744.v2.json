@@ -2,6 +2,11 @@
   "artifact": "17146074744",
   "fingerprint": "a8b58384f52382aae1db2b335c90f89d145f2b853f1593d4645046b57603ba3d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1253-SandoghPayambarAzam/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1253-SandoghPayambarAzam/02-00_Structure.jpg",
+      "message_id": 50402
+    }
+  ],
+  "in_flight": null
 }
