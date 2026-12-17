@@ -2,6 +2,11 @@
   "artifact": "17114085930",
   "fingerprint": "99fb26f5e82ed30e3bd621eb00fda0c2fcda270af432cf1bfbb40bea7d1c66b6",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1048-PIROOZ/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1048-PIROOZ/02-00_Structure.jpg",
+      "message_id": 49631
+    }
+  ],
+  "in_flight": null
 }
