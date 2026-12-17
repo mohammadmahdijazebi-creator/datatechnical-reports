@@ -2,6 +2,11 @@
   "artifact": "17145860102",
   "fingerprint": "ad021de7992185872bf652e531e637c47b653348488d587c28453ab08f783faf",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1229-SandoghNikanPars/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1229-SandoghNikanPars/02-00_Structure.jpg",
+      "message_id": 50300
+    }
+  ],
+  "in_flight": null
 }
