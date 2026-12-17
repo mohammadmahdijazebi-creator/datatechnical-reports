@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/908-Naft-WTI/31-31_Classic_Elliott.jpg",
       "message_id": 49120
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/909-NAHAL/02-00_Structure.jpg",
+      "message_id": 49121
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/909-NAHAL/02-00_Structure.jpg"
+  "in_flight": null
 }
