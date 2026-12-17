@@ -2,6 +2,11 @@
   "artifact": "17076608956",
   "fingerprint": "229cee00fb3d077082f4e9428f813815121d27042371850fa4bb2bcb836731b9",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/613-HETOOKA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/613-HETOOKA/02-00_Structure.jpg",
+      "message_id": 47873
+    }
+  ],
+  "in_flight": null
 }
