@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/845-MADIRA/05-03_Regression_Fibonacci.jpg",
       "message_id": 48861
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/845-MADIRA/06-26_MADIRA_Cash_Long_Term.jpg",
+      "message_id": 48862
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/845-MADIRA/06-26_MADIRA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
