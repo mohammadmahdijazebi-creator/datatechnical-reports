@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/836-LEKHANE/02-00_Structure.jpg",
       "message_id": 48806
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/836-LEKHANE/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48807
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/836-LEKHANE/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
