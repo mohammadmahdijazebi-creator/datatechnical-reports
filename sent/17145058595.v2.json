@@ -2,6 +2,11 @@
   "artifact": "17145058595",
   "fingerprint": "62defbf1aa45c4728deaa6eb9b2538b8b2a4429ae2c24dbef798f30edaa6d581",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1238-SandoghOfogh/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1238-SandoghOfogh/02-00_Structure.jpg",
+      "message_id": 50336
+    }
+  ],
+  "in_flight": null
 }
