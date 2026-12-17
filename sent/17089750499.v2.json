@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/789-KHNASIR/05-03_Regression_Fibonacci.jpg",
       "message_id": 48564
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/789-KHNASIR/06-26_KHNASIR_Cash_Long_Term.jpg",
+      "message_id": 48565
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/789-KHNASIR/06-26_KHNASIR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
