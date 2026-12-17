@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/684-KARDAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 48048
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/684-KARDAN/06-26_KARDAN_Cash_Long_Term.jpg",
+      "message_id": 48049
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/684-KARDAN/06-26_KARDAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
