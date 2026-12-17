@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/806-KHSHARGH/31-31_Classic_Elliott.jpg",
       "message_id": 48658
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/807-KHTOUR/02-00_Structure.jpg",
+      "message_id": 48659
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/807-KHTOUR/02-00_Structure.jpg"
+  "in_flight": null
 }
