@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/867-MAZEH/02-00_Structure.jpg",
       "message_id": 48938
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/867-MAZEH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48939
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/867-MAZEH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
