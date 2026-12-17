@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/614-HIVA/31-31_Classic_Elliott.jpg",
       "message_id": 47884
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/615-HIWEB/02-00_Structure.jpg",
+      "message_id": 47885
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/615-HIWEB/02-00_Structure.jpg"
+  "in_flight": null
 }
