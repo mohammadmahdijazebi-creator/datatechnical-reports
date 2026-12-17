@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/569-GOLDA/31-31_Classic_Elliott.jpg",
       "message_id": 47676
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/570-GOLDIRA/02-00_Structure.jpg",
+      "message_id": 47677
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/570-GOLDIRA/02-00_Structure.jpg"
+  "in_flight": null
 }
