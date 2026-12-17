@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1097-RUIN/31-31_Classic_Elliott.jpg",
       "message_id": 49792
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1098-RussianRuble/02-00_Structure.jpg",
+      "message_id": 49793
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1098-RussianRuble/02-00_Structure.jpg"
+  "in_flight": null
 }
