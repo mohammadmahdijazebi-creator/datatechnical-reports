@@ -2,6 +2,11 @@
   "artifact": "17103325520",
   "fingerprint": "347c752cd2228386e5dfcebb0eb6e9b5b5dc5646d51a0e71b645ae2ab0daeddc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/939-NIROOTRANSFO/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/939-NIROOTRANSFO/02-00_Structure.jpg",
+      "message_id": 49229
+    }
+  ],
+  "in_flight": null
 }
