@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/814-KIMIATAK/31-31_Classic_Elliott.jpg",
       "message_id": 48709
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/816-KIMIA/02-00_Structure.jpg",
+      "message_id": 48710
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/816-KIMIA/02-00_Structure.jpg"
+  "in_flight": null
 }
