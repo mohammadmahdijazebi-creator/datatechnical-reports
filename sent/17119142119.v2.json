@@ -2,6 +2,11 @@
   "artifact": "17119142119",
   "fingerprint": "5f094f5e3bccc0cb533d5be7535b06507c650d7c213f1355d906ede6fc7a7005",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1096-ROZGOLD/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1096-ROZGOLD/02-00_Structure.jpg",
+      "message_id": 49781
+    }
+  ],
+  "in_flight": null
 }
