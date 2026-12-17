@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/460-FESORB/31-31_Classic_Elliott.jpg",
       "message_id": 47124
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/461-FETOLOU/02-00_Structure.jpg",
+      "message_id": 47125
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/461-FETOLOU/02-00_Structure.jpg"
+  "in_flight": null
 }
