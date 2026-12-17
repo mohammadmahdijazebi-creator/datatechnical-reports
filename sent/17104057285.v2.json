@@ -2,6 +2,11 @@
   "artifact": "17104057285",
   "fingerprint": "a491651704b3e15205ca64b2ec91f68dd633bdf3682199993f0ab09ce55d6485",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/958-NOORI/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/958-NOORI/02-00_Structure.jpg",
+      "message_id": 49259
+    }
+  ],
+  "in_flight": null
 }
