@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/598-HEFARS/02-00_Structure.jpg",
       "message_id": 47773
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/598-HEFARS/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47774
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/598-HEFARS/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
