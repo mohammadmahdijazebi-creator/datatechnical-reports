@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/491-GENEGIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 47234
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/491-GENEGIN/06-26_GENEGIN_Cash_Long_Term.jpg",
+      "message_id": 47235
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/491-GENEGIN/06-26_GENEGIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
