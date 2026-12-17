@@ -2,6 +2,11 @@
   "artifact": "17067245126",
   "fingerprint": "362081268b6b5228b53f33c62b25b24de87971ab53ae115e2fd95642d9e2e183",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/490-GEKOWSAR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/490-GEKOWSAR/02-00_Structure.jpg",
+      "message_id": 47227
+    }
+  ],
+  "in_flight": null
 }
