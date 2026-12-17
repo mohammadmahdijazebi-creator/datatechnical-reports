@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/530-GHENAGHSH/02-00_Structure.jpg",
       "message_id": 47452
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/530-GHENAGHSH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47453
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/530-GHENAGHSH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
