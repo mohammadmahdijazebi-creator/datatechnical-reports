@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/891-MOBIN/02-00_Structure.jpg",
       "message_id": 49040
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/891-MOBIN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49041
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/891-MOBIN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
