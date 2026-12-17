@@ -2,6 +2,11 @@
   "artifact": "17094451400",
   "fingerprint": "72fe37a1b975febc0b188403e222e14786da233972b782334ff4b72963bab836",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/841-LIYAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/841-LIYAN/02-00_Structure.jpg",
+      "message_id": 48836
+    }
+  ],
+  "in_flight": null
 }
