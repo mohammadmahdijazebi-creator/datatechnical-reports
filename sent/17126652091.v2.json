@@ -2,6 +2,11 @@
   "artifact": "17126652091",
   "fingerprint": "edfae74f571d87a21ab6d7dea20592953c2e95395b051bd03ade28361595416c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1172-SandoghFirozehMovafaghiat/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1172-SandoghFirozehMovafaghiat/02-00_Structure.jpg",
+      "message_id": 50081
+    }
+  ],
+  "in_flight": null
 }
