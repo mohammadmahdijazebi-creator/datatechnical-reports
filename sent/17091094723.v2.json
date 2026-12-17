@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/824-KOSAR/31-31_Classic_Elliott.jpg",
       "message_id": 48763
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/825-KuwaitiDinar/02-00_Structure.jpg",
+      "message_id": 48764
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/825-KuwaitiDinar/02-00_Structure.jpg"
+  "in_flight": null
 }
