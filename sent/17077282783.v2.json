@@ -2,6 +2,11 @@
   "artifact": "17077282783",
   "fingerprint": "15516611f23e26607153d81952d1ceeb508f55e7d6dacbf60e940a77e8fbbae2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/619-HORMOZ/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/619-HORMOZ/02-00_Structure.jpg",
+      "message_id": 47903
+    }
+  ],
+  "in_flight": null
 }
