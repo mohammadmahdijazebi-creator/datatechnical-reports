@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/811-KIANA/31-31_Classic_Elliott.jpg",
       "message_id": 48688
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/813-KIA/02-00_Structure.jpg",
+      "message_id": 48689
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/813-KIA/02-00_Structure.jpg"
+  "in_flight": null
 }
