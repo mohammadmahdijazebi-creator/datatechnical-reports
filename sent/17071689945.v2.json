@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/560-GHGOLPA/31-31_Classic_Elliott.jpg",
       "message_id": 47619
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/561-GHIRAT/02-00_Structure.jpg",
+      "message_id": 47620
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/561-GHIRAT/02-00_Structure.jpg"
+  "in_flight": null
 }
