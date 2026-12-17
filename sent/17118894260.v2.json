@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1110-SAINA/05-03_Regression_Fibonacci.jpg",
       "message_id": 49848
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1110-SAINA/06-26_SAINA_Cash_Long_Term.jpg",
+      "message_id": 49849
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1110-SAINA/06-26_SAINA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
