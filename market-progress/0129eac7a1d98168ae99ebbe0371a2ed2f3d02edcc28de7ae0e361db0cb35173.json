@@ -715,9 +715,14 @@
     [
       "MIliGold_D.txt",
       "کندل روزانهٔ تکراری: 2025-11-25"
+    ],
+    [
+      "mojnormal_D.txt",
+      "کندل روزانهٔ تکراری: 2023-11-19"
     ]
   ],
-  "next": 894,
+  "next": 897,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17099617312"
 }
