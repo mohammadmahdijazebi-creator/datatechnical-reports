@@ -2,6 +2,11 @@
   "artifact": "17129968121",
   "fingerprint": "fd0dc25fdf9f075a151c72cacf3d7f16f80bcd3391c146be57677eeb505417f2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1195-SandoghIsatisPouyaYazd/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1195-SandoghIsatisPouyaYazd/02-00_Structure.jpg",
+      "message_id": 50153
+    }
+  ],
+  "in_flight": null
 }
