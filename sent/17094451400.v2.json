@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/842-LOTOS/05-03_Regression_Fibonacci.jpg",
       "message_id": 48843
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/842-LOTOS/06-26_LOTOS_Cash_Long_Term.jpg",
+      "message_id": 48844
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/842-LOTOS/06-26_LOTOS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
