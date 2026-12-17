@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/930-NEMRINO/05-03_Regression_Fibonacci.jpg",
       "message_id": 49194
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/930-NEMRINO/06-26_NEMRINO_Cash_Long_Term.jpg",
+      "message_id": 49195
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/930-NEMRINO/06-26_NEMRINO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
