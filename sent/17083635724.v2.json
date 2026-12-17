@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/711-KEFRA/05-03_Regression_Fibonacci.jpg",
       "message_id": 48174
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/711-KEFRA/06-26_KEFRA_Cash_Long_Term.jpg",
+      "message_id": 48175
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/711-KEFRA/06-26_KEFRA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
