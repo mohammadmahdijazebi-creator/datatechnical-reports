@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/745-KESERAM/31-31_Classic_Elliott.jpg",
       "message_id": 48349
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/746-KESHARGH/02-00_Structure.jpg",
+      "message_id": 48350
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/746-KESHARGH/02-00_Structure.jpg"
+  "in_flight": null
 }
