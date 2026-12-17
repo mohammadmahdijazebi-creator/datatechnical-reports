@@ -2,6 +2,11 @@
   "artifact": "17089648559",
   "fingerprint": "29da0ee000c3eb8f76105947936eca2aa5d77c87e7422436a5827496d90ff8a8",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/802-KHPOYESH/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/802-KHPOYESH/02-00_Structure.jpg",
+      "message_id": 48629
+    }
+  ],
+  "in_flight": null
 }
