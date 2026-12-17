@@ -703,9 +703,14 @@
     [
       "Melligold_D.txt",
       "کندل روزانهٔ تکراری: 2026-04-14"
+    ],
+    [
+      "Metals_D.txt",
+      "کندل روزانهٔ تکراری: 2016-01-16"
     ]
   ],
-  "next": 876,
+  "next": 879,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17097227929"
 }
