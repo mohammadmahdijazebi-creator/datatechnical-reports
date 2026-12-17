@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1316-SARV/02-00_Structure.jpg",
       "message_id": 50670
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1316-SARV/05-03_Regression_Fibonacci.jpg",
+      "message_id": 50671
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1316-SARV/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
