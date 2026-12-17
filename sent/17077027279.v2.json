@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/610-HESHOKOH/31-31_Classic_Elliott.jpg",
       "message_id": 47850
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/611-HESINA/02-00_Structure.jpg",
+      "message_id": 47851
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/611-HESINA/02-00_Structure.jpg"
+  "in_flight": null
 }
