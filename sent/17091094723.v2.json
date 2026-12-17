@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/823-KOOLAN/31-31_Classic_Elliott.jpg",
       "message_id": 48757
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/824-KOSAR/02-00_Structure.jpg",
+      "message_id": 48758
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/824-KOSAR/02-00_Structure.jpg"
+  "in_flight": null
 }
