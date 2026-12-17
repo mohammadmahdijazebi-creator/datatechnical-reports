@@ -2,6 +2,11 @@
   "artifact": "17104598601",
   "fingerprint": "600736f003c8d87d441224cab0b41dbebd5cc79355c944bfcb7e53ea681b3e2e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/961-OFOGHMELLAT/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/961-OFOGHMELLAT/02-00_Structure.jpg",
+      "message_id": 49277
+    }
+  ],
+  "in_flight": null
 }
