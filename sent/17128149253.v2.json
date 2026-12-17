@@ -2,6 +2,11 @@
   "artifact": "17128149253",
   "fingerprint": "26d25db9ebf2c0dd22dce84ae779c789e9e697159fedac5be28414e1b5bbf5b7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1184-SandoghGrohGardeshgariIranian/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1184-SandoghGrohGardeshgariIranian/02-00_Structure.jpg",
+      "message_id": 50111
+    }
+  ],
+  "in_flight": null
 }
