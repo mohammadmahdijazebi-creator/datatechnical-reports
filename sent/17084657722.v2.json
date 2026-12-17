@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/736-KEPSHIR/31-31_Classic_Elliott.jpg",
       "message_id": 48307
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/737-KERAZI/02-00_Structure.jpg",
+      "message_id": 48308
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/737-KERAZI/02-00_Structure.jpg"
+  "in_flight": null
 }
