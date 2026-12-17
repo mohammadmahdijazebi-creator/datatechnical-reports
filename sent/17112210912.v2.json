@@ -2,6 +2,11 @@
   "artifact": "17112210912",
   "fingerprint": "55a2a64dec3fd3e2bd1036b4da86d1064b0acfb5016794d803d138f0ce2a2813",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1036-PETROFARS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1036-PETROFARS/02-00_Structure.jpg",
+      "message_id": 49583
+    }
+  ],
+  "in_flight": null
 }
