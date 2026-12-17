@@ -2,6 +2,11 @@
   "artifact": "17064793281",
   "fingerprint": "19fdbb02ab96db30691469df3b25ab75931ba9cdf7fdb8503bae32ff724be7af",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/470-FLAMI/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/470-FLAMI/02-00_Structure.jpg",
+      "message_id": 47161
+    }
+  ],
+  "in_flight": null
 }
