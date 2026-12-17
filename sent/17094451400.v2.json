@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/841-LIYAN/31-31_Classic_Elliott.jpg",
       "message_id": 48841
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/842-LOTOS/02-00_Structure.jpg",
+      "message_id": 48842
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/842-LOTOS/02-00_Structure.jpg"
+  "in_flight": null
 }
