@@ -2,6 +2,11 @@
   "artifact": "17094524617",
   "fingerprint": "0b0d42b4b62954885bd6d61e79bde5d4e89bf89705fc5fa47c6542da95be4d59",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/851-MalaysianRinggit/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/851-MalaysianRinggit/02-00_Structure.jpg",
+      "message_id": 48884
+    }
+  ],
+  "in_flight": null
 }
