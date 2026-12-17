@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/803-KHRIKHT/05-03_Regression_Fibonacci.jpg",
       "message_id": 48636
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/803-KHRIKHT/06-26_KHRIKHT_Cash_Long_Term.jpg",
+      "message_id": 48637
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/803-KHRIKHT/06-26_KHRIKHT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
