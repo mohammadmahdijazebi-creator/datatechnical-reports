@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/567-GOHARAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 47660
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/567-GOHARAN/06-26_GOHARAN_Cash_Long_Term.jpg",
+      "message_id": 47661
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/567-GOHARAN/06-26_GOHARAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
