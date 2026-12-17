@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/752-KETOSE/02-00_Structure.jpg",
       "message_id": 48368
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/752-KETOSE/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48369
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/752-KETOSE/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
