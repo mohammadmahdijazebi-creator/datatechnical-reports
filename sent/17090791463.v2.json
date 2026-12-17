@@ -2,6 +2,11 @@
   "artifact": "17090791463",
   "fingerprint": "63e783e92c75acf479f7700fdb9897e39623e69516049cf1eebf84946ea43c22",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/805-KHSAPA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/805-KHSAPA/02-00_Structure.jpg",
+      "message_id": 48647
+    }
+  ],
+  "in_flight": null
 }
