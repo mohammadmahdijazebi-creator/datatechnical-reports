@@ -2,6 +2,11 @@
   "artifact": "17093154802",
   "fingerprint": "7c59e3b3f328eaac69ed01c36cea74bfd34ddbfdc8829bae71915c78acfb6abb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/838-LEPARS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/838-LEPARS/02-00_Structure.jpg",
+      "message_id": 48818
+    }
+  ],
+  "in_flight": null
 }
