@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/764-KHDIZEL/31-31_Classic_Elliott.jpg",
       "message_id": 48433
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/765-KHEBAZRES/02-00_Structure.jpg",
+      "message_id": 48434
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/765-KHEBAZRES/02-00_Structure.jpg"
+  "in_flight": null
 }
