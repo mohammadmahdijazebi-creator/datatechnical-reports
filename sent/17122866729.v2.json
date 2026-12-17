@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1139-SandoghArmanAnsar/02-00_Structure.jpg",
       "message_id": 49967
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1139-SandoghArmanAnsar/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49968
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1139-SandoghArmanAnsar/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
