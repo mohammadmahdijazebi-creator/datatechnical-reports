@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/880-METHANOLASIAPACIFIC/31-31_Classic_Elliott.jpg",
       "message_id": 49003
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/882-METHANOLNORTHAMERICA/02-00_Structure.jpg",
+      "message_id": 49004
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/882-METHANOLNORTHAMERICA/02-00_Structure.jpg"
+  "in_flight": null
 }
