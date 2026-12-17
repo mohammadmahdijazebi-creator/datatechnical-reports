@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1083-RETAKO/02-00_Structure.jpg",
       "message_id": 49739
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1083-RETAKO/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49740
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1083-RETAKO/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
