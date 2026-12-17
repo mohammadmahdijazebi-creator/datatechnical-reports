@@ -2,6 +2,11 @@
   "artifact": "17097227929",
   "fingerprint": "619ce7c0b1e8218889687b86b62644fd419e149a3b1013f2e4694a6839edf51b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/877-MESGON/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/877-MESGON/02-00_Structure.jpg",
+      "message_id": 48986
+    }
+  ],
+  "in_flight": null
 }
