@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/800-KHOSAZ/05-03_Regression_Fibonacci.jpg",
       "message_id": 48618
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/800-KHOSAZ/06-26_KHOSAZ_Cash_Long_Term.jpg",
+      "message_id": 48619
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/800-KHOSAZ/06-26_KHOSAZ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
