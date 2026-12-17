@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/698-KBOURSE/31-31_Classic_Elliott.jpg",
       "message_id": 48112
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/699-KEABGEN/02-00_Structure.jpg",
+      "message_id": 48113
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/699-KEABGEN/02-00_Structure.jpg"
+  "in_flight": null
 }
