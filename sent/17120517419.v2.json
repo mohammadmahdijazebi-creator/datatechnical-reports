@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1119-SAMIN/02-00_Structure.jpg",
       "message_id": 49889
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1119-SAMIN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49890
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1119-SAMIN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
