@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/552-GHEVITA/02-00_Structure.jpg",
       "message_id": 47578
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/552-GHEVITA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47579
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/552-GHEVITA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
