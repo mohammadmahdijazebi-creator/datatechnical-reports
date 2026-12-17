@@ -1131,9 +1131,14 @@
     [
       "SandoghNikAndishan.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp1ltwhd54/tmpnk4vo2k4/build/SandoghNikAndishanHonar_20200216_error_20261217_173042_096757.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp1ltwhd54/tmpnk4vo2k4/build/tmpebpeoq1w/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghNikokariHaf.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpsokkn19d/tmpb17qjqzo/build/SandoghNikokariHafez_20170924_error_20261217_173454_831666.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpsokkn19d/tmpb17qjqzo/build/tmplx_4nltt/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1230,
+  "next": 1233,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17145835206"
 }
