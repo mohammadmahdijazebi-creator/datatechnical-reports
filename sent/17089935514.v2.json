@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/790-KHOBREGAN/02-00_Structure.jpg",
       "message_id": 48569
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/790-KHOBREGAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48570
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/790-KHOBREGAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
