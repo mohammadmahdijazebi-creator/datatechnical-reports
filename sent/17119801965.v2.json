@@ -2,6 +2,11 @@
   "artifact": "17119801965",
   "fingerprint": "a40fe4df0920167664886ddf87bf38343992c0c96245a85eba2c81b2992d93f9",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1112-SAKHT/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1112-SAKHT/02-00_Structure.jpg",
+      "message_id": 49853
+    }
+  ],
+  "in_flight": null
 }
