@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/512-GHEDANE/05-03_Regression_Fibonacci.jpg",
       "message_id": 47342
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/512-GHEDANE/06-26_GHEDANE_Cash_Long_Term.jpg",
+      "message_id": 47343
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/512-GHEDANE/06-26_GHEDANE_Cash_Long_Term.jpg"
+  "in_flight": null
 }
