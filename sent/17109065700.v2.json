@@ -2,6 +2,11 @@
   "artifact": "17109065700",
   "fingerprint": "c4ede29eb708142a3e467df1571faed3c463fffa52acfb5d5eb3b2ec3a0a60ff",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1003-PEKERMAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1003-PEKERMAN/02-00_Structure.jpg",
+      "message_id": 49466
+    }
+  ],
+  "in_flight": null
 }
