@@ -2,6 +2,11 @@
   "artifact": "17139107360",
   "fingerprint": "3c9a635193d0b28706341ae10b487213156b4e866c73569d3250685bffc9a4c0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1210-SandoghMehregan/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1210-SandoghMehregan/02-00_Structure.jpg",
+      "message_id": 50225
+    }
+  ],
+  "in_flight": null
 }
