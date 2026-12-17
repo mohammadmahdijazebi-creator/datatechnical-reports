@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/541-GHESFAHA/02-00_Structure.jpg",
       "message_id": 47512
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/541-GHESFAHA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47513
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/541-GHESFAHA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
