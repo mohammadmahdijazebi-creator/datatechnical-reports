@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1092-ROSHDIKIAN/02-00_Structure.jpg",
       "message_id": 49775
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1092-ROSHDIKIAN/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49776
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1092-ROSHDIKIAN/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
