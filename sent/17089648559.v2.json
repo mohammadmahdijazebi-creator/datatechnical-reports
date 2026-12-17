@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/803-KHRIKHT/31-31_Classic_Elliott.jpg",
       "message_id": 48640
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/804-KHRING/02-00_Structure.jpg",
+      "message_id": 48641
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/804-KHRING/02-00_Structure.jpg"
+  "in_flight": null
 }
