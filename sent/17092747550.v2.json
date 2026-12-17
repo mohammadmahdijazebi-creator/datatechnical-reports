@@ -2,6 +2,11 @@
   "artifact": "17092747550",
   "fingerprint": "04825dbf7fc5c52537ac71952851635c7c61d2a1284529a20b1b5349bd51a9bd",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/835-LEKEMA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/835-LEKEMA/02-00_Structure.jpg",
+      "message_id": 48800
+    }
+  ],
+  "in_flight": null
 }
