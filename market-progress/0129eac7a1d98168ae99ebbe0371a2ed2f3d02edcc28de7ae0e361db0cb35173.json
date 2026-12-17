@@ -759,9 +759,18 @@
     [
       "NESHAN_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpetd5qu0f/tmpeu4xw5zv/build/NESHAN_20261216_error_20261217_095723_239345.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpetd5qu0f/tmpeu4xw5zv/build/tmpae5l37c_/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "NIKGOSTAR_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp0uxwksol/tmpjvo2v9b4/build/NIKGOSTAR_20261216_error_20261217_100438_121666.log\nedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp0uxwksol/tmpjvo2v9b4/build/tmpiqiz3sqf/program/build_report.py', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp0uxwksol/tmpjvo2v9b4/build/tmpiqiz3sqf/work/NIKGOSTAR_20261216/input.txt', '--symbol', 'NIKGOSTAR', '--out', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp0uxwksol/tmpjvo2v9b4/build/tmpiqiz3sqf/work/NIKGOSTAR_20261216/fib']' returned non-zero exit status 1."
+    ],
+    [
+      "NILI_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp0uxwksol/tmpzlm8o8vt/build/NILI_20261216_error_20261217_100439_353956.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp0uxwksol/tmpzlm8o8vt/build/tmpe0r_ufnc/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 936,
+  "next": 939,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17103325520"
 }
