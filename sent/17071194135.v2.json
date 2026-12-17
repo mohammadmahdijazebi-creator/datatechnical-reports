@@ -2,6 +2,11 @@
   "artifact": "17071194135",
   "fingerprint": "b5aead528eb8429e6d6cacd7b69c3cfd520cb4db556b1ccc7223c061c82d75e3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/553-GheymatHamVaznIFB/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/553-GheymatHamVaznIFB/02-00_Structure.jpg",
+      "message_id": 47584
+    }
+  ],
+  "in_flight": null
 }
