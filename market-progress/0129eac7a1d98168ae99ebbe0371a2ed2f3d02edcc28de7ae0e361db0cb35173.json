@@ -1059,9 +1059,14 @@
     [
       "SandoghGostareshFa.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp5jw1wjku/tmps727kcs2/build/SandoghGostareshFardaieIranian_20261215_error_20261217_145013_902316.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp5jw1wjku/tmps727kcs2/build/tmp1e1mmnr8/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "SandoghHami_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpvozxfawk/tmpf4sqs48c/build/SandoghHami_20250524_error_20261217_145439_225407.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpvozxfawk/tmpf4sqs48c/build/tmpea20c9_3/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1185,
+  "next": 1188,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17129203512"
 }
