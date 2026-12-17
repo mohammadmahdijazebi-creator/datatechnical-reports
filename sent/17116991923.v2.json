@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1086-RITON/05-03_Regression_Fibonacci.jpg",
       "message_id": 49752
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1086-RITON/06-26_RITON_Cash_Long_Term.jpg",
+      "message_id": 49753
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1086-RITON/06-26_RITON_Cash_Long_Term.jpg"
+  "in_flight": null
 }
