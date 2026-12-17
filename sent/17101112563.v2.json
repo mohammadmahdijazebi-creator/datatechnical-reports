@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/913-NAMAK/05-03_Regression_Fibonacci.jpg",
       "message_id": 49140
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/913-NAMAK/06-26_NAMAK_Cash_Long_Term.jpg",
+      "message_id": 49141
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/913-NAMAK/06-26_NAMAK_Cash_Long_Term.jpg"
+  "in_flight": null
 }
