@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/628-IraqiDinar/02-00_Structure.jpg",
       "message_id": 47939
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/628-IraqiDinar/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47940
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/628-IraqiDinar/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
