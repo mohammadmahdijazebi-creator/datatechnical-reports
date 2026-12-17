@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/536-GHEPINO/05-03_Regression_Fibonacci.jpg",
       "message_id": 47483
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/536-GHEPINO/06-26_GHEPINO_Cash_Long_Term.jpg",
+      "message_id": 47484
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/536-GHEPINO/06-26_GHEPINO_Cash_Long_Term.jpg"
+  "in_flight": null
 }
