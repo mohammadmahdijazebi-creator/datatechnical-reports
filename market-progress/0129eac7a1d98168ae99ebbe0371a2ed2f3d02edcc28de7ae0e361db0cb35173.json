@@ -899,9 +899,18 @@
     [
       "Rayaneh_D.txt",
       "کندل روزانهٔ تکراری: 2016-01-16"
+    ],
+    [
+      "RAYBOD_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpsyr4cpxm/tmp_m2hh32k/build/RAYBOD_20261216_error_20261217_122820_293632.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpsyr4cpxm/tmp_m2hh32k/build/tmp8bgkj3e0/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "RAYKA_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpsyr4cpxm/tmp6r5q8t63/build/RAYKA_20261216_error_20261217_122821_606309.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpsyr4cpxm/tmp6r5q8t63/build/tmpkjel_eg9/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1071,
+  "next": 1074,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17113779902"
 }
