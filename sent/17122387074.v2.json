@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1137-SandoghArmaghanYekomMelal/02-00_Structure.jpg",
       "message_id": 49955
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1137-SandoghArmaghanYekomMelal/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49956
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1137-SandoghArmaghanYekomMelal/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
