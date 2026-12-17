@@ -2,6 +2,11 @@
   "artifact": "17065833724",
   "fingerprint": "e25c131c67973c7da02186b5a040a163311ecf4867be8be908a59b100efa0d9e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/496-GHALBER/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/496-GHALBER/02-00_Structure.jpg",
+      "message_id": 47257
+    }
+  ],
+  "in_flight": null
 }
