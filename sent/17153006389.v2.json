@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1284-SandoghSobhan/05-03_Regression_Fibonacci.jpg",
       "message_id": 50526
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1284-SandoghSobhan/06-26_SandoghSobhan_Cash_Long_Term.jpg",
+      "message_id": 50527
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1284-SandoghSobhan/06-26_SandoghSobhan_Cash_Long_Term.jpg"
+  "in_flight": null
 }
