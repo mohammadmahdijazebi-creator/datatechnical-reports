@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/858-MANJIL/02-00_Structure.jpg",
       "message_id": 48914
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/858-MANJIL/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48915
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/858-MANJIL/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
