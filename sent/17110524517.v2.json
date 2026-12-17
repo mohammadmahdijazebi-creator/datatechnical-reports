@@ -2,6 +2,11 @@
   "artifact": "17110524517",
   "fingerprint": "d35000201456a0af763660c6653a6af3984d927b12488302bd097c3c43039511",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1039-PETROMA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1039-PETROMA/02-00_Structure.jpg",
+      "message_id": 49595
+    }
+  ],
+  "in_flight": null
 }
