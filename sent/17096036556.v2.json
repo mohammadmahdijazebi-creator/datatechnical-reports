@@ -2,6 +2,11 @@
   "artifact": "17096036556",
   "fingerprint": "6bd853ad737a09082bba7aa7e105f14d71a7ef2a9b360f0acdba48f9d83ba096",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/866-mazaneTala/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/866-mazaneTala/02-00_Structure.jpg",
+      "message_id": 48932
+    }
+  ],
+  "in_flight": null
 }
