@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1196-SandoghKarafarinanBartarAyande/02-00_Structure.jpg",
       "message_id": 50159
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1196-SandoghKarafarinanBartarAyande/05-03_Regression_Fibonacci.jpg",
+      "message_id": 50160
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1196-SandoghKarafarinanBartarAyande/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
