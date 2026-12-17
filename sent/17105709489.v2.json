@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/980-PakistaniRupee/05-03_Regression_Fibonacci.jpg",
       "message_id": 49365
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/980-PakistaniRupee/06-26_PakistaniRupee_Cash_Long_Term.jpg",
+      "message_id": 49366
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/980-PakistaniRupee/06-26_PakistaniRupee_Cash_Long_Term.jpg"
+  "in_flight": null
 }
