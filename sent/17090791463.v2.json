@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/807-KHTOUR/06-26_KHTOUR_Cash_Long_Term.jpg",
       "message_id": 48661
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/807-KHTOUR/07-27_Log_Waves.jpg",
+      "message_id": 48662
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/807-KHTOUR/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
