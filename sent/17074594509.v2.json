@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/603-HEKHAZAR/02-00_Structure.jpg",
       "message_id": 47803
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/603-HEKHAZAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47804
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/603-HEKHAZAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
