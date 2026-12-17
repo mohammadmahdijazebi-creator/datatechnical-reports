@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/901-NAAB/31-31_Classic_Elliott.jpg",
       "message_id": 49087
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/902-NABAT/02-00_Structure.jpg",
+      "message_id": 49088
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/902-NABAT/02-00_Structure.jpg"
+  "in_flight": null
 }
