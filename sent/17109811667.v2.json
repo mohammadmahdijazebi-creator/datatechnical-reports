@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1012-PEST0008P08/31-31_Classic_Elliott.jpg",
       "message_id": 49513
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1013-PEST0008P09/02-00_Structure.jpg",
+      "message_id": 49514
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1013-PEST0008P09/02-00_Structure.jpg"
+  "in_flight": null
 }
