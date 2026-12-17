@@ -2,6 +2,11 @@
   "artifact": "17122387074",
   "fingerprint": "af2fe7557a381fc93a840ee92e08293ee5ca19445458924b70fe1d504707d550",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1135-SandoghApadana/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1135-SandoghApadana/02-00_Structure.jpg",
+      "message_id": 49943
+    }
+  ],
+  "in_flight": null
 }
