@@ -2,6 +2,11 @@
   "artifact": "17165643582",
   "fingerprint": "744813a4cddad7963ecb6d235e9bc4f771d8e5dfeb1f3df490edcd57a104cf7d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1315-SAROOJ/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1315-SAROOJ/02-00_Structure.jpg",
+      "message_id": 50664
+    }
+  ],
+  "in_flight": null
 }
