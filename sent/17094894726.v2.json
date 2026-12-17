@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/855-MANA/05-03_Regression_Fibonacci.jpg",
       "message_id": 48909
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/855-MANA/06-26_MANA_Cash_Long_Term.jpg",
+      "message_id": 48910
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/855-MANA/06-26_MANA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
