@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1204-SandoghKoshaAlgoritm/31-31_Classic_Elliott.jpg",
       "message_id": 50212
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1206-SandoghLajevardDamavand/02-00_Structure.jpg",
+      "message_id": 50213
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1206-SandoghLajevardDamavand/02-00_Structure.jpg"
+  "in_flight": null
 }
