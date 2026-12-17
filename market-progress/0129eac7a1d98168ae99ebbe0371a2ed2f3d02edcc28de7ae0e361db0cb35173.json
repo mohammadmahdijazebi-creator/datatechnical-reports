@@ -1123,9 +1123,14 @@
     [
       "SandoghMomtaz_D.txt",
       "کندل روزانهٔ تکراری: 2026-05-02"
+    ],
+    [
+      "SandoghNeginRefah_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpl52ao9q2/tmp42hvsxsc/build/SandoghNeginRefah_20261215_error_20261217_172751_332653.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpl52ao9q2/tmp42hvsxsc/build/tmpjw_9ry0l/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1224,
+  "next": 1227,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17141899606"
 }
