@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/737-KERAZI/31-31_Classic_Elliott.jpg",
       "message_id": 48313
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/738-KERMAN/02-00_Structure.jpg",
+      "message_id": 48314
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/738-KERMAN/02-00_Structure.jpg"
+  "in_flight": null
 }
