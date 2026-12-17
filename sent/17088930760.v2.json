@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/783-KHKOMAK/05-03_Regression_Fibonacci.jpg",
       "message_id": 48534
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/783-KHKOMAK/06-26_KHKOMAK_Cash_Long_Term.jpg",
+      "message_id": 48535
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/783-KHKOMAK/06-26_KHKOMAK_Cash_Long_Term.jpg"
+  "in_flight": null
 }
