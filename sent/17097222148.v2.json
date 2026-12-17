@@ -2,6 +2,11 @@
   "artifact": "17097222148",
   "fingerprint": "8ee07158f39be8d783eb69743f8b3b3fb7da231df8b5308450452f07eb23fcbf",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/880-METHANOLASIAPACIFIC/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/880-METHANOLASIAPACIFIC/02-00_Structure.jpg",
+      "message_id": 48998
+    }
+  ],
+  "in_flight": null
 }
