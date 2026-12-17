@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1206-SandoghLajevardDamavand/07-27_Log_Waves.jpg",
       "message_id": 50216
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1206-SandoghLajevardDamavand/30-30_Neely_Daily.jpg",
+      "message_id": 50217
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1206-SandoghLajevardDamavand/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
