@@ -2,6 +2,11 @@
   "artifact": "17114264037",
   "fingerprint": "e517482608dcd31f302023f8e2ddc2ee0dee86bb4e2d29fa8fb5644af3095f63",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1071-RAYA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1071-RAYA/02-00_Structure.jpg",
+      "message_id": 49691
+    }
+  ],
+  "in_flight": null
 }
