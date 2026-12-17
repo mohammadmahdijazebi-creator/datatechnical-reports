@@ -503,9 +503,14 @@
     [
       "HAMARZ_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp9iqqld8_/tmp7rwaqxif/build/HAMARZ_20261216_error_20261217_024534_271285.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp9iqqld8_/tmp7rwaqxif/build/tmpyvamvc4f/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "HAMGAM_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp3qyc7q7p/tmpumgnltx4/build/HAMGAM_20261216_error_20261217_024726_775549.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp3qyc7q7p/tmpumgnltx4/build/tmpc7qr0q9u/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 579,
+  "next": 582,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17073713146"
 }
