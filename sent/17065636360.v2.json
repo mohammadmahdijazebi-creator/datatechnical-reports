@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/478-GANJ/02-00_Structure.jpg",
       "message_id": 47179
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/478-GANJ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47180
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/478-GANJ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
