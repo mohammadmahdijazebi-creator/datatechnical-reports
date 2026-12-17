@@ -2,6 +2,11 @@
   "artifact": "17096916684",
   "fingerprint": "16f9e0f23ed1c03df7cd520135d3bb30e45f7e443c6bb181d04c8bd463083906",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/871-MEHRMOM/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/871-MEHRMOM/02-00_Structure.jpg",
+      "message_id": 48956
+    }
+  ],
+  "in_flight": null
 }
