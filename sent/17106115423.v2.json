@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/971-OPECOil/02-00_Structure.jpg",
       "message_id": 49334
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/971-OPECOil/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49335
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/971-OPECOil/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
