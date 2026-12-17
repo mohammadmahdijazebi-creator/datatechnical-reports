@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1042-PETROSABA/31-31_Classic_Elliott.jpg",
       "message_id": 49612
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1043-PETROSORIN/02-00_Structure.jpg",
+      "message_id": 49613
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1043-PETROSORIN/02-00_Structure.jpg"
+  "in_flight": null
 }
