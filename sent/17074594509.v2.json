@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/601-HEJRAT/31-31_Classic_Elliott.jpg",
       "message_id": 47796
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/602-HEKESHTI/02-00_Structure.jpg",
+      "message_id": 47797
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/602-HEKESHTI/02-00_Structure.jpg"
+  "in_flight": null
 }
