@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/708-KEDAMA/02-00_Structure.jpg",
       "message_id": 48155
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/708-KEDAMA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48156
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/708-KEDAMA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
