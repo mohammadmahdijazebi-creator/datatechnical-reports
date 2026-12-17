@@ -2,6 +2,11 @@
   "artifact": "17072162457",
   "fingerprint": "1c6f5aaf59fcd730bb932838f9cea53b35e40a080b6fd2d13146aa69ad63a729",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/547-GHESHESFA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/547-GHESHESFA/02-00_Structure.jpg",
+      "message_id": 47548
+    }
+  ],
+  "in_flight": null
 }
