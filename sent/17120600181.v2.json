@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1105-SAF0410P16/31-31_Classic_Elliott.jpg",
       "message_id": 49828
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1106-SAHAMDAR/02-00_Structure.jpg",
+      "message_id": 49829
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1106-SAHAMDAR/02-00_Structure.jpg"
+  "in_flight": null
 }
