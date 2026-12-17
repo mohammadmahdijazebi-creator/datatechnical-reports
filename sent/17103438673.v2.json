@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/964-OJ/31-31_Classic_Elliott.jpg",
       "message_id": 49294
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/965-OKTAN/02-00_Structure.jpg",
+      "message_id": 49295
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/965-OKTAN/02-00_Structure.jpg"
+  "in_flight": null
 }
