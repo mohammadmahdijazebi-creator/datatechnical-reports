@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/795-KHOMRA/06-26_KHOMRA_Cash_Long_Term.jpg",
       "message_id": 48601
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/795-KHOMRA/07-27_Log_Waves.jpg",
+      "message_id": 48602
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/795-KHOMRA/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
