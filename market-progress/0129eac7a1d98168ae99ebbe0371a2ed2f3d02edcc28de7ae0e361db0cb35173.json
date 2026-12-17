@@ -563,9 +563,14 @@
     [
       "KARAMAD_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp1dgow9vp/tmpn7cl_o87/build/KARAMAD_20261216_error_20261217_043300_243947.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp1dgow9vp/tmpn7cl_o87/build/tmpr57og2q_/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "KARA_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpy9jwu0lv/tmpwmzr1r28/build/KARA_20261216_error_20261217_043508_550846.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpy9jwu0lv/tmpwmzr1r28/build/tmp80jjs0z9/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 681,
+  "next": 684,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17080607555"
 }
