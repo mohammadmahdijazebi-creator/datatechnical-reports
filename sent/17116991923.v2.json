@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1084-RETAP/02-00_Structure.jpg",
       "message_id": 49745
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1084-RETAP/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49746
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1084-RETAP/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
