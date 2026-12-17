@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1053-PLATA/02-00_Structure.jpg",
       "message_id": 49643
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1053-PLATA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49644
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1053-PLATA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
