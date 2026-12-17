@@ -2,6 +2,11 @@
   "artifact": "17090912898",
   "fingerprint": "2bf0221de8b71bc5e8de0c5e9189a7ee7a15981ffcb82ca94e6620431754a02c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/808-KHTRAK/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/808-KHTRAK/02-00_Structure.jpg",
+      "message_id": 48665
+    }
+  ],
+  "in_flight": null
 }
