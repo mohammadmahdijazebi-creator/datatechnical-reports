@@ -2,6 +2,11 @@
   "artifact": "17077359221",
   "fingerprint": "03d9fe6f794eb01a94db690066849cbaf5b3720de3f93300b192ed0774e93591",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/617-HongKongDollar/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/617-HongKongDollar/02-00_Structure.jpg",
+      "message_id": 47891
+    }
+  ],
+  "in_flight": null
 }
