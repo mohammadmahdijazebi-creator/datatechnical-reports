@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1038-PETROL/02-00_Structure.jpg",
       "message_id": 49589
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1038-PETROL/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49590
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1038-PETROL/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
