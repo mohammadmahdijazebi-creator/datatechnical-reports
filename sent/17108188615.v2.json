@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1002-PEKAVIR/05-03_Regression_Fibonacci.jpg",
       "message_id": 49461
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1002-PEKAVIR/06-26_PEKAVIR_Cash_Long_Term.jpg",
+      "message_id": 49462
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1002-PEKAVIR/06-26_PEKAVIR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
