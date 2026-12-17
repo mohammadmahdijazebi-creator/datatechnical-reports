@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/875-MESEKATOD/31-31_Classic_Elliott.jpg",
       "message_id": 48979
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/876-MESGHAL/02-00_Structure.jpg",
+      "message_id": 48980
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/876-MESGHAL/02-00_Structure.jpg"
+  "in_flight": null
 }
