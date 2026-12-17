@@ -2,6 +2,11 @@
   "artifact": "17153006389",
   "fingerprint": "95017ec303f5c2eeeef12d684ce8a426ab28209261397619bb3644ff0321d34e",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1282-SandoghSinaBehgozin/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1282-SandoghSinaBehgozin/02-00_Structure.jpg",
+      "message_id": 50513
+    }
+  ],
+  "in_flight": null
 }
