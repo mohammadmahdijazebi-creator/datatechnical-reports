@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/603-HEKHAZAR/06-26_HEKHAZAR_Cash_Long_Term.jpg",
       "message_id": 47805
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/603-HEKHAZAR/07-27_Log_Waves.jpg",
+      "message_id": 47806
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/603-HEKHAZAR/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
