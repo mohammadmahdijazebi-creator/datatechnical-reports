@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1082-RESANA/31-31_Classic_Elliott.jpg",
       "message_id": 49738
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1083-RETAKO/02-00_Structure.jpg",
+      "message_id": 49739
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1083-RETAKO/02-00_Structure.jpg"
+  "in_flight": null
 }
