@@ -2,6 +2,11 @@
   "artifact": "17071689945",
   "fingerprint": "30c8cc0d1cb6e0ce8e1afbe21562c126ba1cd6a6fedc8ce26d3aab547861b70d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/559-GHEZAR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/559-GHEZAR/02-00_Structure.jpg",
+      "message_id": 47608
+    }
+  ],
+  "in_flight": null
 }
