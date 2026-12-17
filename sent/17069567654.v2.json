@@ -2,6 +2,11 @@
   "artifact": "17069567654",
   "fingerprint": "0227fb242d759bce33ed5e1763c9fb6ca59131554157a9bc5cb6a39a329c41a9",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/520-GHEHEKMAT/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/520-GHEHEKMAT/02-00_Structure.jpg",
+      "message_id": 47383
+    }
+  ],
+  "in_flight": null
 }
