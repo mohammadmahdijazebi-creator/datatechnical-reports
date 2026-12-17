@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/785-KHMEHR/05-03_Regression_Fibonacci.jpg",
       "message_id": 48546
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/785-KHMEHR/06-26_KHMEHR_Cash_Long_Term.jpg",
+      "message_id": 48547
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/785-KHMEHR/06-26_KHMEHR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
