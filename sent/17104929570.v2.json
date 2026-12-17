@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/978-PADA/02-00_Structure.jpg",
       "message_id": 49352
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/978-PADA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49353
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/978-PADA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
