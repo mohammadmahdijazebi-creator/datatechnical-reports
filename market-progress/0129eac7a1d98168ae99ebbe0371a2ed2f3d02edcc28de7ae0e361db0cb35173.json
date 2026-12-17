@@ -1081,7 +1081,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp045wrkw4/tmpmrsk6r4x/build/SandoghKardan_20261215_error_20261217_150504_967340.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmp045wrkw4/tmpmrsk6r4x/build/tmp3vb7x5zn/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1197,
+  "next": 1200,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17130447888"
 }
