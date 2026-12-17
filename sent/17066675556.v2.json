@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/487-GAZSEKE/31-31_Classic_Elliott.jpg",
       "message_id": 47214
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/488-GEDNA/02-00_Structure.jpg",
+      "message_id": 47215
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/488-GEDNA/02-00_Structure.jpg"
+  "in_flight": null
 }
