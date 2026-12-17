@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/725-KEMANGANEZ/02-00_Structure.jpg",
       "message_id": 48254
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/725-KEMANGANEZ/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48255
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/725-KEMANGANEZ/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
