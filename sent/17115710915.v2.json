@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1059-QUANTUM/02-00_Structure.jpg",
       "message_id": 49661
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1059-QUANTUM/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49662
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1059-QUANTUM/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
