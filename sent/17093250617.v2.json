@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/831-LATIF/06-26_LATIF_Cash_Long_Term.jpg",
       "message_id": 48778
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/831-LATIF/07-27_Log_Waves.jpg",
+      "message_id": 48779
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/831-LATIF/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
