@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/840-LESARMA/05-03_Regression_Fibonacci.jpg",
       "message_id": 48831
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/840-LESARMA/06-26_LESARMA_Cash_Long_Term.jpg",
+      "message_id": 48832
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/840-LESARMA/06-26_LESARMA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
