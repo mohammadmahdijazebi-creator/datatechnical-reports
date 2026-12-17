@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1068-RAVAJ/05-03_Regression_Fibonacci.jpg",
       "message_id": 49686
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1068-RAVAJ/06-26_RAVAJ_Cash_Long_Term.jpg",
+      "message_id": 49687
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1068-RAVAJ/06-26_RAVAJ_Cash_Long_Term.jpg"
+  "in_flight": null
 }
