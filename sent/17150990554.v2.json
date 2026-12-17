@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1257-SandoghPishtaz/05-03_Regression_Fibonacci.jpg",
       "message_id": 50424
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1257-SandoghPishtaz/06-26_SandoghPishtaz_Cash_Long_Term.jpg",
+      "message_id": 50425
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1257-SandoghPishtaz/06-26_SandoghPishtaz_Cash_Long_Term.jpg"
+  "in_flight": null
 }
