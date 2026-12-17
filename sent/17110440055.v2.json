@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1011-PEST0008P04/02-00_Structure.jpg",
       "message_id": 49502
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1011-PEST0008P04/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49503
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1011-PEST0008P04/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
