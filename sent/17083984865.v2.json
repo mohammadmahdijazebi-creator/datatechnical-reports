@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/743-KESAPA/02-00_Structure.jpg",
       "message_id": 48338
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/743-KESAPA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48339
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/743-KESAPA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
