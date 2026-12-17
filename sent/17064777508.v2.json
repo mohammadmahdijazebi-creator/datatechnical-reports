@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/468-FJAM/30-30_Neely_Daily.jpg",
       "message_id": 47159
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/468-FJAM/31-31_Classic_Elliott.jpg",
+      "message_id": 47160
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/468-FJAM/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
