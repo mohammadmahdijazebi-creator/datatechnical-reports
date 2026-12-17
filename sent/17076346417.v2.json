@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/598-HEFARS/31-31_Classic_Elliott.jpg",
       "message_id": 47778
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/599-HEGARDESH/02-00_Structure.jpg",
+      "message_id": 47779
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/599-HEGARDESH/02-00_Structure.jpg"
+  "in_flight": null
 }
