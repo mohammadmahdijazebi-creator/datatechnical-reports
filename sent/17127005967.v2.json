@@ -2,6 +2,11 @@
   "artifact": "17127005967",
   "fingerprint": "73b15341d73dc810a8a50f7d268f71b102ba1fc578c823067992ff1ded75e03d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1166-SandoghEtebarSahamIranian/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1166-SandoghEtebarSahamIranian/02-00_Structure.jpg",
+      "message_id": 50069
+    }
+  ],
+  "in_flight": null
 }
