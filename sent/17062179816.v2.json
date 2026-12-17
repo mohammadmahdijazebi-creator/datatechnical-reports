@@ -2,6 +2,11 @@
   "artifact": "17062179816",
   "fingerprint": "ef7b72740ed16af0beceb576e05115ffd195db83b0738a4bc9a2244737d571de",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/460-FESORB/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/460-FESORB/02-00_Structure.jpg",
+      "message_id": 47119
+    }
+  ],
+  "in_flight": null
 }
