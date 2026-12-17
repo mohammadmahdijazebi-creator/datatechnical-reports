@@ -2,6 +2,11 @@
   "artifact": "17164048127",
   "fingerprint": "9624f37545d7a86be5ca1fb6eb734b9b338663865d84a0b775beef23700b76dc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1307-SandoghYekomNikoukariAgah/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1307-SandoghYekomNikoukariAgah/02-00_Structure.jpg",
+      "message_id": 50628
+    }
+  ],
+  "in_flight": null
 }
