@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/614-HIVA/02-00_Structure.jpg",
       "message_id": 47879
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/614-HIVA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 47880
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/614-HIVA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
