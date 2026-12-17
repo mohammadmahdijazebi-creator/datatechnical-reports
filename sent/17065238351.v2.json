@@ -2,6 +2,11 @@
   "artifact": "17065238351",
   "fingerprint": "67039569245d94099671b76d454228a156bccafe537c75b3a8c999fc26735a46",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/493-GEPARS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/493-GEPARS/02-00_Structure.jpg",
+      "message_id": 47245
+    }
+  ],
+  "in_flight": null
 }
