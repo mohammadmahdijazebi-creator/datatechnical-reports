@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/853-Mali/30-30_Neely_Daily.jpg",
       "message_id": 48900
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/853-Mali/31-31_Classic_Elliott.jpg",
+      "message_id": 48901
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/853-Mali/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
