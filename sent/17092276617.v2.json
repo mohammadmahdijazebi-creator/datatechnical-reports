@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/821-KolHamVazn/31-31_Classic_Elliott.jpg",
       "message_id": 48745
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/822-KOOCHIN/02-00_Structure.jpg",
+      "message_id": 48746
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/822-KOOCHIN/02-00_Structure.jpg"
+  "in_flight": null
 }
