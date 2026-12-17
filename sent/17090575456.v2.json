@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/801-KHPARS/05-03_Regression_Fibonacci.jpg",
       "message_id": 48624
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/801-KHPARS/06-26_KHPARS_Cash_Long_Term.jpg",
+      "message_id": 48625
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/801-KHPARS/06-26_KHPARS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
