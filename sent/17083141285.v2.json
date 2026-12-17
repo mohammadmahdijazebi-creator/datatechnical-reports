@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/704-KEBAFGH/05-03_Regression_Fibonacci.jpg",
       "message_id": 48138
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/704-KEBAFGH/06-26_KEBAFGH_Cash_Long_Term.jpg",
+      "message_id": 48139
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/704-KEBAFGH/06-26_KEBAFGH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
