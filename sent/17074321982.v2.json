@@ -2,6 +2,11 @@
   "artifact": "17074321982",
   "fingerprint": "515ad82fd284df087d166d496c454086172c4c84cd3fc66ef7551dc8324c86d3",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/584-HAMOUN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/584-HAMOUN/02-00_Structure.jpg",
+      "message_id": 47713
+    }
+  ],
+  "in_flight": null
 }
