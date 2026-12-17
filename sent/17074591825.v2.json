@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/586-HAMRAH/31-31_Classic_Elliott.jpg",
       "message_id": 47724
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/588-HAMTARAZ/02-00_Structure.jpg",
+      "message_id": 47725
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/588-HAMTARAZ/02-00_Structure.jpg"
+  "in_flight": null
 }
