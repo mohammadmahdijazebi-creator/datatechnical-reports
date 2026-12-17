@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1036-PETROFARS/02-00_Structure.jpg",
       "message_id": 49583
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1036-PETROFARS/05-03_Regression_Fibonacci.jpg",
+      "message_id": 49584
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1036-PETROFARS/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
