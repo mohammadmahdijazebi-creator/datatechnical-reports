@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/830-Lastik/02-00_Structure.jpg",
       "message_id": 48770
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/830-Lastik/05-03_Regression_Fibonacci.jpg",
+      "message_id": 48771
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/830-Lastik/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
