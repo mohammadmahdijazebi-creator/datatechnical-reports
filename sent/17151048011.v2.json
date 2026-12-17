@@ -2,6 +2,11 @@
   "artifact": "17151048011",
   "fingerprint": "0ac930bc183ba5f1640ace20d1adb5a685b2b00387d13a13fff2870b59fe07dc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1264-SandoghSabaGostarTamin/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1264-SandoghSabaGostarTamin/02-00_Structure.jpg",
+      "message_id": 50453
+    }
+  ],
+  "in_flight": null
 }
