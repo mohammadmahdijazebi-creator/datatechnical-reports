@@ -2,6 +2,11 @@
   "artifact": "17074489767",
   "fingerprint": "4ad7a4832ae6ae01a133c8d382c22a2fb9524fc58ca3a20d44bfcf1441ce5550",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/595-HEAFARIN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/595-HEAFARIN/02-00_Structure.jpg",
+      "message_id": 47761
+    }
+  ],
+  "in_flight": null
 }
