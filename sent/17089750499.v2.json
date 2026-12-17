@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/787-KHMOHAREKE/31-31_Classic_Elliott.jpg",
       "message_id": 48562
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/789-KHNASIR/02-00_Structure.jpg",
+      "message_id": 48563
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/789-KHNASIR/02-00_Structure.jpg"
+  "in_flight": null
 }
