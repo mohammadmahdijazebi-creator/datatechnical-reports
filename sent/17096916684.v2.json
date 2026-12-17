@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/872-MEHR/30-30_Neely_Daily.jpg",
       "message_id": 48966
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/872-MEHR/31-31_Classic_Elliott.jpg",
+      "message_id": 48967
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/872-MEHR/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
