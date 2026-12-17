@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/968-OMID/05-03_Regression_Fibonacci.jpg",
       "message_id": 49323
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/968-OMID/06-26_OMID_Cash_Long_Term.jpg",
+      "message_id": 49324
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/968-OMID/06-26_OMID_Cash_Long_Term.jpg"
+  "in_flight": null
 }
