@@ -50,7 +50,7 @@ jobs:
           pip install requests pillow
           git config user.name archive-delivery
           git config user.email archive-delivery@users.noreply.github.com
-          python deliver.py
+          python archive_delivery_v2.py
         env:
           REPORT_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
           REPORT_CHANNEL_ID: ${{ secrets.REPORT_CHANNEL_ID }}
