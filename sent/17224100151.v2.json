@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1700-TECNO/31-31_Classic_Elliott.jpg",
       "message_id": 51872
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1701-TECOMBA/02-00_Structure.jpg",
+      "message_id": 51873
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1701-TECOMBA/02-00_Structure.jpg"
+  "in_flight": null
 }
