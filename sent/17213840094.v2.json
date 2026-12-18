@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1606-SHKARBON/31-31_Classic_Elliott.jpg",
       "message_id": 51426
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1607-SHKHARK/02-00_Structure.jpg",
+      "message_id": 51427
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1607-SHKHARK/02-00_Structure.jpg"
+  "in_flight": null
 }
