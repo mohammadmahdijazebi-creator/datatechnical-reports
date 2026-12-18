@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1342-SEGAZ04GH/02-00_Structure.jpg",
       "message_id": 50857
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1342-SEGAZ04GH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 50858
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1342-SEGAZ04GH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
