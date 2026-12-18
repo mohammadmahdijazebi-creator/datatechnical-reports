@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2050-ZEMAN/07-Classic_Elliott.jpg",
       "message_id": 53415
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2050-ZEMAN/08-Trend.jpg",
+      "message_id": 53416
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2050-ZEMAN/08-Trend.jpg"
+  "in_flight": null
 }
