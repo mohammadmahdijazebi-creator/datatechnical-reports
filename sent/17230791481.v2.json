@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1762-VADANA/31-31_Classic_Elliott.jpg",
       "message_id": 52118
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1763-VADEY/02-00_Structure.jpg",
+      "message_id": 52119
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1763-VADEY/02-00_Structure.jpg"
+  "in_flight": null
 }
