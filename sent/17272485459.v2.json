@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2066-ZIR9903P01/07-Classic_Elliott.jpg",
       "message_id": 53451
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2066-ZIR9903P01/08-Trend.jpg",
+      "message_id": 53452
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2066-ZIR9903P01/08-Trend.jpg"
+  "in_flight": null
 }
