@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1902-VHEKMAT/05-03_Regression_Fibonacci.jpg",
       "message_id": 52744
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1902-VHEKMAT/06-26_VHEKMAT_Cash_Long_Term.jpg",
+      "message_id": 52745
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1902-VHEKMAT/06-26_VHEKMAT_Cash_Long_Term.jpg"
+  "in_flight": null
 }
