@@ -2,6 +2,11 @@
   "artifact": "17201156061",
   "fingerprint": "ce06e2ee6430c5393066ecb3ddc5b0689220843c4bd09a4fbe2c778af2637da8",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1391-SEPARDIS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1391-SEPARDIS/02-00_Structure.jpg",
+      "message_id": 51052
+    }
+  ],
+  "in_flight": null
 }
