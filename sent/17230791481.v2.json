@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1763-VADEY/02-00_Structure.jpg",
       "message_id": 52119
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1763-VADEY/05-03_Regression_Fibonacci.jpg",
+      "message_id": 52120
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1763-VADEY/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
