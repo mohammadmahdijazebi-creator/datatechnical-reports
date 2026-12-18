@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1620-SHPAS/06-26_SHPAS_Cash_Long_Term.jpg",
       "message_id": 51504
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1620-SHPAS/07-27_Log_Waves.jpg",
+      "message_id": 51505
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1620-SHPAS/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
