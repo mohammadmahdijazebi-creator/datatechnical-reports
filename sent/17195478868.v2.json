@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1323-sa/30-30_Neely_Daily.jpg",
       "message_id": 50783
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1323-sa/31-31_Classic_Elliott.jpg",
+      "message_id": 50784
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1323-sa/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
