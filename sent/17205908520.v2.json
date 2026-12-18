@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1435-SHEFAM/31-31_Classic_Elliott.jpg",
       "message_id": 51288
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1437-SHEGOOYA/02-00_Structure.jpg",
+      "message_id": 51289
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1437-SHEGOOYA/02-00_Structure.jpg"
+  "in_flight": null
 }
