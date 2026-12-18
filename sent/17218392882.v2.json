@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1648-SIMORGH/02-00_Structure.jpg",
       "message_id": 51646
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1648-SIMORGH/05-03_Regression_Fibonacci.jpg",
+      "message_id": 51647
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1648-SIMORGH/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
