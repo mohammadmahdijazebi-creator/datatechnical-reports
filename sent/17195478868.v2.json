@@ -2,6 +2,11 @@
   "artifact": "17195478868",
   "fingerprint": "72610b7c918e5e951b9f39c6a79829d0c7c5d6d16cd014a74beee07dc7b887e0",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1321-SayerMadan/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1321-SayerMadan/02-00_Structure.jpg",
+      "message_id": 50767
+    }
+  ],
+  "in_flight": null
 }
