@@ -1277,7 +1277,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpvknj_n91/tmpu6eu5tvn/build/SEKE0012P04_20220316_error_20261218_053757_056932.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpvknj_n91/tmpu6eu5tvn/build/tmps2qvic4h/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1356,
+  "next": 1359,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17198623810"
 }
