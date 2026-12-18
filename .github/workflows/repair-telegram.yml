@@ -1,0 +1,162 @@
+name: Repair & Resume Telegram Delivery
+on:
+  workflow_dispatch:
+    inputs:
+      decision:
+        description: 'تصمیم پس از بررسی کانال'
+        type: choice
+        required: true
+        default: 'inspect — بررسی / مطمئن نیستم'
+        options:
+          - 'inspect — بررسی / مطمئن نیستم'
+          - 'absent — مطمئنم عکس ارسال نشده'
+          - 'received — عکس ارسال شده است'
+      code:
+        description: 'کد بررسی از Summary (برای اصلاح الزامی)'
+        type: string
+        default: ''
+      message_id:
+        description: 'فقط برای عکس ارسال‌شده: شماره پیام تلگرام'
+        type: string
+        default: ''
+      resume:
+        description: 'پس از اصلاح موفق، اجرای گزارش اصلی درخواست شود'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: manual-market-repair-v1
+  cancel-in-progress: false
+jobs:
+  repair:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check pending photo and reconcile only on explicit confirmation
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DECISION: ${{ inputs.decision }}
+          CODE: ${{ inputs.code }}
+          MESSAGE_ID: ${{ inputs.message_id }}
+          RESUME: ${{ inputs.resume }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, os, re, subprocess, tempfile, zipfile
+          from pathlib import Path
+          from urllib.parse import urlencode
+          env = os.environ
+          repo = 'repos/' + env['GITHUB_REPOSITORY']
+          action = env['DECISION'].split()[0]
+          def note(s):
+              print(s, flush=True)
+              with open(env['GITHUB_STEP_SUMMARY'], 'a') as f: print(s+'\n', file=f)
+          def check(ok, msg):
+              if not ok:
+                  note('⛔ '+msg)
+                  raise SystemExit(1)
+          def run(*args): return subprocess.check_output(args)
+          def api(path): return json.loads(run('gh','api',repo+'/'+path))
+          def unique(items):
+              check(len(items)==len(dict(items)), 'Duplicate JSON key')
+              return dict(items)
+          def parse(data): return json.loads(data, object_pairs_hook=unique)
+          def current():
+              r = api('releases/latest')
+              tag = r['tag_name']
+              a = [x for x in r['assets'] if x['name']=='BoorsData.rar' and x['state']=='uploaded']
+              check(re.fullmatch(r'market-[0-9]{8}(-[0-9]+)?',tag) and len(a)==1 and re.fullmatch('sha256:[a-f0-9]{64}',a[0]['digest'] or ''), 'Invalid latest market release')
+              return tag,a[0]['digest'][7:]
+          def idle():
+              for status in ('in_progress','queued','waiting','pending','requested'):
+                  check(api('actions/workflows/archive.yml/runs?status='+status+'&per_page=1')['total_count']==0, 'ارسال اصلی فعال یا در صف است؛ پس از پایان دوباره بررسی کنید.')
+          def end(msg):
+              note(msg+' — بدون تغییر و بدون درخواست ارسال.')
+              raise SystemExit(0 if action=='inspect' else 1)
+          tag,sha = current()
+          note('## '+tag)
+          state = Path('market-progress',sha+'.json')
+          if not state.exists(): end('برای این ریلیز هنوز فایل پیشرفت وجود ندارد')
+          progress = parse(state.read_bytes())
+          aid = progress.get('pending_delivery')
+          if aid is None: end('بسته معلق وجود ندارد')
+          check(isinstance(aid,str) and re.fullmatch('[0-9]+',aid) and progress.get('complete') is False, 'Invalid progress')
+          note(f"بسته: `{aid}` | پیشرفت: `{progress['next']}/{progress['total']}`")
+          p = Path('sent',aid+'.v2.json')
+          marker = Path('sent',aid+'.txt')
+          check(not any((Path('sent/history')/aid[-2:]/x.name).exists() for x in (p,marker)), 'Archived receipt')
+          if marker.read_bytes()==b'complete\n': end('بسته کامل است؛ تطبیق با گردش اصلی انجام می‌شود')
+          check(marker.read_bytes()==b'started; do not retry automatically\n' and not p.is_symlink(), 'Invalid receipt marker')
+          raw = p.read_bytes()
+          head = run('git','rev-parse','HEAD').decode().strip()
+          history = api('commits?'+urlencode(dict(path=str(p),sha=head,per_page=2)))
+          rev = history[0]['sha']
+          try: j = parse(raw)
+          except json.JSONDecodeError:
+              note('⚠️ فایل JSON ناقص است. بررسی نسخه قبلی در Git…')
+              check(len(history)==2, 'Missing previous version')
+              old = run('gh','api','-H','Accept: application/vnd.github.raw+json',repo+'/contents/'+str(p)+'?ref='+history[1]['sha'])
+              j = parse(old)
+              check(isinstance(j.get('in_flight'),str) and parse(raw.rstrip()+b'}') in (j,dict(j,in_flight=None)), 'Unsafe recovery: unexpected changes')
+              note('تصویر بلاتکلیف از نسخه معتبر قبلی بازیابی شد؛ هنوز چیزی ذخیره نشده است.')
+          check(set(j) in ({'artifact','fingerprint','chat','confirmed','in_flight'},{'artifact','fingerprint','chat','confirmed','in_flight','normalize_once'}) and j['artifact']==aid and type(j['chat']) is int and j['chat']<0 and re.fullmatch('[a-f0-9]{64}',j['fingerprint']), 'Invalid journal')
+          done = j['confirmed']; last = 0
+          check(isinstance(done,list),'Invalid confirmations')
+          for x in done:
+              check(set(x)=={'file','message_id'} and isinstance(x['file'],str) and type(x['message_id']) is int and x['message_id']>last,'Invalid confirmation order')
+              last=x['message_id']
+          key = j['in_flight']
+          if key is None: end('رسید فعلی عکس بلاتکلیف ندارد؛ در صورت ویرایش دستی، پیش از ادامه تاریخچه را بررسی کنید')
+          check(isinstance(key,str) and re.fullmatch(r'Ready-to-Send/[0-9-]+/[0-9]+-[^/`\r\n]+/[^/`\r\n]+\.jpg',key) and j.get('normalize_once',key)==key and all(x['file']!=key for x in done),'Invalid target')
+          token = hashlib.sha256(b'\0'.join([tag.encode(),state.read_bytes(),rev.encode(),raw,key.encode()])).hexdigest()[:16]
+          note(f"نماد: `{key.split('/')[2].split('-',1)[1]}` | عکس شماره {len(done)+1} در بسته")
+          note(f'`{key}`')
+          note(f"تأییدشده: {len(done)} | آخرین شماره پیام در این بسته: `{last or '—'}` | کانال: `{j['chat']}`")
+          note('کد بررسی / Confirmation code: `'+token+'`')
+          if action=='inspect': end('وضعیت را در تلگرام بررسی کنید')
+          check(action in ('absent','received') and env['CODE'].strip()==token, 'کد اشتباه یا قدیمی است؛ دوباره inspect بگیرید.')
+          mid=env['MESSAGE_ID'].strip()
+          check((action=='absent' and not mid) or (action=='received' and re.fullmatch('[1-9][0-9]{0,9}',mid) and last<int(mid)<=2147483647),'Invalid or conflicting message ID')
+          idle()
+          subprocess.run(['python3','-m','pip','install','--quiet','--only-binary=:all:','requests>=2.32.5,<3'],check=True)
+          from archive_delivery_v2 import plan
+          with tempfile.TemporaryDirectory() as tmp:
+              root=Path(tmp); bundle=root/'batch.zip'
+              with bundle.open('wb') as f:
+                  subprocess.run(['gh','api',repo+'/actions/artifacts/'+aid+'/zip'],stdout=f,check=True)
+              with zipfile.ZipFile(bundle) as z:
+                  entries=[i for i in z.infolist() if i.filename.startswith('Ready-to-Send/')]
+                  check(entries and sum(i.file_size for i in entries)<=2_000_000_000 and len({i.filename for i in entries})==len(entries) and all('..' not in Path(i.filename).parts and '\\' not in i.filename for i in entries),'Invalid artifact')
+                  z.extractall(root,entries)
+              docs=plan(root)
+              fp=hashlib.sha256(json.dumps([(k,h) for _,_,k,h in docs],ensure_ascii=False).encode()).hexdigest()
+              check(fp==j['fingerprint'] and [x['file'] for x in done]+[key]==[d[2] for d in docs[:len(done)+1]], 'Wrong artifact, photo or confirmation order')
+          if action=='received':
+              done.append({'file':key,'message_id':int(mid)})
+              j.pop('normalize_once',None)
+          j['in_flight']=None
+          backup=Path('delivery-repair-backups',aid,env['GITHUB_RUN_ID']+'.bak')
+          backup.parent.mkdir(parents=True,exist_ok=True)
+          with backup.open('xb') as f: f.write(raw)
+          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          check(parse(p.read_bytes())==j and backup.read_bytes()==raw,'Write verification failed')
+          run('git','add','-f','--',str(p),str(backup))
+          run('git','-c','user.name=delivery-repair','-c','user.email=delivery-repair@users.noreply.github.com','commit','-m',f'Reconcile {aid}: {action} by {env["GITHUB_ACTOR"]} ({token})')
+          idle()
+          check(current()==(tag,sha),'Release changed')
+          run('git','push','origin','HEAD:refs/heads/main')
+          note(f'✅ اصلاح ثبت شد: `{action}` | نسخه پشتیبان: `{backup}`')
+          if env['RESUME']=='true':
+              idle()
+              check(current()==(tag,sha) and api('git/ref/heads/main')['object']['sha']==run('git','rev-parse','HEAD').decode().strip(),'State changed; no dispatch')
+              run('gh','workflow','run','archive.yml','--ref','main','-f','release_tag='+tag)
+              note('درخواست اجرای گردش اصلی ثبت شد. نتیجه ارسال را در Market reports from file بررسی کنید.')
+          else: note('درخواست اجرا ثبت نشد. گردش اصلی می‌تواند از رسید اصلاح‌شده ادامه دهد.')
+          PY
