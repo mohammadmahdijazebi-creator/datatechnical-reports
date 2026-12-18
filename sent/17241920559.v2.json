@@ -2,6 +2,11 @@
   "artifact": "17241920559",
   "fingerprint": "4a0c5fbc8b9c243df58e0c227358c23f22af39d9d14433a0780f12074288a98b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1856-VASEKORD/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1856-VASEKORD/02-00_Structure.jpg",
+      "message_id": 52554
+    }
+  ],
+  "in_flight": null
 }
