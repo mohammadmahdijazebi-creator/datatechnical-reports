@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1655-SITA/05-03_Regression_Fibonacci.jpg",
       "message_id": 51671
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1655-SITA/06-26_SITA_Cash_Long_Term.jpg",
+      "message_id": 51672
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1655-SITA/06-26_SITA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
