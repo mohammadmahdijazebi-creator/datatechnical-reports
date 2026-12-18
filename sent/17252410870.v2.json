@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1918-ZAF0008P15/02-00_Structure.jpg",
       "message_id": 52824
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1918-ZAF0008P15/05-03_Regression_Fibonacci.jpg",
+      "message_id": 52825
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1918-ZAF0008P15/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
