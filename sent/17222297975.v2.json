@@ -2,6 +2,11 @@
   "artifact": "17222297975",
   "fingerprint": "237cfd716b6f0b494505fe134098b433a51575b223119d49ee31df731de2bb5a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1691-TARAZ/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1691-TARAZ/02-00_Structure.jpg",
+      "message_id": 51843
+    }
+  ],
+  "in_flight": null
 }
