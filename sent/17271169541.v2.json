@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2073-ZORAT/08-Trend.jpg",
       "message_id": 53467
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2073-ZORAT/09-MultiDegree.jpg",
+      "message_id": 53468
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2073-ZORAT/09-MultiDegree.jpg"
+  "in_flight": null
 }
