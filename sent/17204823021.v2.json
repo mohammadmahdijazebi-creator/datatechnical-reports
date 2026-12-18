@@ -2,6 +2,11 @@
   "artifact": "17204823021",
   "fingerprint": "1475730bb197e9eba3ace8bd06916b25a9ec5d67005cdfd9b24f01cc5377ea98",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1426-SHAROM/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1426-SHAROM/02-00_Structure.jpg",
+      "message_id": 51235
+    }
+  ],
+  "in_flight": null
 }
