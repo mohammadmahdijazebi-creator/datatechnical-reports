@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1698-TEATMOS/05-03_Regression_Fibonacci.jpg",
       "message_id": 51862
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1698-TEATMOS/06-26_TEATMOS_Cash_Long_Term.jpg",
+      "message_id": 51863
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1698-TEATMOS/06-26_TEATMOS_Cash_Long_Term.jpg"
+  "in_flight": null
 }
