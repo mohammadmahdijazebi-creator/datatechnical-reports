@@ -2,6 +2,11 @@
   "artifact": "17240743419",
   "fingerprint": "574999bfa995e3b79ad41f16e0636f629b7d592c2c105779dfaee3ab3429b4a8",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1861-VASEPAHAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1861-VASEPAHAN/02-00_Structure.jpg",
+      "message_id": 52566
+    }
+  ],
+  "in_flight": null
 }
