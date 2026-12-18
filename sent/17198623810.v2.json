@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1357-SEKE0112P03/30-30_Neely_Daily.jpg",
       "message_id": 50924
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1357-SEKE0112P03/31-31_Classic_Elliott.jpg",
+      "message_id": 50925
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1357-SEKE0112P03/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
