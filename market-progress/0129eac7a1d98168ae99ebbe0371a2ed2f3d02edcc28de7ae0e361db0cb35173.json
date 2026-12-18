@@ -1783,9 +1783,14 @@
     [
       "VASOOGH_Share_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp_kb9sr_0/tmp8alljdut/build/VASOOGH_20261117_error_20261218_160108_144386.log\nf._make_engine(f, self.engine)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/readers.py\", line 1898, in _make_engine\n    return mapping[engine](f, **self.options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py\", line 93, in __init__\n    self._reader = parsers.TextReader(src, **kwds)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pandas/_libs/parsers.pyx\", line 581, in pandas._libs.parsers.TextReader.__cinit__\npandas.errors.EmptyDataError: No columns to parse from file"
+    ],
+    [
+      "VATABAR_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpku7pbdbt/tmpmd8l3yqf/build/VATABAR_20261214_error_20261218_162411_118454.log\nt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpku7pbdbt/tmpmd8l3yqf/build/tmpzt975h2j/program/build_report.py', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpku7pbdbt/tmpmd8l3yqf/build/tmpzt975h2j/work/VATABAR_20261214/input.txt', '--symbol', 'VATABAR', '--out', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpku7pbdbt/tmpmd8l3yqf/build/tmpzt975h2j/work/VATABAR_20261214/fib']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1875,
+  "next": 1878,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17245995188"
 }
