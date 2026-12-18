@@ -2,6 +2,11 @@
   "artifact": "17207495387",
   "fingerprint": "26c5ed109c492d7f0bd3b01b27139435f5cb05090eeee160aa56695048e314b2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1450-SHETRAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1450-SHETRAN/02-00_Structure.jpg",
+      "message_id": 51343
+    }
+  ],
+  "in_flight": null
 }
