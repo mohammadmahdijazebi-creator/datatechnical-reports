@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1655-SITA/30-30_Neely_Daily.jpg",
       "message_id": 51674
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1655-SITA/31-31_Classic_Elliott.jpg",
+      "message_id": 51675
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1655-SITA/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
