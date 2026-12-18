@@ -42,7 +42,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1808-VANAFT/07-27_Log_Waves.jpg",
       "message_id": 52356
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1808-VANAFT/30-30_Neely_Daily.jpg",
+      "message_id": 52357
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1808-VANAFT/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
