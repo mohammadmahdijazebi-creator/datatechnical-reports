@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1832-VASANAT/02-00_Structure.jpg",
       "message_id": 52473
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1832-VASANAT/05-03_Regression_Fibonacci.jpg",
+      "message_id": 52474
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1832-VASANAT/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
