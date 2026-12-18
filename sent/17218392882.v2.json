@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1650-SINAETF/05-03_Regression_Fibonacci.jpg",
       "message_id": 51653
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1650-SINAETF/06-26_SINAETF_Cash_Long_Term.jpg",
+      "message_id": 51654
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1650-SINAETF/06-26_SINAETF_Cash_Long_Term.jpg"
+  "in_flight": null
 }
