@@ -2,6 +2,11 @@
   "artifact": "17198197585",
   "fingerprint": "8535d0de5e7a321bb076ef1d0c8d68bff06cdb09dc6f45fc4e68d7750e0a435d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1348-SEHAM/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1348-SEHAM/02-00_Structure.jpg",
+      "message_id": 50890
+    }
+  ],
+  "in_flight": null
 }
