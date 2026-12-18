@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1455-SHGOL/05-03_Regression_Fibonacci.jpg",
       "message_id": 51374
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1455-SHGOL/06-26_SHGOL_Cash_Long_Term.jpg",
+      "message_id": 51375
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1455-SHGOL/06-26_SHGOL_Cash_Long_Term.jpg"
+  "in_flight": null
 }
