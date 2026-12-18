@@ -2,6 +2,11 @@
   "artifact": "17205908520",
   "fingerprint": "3c7457ee1c3358dc62122825010c0029d385e33b1333cf3ce8df8e49b1b69979",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1435-SHEFAM/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1435-SHEFAM/02-00_Structure.jpg",
+      "message_id": 51283
+    }
+  ],
+  "in_flight": null
 }
