@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1619-SHPARS/07-27_Log_Waves.jpg",
       "message_id": 51499
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1619-SHPARS/30-30_Neely_Daily.jpg",
+      "message_id": 51500
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1619-SHPARS/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
