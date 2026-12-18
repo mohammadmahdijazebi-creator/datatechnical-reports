@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1778-VAKAR/02-00_Structure.jpg",
       "message_id": 52197
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1778-VAKAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 52198
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1778-VAKAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
