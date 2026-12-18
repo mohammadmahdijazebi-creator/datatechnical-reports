@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2054-ZEYTOON/08-Trend.jpg",
       "message_id": 53428
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2054-ZEYTOON/09-MultiDegree.jpg",
+      "message_id": 53429
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2054-ZEYTOON/09-MultiDegree.jpg"
+  "in_flight": null
 }
