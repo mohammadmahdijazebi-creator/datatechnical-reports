@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1419-SHAHR/05-03_Regression_Fibonacci.jpg",
       "message_id": 51191
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1419-SHAHR/06-26_SHAHR_Cash_Long_Term.jpg",
+      "message_id": 51192
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1419-SHAHR/06-26_SHAHR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
