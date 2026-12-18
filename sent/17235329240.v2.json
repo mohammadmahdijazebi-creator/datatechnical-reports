@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1815-VAPAKHSH/05-03_Regression_Fibonacci.jpg",
       "message_id": 52390
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1815-VAPAKHSH/06-26_VAPAKHSH_Cash_Long_Term.jpg",
+      "message_id": 52391
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1815-VAPAKHSH/06-26_VAPAKHSH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
