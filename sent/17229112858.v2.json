@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1755-VABARGH/05-03_Regression_Fibonacci.jpg",
       "message_id": 52078
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1755-VABARGH/06-26_VABARGH_Cash_Long_Term.jpg",
+      "message_id": 52079
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1755-VABARGH/06-26_VABARGH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
