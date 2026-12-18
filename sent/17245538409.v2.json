@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1890-VEAZAR/05-03_Regression_Fibonacci.jpg",
       "message_id": 52696
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1890-VEAZAR/06-26_VEAZAR_Cash_Long_Term.jpg",
+      "message_id": 52697
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1890-VEAZAR/06-26_VEAZAR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
