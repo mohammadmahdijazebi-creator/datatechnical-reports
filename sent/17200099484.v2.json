@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1382-SENAM/02-00_Structure.jpg",
       "message_id": 51010
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1382-SENAM/05-03_Regression_Fibonacci.jpg",
+      "message_id": 51011
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1382-SENAM/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
