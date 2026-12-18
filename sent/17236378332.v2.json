@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1817-VAPASAR/31-31_Classic_Elliott.jpg",
       "message_id": 52406
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1818-VAPAYA/02-00_Structure.jpg",
+      "message_id": 52407
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1818-VAPAYA/02-00_Structure.jpg"
+  "in_flight": null
 }
