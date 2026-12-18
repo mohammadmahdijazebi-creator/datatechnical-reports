@@ -2,6 +2,11 @@
   "artifact": "17202928162",
   "fingerprint": "cc0f73007edde42b29ad64db0e6db42e9e63a95cd74a3a1eff275617451509b8",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1402-SEPORDE/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1402-SEPORDE/02-00_Structure.jpg",
+      "message_id": 51097
+    }
+  ],
+  "in_flight": null
 }
