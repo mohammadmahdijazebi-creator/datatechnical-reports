@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1459-SHIRAN/31-31_Classic_Elliott.jpg",
       "message_id": 51396
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1460-SHIRAZ/02-00_Structure.jpg",
+      "message_id": 51397
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1460-SHIRAZ/02-00_Structure.jpg"
+  "in_flight": null
 }
