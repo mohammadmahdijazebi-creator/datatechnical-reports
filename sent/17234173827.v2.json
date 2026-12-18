@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1806-VAMOALEM/05-03_Regression_Fibonacci.jpg",
       "message_id": 52342
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1806-VAMOALEM/06-26_VAMOALEM_Cash_Long_Term.jpg",
+      "message_id": 52343
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1806-VAMOALEM/06-26_VAMOALEM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
