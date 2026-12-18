@@ -2,6 +2,11 @@
   "artifact": "17240637163",
   "fingerprint": "5bd84b11252cea3de8dac91bf8e6fbe0e76bffe5f06ea0c6e506c94b50b48f79",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1852-VASEKERMAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1852-VASEKERMAN/02-00_Structure.jpg",
+      "message_id": 52542
+    }
+  ],
+  "in_flight": null
 }
