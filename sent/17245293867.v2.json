@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1883-VATOSAM/31-31_Classic_Elliott.jpg",
       "message_id": 52664
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1884-VATOSA/02-00_Structure.jpg",
+      "message_id": 52665
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1884-VATOSA/02-00_Structure.jpg"
+  "in_flight": null
 }
