@@ -2,6 +2,11 @@
   "artifact": "17229112858",
   "fingerprint": "f00cf887dae25853ce109b31dc28ba1c4ae1e4ed126dfc1bf94d9e7174ec9a5c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1753-VABAHMAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1753-VABAHMAN/02-00_Structure.jpg",
+      "message_id": 52065
+    }
+  ],
+  "in_flight": null
 }
