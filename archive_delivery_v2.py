@@ -17,8 +17,8 @@ def plan(root):
         expected = names(label)
         actual = [p.name for p in docs]
         # Never reinterpret a partially delivered legacy album as a new one.
-        if actual != expected or len(actual) != 6:
-            stop('Expected six approved photos. Check pending delivery and channel before retrying.')
+        if actual != expected or len(actual) != 3:
+            stop('Expected three approved photos. Check pending delivery and channel before retrying.')
         for i, p in enumerate(docs, 1):
             if not p.is_file() or not 0 < p.stat().st_size <= 9_500_000: stop('Invalid photo')
             data = p.read_bytes()

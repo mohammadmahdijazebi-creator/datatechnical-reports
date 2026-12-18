@@ -1,15 +1,27 @@
-"""Archive album: previous positions 02, 03, 04, 05, 09, 10 in that order."""
-KEEP = ((2,'00_Structure'), (5,'03_Regression_Fibonacci'),
-        (6,'26_{s}_Cash_Long_Term'), (7,'27_Log_Waves'),
-        (30,'30_Neely_Daily'), (31,'31_Classic_Elliott'))
+"""The only approved BoorsData images, in Telegram order."""
 
 def names(label):
-    return [f'{n:02d}-{stem.format(s=label)}.jpg' for n,stem in KEEP]
+    return ['07-Classic_Elliott.jpg', '08-Trend.jpg', '09-MultiDegree.jpg']
 
-def package(source, label, target):
-    from channel_run import photo
-    target.mkdir(parents=True, exist_ok=False)
-    for (_,stem), name in zip(KEEP,names(label)):
-        src = source / (stem.format(s=label) + '.png')
-        with photo(src) as jpg:
-            (target/name).write_bytes(jpg.read())
+
+def package(rows, label, target):
+    from io import BytesIO
+    from PIL import Image
+    from boors import classic, trend, multidegree
+    if not label or any(c in label for c in '/\\\r\n\0'):
+        raise ValueError('Unsafe symbol')
+    symbol = 'AHROM' if label == 'اهرم' else label
+    target.mkdir(parents=True)
+    a, b, c = [target / name for name in names(label)]
+    with BytesIO() as buffer:
+        buffer.name = 'classic.png'
+        classic.render(rows, symbol, buffer)
+        buffer.seek(0)
+        snapshot = trend.snapshot(rows, symbol, buffer)
+        buffer.seek(0)
+        with Image.open(buffer) as image:
+            image.convert('RGB').save(a, quality=95, optimize=True)
+    with trend.draw(snapshot) as image:
+        image.save(b, quality=95, optimize=True)
+    with multidegree.draw(rows, symbol) as image:
+        image.save(c, quality=95, optimize=True)

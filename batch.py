@@ -3,17 +3,12 @@ from pathlib import Path
 import hashlib
 import json
 import os
-import shutil
 import tempfile
 import traceback
 
 from inventory import inventory
-import channel_run  # configures the shared program import path
-from neely_daily import render as render_daily, FILE as DAILY_IMAGE
-from classic_elliott import render as render_classic, FILE as CLASSIC_IMAGE
+from boors.daily import single
 from archive_photos import package
-from studio_service import single
-from full26 import build
 
 
 def run():
@@ -46,19 +41,16 @@ def run():
             with tempfile.TemporaryDirectory(dir=tmp) as work:
                 stage = Path(work)/'package'
                 try:
-                    data, _ = single(path)
-                    if len(data['1day']) < 52:
+                    data = single(path)
+                    if len(data) < 52:
                         short.append(name); continue
-                    (_, image), _ = build(data, label, Path(work)/'build', print, include_atlas=False)
-                    render_daily(data['1day'], label, image.parent / DAILY_IMAGE)
-                    render_classic(data['1day'], label, image.parent / CLASSIC_IMAGE)
+                    target = stage/'Ready-to-Send'/iso/f'{i+1:03d}-{label}'
+                    package(data, label, target)
                 except (MemoryError, OSError) as exc:
                     if isinstance(exc, MemoryError) or exc.errno in (28, 12, 30): raise
                     traceback.print_exc(); failed.append([name, str(exc)[-1500:]]); continue
                 except Exception as exc:
                     traceback.print_exc(); failed.append([name, str(exc)[-1500:]]); continue
-                target = stage/'Ready-to-Send'/iso/f'{i+1:03d}-{label}'
-                package(image.parent, label, target)  # fail before checkpoint on an incomplete photo set
                 dest = root/target.relative_to(stage)
                 dest.parent.mkdir(parents=True, exist_ok=True); target.rename(dest)
                 deliveries.append((label, dest))
