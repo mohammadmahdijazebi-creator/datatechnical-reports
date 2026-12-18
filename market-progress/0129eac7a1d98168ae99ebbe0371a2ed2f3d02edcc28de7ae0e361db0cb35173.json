@@ -1329,7 +1329,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmppsx1ff8a/tmpwplae9co/build/SEPIDMA_20261216_error_20261218_062555_860653.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmppsx1ff8a/tmpwplae9co/build/tmpjbpzodig/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1404,
+  "next": 1407,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17204141444"
 }
