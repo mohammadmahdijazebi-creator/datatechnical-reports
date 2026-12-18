@@ -2,6 +2,11 @@
   "artifact": "17215748026",
   "fingerprint": "796473ce3420f5f01f6b18750b94f41af5eb94586f8d359b90de6e2e96cd78fb",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1639-SilverFutureContract/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1639-SilverFutureContract/02-00_Structure.jpg",
+      "message_id": 51595
+    }
+  ],
+  "in_flight": null
 }
