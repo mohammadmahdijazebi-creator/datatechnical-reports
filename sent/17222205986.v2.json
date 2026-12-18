@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1683-TALA/05-03_Regression_Fibonacci.jpg",
       "message_id": 51793
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1683-TALA/06-26_TALA_Cash_Long_Term.jpg",
+      "message_id": 51794
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1683-TALA/06-26_TALA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
