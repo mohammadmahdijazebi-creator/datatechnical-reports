@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1608-SHKOLOR/02-00_Structure.jpg",
       "message_id": 51442
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1608-SHKOLOR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 51443
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1608-SHKOLOR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
