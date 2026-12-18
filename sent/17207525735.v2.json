@@ -2,6 +2,11 @@
   "artifact": "17207525735",
   "fingerprint": "47bbfca90d38877c47726d97a97d8d08bc3cfdc209ee67df696816ba3a54e0f1",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1453-SHFARS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1453-SHFARS/02-00_Structure.jpg",
+      "message_id": 51361
+    }
+  ],
+  "in_flight": null
 }
