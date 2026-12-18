@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1410-SESHARGH/05-03_Regression_Fibonacci.jpg",
       "message_id": 51140
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1410-SESHARGH/06-26_SESHARGH_Cash_Long_Term.jpg",
+      "message_id": 51141
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1410-SESHARGH/06-26_SESHARGH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
