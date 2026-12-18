@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2046-ZEKOSAR/08-Trend.jpg",
       "message_id": 53395
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2046-ZEKOSAR/09-MultiDegree.jpg",
+      "message_id": 53396
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2046-ZEKOSAR/09-MultiDegree.jpg"
+  "in_flight": null
 }
