@@ -2,6 +2,11 @@
   "artifact": "17236830938",
   "fingerprint": "99e39d705b6b13818bee4cf6dbcecf6a8b28db97603c78a11e0f5b3bace86f81",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1807-VAMOSHAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1807-VAMOSHAN/02-00_Structure.jpg",
+      "message_id": 52347
+    }
+  ],
+  "in_flight": null
 }
