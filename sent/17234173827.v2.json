@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1806-VAMOALEM/02-00_Structure.jpg",
       "message_id": 52341
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1806-VAMOALEM/05-03_Regression_Fibonacci.jpg",
+      "message_id": 52342
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1806-VAMOALEM/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
