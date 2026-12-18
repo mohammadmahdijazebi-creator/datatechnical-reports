@@ -2,6 +2,11 @@
   "artifact": "17232117935",
   "fingerprint": "5bb336792bd3b660ed27a73bef394e54fc656c8e5687adf480e356e1336aee2a",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1780-VAKEGHADIR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1780-VAKEGHADIR/02-00_Structure.jpg",
+      "message_id": 52209
+    }
+  ],
+  "in_flight": null
 }
