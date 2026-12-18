@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1629-SHSPA/07-27_Log_Waves.jpg",
       "message_id": 51562
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1629-SHSPA/30-30_Neely_Daily.jpg",
+      "message_id": 51563
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1629-SHSPA/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
