@@ -2,6 +2,11 @@
   "artifact": "17201552123",
   "fingerprint": "0ba52498a023c6650defd32957fba3ed441de0d826ef5d1ab0f335a3cb69d7ec",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1396-SEPIDAR/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1396-SEPIDAR/02-00_Structure.jpg",
+      "message_id": 51064
+    }
+  ],
+  "in_flight": null
 }
