@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1727-TIRA/02-00_Structure.jpg",
       "message_id": 51987
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1727-TIRA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 51988
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1727-TIRA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
