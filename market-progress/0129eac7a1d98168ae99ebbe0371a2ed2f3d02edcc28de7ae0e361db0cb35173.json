@@ -1611,9 +1611,14 @@
     [
       "tavannormal_D.txt",
       "کندل روزانهٔ تکراری: 2022-11-16"
+    ],
+    [
+      "technogold_D.txt",
+      "کندل روزانهٔ تکراری: 2026-04-14"
     ]
   ],
-  "next": 1698,
+  "next": 1701,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17224100151"
 }
