@@ -2,6 +2,11 @@
   "artifact": "17220546272",
   "fingerprint": "a1f07cbcc5b75abacf6fd1e9d2c77d04efeb006a16ac7da8c41c958cea2ae471",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1663-SwissFranc/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1663-SwissFranc/02-00_Structure.jpg",
+      "message_id": 51708
+    }
+  ],
+  "in_flight": null
 }
