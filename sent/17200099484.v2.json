@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1382-SENAM/05-03_Regression_Fibonacci.jpg",
       "message_id": 51011
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1382-SENAM/06-26_SENAM_Cash_Long_Term.jpg",
+      "message_id": 51012
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1382-SENAM/06-26_SENAM_Cash_Long_Term.jpg"
+  "in_flight": null
 }
