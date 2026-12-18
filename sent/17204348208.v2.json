@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1415-SETRAN/31-31_Classic_Elliott.jpg",
       "message_id": 51171
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1416-SEZAGROS/02-00_Structure.jpg",
+      "message_id": 51172
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1416-SEZAGROS/02-00_Structure.jpg"
+  "in_flight": null
 }
