@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1341-SEFASI/05-03_Regression_Fibonacci.jpg",
       "message_id": 50852
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1341-SEFASI/06-26_SEFASI_Cash_Long_Term.jpg",
+      "message_id": 50853
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1341-SEFASI/06-26_SEFASI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
