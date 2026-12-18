@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1608-SHKOLOR/05-03_Regression_Fibonacci.jpg",
       "message_id": 51443
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1608-SHKOLOR/06-26_SHKOLOR_Cash_Long_Term.jpg",
+      "message_id": 51444
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1608-SHKOLOR/06-26_SHKOLOR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
