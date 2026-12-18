@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1779-VAKEBAHMAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 52204
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1779-VAKEBAHMAN/06-26_VAKEBAHMAN_Cash_Long_Term.jpg",
+      "message_id": 52205
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1779-VAKEBAHMAN/06-26_VAKEBAHMAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
