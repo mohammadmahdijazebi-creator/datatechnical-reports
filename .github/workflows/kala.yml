@@ -456,7 +456,7 @@ jobs:
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
           PY
-      - name: Render six charts and send one album plus Excel
+      - name: Render ten photos and send one album (Excel archived only)
         env:
           MODE: ${{ inputs.confirm || 'EXPORT' }}
           TELEGRAM_BOT_TOKEN: ${{ inputs.confirm != 'CHECK' && secrets.REPORT_BOT_TOKEN || '' }}
@@ -476,14 +476,14 @@ jobs:
           if os.environ['MODE'] not in ('TEST','EXPORT','CHECK'): raise ValueError('Invalid mode')
           if os.environ['MODE']=='CHECK':
               from PIL import Image
-              names=['pair15','pair60','quality','hourly','wave','wave_h1']
+              names=['pair15','pair60','quality','hourly','classic_m15','classic_h1','trend_m15','trend_h1','micro_m15','micro_h1']
               with ZipFile('report.xlsx') as book: assert book.testzip() is None
               dest=Path(os.environ['GITHUB_WORKSPACE'])/'preview'
               dest.mkdir(exist_ok=True)
               for i,name in enumerate(names,1):
                   with Image.open(name+'.png') as im: im.verify()
                   shutil.copyfile(name+'.png',dest/f'{i}-{name}.png')
-              print('CHECK_OK=YES; PHOTOS=6; XLSX=YES; TELEGRAM=OFF')
+              print('CHECK_OK=YES; PHOTOS=10; XLSX=ARCHIVE_ONLY; TELEGRAM=OFF')
           else:
               send(root,stamps,symbol)
           PY
