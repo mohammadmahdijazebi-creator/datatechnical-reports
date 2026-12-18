@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1433-SHBEHRAN/31-31_Classic_Elliott.jpg",
       "message_id": 51276
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1434-SHDOOS/02-00_Structure.jpg",
+      "message_id": 51277
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1434-SHDOOS/02-00_Structure.jpg"
+  "in_flight": null
 }
