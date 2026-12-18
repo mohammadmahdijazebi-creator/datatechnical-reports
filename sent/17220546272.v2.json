@@ -66,7 +66,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1665-SyrianPound/07-27_Log_Waves.jpg",
       "message_id": 51723
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1665-SyrianPound/30-30_Neely_Daily.jpg",
+      "message_id": 51724
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1665-SyrianPound/30-30_Neely_Daily.jpg"
+  "in_flight": null
 }
