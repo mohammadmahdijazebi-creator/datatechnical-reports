@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1667-s/31-31_Classic_Elliott.jpg",
       "message_id": 51731
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1668-TAAM/02-00_Structure.jpg",
+      "message_id": 51732
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1668-TAAM/02-00_Structure.jpg"
+  "in_flight": null
 }
