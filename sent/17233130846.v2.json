@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1776-VAJAMI/02-00_Structure.jpg",
       "message_id": 52185
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1776-VAJAMI/05-03_Regression_Fibonacci.jpg",
+      "message_id": 52186
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1776-VAJAMI/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
