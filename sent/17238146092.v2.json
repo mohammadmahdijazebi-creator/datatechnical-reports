@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1820-VAPOST/05-03_Regression_Fibonacci.jpg",
       "message_id": 52420
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1820-VAPOST/06-26_VAPOST_Cash_Long_Term.jpg",
+      "message_id": 52421
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1820-VAPOST/06-26_VAPOST_Cash_Long_Term.jpg"
+  "in_flight": null
 }
