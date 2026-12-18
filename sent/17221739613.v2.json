@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1693-TASICO/02-00_Structure.jpg",
       "message_id": 51849
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1693-TASICO/05-03_Regression_Fibonacci.jpg",
+      "message_id": 51850
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1693-TASICO/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
