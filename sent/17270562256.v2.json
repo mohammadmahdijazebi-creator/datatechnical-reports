@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2051-ZEPARS/08-Trend.jpg",
       "message_id": 53419
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2051-ZEPARS/09-MultiDegree.jpg",
+      "message_id": 53420
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2051-ZEPARS/09-MultiDegree.jpg"
+  "in_flight": null
 }
