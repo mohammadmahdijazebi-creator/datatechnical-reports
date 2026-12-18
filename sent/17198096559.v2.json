@@ -70,7 +70,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1338-SEESFA/30-30_Neely_Daily.jpg",
       "message_id": 50837
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1338-SEESFA/31-31_Classic_Elliott.jpg",
+      "message_id": 50838
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1338-SEESFA/31-31_Classic_Elliott.jpg"
+  "in_flight": null
 }
