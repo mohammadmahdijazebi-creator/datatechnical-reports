@@ -2,6 +2,11 @@
   "artifact": "17234374136",
   "fingerprint": "5142eaea96ad92f54c2877f223602804cab9f6191269d97ea2a443e2f1e90f98",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1801-VAMAPNA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1801-VAMAPNA/02-00_Structure.jpg",
+      "message_id": 52323
+    }
+  ],
+  "in_flight": null
 }
