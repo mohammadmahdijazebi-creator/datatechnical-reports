@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1898-VEMODIR/05-03_Regression_Fibonacci.jpg",
       "message_id": 52738
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1898-VEMODIR/06-26_VEMODIR_Cash_Long_Term.jpg",
+      "message_id": 52739
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1898-VEMODIR/06-26_VEMODIR_Cash_Long_Term.jpg"
+  "in_flight": null
 }
