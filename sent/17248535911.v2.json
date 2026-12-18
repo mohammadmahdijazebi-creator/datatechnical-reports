@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1905-VOLTAGE/05-03_Regression_Fibonacci.jpg",
       "message_id": 52762
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1905-VOLTAGE/06-26_VOLTAGE_Cash_Long_Term.jpg",
+      "message_id": 52763
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1905-VOLTAGE/06-26_VOLTAGE_Cash_Long_Term.jpg"
+  "in_flight": null
 }
