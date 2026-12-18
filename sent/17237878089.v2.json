@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1822-VAPSA/31-31_Classic_Elliott.jpg",
       "message_id": 52436
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1824-VARAZI/02-00_Structure.jpg",
+      "message_id": 52437
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1824-VARAZI/02-00_Structure.jpg"
+  "in_flight": null
 }
