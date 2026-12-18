@@ -1629,7 +1629,8 @@
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmp6_3slo79/tmpi2xommso/build/TERAK_20261214_error_20261218_121618_908396.log\n.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmp6_3slo79/tmpi2xommso/build/tmpc1kmsa4g/program/main.py\", line 11, in prepare\n    m=mask[:,k];a[m,k]=np.interp(x[m],x[~m],a[~m,k]) if m.any() else []\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy/lib/_function_base_impl.py\", line 1675, in interp\n    return interp_func(x, xp, fp, left, right)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: array of sample points is empty"
     ]
   ],
-  "next": 1722,
+  "next": 1725,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17224349865"
 }
