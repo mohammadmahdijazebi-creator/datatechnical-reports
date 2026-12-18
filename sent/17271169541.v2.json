@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2072-ZOMOROD/07-Classic_Elliott.jpg",
       "message_id": 53463
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2072-ZOMOROD/08-Trend.jpg",
+      "message_id": 53464
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2072-ZOMOROD/08-Trend.jpg"
+  "in_flight": null
 }
