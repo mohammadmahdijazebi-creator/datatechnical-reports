@@ -2,6 +2,11 @@
   "artifact": "17196084524",
   "fingerprint": "649ada271d0ab2dd69fc19f3f111f1920134edbdfd0e11d1305d00fadb802b08",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1327-SEAZARI/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1327-SEAZARI/02-00_Structure.jpg",
+      "message_id": 50803
+    }
+  ],
+  "in_flight": null
 }
