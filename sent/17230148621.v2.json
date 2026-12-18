@@ -2,6 +2,11 @@
   "artifact": "17230148621",
   "fingerprint": "7c6f01da92dc9b7ff181fde0aaf9c8805aa61773945aaf8daea8af030923342d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1756-VABEMELAT/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1756-VABEMELAT/02-00_Structure.jpg",
+      "message_id": 52083
+    }
+  ],
+  "in_flight": null
 }
