@@ -2,6 +2,11 @@
   "artifact": "17215817171",
   "fingerprint": "47b4f789763bafb435d3b47a887677c133909687f420f2e8468d9c08f78ba3e2",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1630-SHTOOKA/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1630-SHTOOKA/02-00_Structure.jpg",
+      "message_id": 51565
+    }
+  ],
+  "in_flight": null
 }
