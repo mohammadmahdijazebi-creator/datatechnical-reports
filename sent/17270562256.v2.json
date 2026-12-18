@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2052-ZESHARIF/08-Trend.jpg",
       "message_id": 53422
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2052-ZESHARIF/09-MultiDegree.jpg",
+      "message_id": 53423
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2052-ZESHARIF/09-MultiDegree.jpg"
+  "in_flight": null
 }
