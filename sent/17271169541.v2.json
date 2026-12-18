@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2072-ZOMOROD/08-Trend.jpg",
       "message_id": 53464
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2072-ZOMOROD/09-MultiDegree.jpg",
+      "message_id": 53465
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2072-ZOMOROD/09-MultiDegree.jpg"
+  "in_flight": null
 }
