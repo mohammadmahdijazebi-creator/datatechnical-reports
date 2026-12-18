@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1433-SHBEHRAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 51272
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1433-SHBEHRAN/06-26_SHBEHRAN_Cash_Long_Term.jpg",
+      "message_id": 51273
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1433-SHBEHRAN/06-26_SHBEHRAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
