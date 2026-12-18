@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2036-ZAR/02-00_Structure.jpg",
       "message_id": 53320
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2036-ZAR/05-03_Regression_Fibonacci.jpg",
+      "message_id": 53321
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2036-ZAR/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
