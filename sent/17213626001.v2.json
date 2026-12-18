@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1610-SHLIA/31-31_Classic_Elliott.jpg",
       "message_id": 51459
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1611-SHLORD/02-00_Structure.jpg",
+      "message_id": 51460
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1611-SHLORD/02-00_Structure.jpg"
+  "in_flight": null
 }
