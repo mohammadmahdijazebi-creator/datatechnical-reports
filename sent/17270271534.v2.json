@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2049-ZEMALARD/08-Trend.jpg",
       "message_id": 53413
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2049-ZEMALARD/09-MultiDegree.jpg",
+      "message_id": 53414
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2049-ZEMALARD/09-MultiDegree.jpg"
+  "in_flight": null
 }
