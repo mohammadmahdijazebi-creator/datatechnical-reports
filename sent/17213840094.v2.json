@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1607-SHKHARK/02-00_Structure.jpg",
       "message_id": 51427
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1607-SHKHARK/05-03_Regression_Fibonacci.jpg",
+      "message_id": 51428
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1607-SHKHARK/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
