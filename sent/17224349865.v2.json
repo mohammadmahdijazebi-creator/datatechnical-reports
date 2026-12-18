@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1724-ThaiBaht/05-03_Regression_Fibonacci.jpg",
       "message_id": 51970
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1724-ThaiBaht/06-26_ThaiBaht_Cash_Long_Term.jpg",
+      "message_id": 51971
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1724-ThaiBaht/06-26_ThaiBaht_Cash_Long_Term.jpg"
+  "in_flight": null
 }
