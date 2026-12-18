@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1903-VISA/05-03_Regression_Fibonacci.jpg",
       "message_id": 52750
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1903-VISA/06-26_VISA_Cash_Long_Term.jpg",
+      "message_id": 52751
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1903-VISA/06-26_VISA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
