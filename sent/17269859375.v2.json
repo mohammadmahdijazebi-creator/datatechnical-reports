@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2045-ZEKESHT/08-Trend.jpg",
       "message_id": 53392
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2045-ZEKESHT/09-MultiDegree.jpg",
+      "message_id": 53393
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2045-ZEKESHT/09-MultiDegree.jpg"
+  "in_flight": null
 }
