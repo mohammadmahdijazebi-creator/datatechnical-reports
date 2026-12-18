@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1448-SHETAB/31-31_Classic_Elliott.jpg",
       "message_id": 51336
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1449-SHETEHRAN/02-00_Structure.jpg",
+      "message_id": 51337
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1449-SHETEHRAN/02-00_Structure.jpg"
+  "in_flight": null
 }
