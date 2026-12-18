@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2048-ZEMAHAN/07-Classic_Elliott.jpg",
       "message_id": 53409
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2048-ZEMAHAN/08-Trend.jpg",
+      "message_id": 53410
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2048-ZEMAHAN/08-Trend.jpg"
+  "in_flight": null
 }
