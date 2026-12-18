@@ -2,6 +2,11 @@
   "artifact": "17197733292",
   "fingerprint": "0c44b0a2fd6c115de98b295cbbe1bb9d5866093ec2b53eaadcc70bb5001da3e9",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1346-SEGHARB/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1346-SEGHARB/02-00_Structure.jpg",
+      "message_id": 50869
+    }
+  ],
+  "in_flight": null
 }
