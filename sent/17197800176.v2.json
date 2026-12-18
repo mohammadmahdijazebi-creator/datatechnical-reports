@@ -2,6 +2,11 @@
   "artifact": "17197800176",
   "fingerprint": "72a330cbd3d5dc9971e77a58262a86c62bf686bccbc6d9ea82ac624d1129a749",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1335-SEBEHSAZ/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1335-SEBEHSAZ/02-00_Structure.jpg",
+      "message_id": 50815
+    }
+  ],
+  "in_flight": null
 }
