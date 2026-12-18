@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1709-TEKALA/05-03_Regression_Fibonacci.jpg",
       "message_id": 51898
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1709-TEKALA/06-26_TEKALA_Cash_Long_Term.jpg",
+      "message_id": 51899
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1709-TEKALA/06-26_TEKALA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
