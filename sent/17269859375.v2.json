@@ -2,6 +2,11 @@
   "artifact": "17269859375",
   "fingerprint": "8ee92cbf6c386b5dab393b6df40bd5f100dd4253d7208cbbd12feb8712ad38f7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/2044-ZEHELAL/07-Classic_Elliott.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/2044-ZEHELAL/07-Classic_Elliott.jpg",
+      "message_id": 53388
+    }
+  ],
+  "in_flight": null
 }
