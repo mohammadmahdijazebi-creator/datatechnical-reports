@@ -1615,9 +1615,14 @@
     [
       "technogold_D.txt",
       "کندل روزانهٔ تکراری: 2026-04-14"
+    ],
+    [
+      "TEDPIX_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpkvd1vofp/tmpkya8_zva/build/TEDPIX_20261215_error_20261218_115359_524902.log\npkvd1vofp/tmpkya8_zva/build/tmpotqb7t1d/program/main.py\", line 30, in <listcomp>\n    jobs=[prepare(f) for f in sorted((root/'inputs').glob('*.txt'))];(work/'jobs.json').write_text(json.dumps({s:[name,str(w/'input.txt')] for s,name,tag,w,rows,n in jobs}),encoding='utf8');subprocess.run([sys.executable,str(base/'make_structures.py')],check=True)\n          ^^^^^^^^^^\n  File \"/home/runner/work/datatechnical-reports/datatechnical-reports/tmpkvd1vofp/tmpkya8_zva/build/tmpotqb7t1d/program/main.py\", line 14, in prepare\n    if missing.all():raise ValueError('No usable volume observations')\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: No usable volume observations"
     ]
   ],
-  "next": 1701,
+  "next": 1704,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17223731725"
 }
