@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1641-SILVER/05-03_Regression_Fibonacci.jpg",
       "message_id": 51602
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1641-SILVER/06-26_SILVER_Cash_Long_Term.jpg",
+      "message_id": 51603
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1641-SILVER/06-26_SILVER_Cash_Long_Term.jpg"
+  "in_flight": null
 }
