@@ -2,6 +2,11 @@
   "artifact": "17228054970",
   "fingerprint": "c62d7c326ee7ce6c176c62960fdb07aefce0849ab2f7560e887c482e4a74f1bf",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1748-VAARAS/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1748-VAARAS/02-00_Structure.jpg",
+      "message_id": 52035
+    }
+  ],
+  "in_flight": null
 }
