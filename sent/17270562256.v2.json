@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2051-ZEPARS/07-Classic_Elliott.jpg",
       "message_id": 53418
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2051-ZEPARS/08-Trend.jpg",
+      "message_id": 53419
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2051-ZEPARS/08-Trend.jpg"
+  "in_flight": null
 }
