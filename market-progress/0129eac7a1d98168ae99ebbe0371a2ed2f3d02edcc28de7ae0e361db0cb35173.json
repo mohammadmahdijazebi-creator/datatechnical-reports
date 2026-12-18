@@ -1767,9 +1767,14 @@
     [
       "VASEYAZD_Share_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmppkjp3zg8/tmplsytfb9n/build/VASEYAZD_20210822_error_20261218_155134_807807.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmppkjp3zg8/tmplsytfb9n/build/tmpb2u7iif0/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "VASEZANJAN_Share_D.txt",
+      "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpyyn_1j7f/tmpaj1i_ibv/build/VASEZANJAN_20220209_error_20261218_155258_568944.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpyyn_1j7f/tmpaj1i_ibv/build/tmpayj0h2pi/program/make_structures.py']' returned non-zero exit status 1."
     ]
   ],
-  "next": 1866,
+  "next": 1869,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17240669202"
 }
