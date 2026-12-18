@@ -75,8 +75,19 @@ jobs:
               check(re.fullmatch(r'market-[0-9]{8}(-[0-9]+)?',tag) and len(a)==1 and re.fullmatch('sha256:[a-f0-9]{64}',a[0]['digest'] or ''), 'Invalid latest market release')
               return tag,a[0]['digest'][7:]
           def idle():
+              base='actions/workflows/archive.yml/runs?'
+              def stopped(rows):
+                  for row in rows:
+                      check(row.get('status')=='completed', f"اجرای اصلی `{row.get('id')}` در وضعیت `{row.get('status')}` است؛ پس از پایان دوباره بررسی کنید.")
               for status in ('in_progress','queued','waiting','pending','requested'):
-                  check(api('actions/workflows/archive.yml/runs?status='+status+'&per_page=1')['total_count']==0, 'ارسال اصلی فعال یا در صف است؛ پس از پایان دوباره بررسی کنید.')
+                  data=api(base+'status='+status+'&page=1&per_page=10')
+                  rows=data['workflow_runs']
+                  check(isinstance(rows,list),'Invalid workflow list')
+                  stopped(rows)
+                  check(data['total_count']==0 and not rows, f"پاسخ GitHub برای `{status}` ناسازگار است؛ تعداد: {data['total_count']}، ردیف: {len(rows)}. دوباره بررسی کنید.")
+              recent=api(base+'page=1&per_page=10')['workflow_runs']
+              check(isinstance(recent,list) and recent,'فهرست اجراهای اخیر در دسترس نیست.')
+              stopped(recent)
           def end(msg):
               note(msg+' — بدون تغییر و بدون درخواست ارسال.')
               raise SystemExit(0 if action=='inspect' else 1)
