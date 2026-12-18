@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1796-VALESHARGH/31-31_Classic_Elliott.jpg",
       "message_id": 52298
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1797-VALETEJAR/02-00_Structure.jpg",
+      "message_id": 52299
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1797-VALETEJAR/02-00_Structure.jpg"
+  "in_flight": null
 }
