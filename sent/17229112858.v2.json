@@ -62,7 +62,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1755-VABARGH/06-26_VABARGH_Cash_Long_Term.jpg",
       "message_id": 52079
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1755-VABARGH/07-27_Log_Waves.jpg",
+      "message_id": 52080
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1755-VABARGH/07-27_Log_Waves.jpg"
+  "in_flight": null
 }
