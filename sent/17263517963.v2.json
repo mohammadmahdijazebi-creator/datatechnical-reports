@@ -2,6 +2,11 @@
   "artifact": "17263517963",
   "fingerprint": "da66d5516781ce93e625d7e9267bd99f1cb5e2d25700eb5d2e96a0bc5426d0f7",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/2029-ZANGAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/2029-ZANGAN/02-00_Structure.jpg",
+      "message_id": 53268
+    }
+  ],
+  "in_flight": null
 }
