@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1727-TIRA/05-03_Regression_Fibonacci.jpg",
       "message_id": 51988
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1727-TIRA/06-26_TIRA_Cash_Long_Term.jpg",
+      "message_id": 51989
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1727-TIRA/06-26_TIRA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
