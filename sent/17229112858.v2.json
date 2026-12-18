@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1754-VABANK/02-00_Structure.jpg",
       "message_id": 52071
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1754-VABANK/05-03_Regression_Fibonacci.jpg",
+      "message_id": 52072
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1754-VABANK/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
