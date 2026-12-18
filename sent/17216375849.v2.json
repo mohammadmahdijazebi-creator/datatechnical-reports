@@ -2,6 +2,11 @@
   "artifact": "17216375849",
   "fingerprint": "3b809c3bdd2cd9dad5138c85c77941a33201fddc60ed2054fa178a4283187746",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1634-Si-ETFs-INDEX/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1634-Si-ETFs-INDEX/02-00_Structure.jpg",
+      "message_id": 51577
+    }
+  ],
+  "in_flight": null
 }
