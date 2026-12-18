@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1887-VEAMIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 52678
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1887-VEAMIN/06-26_VEAMIN_Cash_Long_Term.jpg",
+      "message_id": 52679
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1887-VEAMIN/06-26_VEAMIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
