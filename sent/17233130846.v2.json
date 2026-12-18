@@ -2,6 +2,11 @@
   "artifact": "17233130846",
   "fingerprint": "d5dd619d14a8b7ea012aeb4853f5a9b8983e263d70c61b2ed1c5a2ae7f8bb49d",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1774-VAIRAN/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1774-VAIRAN/02-00_Structure.jpg",
+      "message_id": 52173
+    }
+  ],
+  "in_flight": null
 }
