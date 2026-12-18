@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1671-TABA/05-03_Regression_Fibonacci.jpg",
       "message_id": 51745
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1671-TABA/06-26_TABA_Cash_Long_Term.jpg",
+      "message_id": 51746
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1671-TABA/06-26_TABA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
