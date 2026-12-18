@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1776-VAJAMI/05-03_Regression_Fibonacci.jpg",
       "message_id": 52186
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1776-VAJAMI/06-26_VAJAMI_Cash_Long_Term.jpg",
+      "message_id": 52187
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1776-VAJAMI/06-26_VAJAMI_Cash_Long_Term.jpg"
+  "in_flight": null
 }
