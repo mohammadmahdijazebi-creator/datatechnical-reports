@@ -1,0 +1,20 @@
+{
+  "artifact": "17255486857",
+  "fingerprint": "a4ea70f3a13c209adcc3671971c219a902ea8bb7069afb7fc35ce7961ddb74e7",
+  "chat": -1005957626477,
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1948-ZAF0210P23/02-00_Structure.jpg",
+      "message_id": 52974
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1948-ZAF0210P23/05-03_Regression_Fibonacci.jpg",
+      "message_id": 52975
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1948-ZAF0210P23/06-26_ZAF0210P23_Cash_Long_Term.jpg",
+      "message_id": 52976
+    }
+  ],
+  "in_flight": "Ready-to-Send/2026-12-16/1948-ZAF0210P23/07-27_Log_Waves.jpg"
+}
