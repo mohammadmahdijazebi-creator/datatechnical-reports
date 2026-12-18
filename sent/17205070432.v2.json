@@ -2,6 +2,11 @@
   "artifact": "17205070432",
   "fingerprint": "9706e4c86d71936db643d82a53a8eb1eaa3562a3226fa7ea2ae32843d6f9701b",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1417-SHABRIZ/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1417-SHABRIZ/02-00_Structure.jpg",
+      "message_id": 51178
+    }
+  ],
+  "in_flight": null
 }
