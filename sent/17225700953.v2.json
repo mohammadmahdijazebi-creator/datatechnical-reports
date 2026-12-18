@@ -2,6 +2,11 @@
   "artifact": "17225700953",
   "fingerprint": "834436af2db8ba98932ac98e376bcb9bea75239ce0ce3113dd6c1e0b84f2a4dc",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/1720-TEPUMPI/02-00_Structure.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/1720-TEPUMPI/02-00_Structure.jpg",
+      "message_id": 51951
+    }
+  ],
+  "in_flight": null
 }
