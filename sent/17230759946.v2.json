@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1767-VAFIROUZEH/05-03_Regression_Fibonacci.jpg",
       "message_id": 52138
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1767-VAFIROUZEH/06-26_VAFIROUZEH_Cash_Long_Term.jpg",
+      "message_id": 52139
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1767-VAFIROUZEH/06-26_VAFIROUZEH_Cash_Long_Term.jpg"
+  "in_flight": null
 }
