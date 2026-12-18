@@ -1535,9 +1535,14 @@
     [
       "SHKAF_Share_D.txt",
       "ساخت گزارش متوقف شد. گزارش کامل: /home/runner/work/datatechnical-reports/datatechnical-reports/tmpjyzs1ulp/tmp9utqmtex/build/SHKAF_20261213_error_20261218_092620_591137.log\nctures.py')],check=True)\n                                                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '/home/runner/work/datatechnical-reports/datatechnical-reports/tmpjyzs1ulp/tmp9utqmtex/build/tmpvbl41eto/program/make_structures.py']' returned non-zero exit status 1."
+    ],
+    [
+      "ShortTermBondsIFB_D.txt",
+      "کندل روزانهٔ تکراری: 2023-04-17"
     ]
   ],
-  "next": 1614,
+  "next": 1617,
   "total": 2074,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "17214266147"
 }
