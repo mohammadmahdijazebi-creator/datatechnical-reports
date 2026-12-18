@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1430-SHAVAN/31-31_Classic_Elliott.jpg",
       "message_id": 51258
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1431-SHBANDAR/02-00_Structure.jpg",
+      "message_id": 51259
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1431-SHBANDAR/02-00_Structure.jpg"
+  "in_flight": null
 }
