@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1908-YALDA/05-03_Regression_Fibonacci.jpg",
       "message_id": 52774
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1908-YALDA/06-26_YALDA_Cash_Long_Term.jpg",
+      "message_id": 52775
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1908-YALDA/06-26_YALDA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
