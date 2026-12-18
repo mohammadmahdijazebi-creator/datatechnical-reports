@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1785-VALANA/05-03_Regression_Fibonacci.jpg",
       "message_id": 52228
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1785-VALANA/06-26_VALANA_Cash_Long_Term.jpg",
+      "message_id": 52229
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1785-VALANA/06-26_VALANA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
