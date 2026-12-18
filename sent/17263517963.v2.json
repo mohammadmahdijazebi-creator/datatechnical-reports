@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2030-ZANJAN/05-03_Regression_Fibonacci.jpg",
       "message_id": 53275
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2030-ZANJAN/06-26_ZANJAN_Cash_Long_Term.jpg",
+      "message_id": 53276
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2030-ZANJAN/06-26_ZANJAN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
