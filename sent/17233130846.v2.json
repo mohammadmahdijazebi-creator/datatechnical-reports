@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1775-VAIRA/05-03_Regression_Fibonacci.jpg",
       "message_id": 52180
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1775-VAIRA/06-26_VAIRA_Cash_Long_Term.jpg",
+      "message_id": 52181
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1775-VAIRA/06-26_VAIRA_Cash_Long_Term.jpg"
+  "in_flight": null
 }
