@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1906-Wood/02-00_Structure.jpg",
       "message_id": 52767
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1906-Wood/05-03_Regression_Fibonacci.jpg",
+      "message_id": 52768
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1906-Wood/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
