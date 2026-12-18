@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1340-SEFARS/31-31_Classic_Elliott.jpg",
       "message_id": 50850
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1341-SEFASI/02-00_Structure.jpg",
+      "message_id": 50851
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1341-SEFASI/02-00_Structure.jpg"
+  "in_flight": null
 }
