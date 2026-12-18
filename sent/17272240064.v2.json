@@ -2,6 +2,11 @@
   "artifact": "17272240064",
   "fingerprint": "d0252d35081ba998af1a06484916eaaa8e6902df5c873fa3fec44089602d3db4",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-16/2063-ZIR0203P01/07-Classic_Elliott.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-16/2063-ZIR0203P01/07-Classic_Elliott.jpg",
+      "message_id": 53448
+    }
+  ],
+  "in_flight": null
 }
