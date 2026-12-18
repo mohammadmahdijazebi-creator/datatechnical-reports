@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1647-SIMIN/05-03_Regression_Fibonacci.jpg",
       "message_id": 51641
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1647-SIMIN/06-26_SIMIN_Cash_Long_Term.jpg",
+      "message_id": 51642
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1647-SIMIN/06-26_SIMIN_Cash_Long_Term.jpg"
+  "in_flight": null
 }
