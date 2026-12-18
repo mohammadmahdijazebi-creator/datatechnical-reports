@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1379-SEMEGA/31-31_Classic_Elliott.jpg",
       "message_id": 51003
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1380-SEMEHRIZ/02-00_Structure.jpg",
+      "message_id": 51004
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1380-SEMEHRIZ/02-00_Structure.jpg"
+  "in_flight": null
 }
