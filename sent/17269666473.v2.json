@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/2045-ZEKESHT/31-31_Classic_Elliott.jpg",
       "message_id": 53382
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/2046-ZEKOSAR/02-00_Structure.jpg",
+      "message_id": 53383
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/2046-ZEKOSAR/02-00_Structure.jpg"
+  "in_flight": null
 }
