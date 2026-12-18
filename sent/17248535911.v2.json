@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1904-VISTA/31-31_Classic_Elliott.jpg",
       "message_id": 52760
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1905-VOLTAGE/02-00_Structure.jpg",
+      "message_id": 52761
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1905-VOLTAGE/02-00_Structure.jpg"
+  "in_flight": null
 }
