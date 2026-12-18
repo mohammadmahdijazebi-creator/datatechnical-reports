@@ -10,7 +10,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1351-SEJONOB/05-03_Regression_Fibonacci.jpg",
       "message_id": 50903
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1351-SEJONOB/06-26_SEJONOB_Cash_Long_Term.jpg",
+      "message_id": 50904
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1351-SEJONOB/06-26_SEJONOB_Cash_Long_Term.jpg"
+  "in_flight": null
 }
