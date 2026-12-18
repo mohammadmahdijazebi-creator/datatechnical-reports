@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1876-VATAAVON/31-31_Classic_Elliott.jpg",
       "message_id": 52619
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1878-VATEJARAT/02-00_Structure.jpg",
+      "message_id": 52620
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1878-VATEJARAT/02-00_Structure.jpg"
+  "in_flight": null
 }
