@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-16/1379-SEMEGA/02-00_Structure.jpg",
       "message_id": 50998
+    },
+    {
+      "file": "Ready-to-Send/2026-12-16/1379-SEMEGA/05-03_Regression_Fibonacci.jpg",
+      "message_id": 50999
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-16/1379-SEMEGA/05-03_Regression_Fibonacci.jpg"
+  "in_flight": null
 }
