@@ -22,7 +22,7 @@ jobs:
     if: >-
       github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
       ((github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'CHECK' || inputs.confirm == 'TEST')) ||
-       (github.event_name == 'schedule' && vars.FARAZ_ID_ZAHRM1042 != ''))
+       github.event_name == 'schedule')
     runs-on: ubuntu-24.04
     outputs:
       open: ${{ steps.check.outputs.open }}
@@ -100,7 +100,7 @@ jobs:
                   pin=os.environ.get('PIN','').strip()
                   if pin and not re.fullmatch(r'[A-Za-z0-9_.:-]{1,100}',pin): raise ValueError('Invalid ID')
                   query='ضهرم1042'
-                  if not pin and os.environ['MODE']!='CHECK': raise SystemExit('Set FARAZ_ID_ZAHRM1042 after CHECK')
+                  print('ID_CHECK='+('PINNED' if pin else 'AUTO_FROM_VERIFIED_EXPORT'),flush=True)
                   target = 'https://faraz.io/dashboard?' + (('s='+pin+'&') if pin else '') + 'i=5&a=draft&adj=2' 
                   page.goto(target, wait_until='domcontentloaded')
                   page.set_default_timeout(12000)
@@ -427,7 +427,9 @@ jobs:
                   card.evaluate("e=>e.setAttribute('data-fz-once','queued')")
                   tracked=page.locator('[data-fz-once=queued]'); stage='WAIT_SAME_CARD_READY'
                   expect(visible(tracked,'آماده')).to_have_count(1,timeout=90000)
-                  if start not in tracked.inner_text().translate(digits) or end not in tracked.inner_text().translate(digits): raise ValueError()
+                  ready_text=tracked.inner_text().translate(digits)
+                  if start not in ready_text or end not in ready_text or not sym.search(ready_text):
+                      raise ValueError('Cannot verify ready contract card')
                   dl=visible(tracked,'دانلود فایل'); stage='DOWNLOAD_SAME_CARD'
                   with page.expect_download(timeout=20000) as event: click1(dl)
                   download=event.value; from pathlib import Path
