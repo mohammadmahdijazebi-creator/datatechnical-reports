@@ -92,8 +92,63 @@ jobs:
                   if not dashboard(page.url):
                       print('LOGIN_STATE='+login_state(),flush=True)
                       raise ValueError()
+                  import re
+                  print('LOGIN_OK=DASHBOARD',flush=True)
+                  cta=page.get_by_text(re.compile(r'مشاهده\s+جزئیات\s+جشنواره')).filter(visible=True).first
+                  def dismiss_yalda():
+                      if not cta.is_visible(): return False
+                      if not dashboard(page.url): raise ValueError('Unexpected route')
+                      print('PROMO=DETECTED',flush=True)
+                      result=cta.evaluate(r'''cta=>{
+                          for(let p=cta.parentElement;p && p!==document.body;p=p.parentElement){
+                              const t=p.innerText||'';
+                              if(!/yalda405|جشنواره\s+یلدای\s+فراز/i.test(t)) continue;
+                              if(!p.querySelector('img, picture') && !/yalda405/i.test(t)) continue;
+                              if(/دانلود دیتای چارت/.test(t)) break;
+                              const b=p.getBoundingClientRect();
+                              if(b.width>800 || b.width<220 || b.height<150) continue;
+                              const matches=new Set();
+                              for(const el of p.querySelectorAll('button,[role=button],[aria-label],[title],svg,i,span,[class*="close" i]')){
+                                  const x=el.closest('button,[role=button]')||el;
+                                  if(!p.contains(x)||x.closest('a,form')||x.contains(cta)) continue;
+                                  const r=x.getBoundingClientRect();
+                                  if(!r.width||!r.height||r.width>64||r.height>64) continue;
+                                  const cx=r.left+r.width/2,cy=r.top+r.height/2;
+                                  if(cx<b.left-2||cx>b.left+65||cy<b.top-2||cy>b.top+62) continue;
+                                  const label=[x.getAttribute('aria-label'),x.title,x.textContent].filter(Boolean).join(' ').trim();
+                                  if(label && !/^(close|بستن|×|✕|✖|x)(\s|$)/i.test(label)) continue;
+                                  if(!label && !el.matches('svg,[class*="close" i]') && !x.querySelector('svg')) continue;
+                                  const hit=document.elementFromPoint(cx,cy);
+                                  if(hit && (x.contains(hit)||hit===x.parentElement && getComputedStyle(x).pointerEvents==='none')) matches.add(x);
+                              }
+                              const buttons=[...matches].filter(x=>![...matches].some(y=>y!==x&&y.contains(x)));
+                              if(buttons.length>1) return 'AMBIGUOUS';
+                              if(buttons.length===1){
+                                  const x=buttons[0];
+                                  if(x.click) x.click(); else x.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true}));
+                                  return 'CLICKED';
+                              }
+                          }
+                          return 'NO_SAFE_CLOSE';
+                      }''',timeout=2500)
+                      print('PROMO='+result,flush=True)
+                      if result!='CLICKED': raise RuntimeError('PROMO blocked; Telegram OFF')
+                      try: cta.wait_for(state='hidden',timeout=3000)
+                      except LoginTimeout: raise RuntimeError('PROMO still visible; Telegram OFF')
+                      print('PROMO=CLOSED',flush=True)
+                      return True
+                  page.add_locator_handler(cta,dismiss_yalda)
+                  def promo_check(where):
+                      try: cta.wait_for(timeout=1600)
+                      except LoginTimeout: pass
+                      if not dismiss_yalda(): print('PROMO=NOT_VISIBLE '+where,flush=True)
+                  stage='PROMO_DASHBOARD'
+                  promo_check('DASHBOARD')
                   stage = 'EXPORT_FORM'
                   page.goto(target+'&dialog=export-chart',wait_until='domcontentloaded')
+                  stage='PROMO_EXPORT'
+                  promo_check('EXPORT')
+                  stage='EXPORT_FORM'
                   page.get_by_text('دانلود دیتای چارت',exact=True).filter(visible=True).first.wait_for()
                   stage = 'SYMBOL_ROW'
                   label = page.get_by_text('نمادها',exact=True).filter(visible=True)
