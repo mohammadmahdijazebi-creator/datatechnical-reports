@@ -7,11 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'EXPORT = Telegram; CHECK = files only; trading days 09:00-13:00 Tehran'
+        description: 'CHECK = files only; TEST = send labeled Telegram album anytime; EXPORT = Telegram on trading days 09:00-13:00 Tehran'
         required: true
         type: choice
         default: CHECK
-        options: [CHECK, EXPORT]
+        options: [CHECK, TEST, EXPORT]
 concurrency:
   group: faraz-zahrm1042
   cancel-in-progress: false
@@ -21,7 +21,7 @@ jobs:
   calendar:
     if: >-
       github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
-      ((github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'CHECK')) ||
+      ((github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'CHECK' || inputs.confirm == 'TEST')) ||
        (github.event_name == 'schedule' && vars.FARAZ_ID_ZAHRM1042 != ''))
     runs-on: ubuntu-24.04
     outputs:
@@ -52,6 +52,7 @@ jobs:
           print(key, 'MARKET_CLOSED' if closed else 'MARKET_OPEN')
           mode=os.environ['MODE']
           outcome='SKIPPED: outside market hours or holiday; Telegram OFF' if closed else ('Files only; Telegram OFF' if mode=='CHECK' else 'Telegram requested')
+          if mode=='TEST': outcome='Labeled test album requested; latest available data'
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as summary:
               print(f'{now:%Y-%m-%d %H:%M} Tehran | {mode} | {outcome}',file=summary)
           with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
@@ -59,7 +60,7 @@ jobs:
           PY
   login:
     needs: calendar
-    if: needs.calendar.result == 'success' && needs.calendar.outputs.open == 'true'
+    if: needs.calendar.result == 'success' && (needs.calendar.outputs.open == 'true' || (github.event_name == 'workflow_dispatch' && inputs.confirm == 'TEST'))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -169,15 +170,28 @@ jobs:
                   selected=box.locator('xpath=preceding-sibling::span').filter(visible=True).filter(has_text=re.compile(r'[^\s\u200b-\u200f\ufeff]'))
                   chip=selected.filter(has_text=exact)
                   stage='VERIFY_EXISTING_CHIP'
-                  print('SYMBOL_SEARCH_V2 BEFORE='+str(selected.count()),flush=True)
+                  print('SYMBOL_SEARCH_V3 BEFORE='+str(selected.count()),flush=True)
                   if chip.count()==0:
-                      stage='SEARCH_SYMBOL'
-                      box.click()
-                      box.fill(query)
+                      stage='SEARCH_READY'
+                      print('SEARCH_EDITABLE='+str(box.is_editable()),flush=True)
+                      expect(box).to_be_editable(timeout=15000)
+                      stage='SEARCH_FOCUS'
+                      box.focus(timeout=5000)
+                      expect(box).to_be_focused(timeout=5000)
+                      stage='SEARCH_FILL'
+                      box.fill(query,timeout=6000)
                       stage = 'MATCH_SYMBOL'
                       role = page.get_by_role('option',name=exact).filter(visible=True)
                       text = page.get_by_text(exact).filter(visible=True)
-                      role.or_(text).first.wait_for(timeout=9000)
+                      try:
+                          role.or_(text).first.wait_for(timeout=9000)
+                      except LoginTimeout:
+                          stage='SEARCH_KEYBOARD'
+                          if chip.count() or selected.count()>1: raise ValueError()
+                          box.fill('',timeout=4000)
+                          box.press_sequentially(query,delay=130,timeout=6000)
+                          stage='MATCH_SYMBOL_AFTER_TYPING'
+                          role.or_(text).first.wait_for(timeout=12000)
                       print('OPTION_MATCHES='+str(role.count())+' EXACT_LABELS='+str(text.count()),flush=True)
                       stage = 'SELECT_UNIQUE_SYMBOL'
                       option = role if role.count() else text
@@ -485,7 +499,7 @@ jobs:
           root=Path.cwd();symbol='ضهرم1042'
           stamps=render(root,os.environ['EXPORT_CODE'],symbol)
           shutil.copyfile(root/'report.xlsx',Path(os.environ['GITHUB_WORKSPACE'])/'zahrm1042-report.xlsx')
-          if os.environ['MODE'] not in ('EXPORT','CHECK'): raise ValueError('Invalid mode')
+          if os.environ['MODE'] not in ('EXPORT','CHECK','TEST'): raise ValueError('Invalid mode')
           if os.environ['MODE']=='CHECK':
               from PIL import Image
               names=['pair15','pair60','quality','hourly','classic_m15','classic_h1','trend_m15','trend_h1','micro_m15','micro_h1']
