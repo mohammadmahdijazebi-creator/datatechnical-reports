@@ -147,6 +147,7 @@ jobs:
                   if not dashboard(page.url):
                       print('LOGIN_STATE='+login_state(),flush=True)
                       raise ValueError()
+                  print('LOGIN_OK=DASHBOARD',flush=True)
                   stage = 'EXPORT_FORM'
                   page.goto(target+'&dialog=export-chart',wait_until='domcontentloaded')
                   page.get_by_text('دانلود دیتای چارت',exact=True).filter(visible=True).first.wait_for()
@@ -170,16 +171,23 @@ jobs:
                   selected=box.locator('xpath=preceding-sibling::span').filter(visible=True).filter(has_text=re.compile(r'[^\s\u200b-\u200f\ufeff]'))
                   chip=selected.filter(has_text=exact)
                   stage='VERIFY_EXISTING_CHIP'
-                  print('SYMBOL_SEARCH_V3 BEFORE='+str(selected.count()),flush=True)
+                  print('SYMBOL_SEARCH_V4 BEFORE='+str(selected.count()),flush=True)
                   if chip.count()==0:
                       stage='SEARCH_READY'
                       print('SEARCH_EDITABLE='+str(box.is_editable()),flush=True)
                       expect(box).to_be_editable(timeout=15000)
-                      stage='SEARCH_FOCUS'
-                      box.focus(timeout=5000)
-                      expect(box).to_be_focused(timeout=5000)
+                      # The dialog can remount its input or transfer focus during setup.
+                      # Verify the actual search value rather than persistent focus.
                       stage='SEARCH_FILL'
-                      box.fill(query,timeout=6000)
+                      for attempt in range(1,4):
+                          print('SEARCH_FILL_ATTEMPT='+str(attempt),flush=True)
+                          try:
+                              box.fill(query,timeout=7000)
+                              expect(box).to_have_value(exact,timeout=3000)
+                              break
+                          except (LoginTimeout,AssertionError):
+                              if attempt==3 or chip.count() or selected.count()>1: raise
+                              page.wait_for_timeout(500*attempt)
                       stage = 'MATCH_SYMBOL'
                       role = page.get_by_role('option',name=exact).filter(visible=True)
                       text = page.get_by_text(exact).filter(visible=True)
