@@ -1,4 +1,4 @@
-name: ضخود - Faraz 10 photos every 15 minutes
+name: ضخود - Faraz QLM4 11 photos every 15 minutes
 on:
   schedule:
     - cron: '30,45 5 * * 0-3,6'
@@ -19,6 +19,7 @@ permissions:
   contents: read
 jobs:
   report:
+    if: github.event_name == 'workflow_dispatch' || vars.QLM4_OPTIONS_AUTO == 'true'
     uses: ./.github/workflows/options-15m-engine.yml
     with:
       family: 'zkhod'

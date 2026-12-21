@@ -19,7 +19,7 @@ jobs:
   calendar:
     if: >-
       github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
-      (inputs.family == 'zkhod' || inputs.family == 'zzob') &&
+      (inputs.family == 'zkhod' || inputs.family == 'zzob' || inputs.family == 'zahrm' || inputs.family == 'zmellat') &&
       ((github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'CHECK' || inputs.confirm == 'TEST')) ||
        (github.event_name == 'schedule' && inputs.confirm == 'EXPORT'))
     runs-on: ubuntu-24.04
@@ -36,7 +36,7 @@ jobs:
           from zoneinfo import ZoneInfo
           import os
           import re
-          if os.environ['FAMILY'] not in ('zkhod','zzob') or not re.fullmatch('[0-9]{4}',os.environ['CONTRACT']):
+          if os.environ['FAMILY'] not in ('zkhod','zzob','zahrm','zmellat') or not re.fullmatch('[0-9]{4}',os.environ['CONTRACT']):
               raise SystemExit('Invalid option family or number; Telegram OFF')
           # Source: https://www.bahesab.ir/time/1405/ (annual holiday list)
           holidays = set('''2026-03-21 2026-03-22 2026-03-23 2026-03-24 2026-04-01 2026-04-02 2026-04-14
@@ -102,7 +102,7 @@ jobs:
                   import re
                   pin=os.environ.get('PIN','').strip()
                   if pin and not re.fullmatch(r'[A-Za-z0-9_.:-]{1,100}',pin): raise ValueError('Invalid ID')
-                  query={'zkhod':'ضخود','zzob':'ضذوب'}[os.environ['FAMILY']]+os.environ['CONTRACT']
+                  query={'zkhod':'ضخود','zzob':'ضذوب','zahrm':'ضهرم','zmellat':'ضملت'}[os.environ['FAMILY']]+os.environ['CONTRACT']
                   print('ID_CHECK='+('PINNED' if pin else 'AUTO_FROM_VERIFIED_EXPORT'),flush=True)
                   target = 'https://faraz.io/dashboard?' + (('s='+pin+'&') if pin else '') + 'i=5&a=draft&adj=2' 
                   page.goto(target, wait_until='domcontentloaded')
@@ -515,7 +515,7 @@ jobs:
                           if len(roots)!=1: raise ValueError('Only one instrument allowed')
                           code=roots.pop()
                           if not re.fullmatch(r'[A-Za-z0-9_.:-]{1,100}',code) or code in ('.','..'): raise ValueError()
-                          if code.upper() in ('IRT1AHRM0001','IRO1IKCO0001','IRO1ZOBI0001','IRO3ZOBI0001'): raise SystemExit('Underlying instead of option')
+                          if code.upper() in ('IRT1AHRM0001','IRO1IKCO0001','IRO1ZOBI0001','IRO3ZOBI0001','IRO1BMLT0001'): raise SystemExit('Underlying instead of option')
                           print('FARAZ_ID='+code,flush=True)
                           if pin and pin.casefold()!=code.casefold(): raise ValueError('Wrong instrument')
                           print('FORMAT=ZIP',flush=True)
@@ -555,34 +555,34 @@ jobs:
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
           PY
-      - name: Render ten photos and send one album (Excel archived only)
+      - name: Render QLM 4 + eight charts (two albums; Excel archived only)
         env:
           MODE: ${{ inputs.confirm || 'EXPORT' }}
           TELEGRAM_BOT_TOKEN: ${{ inputs.confirm != 'CHECK' && secrets.REPORT_BOT_TOKEN || '' }}
           TELEGRAM_CHAT_ID: ${{ inputs.confirm != 'CHECK' && secrets.REPORT_CHANNEL_ID || '' }}
         run: |
           cd "$RUNNER_TEMP/${{ inputs.family }}${{ inputs.contract }}-album"
-          python -m zipfile -e "$GITHUB_WORKSPACE/zahrm1042-tools.zip" .
+          python -m zipfile -e "$GITHUB_WORKSPACE/ahrom-hourly-tools.zip" .
           python - . <<'PY'
           import sys, os, json
           from pathlib import Path
           from zipfile import ZipFile
           from ahrom_album_once import render,send
           import shutil,os
-          root=Path.cwd();symbol={'zkhod':'ضخود','zzob':'ضذوب'}[os.environ['FAMILY']]+os.environ['CONTRACT']
+          root=Path.cwd();symbol={'zkhod':'ضخود','zzob':'ضذوب','zahrm':'ضهرم','zmellat':'ضملت'}[os.environ['FAMILY']]+os.environ['CONTRACT']
           stamps=render(root,os.environ['EXPORT_CODE'],symbol)
           shutil.copyfile(root/'report.xlsx',Path(os.environ['GITHUB_WORKSPACE'])/(os.environ['FAMILY']+os.environ['CONTRACT']+'-report.xlsx'))
           if os.environ['MODE'] not in ('EXPORT','CHECK','TEST'): raise ValueError('Invalid mode')
           if os.environ['MODE']=='CHECK':
               from PIL import Image
-              names=['pair15','pair60','quality','hourly','classic_m15','classic_h1','trend_m15','trend_h1','micro_m15','micro_h1']
+              names=['qlm5','qlm15','qlm60','quality','hourly','classic_m15','classic_h1','trend_m15','trend_h1','micro_m15','micro_h1']
               with ZipFile('report.xlsx') as book: assert book.testzip() is None
               dest=Path(os.environ['GITHUB_WORKSPACE'])/'preview'
               dest.mkdir(exist_ok=True)
               for i,name in enumerate(names,1):
                   with Image.open(name+'.png') as im: im.verify()
-                  shutil.copyfile(name+'.png',dest/f'{i}-{name}.png')
-              print('CHECK_OK=YES; PHOTOS=10; XLSX=ARCHIVE_ONLY; TELEGRAM=OFF')
+                  shutil.copyfile(name+'.png',dest/f'{i:02}-{name}.png')
+              print('CHECK_OK=YES; PHOTOS=11; XLSX=ARCHIVE_ONLY; TELEGRAM=OFF')
           else:
               send(root,stamps,symbol)
           PY

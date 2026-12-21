@@ -1,0 +1,32 @@
+name: ضملت - Faraz QLM4 11 photos every 15 minutes
+on:
+  schedule:
+    - cron: '30,45 5 * * 0-3,6'
+    - cron: '*/15 6-8 * * 0-3,6'
+    - cron: '0,15,30 9 * * 0-3,6'
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'CHECK = files only; TEST = send labeled Telegram album anytime; EXPORT = Telegram on trading days 09:00-13:00 Tehran'
+        required: true
+        type: choice
+        default: CHECK
+        options: [CHECK, TEST, EXPORT]
+concurrency:
+  group: faraz-zmellat
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  report:
+    if: github.event_name == 'workflow_dispatch' || vars.QLM4_OPTIONS_AUTO == 'true'
+    uses: ./.github/workflows/options-15m-engine.yml
+    with:
+      family: 'zmellat'
+      contract: '1023'  # Change only these four digits
+      confirm: ${{ inputs.confirm || 'EXPORT' }}
+    secrets:
+      FARAZ_USERNAME: ${{ secrets.FARAZ_USERNAME }}
+      FARAZ_PASSWORD: ${{ secrets.FARAZ_PASSWORD }}
+      REPORT_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+      REPORT_CHANNEL_ID: ${{ secrets.REPORT_CHANNEL_ID }}

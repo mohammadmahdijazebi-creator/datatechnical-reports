@@ -1,4 +1,4 @@
-name: ضهرم1042 - Faraz 10 photos every 15 minutes
+name: ضهرم - Faraz QLM4 11 photos every 15 minutes
 on:
   schedule:
     - cron: '30,45 5 * * 0-3,6'
@@ -19,9 +19,11 @@ permissions:
   contents: read
 jobs:
   report:
-    uses: ./.github/workflows/zahrm-engine.yml
+    if: github.event_name == 'workflow_dispatch' || vars.QLM4_OPTIONS_AUTO == 'true'
+    uses: ./.github/workflows/options-15m-engine.yml
     with:
-      contract: '1042'
+      family: 'zahrm'
+      contract: '1042'  # Change only these four digits
       confirm: ${{ inputs.confirm || 'EXPORT' }}
     secrets:
       FARAZ_USERNAME: ${{ secrets.FARAZ_USERNAME }}
