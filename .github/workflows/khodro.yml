@@ -428,7 +428,7 @@ jobs:
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
           PY
-      - name: Render ten photos and send one album (Excel archived only)
+      - name: Render eleven photos - QLM 5, 15, 60 then eight existing charts (Excel archived only)
         env:
           MODE: ${{ inputs.confirm }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
