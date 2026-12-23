@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'CHECK = preview only; EXPORT = send'
+        description: 'TEST = real Telegram send even on holidays; CHECK = preview only; EXPORT = trading days only'
         required: true
         type: string
 concurrency:
@@ -20,7 +20,7 @@ jobs:
   calendar:
     if: >-
       github.ref == 'refs/heads/main' && github.run_attempt == '1' &&
-      ((github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'CHECK')) ||
+      ((github.event_name == 'workflow_dispatch' && (inputs.confirm == 'EXPORT' || inputs.confirm == 'CHECK' || inputs.confirm == 'TEST')) ||
        (github.event_name == 'schedule' && vars.AHROM_SCHEDULE_ENABLED == 'true'))
     runs-on: ubuntu-24.04
     outputs:
@@ -49,7 +49,11 @@ jobs:
           PY
   login:
     needs: calendar
-    if: needs.calendar.outputs.open == 'true'
+    if: >-
+      needs.calendar.result == 'success' &&
+      (needs.calendar.outputs.open == 'true' ||
+       (needs.calendar.outputs.open == 'false' && github.event_name == 'workflow_dispatch' &&
+        (inputs.confirm == 'TEST' || inputs.confirm == 'CHECK')))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
