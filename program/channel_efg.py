@@ -26,11 +26,21 @@ def jal(day):
 
 def scenario(label, dates, h, l, c):
     n=len(c)-1
-    def candidate(b,k,d,goal=None):
+    if n<89:return None
+    def candidate(b,k,d,goal=None,strict=False):
+        if not 0<=b<k<d<n:return None
         slope=math.log(l[d]/l[b])/(d-b)
         if slope<=0 or min(l[d+1:],default=l[d])<l[d]:return
         width=math.log(h[k]/l[b])-slope*(k-b)
-        if width<=0:return
+        if width<=0 or slope*(n-d)>5:return
+        # Test the moving boundaries, not just the horizontal D price.
+        residual=np.log(c[b:]/l[b])-slope*np.arange(n-b+1)
+        outside=np.maximum(-residual,residual-width)
+        if strict:
+            if outside.max()>1e-8:return
+        else:
+            breach=outside>math.log(1.01)
+            if outside.max()>math.log(1.03) or np.any(breach[1:] & breach[:-1]):return
         def support(x):return l[d]*math.exp(slope*(x-d))
         def ceil(x):return support(x)*math.exp(width)
         floor=support  # Lower boundary through the observed B and D lows.
@@ -46,13 +56,33 @@ def scenario(label, dates, h, l, c):
         if all(day in dates for day in ds):
             b,k,d=map(dates.index,ds)
             if np.allclose([l[b],h[k],l[d]],prices,rtol=.0001):
-                return candidate(b,k,d,t)
+                prior=candidate(b,k,d,t)
+                if prior is not None:return prior
     pct=np.clip(np.median((h-l)/c)*6,.08,.30)
     turns=swings(h,l,pct)
     if turns and turns[-1][2]==1:turns=turns[:-1]
     if len(turns)>=3:
         b,k,d=[p[0] for p in turns[-3:]]
-        if b<k<d<n:return candidate(b,k,d)
+        primary=candidate(b,k,d)
+        if primary is not None:return primary
+    # Refit only after the original setup fails. Use confirmed reversals
+    # at several scales, most recent D first. C must touch the upper rail.
+    lows=set();highs=set()
+    for level in (pct,max(.06,pct/2),.08,.12,.18,.24):
+        for i,_,side in swings(h,l,level):
+            if n-i<=325:(lows if side<0 else highs).add(i)
+    ordered=sorted(lows,reverse=True)
+    for d in ordered:
+        if n-d>100:break
+        if min(l[d:])<l[d]:continue
+        for b in ordered:
+            if d-b<20 or l[b]>=l[d]:continue
+            slope=math.log(l[d]/l[b])/(d-b)
+            k=b+int(np.argmax(np.log(h[b:d+1])-slope*np.arange(d-b+1)))
+            if k not in highs or min(k-b,d-k)<3 or h[k]<=l[d]:continue
+            fit=candidate(b,k,d,strict=True)
+            if fit is not None:return fit
+    return None
 
 def render(rows,symbol,out):
     for name in ('BZAR.TTF','BZARBOLD.TTF'):font_manager.fontManager.addfont(str(ROOT/name))
@@ -67,9 +97,9 @@ def render(rows,symbol,out):
         if valid:ax.set_yscale('log')
         start=max(0,n-120) if not result else max(0,result[0]-24)
         anchors={'اهرم':'2026-05-20','شاخص کل':'2026-02-22'}
-        ref=result and label in REFERENCES and dates[result[0]]==REFERENCES[label][0][0] and anchors[label] in dates
+        ref=result and label in REFERENCES and tuple(dates[i] for i in result[:3])==REFERENCES[label][0] and anchors[label] in dates
         if ref:start=max(0,dates.index(anchors[label])-3)
-        pivot=min(start,max(0,n-325)) if result else start;start=0
+        pivot=min(start,max(0,n-325));start=0
         end_guess=math.ceil(result[-1][-1][0])+5 if result else n
         factor=min(1.,.15*(end_guess-pivot)/max(1,pivot))
         if factor<1:
@@ -88,7 +118,9 @@ def render(rows,symbol,out):
         xs=np.arange(n+1)
         ax.vlines(xs,l[start:],h[start:],color='#8199ab',lw=.8);ax.plot(xs,c[start:],color='#193860',lw=1.6)
         ax.text(.45,.52,'Ali Jazebi',transform=ax.transAxes,rotation=16,size=50,color='#466670',alpha=.12,ha='center')
-        ax.set_xticks([start,n],[dates[start],dates[-1]]);ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{v:,.0f}'));ax.yaxis.set_minor_formatter(NullFormatter());ax.spines[['right','top']].set_visible(False)
+        ticks=sorted(set([0,pivot//2,pivot,(pivot+n)//2,n]))
+        if pivot<40:ticks=np.unique(np.linspace(0,n,5,dtype=int))
+        ax.set_xticks(ticks,[jal(date.fromisoformat(dates[t])) for t in ticks],fontfamily=zar,fontsize=14);ax.yaxis.set_major_formatter(FuncFormatter(lambda v,_:f'{v:,.0f}'));ax.yaxis.set_minor_formatter(NullFormatter());ax.spines[['right','top']].set_visible(False)
         text(.143,'تحلیل '+label+' | '+jal(day),21,True)
         if result:
             b,k,d,floor,ceil,pts=result;end=math.ceil(pts[-1][0])+5;xx=np.arange(b,end+1);right=end+max(18,.06*(n-pivot));ax.axvspan(n,right,color='#fff6e5',zorder=-1);ax.set_xlim(start-2,right)
@@ -103,7 +135,16 @@ def render(rows,symbol,out):
                 for tag,dt,series,dy in [('0',anchors[label],l,-18),('A','2026-07-08',h,10)]:
                     if dt in dates:
                         idx=dates.index(dt);ax.annotate(tag,(idx,series[idx]),xytext=(0,dy),textcoords='offset points',ha='center',weight='bold')
-            ticks=sorted(set([0,pivot//2,pivot,(pivot+n)//2,n]));ax.set_xticks(ticks,[jal(date.fromisoformat(dates[t])) for t in ticks],fontfamily=zar,fontsize=14)
+            if not ref or '2026-07-08' not in dates:
+                # Label only the confirmed peak immediately preceding the selected B.
+                pct=np.clip(np.median((h-l)/c)*6,.08,.30)
+                for level in (pct,max(.06,pct/2),.08,.12,.18,.24):
+                    turns=swings(h,l,level)
+                    a=next((peak[0] for peak,low in zip(turns,turns[1:])
+                            if peak[2]==1 and low[0]==b and low[2]==-1),None)
+                    if a is not None:
+                        ax.annotate('A',(a,h[a]),xytext=(0,7),textcoords='offset points',ha='center',weight='bold',color='#193860',fontsize=14,zorder=6)
+                        break
             ax.fill_between(xx,[floor(x) for x in xx],[ceil(x) for x in xx],color='#34877c',alpha=.065,zorder=0)
             for fn in (floor,ceil):ax.plot(xx,[fn(x) for x in xx],color='#34877c',lw=1.4)
             for tag,x,y in [('B',b,l[b]),('C',k,h[k]),('D',d,l[d])]:ax.annotate(tag,(x,y),xytext=(0,7 if tag=='C' else -13),textcoords='offset points',ha='center',weight='bold',color='#193860',fontsize=14,zorder=6)
@@ -127,7 +168,7 @@ def render(rows,symbol,out):
         if valid:
             low,high=float(min(l[start:])),float(max(h[start:]))
             if result: low=min(low,floor(b));high=max(high,ceil(end))
-            pad=max(.035,math.log(high/low)*.048);lo,hi=low*math.exp(-pad),high*math.exp(pad)
+            pad=max(.035,math.log(high/low)*.048);lo,hi=low*math.exp(-pad),high*math.exp(pad if result else max(.15,math.log(high/low)*.14))
             ax.set_ylim(lo,hi);vals=(price_inverse(np.linspace(price_forward(low),price_forward(high),8)) if result else np.geomspace(low,high,7));steps=10**(np.floor(np.log10(vals))-1);ticks=np.unique(np.round(vals/steps)*steps);ax.yaxis.set_major_locator(FixedLocator([v for v in ticks if lo<v<hi]));ax.yaxis.set_minor_locator(NullLocator())
         icon=fig.add_axes([.025,.001,.021,.024]);icon.set(xlim=(0,1),ylim=(0,1),aspect='equal');icon.axis('off');icon.add_patch(Circle((.5,.5),.48,color='#269fd0'));icon.add_patch(Polygon([(.13,.50),(.83,.77),(.69,.23),(.46,.39),(.38,.32),(.38,.46),(.70,.67),(.31,.48)],color='white',lw=0));fig.text(.049,.013,'@CharsooyeBazarBourse',va='center',size=12,color='#206381');fig.savefig(out,dpi=200,metadata={'Layout':'channel-bd-v16'})
     finally:plt.close(fig)
