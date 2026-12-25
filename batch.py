@@ -3,11 +3,11 @@ from pathlib import Path
 import hashlib
 import json
 import os
+import shutil
 import tempfile
 import traceback
 
 from inventory import inventory
-from boors.daily import single
 from archive_photos import package
 
 
@@ -41,11 +41,10 @@ def run():
             with tempfile.TemporaryDirectory(dir=tmp) as work:
                 stage = Path(work)/'package'
                 try:
-                    data = single(path)
-                    if len(data) < 52:
-                        short.append(name); continue
+                    if not label or any(c in label for c in '/\\\x00'):raise ValueError('Invalid label')
                     target = stage/'Ready-to-Send'/iso/f'{i+1:03d}-{label}'
-                    package(data, label, target)
+                    if not package(path,label,target):
+                        short.append(name); continue
                 except (MemoryError, OSError) as exc:
                     if isinstance(exc, MemoryError) or exc.errno in (28, 12, 30): raise
                     traceback.print_exc(); failed.append([name, str(exc)[-1500:]]); continue

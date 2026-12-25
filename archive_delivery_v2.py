@@ -17,12 +17,16 @@ def plan(root):
         expected = names(label)
         actual = [p.name for p in docs]
         # Never reinterpret a partially delivered legacy album as a new one.
-        if actual != expected or len(actual) != 3:
-            stop('Expected three approved photos. Check pending delivery and channel before retrying.')
+        if actual != expected or len(actual) != 5:
+            stop('Expected four photos and one Excel workbook. Resolve pending legacy delivery first.')
         for i, p in enumerate(docs, 1):
             if not p.is_file() or not 0 < p.stat().st_size <= 9_500_000: stop('Invalid photo')
             data = p.read_bytes()
-            if not data.startswith(b'\xff\xd8') or not data.endswith(b'\xff\xd9'): stop('Invalid JPEG')
+            if p.suffix=='.xlsx':
+                from zipfile import ZipFile
+                with ZipFile(p) as book:
+                    if 'xl/workbook.xml' not in book.namelist() or book.testzip():stop('Invalid XLSX')
+            elif not data.startswith(b'\xff\xd8') or not data.endswith(b'\xff\xd9'): stop('Invalid JPEG')
             result.append((p, f'{label} · {i}/{len(docs)} · {p.name}', p.relative_to(root).as_posix(), hashlib.sha256(data).hexdigest()))
     if not result: stop('Empty bundle')
     return result
@@ -140,7 +144,7 @@ def api(session, token, method, fields, files=None):
             print(f'{method}: Telegram rejected request (429); waiting {delay+1}s', flush=True)
             time.sleep(delay+1)
             for item in (files or {}).values(): item[1].seek(0)
-            if method == 'sendPhoto':
+            if method in ('sendPhoto','sendDocument'):
                 from market_cutover import check_current
                 check_current()
             continue
@@ -192,6 +196,8 @@ def deliver(aid,root,context):
         if hashlib.sha256(p.read_bytes()).hexdigest() != digest: stop('Photo changed')
         repaired = j.get('normalize_once') == key
         if j.get('normalize_once') and not repaired: stop('Wrong recovery target')
+        workbook = p.suffix=='.xlsx'
+        if workbook and repaired:stop('Cannot convert a workbook to JPEG')
         stream = compatible(p) if repaired else p.open('rb')
         if previous != p.parent:
             check_current()
@@ -200,6 +206,8 @@ def deliver(aid,root,context):
         print('Sending:',aid,caption,'journal: sent/'+aid+'.v2.json',flush=True)
         def send(f):
             with f:
+                if workbook:
+                    return api(session,token,'sendDocument',{'chat_id':cid,'caption':caption},{'document':(p.name,f,'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')})
                 return api(session,token,'sendPhoto',{'chat_id':cid,'caption':caption},{'photo':(p.name,f,'image/jpeg')})
         try:
             msg = send(stream)
@@ -208,7 +216,7 @@ def deliver(aid,root,context):
             print('Explicit rejection:',exc,'Trying compatible JPEG once',flush=True)
             check_current()
             msg = send(compatible(p))
-        if msg['chat']['id'] != cid or not msg.get('photo') or msg.get('caption') != caption or type(msg['message_id']) is not int or msg['message_id']<=0: stop('Unverified photo reply')
+        if msg['chat']['id'] != cid or not msg.get('document' if workbook else 'photo') or msg.get('caption') != caption or type(msg['message_id']) is not int or msg['message_id']<=0: stop('Unverified delivery reply')
         print('Telegram accepted; pending Git confirmation:',aid,caption,'message_id:',msg['message_id'],flush=True)
         j.pop('normalize_once',None)
         context[1] = msg['message_id']
