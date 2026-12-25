@@ -458,23 +458,61 @@ jobs:
                   print('PLATFORM=PUBLIC',flush=True)
                   stage='FIND_SUBMIT'; btn=public.locator('xpath=following::button').and_(page.get_by_role('button',name='ایجاد خروجی',exact=True)).filter(visible=True)
                   expect(btn).to_have_count(1)
+                  stage='SNAPSHOT_EXPORT_CARDS'
+                  from time import monotonic
+                  scan_js=r"""() => {
+                   const states = /^(در\s*صف(?:\s*انتظار)?|در\s*حال\s*(?:پردازش|آماده سازی)|آماده)$/;
+                   const norm = t => t.replace(/[\u200c-\u200f]/g,' ').replace(/\s+/g,' ').trim();
+                   const nodes = Array.from(document.querySelectorAll('body *')).filter(e => e.childElementCount < 8 && e.textContent.length < 60 && states.test(norm(e.textContent)) && e.getClientRects().length && getComputedStyle(e).visibility==='visible');
+                   const leaves = nodes.filter(e=>!nodes.some(x=>x!==e && e.contains(x)));
+                   const cards=[];
+                   for (const leaf of leaves) {
+                     let e=leaf;
+                     for(let i=0;i<12 && e && e!==document.body;i++,e=e.parentElement){
+                       if(leaves.filter(x=>e.contains(x)).length!==1)break;
+                       const t=e.innerText;
+                       if(/خروجی\s*های\s*من|ایجاد خروجی/.test(t))break;
+                       if(!t.includes('خروجی عمومی') || !t.includes('دقیقه') || !t.includes('تا') || !t.includes('/'))continue;
+                       if(!e.dataset.fzCardId)e.dataset.fzCardId=crypto.randomUUID();
+                       cards.push([e.dataset.fzCardId,norm(leaf.innerText),t,leaves.indexOf(leaf),!!Array.from(e.querySelectorAll('*')).some(x=>x.getClientRects().length && norm(x.innerText||'')==='دانلود فایل')]);
+                     }
+                   }
+                   return cards;
+                  }"""
+                  def matching_cards():
+                      matches={}; ids=set()
+                      for key,status,raw,idx,downloadable in page.evaluate(scan_js):
+                          t=raw.translate(digits)
+                          has_hour=re.search(r'(?<!\d)(?:60\s*(?:دقیقه|min|m)|(?:1|یک)\s*(?:ساعت|hour|h)|ساعتی)',t,re.I)
+                          if has_hour and re.search(re.escape(start)+r'\s*تا\s*'+re.escape(end),t) and 'خروجی عمومی' in t and sym.search(t) and all(re.search(r'(?<!\d)'+str(n)+r'\s*دقیقه',t) for n in (5,15,30)):
+                              ids.add(key)
+                              if idx not in matches or (downloadable and not matches[idx][2]):
+                                  matches[idx]=(key,status,downloadable)
+                      return list(matches.values()),ids
+                  old_cards,old_ids=matching_cards()
+                  print('MATCHING_BEFORE='+str(len(old_cards)),flush=True)
                   stage='SUBMIT_ONCE'; print('SUBMIT_ATTEMPT=1',flush=True); btn.click()
                   stage='CONFIRM_RECEIPT'; visible(page,re.compile(r'^درخواست با موفقیت ثبت شد[.!؟]?\s*$')).first.wait_for(timeout=8000)
                   print('REQUEST_ACCEPTED=YES',flush=True)
-                  stage='IDENTIFY_NEW_QUEUED_CARD'
-                  queued=visible(page,'در صف'); expect(queued).to_have_count(1,timeout=5000)
-                  card=queued
-                  for _ in range(10):
-                      t=card.inner_text().translate(digits)
-                      has_hour=re.search(r'(?<!\d)(?:60\s*(?:دقیقه|min|m)|(?:1|یک)\s*(?:ساعت|hour|h)|ساعتی)',t,re.I)
-                      if has_hour and re.search(re.escape(start)+r'\s*تا\s*'+re.escape(end),t) and 'خروجی عمومی' in t and sym.search(t) and all(re.search(r'(?<!\d)'+str(n)+r'\s*دقیقه',t) for n in (5,15,30)): break
-                      card=card.locator('xpath=..')
-                  else: raise ValueError()
-                  if visible(card,'آماده').count() or visible(card,'خروجی های من').count() or visible(card,'در صف').count()!=1: raise ValueError()
-                  card.evaluate("e=>e.setAttribute('data-fz-once','queued')")
-                  tracked=page.locator('[data-fz-once=queued]'); stage='WAIT_SAME_CARD_READY'
-                  expect(visible(tracked,'آماده')).to_have_count(1,timeout=90000)
-                  if start not in tracked.inner_text().translate(digits) or end not in tracked.inner_text().translate(digits): raise ValueError()
+                  stage='WAIT_NEW_MATCHING_EXPORT'
+                  deadline=monotonic()+100
+                  last_summary=None
+                  while monotonic()<deadline:
+                      current,keys=matching_cards()
+                      fresh=[row for row in current if row[0] not in old_ids]
+                      summary=(len(current),len(fresh),sum(s=='آماده' for _,s,_ in fresh))
+                      if summary!=last_summary:
+                          print('MATCHING=%d NEW=%d NEW_READY=%d'%summary,flush=True)
+                          last_summary=summary
+                      if len(current)==len(old_cards)+1 and len(fresh)==1 and all(k in keys for k,_,_ in old_cards):
+                          key,status,has_dl=fresh[0]
+                          if status=='آماده' and has_dl:
+                              tracked=page.locator(f'[data-fz-card-id="{key}"]')
+                              expect(tracked).to_have_count(1,timeout=2500)
+                              if (key,status,True) in matching_cards()[0]: break
+                      page.wait_for_timeout(500)
+                  else:
+                      raise RuntimeError('No unique new matching ready export; not resubmitting')
                   dl=visible(tracked,'دانلود فایل'); stage='DOWNLOAD_SAME_CARD'
                   with page.expect_download(timeout=20000) as event: click1(dl)
                   download=event.value; from pathlib import Path
