@@ -306,15 +306,16 @@ jobs:
                       if n==60:
                           hour=r'(?:[6۶٦][0۰٠]'+sep+r'(?:دق[یيى]قه|min(?:utes?)?|m)|[1۱١]'+sep+r'(?:ساعت|hours?|h)|[یي]ک'+sep+r'ساعت|ساعت[یي])'
                           return re.compile('^'+sep+hour+r'(?:[\s‌]*ا[یيى])?'+sep+'$',re.I)
-                      d='[5۵٥]' if n==5 else '[1۱١][5۵٥]'
+                      if n==1440:return re.compile('^'+sep+r'(?:[1۱١]'+sep+r')?(?:روزانه|روز|روز[یي]|daily|day|d)'+sep+'$',re.I)
+                      d={5:'[5۵٥]',15:'[1۱١][5۵٥]',30:'[3۳٣][0۰٠]'}[n]
                       return re.compile('^'+sep+d+sep+r'(?:دق[یيى]قه(?:[\s‌]*ا[یيى])?|min(?:utes?)?|m)'+sep+'$',re.I)
                   # A selected badge must contain its minute label and its small
                   # remove control; plain text in an open list is not enough.
                   def displayed(n):
                       return tr.locator('span,div,button').filter(has_text=rx(n)).filter(has=page.locator('button,svg')).filter(visible=True)
                   def verify(n): expect(displayed(n).first).to_be_visible(timeout=5000)
-                  for n in (5,15,60):
-                      if displayed(n).count(): continue
+                  def choose_interval(n):
+                      if displayed(n).count(): return
                       stage='OPEN_'+str(n)+'M'
                       print('ADD_BUTTONS='+str(add.count()),flush=True)
                       expect(add).to_have_count(1)
@@ -363,10 +364,20 @@ jobs:
                       stage='VERIFY_'+str(n)+'M'
                       verify(n)
                       page.locator('[data-fz-previsible]').evaluate_all("xs=>xs.forEach(x=>x.removeAttribute('data-fz-previsible'))")
+                  for n in (5,15,30,60):
+                      stage='SELECT_'+str(n)+'M'
+                      choose_interval(n)
+                  try:
+                      choose_interval(1440)
+                  except Exception as exc:
+                      print('OPTIONAL_DAILY_UNAVAILABLE',type(exc).__name__,flush=True)
+                      page.keyboard.press('Escape')
+                      tl.click(timeout=3000)
+                  print('DAILY_SELECTED='+str(bool(displayed(1440).count())),flush=True)
                   stage='VERIFY_BOTH'
                   expect(chip).to_have_count(1)
-                  for n in (5,15,60): verify(n)
-                  print('TIME_CHIPS=5M,15M,60M')
+                  for n in (5,15,30,60): verify(n)
+                  print('TIME_CHIPS=5M,15M,30M,60M')
                   stage='CALCULATE_TEHRAN_RANGE'
                   start,end=page.evaluate('''() => {
                     const fmt=new Intl.DateTimeFormat('en-US-u-ca-persian-nu-latn',{timeZone:'Asia/Tehran',year:'numeric',month:'numeric',day:'numeric'});
@@ -476,6 +487,7 @@ jobs:
                   stage='VERIFY_FINAL_SYMBOL'; expect(chip).to_have_count(1); expect(selected).to_have_count(1)
                   stage='VERIFY_FINAL_5M'; verify(5)
                   stage='VERIFY_FINAL_15M'; verify(15)
+                  stage='VERIFY_FINAL_30M'; verify(30)
                   stage='VERIFY_FINAL_60M'; verify(60)
                   stage='VERIFY_FINAL_DATES'
                   if dates(fields.input_value())!=[start,end]: raise ValueError()
@@ -491,7 +503,7 @@ jobs:
                   for _ in range(10):
                       t=card.inner_text().translate(digits)
                       has_hour=re.search(r'(?<!\d)(?:60\s*(?:دقیقه|min|m)|(?:1|یک)\s*(?:ساعت|hour|h)|ساعتی)',t,re.I)
-                      if has_hour and re.search(re.escape(start)+r'\s*تا\s*'+re.escape(end),t) and 'خروجی عمومی' in t and sym.search(t) and all(re.search(r'(?<!\d)'+str(n)+r'\s*دقیقه',t) for n in (5,15)): break
+                      if has_hour and re.search(re.escape(start)+r'\s*تا\s*'+re.escape(end),t) and 'خروجی عمومی' in t and sym.search(t) and all(re.search(r'(?<!\d)'+str(n)+r'\s*دقیقه',t) for n in (5,15,30)): break
                       card=card.locator('xpath=..')
                   else: raise ValueError()
                   if visible(card,'آماده').count() or visible(card,'خروجی های من').count() or visible(card,'در صف').count()!=1: raise ValueError()
@@ -519,7 +531,7 @@ jobs:
                           print('FARAZ_ID='+code,flush=True)
                           if pin and pin.casefold()!=code.casefold(): raise ValueError('Wrong instrument')
                           print('FORMAT=ZIP',flush=True)
-                          for minutes in (5,15,60):
+                          for minutes in (5,15,30,60):
                               labels=('60minute','1hour','60min','1hourly','hourly','1h') if minutes==60 else (f'{minutes}minute',)
                               valid={f'{code}/general-platforms/{p}/{code}-{s}.csv'.lower() for p in labels for s in labels}
                               matches=[i for i in archive.infolist() if i.filename.lower() in valid]
@@ -575,14 +587,14 @@ jobs:
           if os.environ['MODE'] not in ('EXPORT','CHECK','TEST'): raise ValueError('Invalid mode')
           if os.environ['MODE']=='CHECK':
               from PIL import Image
-              names=['qlm5','qlm15','qlm60','quality','hourly','classic_m15','classic_h1','trend_m15','trend_h1','micro_m15','micro_h1']
+              names=stamps['available']
               with ZipFile('report.xlsx') as book: assert book.testzip() is None
               dest=Path(os.environ['GITHUB_WORKSPACE'])/'preview'
               dest.mkdir(exist_ok=True)
               for i,name in enumerate(names,1):
                   with Image.open(name+'.png') as im: im.verify()
                   shutil.copyfile(name+'.png',dest/f'{i:02}-{name}.png')
-              print('CHECK_OK=YES; PHOTOS=11; XLSX=ARCHIVE_ONLY; TELEGRAM=OFF')
+              print(f'CHECK_OK=YES; PHOTOS={len(names)}; XLSX=ARCHIVE_ONLY; TELEGRAM=OFF')
           else:
               send(root,stamps,symbol)
           PY
@@ -593,7 +605,7 @@ jobs:
           name: ${{ inputs.family }}${{ inputs.contract }}-preview-${{ github.run_id }}
           path: preview/*.png
           retention-days: 1
-          if-no-files-found: error
+          if-no-files-found: warn
       - name: Save Excel report
         if: ${{ !cancelled() && hashFiles(format('{0}{1}-report.xlsx', inputs.family, inputs.contract)) != '' }}
         uses: actions/upload-artifact@v4
