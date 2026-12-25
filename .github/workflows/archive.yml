@@ -149,7 +149,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y libarchive13t64 fonts-dejavu-core
-          python -m pip install 'Pillow>=11.3,<14' 'requests>=2.32.5,<3' libarchive-c numpy jdatetime arabic-reshaper python-bidi
+          python -m pip install -r daily16/requirements.txt
           python batch.py || {
             rc=$?; if [[ $rc == 75 ]]; then exit 0; fi; exit "$rc"
           }
@@ -210,7 +210,7 @@ jobs:
               sent.mkdir(exist_ok=True)
               require(not any(sent.rglob(aid+'.*')), 'Existing receipt; nothing sent')
               docs = plan(Path('.'))
-              require(len(docs)==3*batch['built'], 'Unexpected photo count')
+              require(len(docs)==5*batch['built'], 'Unexpected daily file count')
               pairs = [(key,digest) for _,_,key,digest in docs]
               fp = hashlib.sha256(json.dumps(pairs,ensure_ascii=False).encode()).hexdigest()
               with requests.Session() as session:
