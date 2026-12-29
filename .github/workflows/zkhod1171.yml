@@ -1,0 +1,32 @@
+name: FUSION 16 - ضخود1171
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'CHECK: فقط فایل | EXPORT: ارسال واقعی به تلگرام'
+        type: choice
+        options: [CHECK, EXPORT]
+        required: true
+        default: CHECK
+  schedule:
+    - cron: '30,45 5 * * 0-3,6'
+    - cron: '*/15 6-8 * * 0-3,6'
+    - cron: '0,15,30 9 * * 0-3,6'
+permissions:
+  contents: read
+concurrency:
+  group: fusion16-options-faraz
+  cancel-in-progress: false
+jobs:
+  album:
+    if: github.event_name == 'workflow_dispatch' || vars.ZKHOD1171_SCHEDULE_ENABLED == 'true'
+    uses: ./.github/workflows/options-15m-engine.yml
+    with:
+      family: zkhod
+      contract: '1171'
+      confirm: ${{ inputs.confirm || 'CHECK' }}
+    secrets:
+      FARAZ_USERNAME: ${{ secrets.FARAZ_USERNAME }}
+      FARAZ_PASSWORD: ${{ secrets.FARAZ_PASSWORD }}
+      REPORT_BOT_TOKEN: ${{ secrets.REPORT_BOT_TOKEN }}
+      REPORT_CHANNEL_ID: ${{ secrets.REPORT_CHANNEL_ID }}
