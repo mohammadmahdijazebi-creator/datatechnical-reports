@@ -1,0 +1,46 @@
+name: FUSION 16 - ZIP preview (no Telegram)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build from local input ZIP
+        run: |
+          python -m pip install 'pandas>=2.2,<3' 'matplotlib>=3.9,<3.11' pillow arabic-reshaper python-bidi jdatetime requests xlsxwriter
+          mkdir -p "$RUNNER_TEMP/fusion" preview
+          python -m zipfile -e ahrom-hourly-tools.zip "$RUNNER_TEMP/fusion"
+          cp FusionInput/data.zip "$RUNNER_TEMP/fusion/data.zip"
+          cd "$RUNNER_TEMP/fusion"
+          python - <<'PY'
+          import os,re,shutil
+          from pathlib import Path
+          from zipfile import ZipFile
+          from PIL import Image
+          from ahrom_album_once import render
+          with ZipFile('data.zip') as z:
+              codes={n.split('/')[0] for n in z.namelist() if '/general-platforms/' in n}
+          if len(codes)!=1:raise ValueError('Expected one symbol')
+          code=codes.pop()
+          if not re.fullmatch(r'[\w-]+',code):raise ValueError('Invalid symbol')
+          names=render(Path.cwd(),code,'اهرم' if code=='IRT1AHRM0001' else code)['available']
+          if len(names)!=16:raise ValueError('Incomplete album')
+          for name in names:
+              with Image.open(name) as im:im.verify()
+              shutil.copy2(name,Path(os.environ['GITHUB_WORKSPACE'])/'preview'/name)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Fusion16-preview
+          path: preview/
+          if-no-files-found: error
+          retention-days: 1

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'EXPORT = normal hours; TEST = Telegram anytime, including holidays; CHECK = files only'
+        description: 'CHECK = files only; TEST and EXPORT send to Telegram'
         required: true
         type: choice
         default: CHECK
@@ -56,7 +56,7 @@ jobs:
     needs: calendar
     if: needs.calendar.result == 'success' && (needs.calendar.outputs.open == 'true' || inputs.confirm == 'TEST' || inputs.confirm == 'CHECK')
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -71,7 +71,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install 'playwright==1.56.0' 'pandas>=2.2,<3' matplotlib pillow arabic-reshaper python-bidi jdatetime requests xlsxwriter
+          python -m pip install 'playwright==1.56.0' 'pandas>=2.2,<3' 'matplotlib>=3.9,<3.11' pillow arabic-reshaper python-bidi jdatetime requests xlsxwriter
           python -m playwright install --with-deps chromium
       - name: Create one export and verify temporary download
         env:
@@ -561,7 +561,7 @@ jobs:
           except Exception as err:
               sys.exit('Test stopped: '+stage+' ('+type(err).__name__+')')
           PY
-      - name: Render overview, QLM 5, 15, 30, 60 and optional daily then eight existing charts (Excel archived only)
+      - name: Render FUSION 16
         env:
           MODE: ${{ inputs.confirm || 'EXPORT' }}
           TELEGRAM_BOT_TOKEN: ${{ inputs.confirm != 'CHECK' && secrets.REPORT_BOT_TOKEN || '' }}
@@ -578,28 +578,24 @@ jobs:
           root=Path.cwd();symbol='آگاس'
           stamps=render(root,os.environ['EXPORT_CODE'],symbol)
           shutil.copyfile(root/'report.xlsx',Path(os.environ['GITHUB_WORKSPACE'])/'agas-report.xlsx')
-          if os.environ['MODE'] not in ('TEST','EXPORT','CHECK'): raise ValueError('Invalid mode')
-          if os.environ['MODE']=='CHECK':
-              from PIL import Image
-              names=stamps['available']
-              with ZipFile('report.xlsx') as book: assert book.testzip() is None
-              dest=Path(os.environ['GITHUB_WORKSPACE'])/'preview'
-              dest.mkdir(exist_ok=True)
-              for i,name in enumerate(names,1):
-                  with Image.open(name+'.png') as im: im.verify()
-                  shutil.copyfile(name+'.png',dest/f'{i:02}-{name}.png')
-              print(f'CHECK_OK=YES; PHOTOS={len(names)}; XLSX=ARCHIVE_ONLY; TELEGRAM=OFF')
-          else:
-              send(root,stamps,symbol)
+          import shutil, os
+          from PIL import Image
+          names=stamps['available']
+          if [n[:2] for n in names]!=[f'{i:02}' for i in range(1,17)]: raise ValueError('Incomplete album')
+          dest=Path(os.environ['GITHUB_WORKSPACE'])/'preview';dest.mkdir(exist_ok=True)
+          for name in names:
+              with Image.open(root/name) as im: im.verify()
+              shutil.copyfile(root/name,dest/name)
+          if os.environ['MODE']=='CHECK':print('CHECK_OK=YES; MEDIA=16; TELEGRAM=OFF')
+          else:send(root,stamps,symbol)
           PY
-      - name: Save private preview
-        if: inputs.confirm == 'CHECK'
+      - name: Save 16 media
         uses: actions/upload-artifact@v4
         with:
-          name: agas-preview-${{ github.run_id }}
-          path: preview/*.png
+          name: Fusion16-${{ github.run_id }}
+          path: preview/
           retention-days: 1
-          if-no-files-found: warn
+          if-no-files-found: error
       - name: Save Excel report
         if: ${{ !cancelled() && hashFiles('agas-report.xlsx') != '' }}
         uses: actions/upload-artifact@v4
