@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/008-ABI/10-Daily.jpg",
       "message_id": 58870
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/008-ABI/11-ABI-Daily.xlsx",
+      "message_id": 58871
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/008-ABI/11-ABI-Daily.xlsx"
+  "in_flight": null
 }
