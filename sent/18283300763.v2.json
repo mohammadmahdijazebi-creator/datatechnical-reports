@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/042-ANAR/07-Classic_Elliott.jpg",
       "message_id": 59022
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/042-ANAR/08-Trend.jpg",
+      "message_id": 59023
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/042-ANAR/08-Trend.jpg"
+  "in_flight": null
 }
