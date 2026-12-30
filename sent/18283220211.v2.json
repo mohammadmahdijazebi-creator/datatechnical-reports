@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/033-ALIS/08-Trend.jpg",
       "message_id": 58978
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/033-ALIS/09-MultiDegree.jpg",
+      "message_id": 58979
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/033-ALIS/09-MultiDegree.jpg"
+  "in_flight": null
 }
