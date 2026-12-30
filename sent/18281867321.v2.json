@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/014-ADAK/10-Daily.jpg",
       "message_id": 58890
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/014-ADAK/11-ADAK-Daily.xlsx",
+      "message_id": 58891
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/014-ADAK/11-ADAK-Daily.xlsx"
+  "in_flight": null
 }
