@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/014-ADAK/07-Classic_Elliott.jpg",
       "message_id": 58887
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/014-ADAK/08-Trend.jpg",
+      "message_id": 58888
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/014-ADAK/08-Trend.jpg"
+  "in_flight": null
 }
