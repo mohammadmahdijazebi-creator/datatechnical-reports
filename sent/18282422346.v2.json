@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/036-ALOMINA/10-Daily.jpg",
       "message_id": 58995
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/036-ALOMINA/11-ALOMINA-Daily.xlsx",
+      "message_id": 58996
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/036-ALOMINA/11-ALOMINA-Daily.xlsx"
+  "in_flight": null
 }
