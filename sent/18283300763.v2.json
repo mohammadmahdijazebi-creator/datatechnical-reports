@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/042-ANAR/10-Daily.jpg",
       "message_id": 59025
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/042-ANAR/11-ANAR-Daily.xlsx",
+      "message_id": 59026
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/042-ANAR/11-ANAR-Daily.xlsx"
+  "in_flight": null
 }
