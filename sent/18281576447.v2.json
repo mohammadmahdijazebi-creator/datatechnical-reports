@@ -2,6 +2,11 @@
   "artifact": "18281576447",
   "fingerprint": "c1c42d16891c2e3743aad30e53b0c68e5f597d9a9f8de8dfaac5bde06b2f7b0c",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-30/007-ABIN/07-Classic_Elliott.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-30/007-ABIN/07-Classic_Elliott.jpg",
+      "message_id": 58862
+    }
+  ],
+  "in_flight": null
 }
