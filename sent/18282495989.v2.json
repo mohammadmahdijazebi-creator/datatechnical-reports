@@ -6,7 +6,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/016-AFARIN/07-Classic_Elliott.jpg",
       "message_id": 58897
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/016-AFARIN/08-Trend.jpg",
+      "message_id": 58898
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/016-AFARIN/08-Trend.jpg"
+  "in_flight": null
 }
