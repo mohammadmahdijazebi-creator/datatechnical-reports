@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/032-ALIAJ/10-Daily.jpg",
       "message_id": 58975
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/032-ALIAJ/11-ALIAJ-Daily.xlsx",
+      "message_id": 58976
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/032-ALIAJ/11-ALIAJ-Daily.xlsx"
+  "in_flight": null
 }
