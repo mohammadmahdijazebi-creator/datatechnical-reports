@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/007-ABIN/10-Daily.jpg",
       "message_id": 58865
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/007-ABIN/11-ABIN-Daily.xlsx",
+      "message_id": 58866
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/007-ABIN/11-ABIN-Daily.xlsx"
+  "in_flight": null
 }
