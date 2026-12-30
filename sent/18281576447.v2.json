@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/007-ABIN/09-MultiDegree.jpg",
       "message_id": 58864
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/007-ABIN/10-Daily.jpg",
+      "message_id": 58865
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/007-ABIN/10-Daily.jpg"
+  "in_flight": null
 }
