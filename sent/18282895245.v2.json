@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/022-Agriculture/09-MultiDegree.jpg",
       "message_id": 58929
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/022-Agriculture/10-Daily.jpg",
+      "message_id": 58930
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/022-Agriculture/10-Daily.jpg"
+  "in_flight": null
 }
