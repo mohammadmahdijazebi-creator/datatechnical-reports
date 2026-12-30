@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/017-AfghanAfghani/10-Daily.jpg",
       "message_id": 58905
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/017-AfghanAfghani/11-AfghanAfghani-Daily.xlsx",
+      "message_id": 58906
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/017-AfghanAfghani/11-AfghanAfghani-Daily.xlsx"
+  "in_flight": null
 }
