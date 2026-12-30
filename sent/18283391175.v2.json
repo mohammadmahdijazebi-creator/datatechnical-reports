@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/037-ALTON/09-MultiDegree.jpg",
       "message_id": 58999
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/037-ALTON/10-Daily.jpg",
+      "message_id": 59000
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/037-ALTON/10-Daily.jpg"
+  "in_flight": null
 }
