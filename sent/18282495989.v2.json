@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/017-AfghanAfghani/09-MultiDegree.jpg",
       "message_id": 58904
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/017-AfghanAfghani/10-Daily.jpg",
+      "message_id": 58905
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/017-AfghanAfghani/10-Daily.jpg"
+  "in_flight": null
 }
