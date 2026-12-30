@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/039-AMINYEKOM/09-MultiDegree.jpg",
       "message_id": 59009
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/039-AMINYEKOM/10-Daily.jpg",
+      "message_id": 59010
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/039-AMINYEKOM/10-Daily.jpg"
+  "in_flight": null
 }
