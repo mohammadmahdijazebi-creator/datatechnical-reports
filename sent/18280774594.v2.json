@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/001-2X/11-2X-Daily.xlsx",
       "message_id": 58836
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/002-30SherkateBozorg/07-Classic_Elliott.jpg",
+      "message_id": 58837
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/002-30SherkateBozorg/07-Classic_Elliott.jpg"
+  "in_flight": null
 }
