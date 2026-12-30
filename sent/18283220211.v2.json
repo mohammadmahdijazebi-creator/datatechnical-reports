@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/033-ALIS/10-Daily.jpg",
       "message_id": 58980
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/033-ALIS/11-ALIS-Daily.xlsx",
+      "message_id": 58981
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/033-ALIS/11-ALIS-Daily.xlsx"
+  "in_flight": null
 }
