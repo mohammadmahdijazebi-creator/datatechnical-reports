@@ -22,7 +22,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/037-ALTON/11-ALTON-Daily.xlsx",
       "message_id": 59001
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/038-AMINSHAHR/07-Classic_Elliott.jpg",
+      "message_id": 59002
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/038-AMINSHAHR/07-Classic_Elliott.jpg"
+  "in_flight": null
 }
