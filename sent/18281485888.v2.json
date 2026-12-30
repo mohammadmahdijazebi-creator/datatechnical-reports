@@ -2,6 +2,11 @@
   "artifact": "18281485888",
   "fingerprint": "813b37eb990d31fee7dbbab8253829b60cd39503c3d87ac36321ac7f2072801f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-30/004-50Sherkat/07-Classic_Elliott.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-30/004-50Sherkat/07-Classic_Elliott.jpg",
+      "message_id": 58847
+    }
+  ],
+  "in_flight": null
 }
