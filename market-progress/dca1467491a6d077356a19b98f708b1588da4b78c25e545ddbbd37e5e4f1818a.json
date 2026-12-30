@@ -3,9 +3,14 @@
     [
       "AbzaralatePezeshki_D.txt",
       "Invalid daily prices"
+    ],
+    [
+      "ahrominormal_D.txt",
+      "Duplicate trading date"
     ]
   ],
-  "next": 21,
+  "next": 24,
   "total": 2075,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "18282895245"
 }
