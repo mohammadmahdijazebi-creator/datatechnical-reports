@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/040-AMIN/10-Daily.jpg",
       "message_id": 59015
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/040-AMIN/11-AMIN-Daily.xlsx",
+      "message_id": 59016
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/040-AMIN/11-AMIN-Daily.xlsx"
+  "in_flight": null
 }
