@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/002-30SherkateBozorg/10-Daily.jpg",
       "message_id": 58840
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/002-30SherkateBozorg/11-30SherkateBozorg-Daily.xlsx",
+      "message_id": 58841
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/002-30SherkateBozorg/11-30SherkateBozorg-Daily.xlsx"
+  "in_flight": null
 }
