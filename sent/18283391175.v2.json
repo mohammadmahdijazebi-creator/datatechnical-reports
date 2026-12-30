@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/037-ALTON/10-Daily.jpg",
       "message_id": 59000
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/037-ALTON/11-ALTON-Daily.xlsx",
+      "message_id": 59001
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/037-ALTON/11-ALTON-Daily.xlsx"
+  "in_flight": null
 }
