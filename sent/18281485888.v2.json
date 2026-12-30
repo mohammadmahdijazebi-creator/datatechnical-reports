@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/004-50Sherkat/10-Daily.jpg",
       "message_id": 58850
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/004-50Sherkat/11-50Sherkat-Daily.xlsx",
+      "message_id": 58851
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/004-50Sherkat/11-50Sherkat-Daily.xlsx"
+  "in_flight": null
 }
