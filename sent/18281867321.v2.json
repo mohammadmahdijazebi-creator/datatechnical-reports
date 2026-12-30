@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/014-ADAK/08-Trend.jpg",
       "message_id": 58888
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/014-ADAK/09-MultiDegree.jpg",
+      "message_id": 58889
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/014-ADAK/09-MultiDegree.jpg"
+  "in_flight": null
 }
