@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/041-AMITIS/09-MultiDegree.jpg",
       "message_id": 59019
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/041-AMITIS/10-Daily.jpg",
+      "message_id": 59020
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/041-AMITIS/10-Daily.jpg"
+  "in_flight": null
 }
