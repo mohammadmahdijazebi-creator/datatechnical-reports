@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/028-AKONTOR/09-MultiDegree.jpg",
       "message_id": 58954
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/028-AKONTOR/10-Daily.jpg",
+      "message_id": 58955
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/028-AKONTOR/10-Daily.jpg"
+  "in_flight": null
 }
