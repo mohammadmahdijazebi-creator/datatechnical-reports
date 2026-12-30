@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/030-ALA/07-Classic_Elliott.jpg",
       "message_id": 58962
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/030-ALA/08-Trend.jpg",
+      "message_id": 58963
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/030-ALA/08-Trend.jpg"
+  "in_flight": null
 }
