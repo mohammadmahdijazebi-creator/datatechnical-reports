@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/038-AMINSHAHR/07-Classic_Elliott.jpg",
       "message_id": 59002
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/038-AMINSHAHR/08-Trend.jpg",
+      "message_id": 59003
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/038-AMINSHAHR/08-Trend.jpg"
+  "in_flight": null
 }
