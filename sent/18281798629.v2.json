@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/021-AGHIGH/10-Daily.jpg",
       "message_id": 58925
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/021-AGHIGH/11-AGHIGH-Daily.xlsx",
+      "message_id": 58926
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/021-AGHIGH/11-AGHIGH-Daily.xlsx"
+  "in_flight": null
 }
