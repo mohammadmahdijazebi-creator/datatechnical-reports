@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/019-AFRA/10-Daily.jpg",
       "message_id": 58915
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/019-AFRA/11-AFRA-Daily.xlsx",
+      "message_id": 58916
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/019-AFRA/11-AFRA-Daily.xlsx"
+  "in_flight": null
 }
