@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/015-AFAGH/08-Trend.jpg",
       "message_id": 58893
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/015-AFAGH/09-MultiDegree.jpg",
+      "message_id": 58894
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/015-AFAGH/09-MultiDegree.jpg"
+  "in_flight": null
 }
