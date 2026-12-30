@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/026-AKHABER/09-MultiDegree.jpg",
       "message_id": 58944
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/026-AKHABER/10-Daily.jpg",
+      "message_id": 58945
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/026-AKHABER/10-Daily.jpg"
+  "in_flight": null
 }
