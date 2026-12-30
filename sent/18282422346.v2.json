@@ -2,6 +2,11 @@
   "artifact": "18282422346",
   "fingerprint": "2e3772165c799bfd149d1f5fa3a7c2e002dd2f7c0d9d9929e148e1ee39c8bab6",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-30/034-ALKAN/07-Classic_Elliott.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-30/034-ALKAN/07-Classic_Elliott.jpg",
+      "message_id": 58982
+    }
+  ],
+  "in_flight": null
 }
