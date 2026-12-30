@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/010-ABNOUS/09-MultiDegree.jpg",
       "message_id": 58879
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/010-ABNOUS/10-Daily.jpg",
+      "message_id": 58880
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/010-ABNOUS/10-Daily.jpg"
+  "in_flight": null
 }
