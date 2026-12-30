@@ -1,6 +1,12 @@
 {
-  "failed": [],
-  "next": 9,
+  "failed": [
+    [
+      "AbzaralatePezeshki_D.txt",
+      "Invalid daily prices"
+    ]
+  ],
+  "next": 12,
   "total": 2075,
-  "complete": false
+  "complete": false,
+  "pending_delivery": "18281677660"
 }
