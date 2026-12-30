@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/005-AAP/10-Daily.jpg",
       "message_id": 58855
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/005-AAP/11-AAP-Daily.xlsx",
+      "message_id": 58856
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/005-AAP/11-AAP-Daily.xlsx"
+  "in_flight": null
 }
