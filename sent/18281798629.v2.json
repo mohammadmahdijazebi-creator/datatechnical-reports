@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/020-AGAS/10-Daily.jpg",
       "message_id": 58920
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/020-AGAS/11-AGAS-Daily.xlsx",
+      "message_id": 58921
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/020-AGAS/11-AGAS-Daily.xlsx"
+  "in_flight": null
 }
