@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/015-AFAGH/10-Daily.jpg",
       "message_id": 58895
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/015-AFAGH/11-AFAGH-Daily.xlsx",
+      "message_id": 58896
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/015-AFAGH/11-AFAGH-Daily.xlsx"
+  "in_flight": null
 }
