@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/006-ABADA/10-Daily.jpg",
       "message_id": 58860
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/006-ABADA/11-ABADA-Daily.xlsx",
+      "message_id": 58861
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/006-ABADA/11-ABADA-Daily.xlsx"
+  "in_flight": null
 }
