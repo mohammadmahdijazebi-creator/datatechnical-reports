@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/016-AFARIN/10-Daily.jpg",
       "message_id": 58900
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/016-AFARIN/11-AFARIN-Daily.xlsx",
+      "message_id": 58901
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/016-AFARIN/11-AFARIN-Daily.xlsx"
+  "in_flight": null
 }
