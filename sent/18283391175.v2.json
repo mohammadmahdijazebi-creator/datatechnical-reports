@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/039-AMINYEKOM/07-Classic_Elliott.jpg",
       "message_id": 59007
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/039-AMINYEKOM/08-Trend.jpg",
+      "message_id": 59008
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/039-AMINYEKOM/08-Trend.jpg"
+  "in_flight": null
 }
