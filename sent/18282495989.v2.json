@@ -2,6 +2,11 @@
   "artifact": "18282495989",
   "fingerprint": "2b09d30239cf5a7ec23ed94293627fc81f8fc8996c81be230f01bffbd42a686f",
   "chat": -1005957626477,
-  "confirmed": [],
-  "in_flight": "Ready-to-Send/2026-12-30/016-AFARIN/07-Classic_Elliott.jpg"
+  "confirmed": [
+    {
+      "file": "Ready-to-Send/2026-12-30/016-AFARIN/07-Classic_Elliott.jpg",
+      "message_id": 58897
+    }
+  ],
+  "in_flight": null
 }
