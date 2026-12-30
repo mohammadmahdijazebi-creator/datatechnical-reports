@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/031-ALBORZ/10-Daily.jpg",
       "message_id": 58970
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/031-ALBORZ/11-ALBORZ-Daily.xlsx",
+      "message_id": 58971
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/031-ALBORZ/11-ALBORZ-Daily.xlsx"
+  "in_flight": null
 }
