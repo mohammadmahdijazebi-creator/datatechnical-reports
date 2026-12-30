@@ -50,7 +50,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/027-AKHSHAN/08-Trend.jpg",
       "message_id": 58948
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/027-AKHSHAN/09-MultiDegree.jpg",
+      "message_id": 58949
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/027-AKHSHAN/09-MultiDegree.jpg"
+  "in_flight": null
 }
