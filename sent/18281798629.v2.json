@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/020-AGAS/07-Classic_Elliott.jpg",
       "message_id": 58917
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/020-AGAS/08-Trend.jpg",
+      "message_id": 58918
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/020-AGAS/08-Trend.jpg"
+  "in_flight": null
 }
