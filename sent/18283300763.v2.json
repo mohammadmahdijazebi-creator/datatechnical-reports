@@ -54,7 +54,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/042-ANAR/09-MultiDegree.jpg",
       "message_id": 59024
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/042-ANAR/10-Daily.jpg",
+      "message_id": 59025
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/042-ANAR/10-Daily.jpg"
+  "in_flight": null
 }
