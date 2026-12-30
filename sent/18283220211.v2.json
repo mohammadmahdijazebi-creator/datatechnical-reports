@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/032-ALIAJ/07-Classic_Elliott.jpg",
       "message_id": 58972
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/032-ALIAJ/08-Trend.jpg",
+      "message_id": 58973
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/032-ALIAJ/08-Trend.jpg"
+  "in_flight": null
 }
