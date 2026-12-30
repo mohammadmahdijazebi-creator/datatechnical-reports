@@ -34,7 +34,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/002-30SherkateBozorg/09-MultiDegree.jpg",
       "message_id": 58839
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/002-30SherkateBozorg/10-Daily.jpg",
+      "message_id": 58840
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/002-30SherkateBozorg/10-Daily.jpg"
+  "in_flight": null
 }
