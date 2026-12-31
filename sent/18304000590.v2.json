@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/050-ARDINEH/10-Daily.jpg",
       "message_id": 59061
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/050-ARDINEH/11-ARDINEH-Daily.xlsx",
+      "message_id": 59062
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/050-ARDINEH/11-ARDINEH-Daily.xlsx"
+  "in_flight": null
 }
