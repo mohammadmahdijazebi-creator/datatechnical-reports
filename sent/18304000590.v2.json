@@ -46,7 +46,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/051-ARFA/07-Classic_Elliott.jpg",
       "message_id": 59063
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/051-ARFA/08-Trend.jpg",
+      "message_id": 59064
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/051-ARFA/08-Trend.jpg"
+  "in_flight": null
 }
