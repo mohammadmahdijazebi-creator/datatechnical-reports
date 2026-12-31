@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/043-AnbohSazi/10-Daily.jpg",
       "message_id": 59031
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/043-AnbohSazi/11-AnbohSazi-Daily.xlsx",
+      "message_id": 59032
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/043-AnbohSazi/11-AnbohSazi-Daily.xlsx"
+  "in_flight": null
 }
