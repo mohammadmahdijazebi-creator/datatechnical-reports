@@ -58,7 +58,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/048-ARAM/10-Daily.jpg",
       "message_id": 59051
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/048-ARAM/11-ARAM-Daily.xlsx",
+      "message_id": 59052
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/048-ARAM/11-ARAM-Daily.xlsx"
+  "in_flight": null
 }
