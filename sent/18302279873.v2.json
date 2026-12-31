@@ -18,7 +18,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/046-APARDAZ/10-Daily.jpg",
       "message_id": 59041
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/046-APARDAZ/11-APARDAZ-Daily.xlsx",
+      "message_id": 59042
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/046-APARDAZ/11-APARDAZ-Daily.xlsx"
+  "in_flight": null
 }
