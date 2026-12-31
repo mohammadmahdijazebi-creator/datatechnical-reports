@@ -30,7 +30,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/054-Arkan/08-Trend.jpg",
       "message_id": 59074
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/054-Arkan/09-MultiDegree.jpg",
+      "message_id": 59075
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/054-Arkan/09-MultiDegree.jpg"
+  "in_flight": null
 }
