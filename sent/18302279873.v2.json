@@ -38,7 +38,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/047-ARAMESH/10-Daily.jpg",
       "message_id": 59046
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/047-ARAMESH/11-ARAMESH-Daily.xlsx",
+      "message_id": 59047
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/047-ARAMESH/11-ARAMESH-Daily.xlsx"
+  "in_flight": null
 }
