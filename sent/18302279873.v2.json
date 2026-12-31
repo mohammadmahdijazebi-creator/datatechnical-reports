@@ -14,7 +14,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/046-APARDAZ/09-MultiDegree.jpg",
       "message_id": 59040
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/046-APARDAZ/10-Daily.jpg",
+      "message_id": 59041
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/046-APARDAZ/10-Daily.jpg"
+  "in_flight": null
 }
