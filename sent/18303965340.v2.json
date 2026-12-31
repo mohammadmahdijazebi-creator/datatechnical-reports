@@ -26,7 +26,11 @@
     {
       "file": "Ready-to-Send/2026-12-30/054-Arkan/07-Classic_Elliott.jpg",
       "message_id": 59073
+    },
+    {
+      "file": "Ready-to-Send/2026-12-30/054-Arkan/08-Trend.jpg",
+      "message_id": 59074
     }
   ],
-  "in_flight": "Ready-to-Send/2026-12-30/054-Arkan/08-Trend.jpg"
+  "in_flight": null
 }
